@@ -1,0 +1,46 @@
+name: Extract firmware
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "Firmware direct download URL"
+        required: true
+      name:
+        description: "Folder name (e.g. tv_msd338)"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y p7zip-full squashfs-tools android-sdk-libsparse-utils
+          mkdir -p tools
+          git clone --depth 1 https://github.com/dipcore/mstar-bin-tool tools/mstar-bin-tool
+
+      - name: Download and extract
+        env:
+          FW_URL: ${{ inputs.url }}
+          FW_NAME: ${{ inputs.name }}
+        run: python3 extract_fw.py "$FW_URL" "$FW_NAME"
+
+      - name: Safety net - remove anything still over 95 MB
+        run: find out -type f -size +95M -print -delete
+
+      - name: Commit results
+        env:
+          FW_NAME: ${{ inputs.name }}
+        run: |
+          git config user.name "fw-bot"
+          git config user.email "fw-bot@users.noreply.github.com"
+          git add out
+          git commit -m "extracted $FW_NAME" || echo "nothing to commit"
+          git push
