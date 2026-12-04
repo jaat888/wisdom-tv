@@ -4,14 +4,20 @@ on:
   workflow_dispatch:
     inputs:
       url:
-        description: "Direct URL, or parts_ref59.txt (file in repo with one link per line)"
-        required: true
+        description: "Direct URL or parts_ref59.txt (leave empty = built-in ref56 link)"
+        required: false
+        default: ""
       name:
-        description: "Folder name (e.g. tv_msd338)"
-        required: true
+        description: "Folder name (leave empty = wisdom-tv)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
+
+env:
+  DEFAULT_URL: "https://s2salvadorigroup.it/ftp/NORDMENDE/AGGIORNAMENTI%20TV%20NORDMEDNE%20/ND32D3100H/allupgrade_msd338_4G_ref56.bin"
+  DEFAULT_NAME: "wisdom-tv"
 
 jobs:
   extract:
@@ -26,10 +32,13 @@ jobs:
           mkdir -p tools
           git clone --depth 1 https://github.com/dipcore/mstar-bin-tool tools/mstar-bin-tool
 
+      - name: Delete old results
+        run: rm -rf out
+
       - name: Download and extract
         env:
-          FW_URL: ${{ inputs.url }}
-          FW_NAME: ${{ inputs.name }}
+          FW_URL: ${{ inputs.url || env.DEFAULT_URL }}
+          FW_NAME: ${{ inputs.name || env.DEFAULT_NAME }}
         run: python3 extract_fw.py "$FW_URL" "$FW_NAME"
 
       - name: Safety net - remove anything still over 95 MB
@@ -37,10 +46,10 @@ jobs:
 
       - name: Commit results
         env:
-          FW_NAME: ${{ inputs.name }}
+          FW_NAME: ${{ inputs.name || env.DEFAULT_NAME }}
         run: |
           git config user.name "fw-bot"
           git config user.email "fw-bot@users.noreply.github.com"
-          git add out
+          git add -A out
           git commit -m "extracted $FW_NAME" || echo "nothing to commit"
           git push
