@@ -1,0 +1,5 @@
+    10089049  allupgrade_msd338_4G_ref56.bin_x/boot.img
+    14629857  allupgrade_msd338_4G_ref56.bin_x/recovery.img
+    99614720  allupgrade_msd338_4G_ref56.bin_x/system1.lzo_x/system1
+       16384  allupgrade_msd338_4G_ref56.bin_x/~header
+        3016  allupgrade_msd338_4G_ref56.bin_x/~header_script
