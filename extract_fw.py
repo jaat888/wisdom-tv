@@ -60,10 +60,84 @@ def kind(path, depth=1):
     return None
 
 
+SKIP_PARTS = {"userdata", "cache"}          # huge and normally empty, not worth the space
+PRUNE_EXT = (".odex", ".vdex", ".oat", ".art", ".mp3", ".ogg", ".wav", ".mp4", ".webm", ".mkv", ".flac")
+
+
+def _slice(src, off, size, dst_path):
+    src.seek(off)
+    left = size
+    with open(dst_path, "wb") as d:
+        while left > 0:
+            b = src.read(min(left, 1 << 20))
+            if not b:
+                break
+            d.write(b)
+            left -= len(b)
+
+
+def carve_mstar(path, target):
+    """MStar tool saves every 'unlzo.cont' chunk under the same name, so only one chunk survives.
+    Read the install script (filepartload / mmc unlzo / mmc write.p lines) ourselves, cut every
+    chunk out of the .bin, lzop-decompress it and join the chunks into <partition>.img."""
+    sp = os.path.join(target, "~header_script")
+    if os.path.exists(sp):
+        raw = open(sp, "rb").read()
+    else:
+        with open(path, "rb") as f:
+            raw = f.read(0x4000)
+    lines = [l.strip() for l in raw.decode("latin1").replace("\x00", "\n").splitlines()]
+    last, made = None, []
+    chunk, dec = os.path.join(WORK, "chunk.lzo"), os.path.join(WORK, "chunk.raw")
+    with open(path, "rb") as src:
+        for l in lines:
+            p = l.split()
+            if len(p) < 2:
+                continue
+            if p[0] == "filepartload" and len(p) >= 5:
+                try:
+                    last = (int(p[3], 16), int(p[4], 16))
+                except ValueError:
+                    last = None
+                continue
+            if p[0] != "mmc" or not last:
+                continue
+            if p[1] in ("unlzo", "unlzo.cont") and len(p) >= 5:
+                part = p[4]
+                if part in SKIP_PARTS:
+                    continue
+                _slice(src, last[0], last[1], chunk)
+                ok, log = run(["lzop", "-d", "-f", "-o", dec, chunk])
+                if not ok or not os.path.exists(dec):
+                    print("  lzop failed for", part, log.strip().replace("\n", " ")[:200])
+                    continue
+                with open(dec, "rb") as r, open(os.path.join(target, part + ".img"),
+                                                 "wb" if p[1] == "unlzo" else "ab") as w:
+                    shutil.copyfileobj(r, w, 1 << 20)
+                os.remove(dec)
+                if part not in made:
+                    made.append(part)
+            elif p[1] == "write.p" and len(p) >= 4 and p[3] not in ("boot", "recovery") and p[3] not in SKIP_PARTS:
+                _slice(src, last[0], last[1], os.path.join(target, p[3] + ".img"))
+                made.append(p[3])
+    for f in (chunk, dec):
+        if os.path.exists(f):
+            os.remove(f)
+    if made:
+        print("  carved partitions:", ", ".join(made))
+        for fn in os.listdir(target):                 # the tool's single leftover chunk is useless
+            if fn.lower().endswith(".lzo"):
+                os.remove(os.path.join(target, fn))
+    return bool(made)
+
+
 def extract(path, target, k):
     os.makedirs(target, exist_ok=True)
     if k == "mstar":
         ok, log = run([sys.executable, MSTAR_TOOL, path, target + "/"])
+        os.makedirs(WORK, exist_ok=True)
+        if carve_mstar(path, target):
+            ok = True
     elif k == "sparse":
         raw = os.path.join(WORK, os.path.basename(path) + ".raw")
         ok, log = run(["simg2img", path, raw])
@@ -256,6 +330,21 @@ def handle_big(out):
     shutil.rmtree(big_root, ignore_errors=True)
 
 
+def prune(out):
+    """drop files that are big and useless for reading the firmware (odex, media...)"""
+    gone = []
+    for root, _, files in os.walk(out):
+        for fn in files:
+            p = os.path.join(root, fn)
+            if fn.lower().endswith(PRUNE_EXT) and os.path.isfile(p) and not os.path.islink(p):
+                gone.append(os.path.relpath(p, out))
+                os.remove(p)
+    if gone:
+        with open(os.path.join(out, "PRUNED.txt"), "w") as f:
+            f.write("removed to keep the repo small (%d files):\n" % len(gone) + "\n".join(sorted(gone)) + "\n")
+        print("pruned:", len(gone))
+
+
 def write_manifest(out):
     lines = []
     for root, _, files in os.walk(out):
@@ -288,5 +377,6 @@ if __name__ == "__main__":
                 os.rename(fpath, fpath + ".rar")
         src = re.sub(r"(\.part0*1)$", r"\1.rar", src, flags=re.I)
     process(src, out, 0, keep_src=True)
+    prune(out)
     handle_big(out)
     write_manifest(out)
