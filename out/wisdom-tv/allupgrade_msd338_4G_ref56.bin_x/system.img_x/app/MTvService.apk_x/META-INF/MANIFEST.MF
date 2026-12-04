@@ -1,0 +1,57 @@
+Manifest-Version: 1.0
+Created-By: 1.6.0_45 (Sun Microsystems Inc.)
+
+Name: res/drawable-hdpi/epg_img_pop_reminder.png
+SHA1-Digest: fFVDqX2sqJTnzZ5ZUJ/mMviSvIA=
+
+Name: res/drawable-hdpi/tv_zoom_mode_icon.png
+SHA1-Digest: 1rwGINGqRclGx0uBCMsXufthxEw=
+
+Name: res/layout/countdowntimer.xml
+SHA1-Digest: /tTPS1rHGrmcWieW16GHZhYVzus=
+
+Name: res/drawable-hdpi/tv_notification_bg_l.png
+SHA1-Digest: QPnWios3419i0NKjcCk5jVxVfFw=
+
+Name: res/drawable-hdpi/tv_sound_mode_icon.png
+SHA1-Digest: eazq2YKg9hJjmsaWYgqI0b8BI1E=
+
+Name: res/layout/big_tip.xml
+SHA1-Digest: RDiEnN3BMSrWKcLYr4ZLUjK38no=
+
+Name: res/drawable-hdpi/tv_notification_bg_m.png
+SHA1-Digest: 0czJxoHXYy5L6GbKI9PmybTWMyg=
+
+Name: res/layout/tv_mode.xml
+SHA1-Digest: pvCT1iXG5VQW4zDG1Y5KjtVAzDQ=
+
+Name: res/drawable-hdpi/tv_sleep_mode_icon.png
+SHA1-Digest: 23U6tdLbX4j3rHMdqQJQd64Lfvc=
+
+Name: resources.arsc
+SHA1-Digest: xA7sc/QmcE5RiojKOLZvJI/ra94=
+
+Name: res/drawable/button_state.xml
+SHA1-Digest: skEJjWk4ktNH+4kk65CEvXNJM1U=
+
+Name: classes.dex
+SHA1-Digest: 1+H/zzjbw6HwI2pmfqs+HidHHt4=
+
+Name: res/drawable-hdpi/tv_notification_bg_r.png
+SHA1-Digest: mJuKUHQyywgpizPuVHqJ9RQeeNc=
+
+Name: res/drawable-hdpi/tv_picture_mode_icon.png
+SHA1-Digest: ZV5JSb1Xzx8oMUZ+F4A54GBq7mk=
+
+Name: AndroidManifest.xml
+SHA1-Digest: EnGDR0mLypAk4KeVd6tWbZSJ83s=
+
+Name: res/drawable-hdpi/picture_mode_img_bg.png
+SHA1-Digest: IQQ7OsUUxcLNLe1j2m14fyZFeXk=
+
+Name: res/drawable-hdpi/picture_mode_img_focus.png
+SHA1-Digest: O0YTj54g9jQenIe8ITAvzVSg5ZI=
+
+Name: res/drawable-hdpi/tv_notification_separator.png
+SHA1-Digest: gGK+A+g9yewhephnx3BVQyCZfbQ=
+

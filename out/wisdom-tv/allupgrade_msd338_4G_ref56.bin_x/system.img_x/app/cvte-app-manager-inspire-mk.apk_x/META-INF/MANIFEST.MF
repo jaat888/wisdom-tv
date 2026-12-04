@@ -1,0 +1,192 @@
+Manifest-Version: 1.0
+Created-By: 1.6.0_45 (Sun Microsystems Inc.)
+
+Name: res/drawable-xhdpi/ic_launcher.png
+SHA1-Digest: GIIJ/nxJlYuLMczgMeg52AeuyFs=
+
+Name: res/anim/push_bottom_in.xml
+SHA1-Digest: euEWMXGTjeFZeTVBrQrCTEmHJIU=
+
+Name: res/drawable-hdpi/uninstall.png
+SHA1-Digest: 9xH/FKo2nh/6NL7NngNidzBXjEc=
+
+Name: res/drawable-nodpi/upgrade_mark.9.png
+SHA1-Digest: Bp+KbNQ6vV5usVIpAOTUcdaaWd8=
+
+Name: res/drawable-1920x1080/dlg_bg.9.png
+SHA1-Digest: QzEhaFCDks8q3om54ksDbcuWpWc=
+
+Name: res/drawable-nodpi/i2_bg_v2_f.9.png
+SHA1-Digest: BFKnbY/GLSt5suPIH6cSp4HVUMM=
+
+Name: res/drawable-1920x1080/uninstall.png
+SHA1-Digest: 9xH/FKo2nh/6NL7NngNidzBXjEc=
+
+Name: res/drawable-1280x720/uninstall.png
+SHA1-Digest: 9xH/FKo2nh/6NL7NngNidzBXjEc=
+
+Name: res/layout/layout_empty_view.xml
+SHA1-Digest: IPjTZ4ciLWeimIOqOPAPYNCxpWM=
+
+Name: assets/cfg.json
+SHA1-Digest: irQ93TUKyqycVV06WVumHpwBL+A=
+
+Name: res/layout/fragment_install_page.xml
+SHA1-Digest: LWB35x7/yApy2anhyLrE97Jou+k=
+
+Name: res/layout/layout_packet_progressbar.xml
+SHA1-Digest: m8MAaBCH774yVXjGDAcC4Br5aps=
+
+Name: res/layout/layout_dialog_waiting.xml
+SHA1-Digest: jH6QzkGeYt0uEIXL7MsjHHe1yCQ=
+
+Name: res/layout/fragment_appmanager_main.xml
+SHA1-Digest: 1KGNLUzdNpyaAuxsSBC9e6Cjmrk=
+
+Name: res/layout/layout_metrolist_widget.xml
+SHA1-Digest: 41GVR8/qDpzfN2k2nzlM+e5znyw=
+
+Name: res/drawable/dialog_btn_selector.xml
+SHA1-Digest: Wj17/voMvFODERZshTZuKrfolos=
+
+Name: res/drawable-nodpi/i2_bg_v2.9.png
+SHA1-Digest: PzeeSP/rH+czXoS2DMqxBpLmrl4=
+
+Name: res/drawable-hdpi/download.png
+SHA1-Digest: WnEJgBHEM/bH8mSzNqUpi97/Xsw=
+
+Name: res/drawable-xhdpi/dialog_button_normal.9.png
+SHA1-Digest: NT1/8qGJfHwbYDh/adx+3YnJkVE=
+
+Name: res/drawable-1280x720/ic_launcher.png
+SHA1-Digest: GIIJ/nxJlYuLMczgMeg52AeuyFs=
+
+Name: res/layout/layout_card_image_view.xml
+SHA1-Digest: zN9hZSqrgiLtXaWasmPuASzAHpw=
+
+Name: res/drawable-hdpi/dialog_button_normal.9.png
+SHA1-Digest: NT1/8qGJfHwbYDh/adx+3YnJkVE=
+
+Name: res/drawable-1920x1080/ic_launcher.png
+SHA1-Digest: GIIJ/nxJlYuLMczgMeg52AeuyFs=
+
+Name: res/layout/layout_apkinstall_dialog.xml
+SHA1-Digest: 9eIdRoEhzauiJk/tFHScPs2oj9M=
+
+Name: res/layout/layout_circular_progressbar.xml
+SHA1-Digest: 2wPr6QOmHKFzCW/LtoMJB0/8oXw=
+
+Name: res/drawable-1280x720/dlg_bg.9.png
+SHA1-Digest: QzEhaFCDks8q3om54ksDbcuWpWc=
+
+Name: res/layout/custome_dialog.xml
+SHA1-Digest: gCwU1WWOO2Se5AqA+i3MzFWzYjE=
+
+Name: res/layout/layout_download_info_view.xml
+SHA1-Digest: mc8SMrl3GHYKJuBvued427wdIgg=
+
+Name: res/drawable-1920x1080/download.png
+SHA1-Digest: WnEJgBHEM/bH8mSzNqUpi97/Xsw=
+
+Name: res/drawable-hdpi/install.png
+SHA1-Digest: npafbDiZ/z07sKwCjnOxY/PMXTk=
+
+Name: res/layout/activity_appmanager_main.xml
+SHA1-Digest: VAVIiqob+wHMjpRvvcOJQfHyHeY=
+
+Name: res/drawable-nodpi/focus_border.9.png
+SHA1-Digest: eoHYvXNIcRTHPxUkjG+mIBGcTTU=
+
+Name: res/drawable-hdpi/ic_launcher.png
+SHA1-Digest: GIIJ/nxJlYuLMczgMeg52AeuyFs=
+
+Name: res/layout/layout_installed_app_vertical_scrollview.xml
+SHA1-Digest: FvTBW4C5XezLayMYL222Sn38y1w=
+
+Name: res/layout/fragment_download_page.xml
+SHA1-Digest: neww1642GShF7xhcSGZxmrevbwo=
+
+Name: resources.arsc
+SHA1-Digest: 2uvBUDJSGuyAauEQMi9yWttlsFk=
+
+Name: res/layout/fragment_uninstall_page.xml
+SHA1-Digest: MrFHYpUOpLTRgqfdnHtCTnV15g8=
+
+Name: AndroidManifest.xml
+SHA1-Digest: V1Q2FxBs4pp4t9wES99VouCfBeY=
+
+Name: res/drawable-1280x720/download.png
+SHA1-Digest: WnEJgBHEM/bH8mSzNqUpi97/Xsw=
+
+Name: res/drawable-1280x720/install.png
+SHA1-Digest: npafbDiZ/z07sKwCjnOxY/PMXTk=
+
+Name: res/anim/push_bottom_out.xml
+SHA1-Digest: jg8Xn05IdqVmMF3IF8dtPBpV62Y=
+
+Name: res/drawable-hdpi/dialog_button_disable.9.png
+SHA1-Digest: yra6Jpt8DQIrbs1YGwN33uLJTTI=
+
+Name: res/drawable-nodpi/installed_mark.9.png
+SHA1-Digest: syb+D3Dn8H1JqLSV3Xt33BT0uOU=
+
+Name: res/drawable-1280x720/empty.png
+SHA1-Digest: IYMKHLcuP/co9peGIup89y7WVug=
+
+Name: res/drawable-1920x1080/install.png
+SHA1-Digest: npafbDiZ/z07sKwCjnOxY/PMXTk=
+
+Name: res/drawable/gradient_line.xml
+SHA1-Digest: aOEaU4/20ygGCW3tWEsmyyS8tGA=
+
+Name: res/anim/push_top_out.xml
+SHA1-Digest: h0CZeFxyE7oUWv/km+BAlPs7sy8=
+
+Name: res/drawable-nodpi/bg.jpg
+SHA1-Digest: u0vgmXquc798bMOvZoD3IWw/i3Y=
+
+Name: res/drawable-1920x1080/corner_mark.png
+SHA1-Digest: CYM0+ur675v0tdmv6V4NJ3NMibs=
+
+Name: res/drawable-1920x1080/empty.png
+SHA1-Digest: 2DU9CvgZD/mlhh+2ik2Ob9YDabQ=
+
+Name: res/drawable-xhdpi/dialog_button_focus.9.png
+SHA1-Digest: SjINF1VSlTL09L04KXfSO941/r8=
+
+Name: res/drawable-hdpi/corner_mark.png
+SHA1-Digest: CYM0+ur675v0tdmv6V4NJ3NMibs=
+
+Name: classes.dex
+SHA1-Digest: q/QM19izfVkNvaTskkazDDFKh1Q=
+
+Name: res/drawable-hdpi/dlg_bg.9.png
+SHA1-Digest: QzEhaFCDks8q3om54ksDbcuWpWc=
+
+Name: res/drawable-hdpi/empty.png
+SHA1-Digest: 2DU9CvgZD/mlhh+2ik2Ob9YDabQ=
+
+Name: res/drawable-xhdpi/dialog_button_disable.9.png
+SHA1-Digest: yra6Jpt8DQIrbs1YGwN33uLJTTI=
+
+Name: res/anim/pocket_interpolator.xml
+SHA1-Digest: WVn+7EXwAF2OUSu7GdnFBTYF17o=
+
+Name: res/drawable-1280x720/corner_mark.png
+SHA1-Digest: CYM0+ur675v0tdmv6V4NJ3NMibs=
+
+Name: res/drawable-hdpi/dialog_button_focus.9.png
+SHA1-Digest: SjINF1VSlTL09L04KXfSO941/r8=
+
+Name: res/drawable/line_splitter.xml
+SHA1-Digest: iiI1bibD5aKoY+yD8NTD3qZVgyU=
+
+Name: res/anim/push_top_in.xml
+SHA1-Digest: Pb5LWGglgC8iPRMr0Wue9n2mgRk=
+
+Name: res/drawable/i2_selector_bg_button.xml
+SHA1-Digest: 11Hk645btSQ8fhD/ljP4olZSTYI=
+
+Name: res/layout/layout_appcard_view.xml
+SHA1-Digest: XBqUYNc0OWppHTZ8sKCJqFReG2U=
+

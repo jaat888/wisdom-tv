@@ -1,0 +1,1655 @@
+Manifest-Version: 1.0
+Created-By: 1.6.0_26 (Sun Microsystems Inc.)
+
+Name: res/drawable-xhdpi/btn_start_complete_normal_light.png
+SHA1-Digest: qDStf0kL1M0mYVD/mZ5VQvAOuzM=
+
+Name: res/drawable/btn_start_light.xml
+SHA1-Digest: 77RrvUQo4WIR6VeFQzqZaUM+ujg=
+
+Name: res/drawable-xhdpi/ic_communication_light.png
+SHA1-Digest: uAk3be8vNr9dyolYNo+zmPVnMic=
+
+Name: res/drawable-ldrtl-sw600dp-xhdpi/btn_dir_prev_pressed_dark.png
+SHA1-Digest: 2sdreoDV9q4X4Lj1SFaF3FO5L7Q=
+
+Name: res/drawable-ldrtl-sw600dp-xxhdpi/btn_dir_next_disabled_light.pn
+ g
+SHA1-Digest: +0HLtgb0WkAaSs6mxxoACZauytQ=
+
+Name: res/layout/account_security_activity.xml
+SHA1-Digest: 04oGhRl3cjXD3Mjqrn947nUp6l8=
+
+Name: res/drawable-xxhdpi/ic_emergency_dial_light.png
+SHA1-Digest: nB8wVUg2kqdmhOshf04Ez/9TKQY=
+
+Name: res/drawable-sw600dp-hdpi/btn_dir_next_pressed_light.png
+SHA1-Digest: 00KJA7u0CphuskoWRPtRSFXYGWM=
+
+Name: res/drawable-ldrtl-sw600dp-hdpi/btn_start_complete_pressed_light
+ .png
+SHA1-Digest: 7ViWThBanT3WzjOJ1NzWdHkVk3A=
+
+Name: res/drawable-xhdpi/btn_dir_prev_focused_light.png
+SHA1-Digest: l4NmoEFWkbeXdKcHpvsoCkDqZ9Q=
+
+Name: res/drawable-xxhdpi/common_signin_btn_text_disabled_light.9.png
+SHA1-Digest: UbXqMwM30HBljuHn+la04UPzB1Y=
+
+Name: res/drawable-ldrtl-hdpi/btn_dir_prev_disabled_focused_light.png
+SHA1-Digest: L5CVdtUeX2qf63rUAWeQJGqvjeI=
+
+Name: res/drawable-ldrtl-sw600dp-hdpi/btn_dir_prev_pressed_dark.png
+SHA1-Digest: suYNgdGEHL0SdiqYPkkvmoaRVkw=
+
+Name: res/drawable-ldrtl-hdpi/ic_btn_back.png
+SHA1-Digest: yHaW+dv/SdtRCRHGSglxWkixesU=
+
+Name: res/drawable-ldrtl-xhdpi/ic_btn_next.png
+SHA1-Digest: Z9rW0raCybKWn36wA9RmsqQ677w=
+
+Name: res/drawable-sw600dp-xhdpi/btn_dir_next_disabled_light.png
+SHA1-Digest: zcoZRrUYt+KsuWrreOGaqZmilcc=
+
+Name: res/drawable-xhdpi/bottom_bar.png
+SHA1-Digest: sk6ch63m546vxvE1PeTG87zs5OU=
+
+Name: res/anim-ldrtl/setup_wizard_rotate_arrow_next.xml
+SHA1-Digest: Jh94ng6bk06CygolKB304rJnCqc=
+
+Name: res/drawable-sw600dp-xhdpi/btn_dir_prev_focused_light.png
+SHA1-Digest: wPjSUSC2qLr3UUXb4RHS2QGIKCY=
+
+Name: res/drawable-xhdpi/common_signin_btn_text_pressed_dark.9.png
+SHA1-Digest: bENWi8ZugwD88Ech+3ZELNcC/Kw=
+
+Name: res/drawable-ldrtl-sw600dp-xhdpi/btn_dir_next_focused_dark.png
+SHA1-Digest: g3/BAPVow2rlWjSBZp/WR2rbjaI=
+
+Name: res/drawable-hdpi/btn_dir_next_focused_dark.png
+SHA1-Digest: eLJH65ZiIQh7tt3Rgk+DxHN4u8w=
+
+Name: res/drawable-ldrtl-xxhdpi/btn_dir_next_pressed_light.png
+SHA1-Digest: v74aOLFwKkMqfEinPkhEYm8sJTA=
+
+Name: res/drawable-sw600dp-hdpi/btn_dir_prev_disabled_light.png
+SHA1-Digest: sO/h6Gb3DnwJzymNY3/L8d7wjMI=
+
+Name: res/layout/permissions_scope_list_item.xml
+SHA1-Digest: IPJhQq2+x1nK3EiTkOQffLTTT18=
+
+Name: res/drawable-ldrtl-sw600dp-xhdpi/btn_dir_prev_pressed_light.png
+SHA1-Digest: BKB2jV6Fi18TCAmjWyY+INYERxQ=
+
+Name: res/drawable-ldrtl-xhdpi/btn_dir_next_focused_dark.png
+SHA1-Digest: zq+kqv0c2NAtpUAav65BN6Xex3U=
+
+Name: res/drawable-ldrtl-xxhdpi/btn_start_complete_normal_light.png
+SHA1-Digest: 6tqixD1xyFn3xXFX2NbrVOezadM=
+
+Name: res/layout/edit_text_hint_popup.xml
+SHA1-Digest: UYXL4g35+pYb0NjeEXZB4A/PPW8=
+
+Name: res/drawable/btn_dir_prev_dark.xml
+SHA1-Digest: ldEa+3Ve7ypJFITUQn2GaCpUS7E=
+
+Name: res/drawable-xxhdpi/ic_plusone_small_off_client.png
+SHA1-Digest: QITJ8CHL6O6NtaNSW5zIXy1Z3PY=
+
+Name: res/drawable-sw600dp-xxhdpi/btn_dir_next_focused_light.png
+SHA1-Digest: 5l/PbQPznGB2otM+aaAT2I9cX6k=
+
+Name: res/drawable-ldrtl-sw600dp-xxhdpi/btn_dir_prev_focused_dark.png
+SHA1-Digest: SpO5FJ6WaFWVUt/qmptM+Cs/NT0=
+
+Name: res/drawable-xxhdpi/common_signin_btn_text_disabled_focus_light.
+ 9.png
+SHA1-Digest: /ps9lLPOdDdwDt2YyGRRyGkRCMw=
+
+Name: res/drawable-sw600dp-hdpi/btn_dir_prev_disabled_dark.png
+SHA1-Digest: OuK6fu6bq3KMEUtDZoGAyTCPqxY=
+
+Name: res/layout/gender_spinner_item.xml
+SHA1-Digest: ZMhrU4dnilzHDmRe17nSWzrSTgs=
+
+Name: res/drawable-xxhdpi/common_signin_btn_icon_normal_light.9.png
+SHA1-Digest: FkxxTiMZkZMXGXmeMfd02TtKL64=
+
+Name: res/drawable-ldrtl-xhdpi/dialog_bubble_step03.9.png
+SHA1-Digest: 8vCMH0zgkzDknz4aoq6iyQ6hHzA=
+
+Name: res/drawable-xxhdpi/btn_dir_prev_disabled_dark.png
+SHA1-Digest: Yy4yT6v7jcM/HRPY9Yl53S+ZZro=
+
+Name: res/layout/account_intro_dialog.xml
+SHA1-Digest: LGOmuUKb6qqkVJApFljJVYw+1V8=
+
+Name: res/drawable/common_signin_btn_text_light.xml
+SHA1-Digest: nMWV8nljyaApr3nZ7lXILamdZgQ=
+
+Name: res/drawable-sw600dp-hdpi/bg_got_google.png
+SHA1-Digest: lzoMedPcDP7vV8wjPPzuE5gcj4o=
+
+Name: res/layout/task_progress_view.xml
+SHA1-Digest: VSWpUhjsBa5Aa7b+DeUwjsfQFmE=
+
+Name: res/drawable-hdpi/common_signin_btn_text_disabled_dark.9.png
+SHA1-Digest: 1nB29gilkMG21U2c1UzWz5vtjpc=
+
+Name: res/drawable-ldrtl-xxhdpi/btn_start_complete_focused_light.png
+SHA1-Digest: zTB+MguZo882zoulsYLEqifG5YQ=
+
+Name: res/drawable-ldrtl-sw600dp-xxhdpi/btn_start_complete_focused_lig
+ ht.png
+SHA1-Digest: 0rZNjKrQxZThZ6lHOFLMFD4FAtQ=
+
+Name: res/drawable-xxhdpi/btn_start_complete_normal_dark.png
+SHA1-Digest: w/FAUhyZ+c7BLR6SukW+nHfUMkg=
+
+Name: res/drawable-xhdpi/ic_plusone_standard_off_client.png
+SHA1-Digest: NEAofQuoLcRt99gbmL+/kRTDnUE=
+
+Name: res/drawable-xhdpi/common_signin_btn_icon_disabled_focus_light.9
+ .png
+SHA1-Digest: 5te3wznPBVYtZMjVj49FYN5YlRA=
+
+Name: res/drawable-sw600dp-xxhdpi/btn_start_complete_normal_dark.png
+SHA1-Digest: NIHSVOwUseDxFzXw+/jA0ooL4Kc=
+
+Name: res/drawable-hdpi/btn_dir_prev_disabled_dark.png
+SHA1-Digest: JWFUXM5zvnGPBEadxcETfiNkgIU=
+
+Name: res/drawable-ldrtl-sw600dp-xhdpi/btn_dir_prev_normal_dark.png
+SHA1-Digest: GfezGIsQ0ck43rDVBfTi3UJAjXg=
+
+Name: res/drawable-ldrtl-sw600dp-xxhdpi/btn_dir_prev_disabled_focused_
+ dark.png
+SHA1-Digest: fQEjl60TcpHT+sYlFunR02qoQQ0=
+
+Name: res/drawable-ldrtl-sw600dp-xxhdpi/btn_start_complete_focused_dar
+ k.png
+SHA1-Digest: SGpnjIpSb/w8ZY91OWN+RdsT4R8=
+
+Name: res/drawable-hdpi/ic_settings_location.png
+SHA1-Digest: H7Q/fw89lGW5SgNcLPrVUg3r41Y=
+
+Name: res/drawable-ldrtl-sw600dp-hdpi/btn_dir_prev_normal_dark.png
+SHA1-Digest: h3oz5kxXgdQrHC8KHtulYZ6ybwg=
+
+Name: res/drawable-xxhdpi/ic_plusone_medium_off_client.png
+SHA1-Digest: 5jta9QUYJ9k9tMHwzhYqoefVy+o=
+
+Name: res/drawable-xxhdpi/btn_dir_next_disabled_light.png
+SHA1-Digest: KIzHD5xM1JwE8QTLVelI5iFbVyY=
+
+Name: res/drawable-hdpi/common_signin_btn_text_focus_light.9.png
+SHA1-Digest: cyroPBwNNxlz5xXq1uSZsOxhnH0=
+
+Name: res/drawable-xhdpi/btn_start_complete_pressed_dark.png
+SHA1-Digest: AWtUrL/bQN/Qzjd5jY+o5Cqxasc=
+
+Name: res/drawable-xxhdpi/ic_location_dark.png
+SHA1-Digest: tq51IbioqGWf5RITqgCan4qFmp4=
+
+Name: res/drawable-ldrtl-sw600dp-hdpi/btn_start_complete_pressed_dark.
+ png
+SHA1-Digest: rOsWt+fl+k/RhN8Z4w46yjX9bMQ=
+
+Name: res/drawable-xxhdpi/ic_plusone_standard_off_client.png
+SHA1-Digest: GsuPJv1dNcolfrnKEL4GX2NHRmk=
+
+Name: res/drawable-hdpi/btn_start_complete_normal_light.png
+SHA1-Digest: eglqKJW/vz4gNaZKVizGg7GwnDU=
+
+Name: res/drawable-xhdpi/btn_dir_prev_disabled_focused_dark.png
+SHA1-Digest: rqOZUFCTJFXqIqX+4yfgADU8yi8=
+
+Name: res/drawable-sw600dp-xxhdpi/btn_dir_prev_pressed_dark.png
+SHA1-Digest: CJ/1aJdt+MtGNctBZGZKBkTUzms=
+
+Name: res/drawable-xxhdpi/common_signin_btn_text_normal_dark.9.png
+SHA1-Digest: dV3F0Sz7MxTs+Trhe4uXp7Q7aSs=
+
+Name: res/drawable-ldrtl-xxhdpi/btn_dir_next_focused_dark.png
+SHA1-Digest: VtHfeJ9JaY1g8x/lTviZnPe+U+w=
+
+Name: res/drawable-ldrtl-sw600dp-hdpi/btn_start_complete_normal_light.
+ png
+SHA1-Digest: kAMLXSsGcvACx4/58wfJsLrhA2c=
+
+Name: res/drawable-hdpi/common_signin_btn_icon_focus_light.9.png
+SHA1-Digest: oslddavjaxT0f8U4Mn8PG9Z+jNM=
+
+Name: res/drawable-xxhdpi/btn_start_complete_pressed_dark.png
+SHA1-Digest: wkIVVOgGKK/z4+Jzw9XIeQa8Gbs=
+
+Name: res/drawable-hdpi/ic_backup_light.png
+SHA1-Digest: HJ5CTHsuwwD9d3vT1k6hDXmdJvQ=
+
+Name: res/drawable-hdpi/ic_plusone_small_off_client.png
+SHA1-Digest: MDqgTVve/ECWdg1RF1Xo/IJ49zo=
+
+Name: res/drawable-sw600dp-hdpi/btn_dir_next_normal_light.png
+SHA1-Digest: KZtGJdjRr2nbO3fuRR+Du8foXZU=
+
+Name: res/drawable-hdpi/btn_dir_prev_pressed_light.png
+SHA1-Digest: KF3Nqh+Qvn8aHko+f3daHdZe1Lw=
+
+Name: res/layout/recovery_data_activity.xml
+SHA1-Digest: thc4CTRC+vVVckCC9UiySuRa5SI=
+
+Name: res/drawable/btn_dir_prev_light.xml
+SHA1-Digest: urbf4XxtshVEPY0hdBF7Bw6lKjs=
+
+Name: res/drawable-xhdpi/dialog_bubble_step03.9.png
+SHA1-Digest: NdywuuW4gZyCBhbSJaw74xbzDEM=
+
+Name: res/drawable-xhdpi/ic_plusone_small_off_client.png
+SHA1-Digest: LtV8CfoAmgWuTGWNZXeWeNDR1hY=
+
+Name: res/drawable-ldrtl-hdpi/btn_dir_prev_normal_dark.png
+SHA1-Digest: OJBHqXtI/Ziry6Fi8yEphl+6404=
+
+Name: res/drawable-xhdpi/common_signin_btn_icon_focus_light.9.png
+SHA1-Digest: THnQ9r/oTuPB60ajOYXvK1GrUsE=
+
+Name: res/drawable-sw600dp-hdpi/btn_dir_prev_normal_dark.png
+SHA1-Digest: ZhJ4EMtnxmif3l03KYxRMX2nkQA=
+
+Name: res/layout/recovery_intro_activity.xml
+SHA1-Digest: N6cZ/ZXgqRE69AMAiUAbHlZMViI=
+
+Name: res/drawable-xhdpi/btn_dir_prev_focused_dark.png
+SHA1-Digest: zq+kqv0c2NAtpUAav65BN6Xex3U=
+
+Name: res/drawable-sw600dp-xhdpi/btn_dir_next_focused_dark.png
+SHA1-Digest: ihZo+sV2dBRqsfbp8O4LQRf29dM=
+
+Name: res/drawable-sw600dp-xhdpi/btn_dir_prev_pressed_light.png
+SHA1-Digest: 6NOKxiSJKJENzT27QYLG1zyLfdY=
+
+Name: res/drawable-ldrtl-xxhdpi/btn_start_complete_pressed_light.png
+SHA1-Digest: ZFEotjTSmofYkX4WdOn7zl+m0mE=
+
+Name: res/drawable-ldrtl-xxhdpi/btn_dir_next_disabled_light.png
+SHA1-Digest: 8NJPvZxOAwcNBArVB8YvfU9HBQI=
+
+Name: res/drawable-xxhdpi/btn_dir_prev_pressed_light.png
+SHA1-Digest: v74aOLFwKkMqfEinPkhEYm8sJTA=
+
+Name: res/drawable-xhdpi/ic_menu_info_holo_dark.png
+SHA1-Digest: ug/1+5I92PrrUAWPr1VP0dqKj9w=
+
+Name: res/drawable-ldrtl-sw600dp-hdpi/btn_dir_prev_normal_light.png
+SHA1-Digest: KZtGJdjRr2nbO3fuRR+Du8foXZU=
+
+Name: res/drawable-xhdpi/btn_dir_next_normal_dark.png
+SHA1-Digest: LgpUGxkTTxOy+Eo5viOua5YvYKQ=
+
+Name: res/drawable-xhdpi/ic_gplus_color_48.png
+SHA1-Digest: O6OKOCis4Vz3aRiE4rvF1kzTUj0=
+
+Name: res/drawable-ldrtl-sw600dp-xxhdpi/btn_dir_next_focused_dark.png
+SHA1-Digest: ekpT8z3nhIBUnKQ6Lyci9o+DToo=
+
+Name: res/drawable-hdpi/btn_start_complete_normal_dark.png
+SHA1-Digest: qWVt05xc976EBoNybAfe4/TYzTM=
+
+Name: res/layout/picassa_info_activity.xml
+SHA1-Digest: NXPDoI+jG6OImgHxgCn5v8y8cMw=
+
+Name: res/drawable-ldrtl-xhdpi/btn_dir_next_disabled_light.png
+SHA1-Digest: hrqpdbFb2yhAbrog03q96fmaGWg=
+
+Name: res/drawable-ldrtl-hdpi/btn_start_complete_normal_dark.png
+SHA1-Digest: lIumLlCMeK57Db0qErhTkzjHil0=
+
+Name: res/drawable-xxhdpi/ic_plusone_tall_off_client.png
+SHA1-Digest: nnQrYOSge8+DJ/aZ1dVTUztprv8=
+
+Name: res/drawable-xxhdpi/common_signin_btn_icon_disabled_light.9.png
+SHA1-Digest: 1Hnpvj2UzKDvPZv175SFBfp0Gn8=
+
+Name: res/drawable-xhdpi/ic_photos_color_48.png
+SHA1-Digest: 0uYSDEmutY+c3ZFDECxRgdRVHXU=
+
+Name: res/drawable/btn_acct_intro_background_pressed.9.png
+SHA1-Digest: UFMkZOqmOXyxxHNCWIhd5LmhP8c=
+
+Name: res/drawable-hdpi/common_signin_btn_icon_normal_light.9.png
+SHA1-Digest: WqQF3y/vDvl0c3tlpCQMUlAGR90=
+
+Name: res/drawable-xhdpi/ic_hangouts_color_48.png
+SHA1-Digest: fN6g0mEDMDR1XWCuIGNk2OnvHmM=
+
+Name: res/layout/account_intro_activity.xml
+SHA1-Digest: /KGEAPojEygHX47i1hkTqQRibvI=
+
+Name: res/drawable-hdpi/btn_dir_prev_focused_light.png
+SHA1-Digest: MuqrXfbA3ijj3c0aanap28TJWxc=
+
+Name: res/drawable-hdpi/ic_instant_upload_blue_48.png
+SHA1-Digest: vEkDJBPisnOVHgRPCFFaOgYId1A=
+
+Name: res/drawable-xxhdpi/common_signin_btn_text_disabled_focus_dark.9
+ .png
+SHA1-Digest: /ps9lLPOdDdwDt2YyGRRyGkRCMw=
+
+Name: res/drawable-ldrtl-hdpi/btn_dir_next_disabled_focused_dark.png
+SHA1-Digest: udeOrEPB0nB+qRr4Xeqw5kvTGQ0=
+
+Name: res/drawable-xhdpi/btn_dir_prev_normal_dark.png
+SHA1-Digest: bkZUCGUdGeYZSxikZX1h9ILEIFI=
+
+Name: res/drawable-ldrtl-xxhdpi/btn_dir_prev_disabled_focused_dark.png
+SHA1-Digest: GlcOoBKis28kx5xM6Ef6w56r/i0=
+
+Name: res/drawable/common_signin_btn_icon_dark.xml
+SHA1-Digest: nJYCt9TV0Q1sdsu09Ek8YT2S3Uc=
+
+Name: res/drawable-ldrtl-xxhdpi/btn_start_complete_normal_dark.png
+SHA1-Digest: UZ3ZpyD9+uSM0mb547WGGMKpbzM=
+
+Name: res/drawable-sw600dp-xhdpi/btn_dir_next_disabled_focused_dark.pn
+ g
+SHA1-Digest: EDXIY6OPXU2FVFt/nj1MeOGpqWI=
+
+Name: res/drawable-xhdpi/btn_dir_next_pressed_light.png
+SHA1-Digest: B1nNugDEJb3gVPPp4/9CTnkrOdM=
+
+Name: res/drawable-xxhdpi/btn_dir_prev_normal_dark.png
+SHA1-Digest: O1iTxHBTAYBZTlk6jy8uisBo0wA=
+
+Name: res/drawable-xxhdpi/common_signin_btn_icon_focus_light.9.png
+SHA1-Digest: THnQ9r/oTuPB60ajOYXvK1GrUsE=
+
+Name: res/drawable-ldrtl-sw600dp-xhdpi/btn_dir_next_disabled_focused_d
+ ark.png
+SHA1-Digest: GEipcEk5i98CTMVwyh71ODJ6uaQ=
+
+Name: res/drawable-hdpi/btn_dir_prev_normal_light.png
+SHA1-Digest: Rel6UxoXSRv8NESZHxJdga7lgB0=
+
+Name: res/drawable-ldrtl-xhdpi/btn_dir_prev_disabled_focused_dark.png
+SHA1-Digest: G5khfeHzHuGH83VoGr48IUWgAH0=
+
+Name: res/drawable-ldrtl-xxhdpi/btn_start_complete_focused_dark.png
+SHA1-Digest: cOIpDJcdfUu4EUvtMGa1YLfgH/Y=
+
+Name: res/drawable-sw600dp-hdpi/btn_start_complete_focused_light.png
+SHA1-Digest: GZGYBnEeO+eAamogyUKQG3tGNO0=
+
+Name: res/drawable-ldrtl-hdpi/btn_dir_prev_focused_light.png
+SHA1-Digest: 4jbsTPLhMNOE4P4KueT6NI48g6g=
+
+Name: res/drawable-ldrtl-hdpi/btn_dir_next_normal_dark.png
+SHA1-Digest: Rel6UxoXSRv8NESZHxJdga7lgB0=
+
+Name: res/anim/setup_wizard_rotate_arrow_down.xml
+SHA1-Digest: KkznHsXTln/q7hWcZjWAA+JKv6Q=
+
+Name: res/drawable-ldrtl-sw600dp-hdpi/btn_dir_prev_disabled_light.png
+SHA1-Digest: K2G52Y6tr1z7U2PCfoUX4IJSFkY=
+
+Name: res/drawable-hdpi/ic_gplus_color_48.png
+SHA1-Digest: eVNxsheWJZD8Ggd8Q4UnODZ4SB8=
+
+Name: res/drawable/emergency_dial_background_pressed.png
+SHA1-Digest: voKxSeCRkdAzRgOvg/KfhA4/AkU=
+
+Name: res/drawable-xhdpi/common_signin_btn_text_focus_dark.9.png
+SHA1-Digest: +YXDOKcowsglHKYLvgWRriKCdQI=
+
+Name: res/drawable-xxhdpi/common_signin_btn_icon_pressed_dark.9.png
+SHA1-Digest: VuHJWuT/6iilvSab3F78/jbS8VQ=
+
+Name: res/drawable-ldrtl-sw600dp-hdpi/btn_dir_next_focused_dark.png
+SHA1-Digest: AqReJzbwBe+Xg5d14TQYJEdGbcw=
+
+Name: res/drawable-hdpi/btn_dir_next_disabled_light.png
+SHA1-Digest: qdnIo9XQRcSVHm0K2P5y4Gc9vz0=
+
+Name: res/drawable-ldrtl-sw600dp-xxhdpi/btn_dir_prev_disabled_focused_
+ light.png
+SHA1-Digest: xrPtzWZ5KkRR9eRAsqAgb1/5VVM=
+
+Name: res/drawable-hdpi/common_signin_btn_icon_disabled_dark.9.png
+SHA1-Digest: ZDogSdlgVekmFIAbKguvig7+XGg=
+
+Name: res/drawable-ldrtl-xxhdpi/btn_dir_prev_disabled_focused_light.pn
+ g
+SHA1-Digest: XhDNZ9yKiuSHLYwFcEdVPLNCS2w=
+
+Name: res/drawable-ldrtl-sw600dp-xhdpi/btn_start_complete_pressed_dark
+ .png
+SHA1-Digest: rc9VBI2v3E+ZxJDdojBdTz+lY+A=
+
+Name: res/drawable-ldrtl-sw600dp-hdpi/btn_dir_prev_disabled_focused_li
+ ght.png
+SHA1-Digest: R6qnTzwa8VWYhr+q04GuY4yUGBc=
+
+Name: res/drawable-hdpi/btn_dir_prev_disabled_focused_light.png
+SHA1-Digest: FNsMyApGUIjBOcqiwKD6CWsj0rI=
+
+Name: res/drawable-ldrtl-sw600dp-xxhdpi/btn_dir_prev_normal_light.png
+SHA1-Digest: oPlw/wl1d++pUvQ2xrzvzEV2eqw=
+
+Name: res/layout/custom_list_item_1.xml
+SHA1-Digest: 2KEr0fGsvzfQFFscAuEJko+VDDQ=
+
+Name: res/drawable-ldrtl-sw600dp-xhdpi/btn_start_complete_pressed_ligh
+ t.png
+SHA1-Digest: Rw3euLj5oLLdJqzDtRBBS2ddfpg=
+
+Name: res/drawable-ldrtl-sw600dp-xhdpi/btn_start_complete_normal_dark.
+ png
+SHA1-Digest: MJ0dmNEhZjHTU2Lyo0NQLTv1jQQ=
+
+Name: res/drawable-ldrtl-sw600dp-xxhdpi/btn_dir_prev_pressed_dark.png
+SHA1-Digest: gyj11tw/MOVvP1kZFnwhHqc4OSk=
+
+Name: res/layout/google_services_activity.xml
+SHA1-Digest: qd4LyneeicL6LMLZ8RpFOgorXvc=
+
+Name: res/drawable/btn_acct_intro_background_focused.9.png
+SHA1-Digest: aVTxndalz5hvTgj7lxzWYeyMEwM=
+
+Name: res/drawable-ldrtl-sw600dp-hdpi/btn_dir_next_normal_light.png
+SHA1-Digest: q4AkJqQ3qRjcIa6p4l1grepCjjg=
+
+Name: res/drawable-hdpi/btn_start_complete_pressed_light.png
+SHA1-Digest: xy3oW6hgYGIb/O3lsGAUs/fL1Xc=
+
+Name: res/drawable-xxhdpi/btn_dir_next_disabled_dark.png
+SHA1-Digest: v6PlEJhsgTm/FgH97Bg0bhdm8K8=
+
+Name: res/drawable-ldrtl-sw600dp-xhdpi/btn_dir_prev_normal_light.png
+SHA1-Digest: yIJcBrdNgRG0CiHV7UiqxNgLr1w=
+
+Name: res/drawable-xhdpi/btn_dir_prev_disabled_light.png
+SHA1-Digest: hrqpdbFb2yhAbrog03q96fmaGWg=
+
+Name: res/drawable-hdpi/ic_messenger_color_48.png
+SHA1-Digest: JTIIlMr2/qmN/W2Ar94ECHqYHv8=
+
+Name: res/drawable-sw600dp-hdpi/btn_dir_next_disabled_dark.png
+SHA1-Digest: RJHt2FENyIjw/qe9K2yimzxhT64=
+
+Name: res/drawable-xxhdpi/btn_start_complete_focused_light.png
+SHA1-Digest: lgOqbgBjhGmxZKYb4eL75Losb1I=
+
+Name: res/drawable-ldrtl-sw600dp-xhdpi/btn_dir_prev_focused_light.png
+SHA1-Digest: qJDmyxBYqWhkMB5hSqdkx2ge94E=
+
+Name: res/drawable-ldrtl-hdpi/btn_start_complete_normal_light.png
+SHA1-Digest: RVwDyNOVyv14W8zDNWbKmWvBnek=
+
+Name: res/drawable-xxhdpi/btn_dir_prev_disabled_focused_dark.png
+SHA1-Digest: REqDMdyJWiBzRuYPRndh6o1OKrk=
+
+Name: res/drawable-sw600dp-hdpi/btn_start_complete_normal_light.png
+SHA1-Digest: /7c9tbKDbKGPArGJWRBeM/exRns=
+
+Name: res/layout/suggest_username.xml
+SHA1-Digest: lndzgW32f6JjG92G/1n+ljF6gDU=
+
+Name: res/drawable-sw600dp-hdpi/btn_dir_next_focused_dark.png
+SHA1-Digest: tTiJ9TqhJzOAm6gVLCw05Ldkcj4=
+
+Name: res/drawable-sw600dp-xxhdpi/btn_dir_prev_pressed_light.png
+SHA1-Digest: kiVYeCFim29Pgi2mXdyzvd8kN2c=
+
+Name: res/drawable-ldrtl-sw600dp-xxhdpi/btn_dir_next_disabled_focused_
+ light.png
+SHA1-Digest: 8ePGQ9sQ1S4twvsci9xjqTFhVVE=
+
+Name: res/drawable-ldrtl-xxhdpi/btn_dir_prev_normal_light.png
+SHA1-Digest: sOl97nskbubT3h+xZg71nSv0rMA=
+
+Name: res/drawable-sw600dp-xhdpi/btn_dir_next_normal_light.png
+SHA1-Digest: yIJcBrdNgRG0CiHV7UiqxNgLr1w=
+
+Name: res/drawable-ldrtl-sw600dp-hdpi/btn_dir_next_disabled_dark.png
+SHA1-Digest: OuK6fu6bq3KMEUtDZoGAyTCPqxY=
+
+Name: res/drawable-xxhdpi/common_signin_btn_text_pressed_dark.9.png
+SHA1-Digest: bENWi8ZugwD88Ech+3ZELNcC/Kw=
+
+Name: res/drawable-ldrtl-sw600dp-xhdpi/btn_dir_next_focused_light.png
+SHA1-Digest: wPjSUSC2qLr3UUXb4RHS2QGIKCY=
+
+Name: res/drawable-ldrtl-xxhdpi/btn_dir_next_focused_light.png
+SHA1-Digest: rfj6poOVfY19oFHMDAjMa9OuynA=
+
+Name: res/drawable-hdpi/btn_dir_prev_disabled_focused_dark.png
+SHA1-Digest: udeOrEPB0nB+qRr4Xeqw5kvTGQ0=
+
+Name: res/drawable-ldrtl-xhdpi/ic_btn_back.png
+SHA1-Digest: pATAL5Y1ZHYFisuqZwuKPUxbKBA=
+
+Name: res/drawable-xxhdpi/btn_dir_next_pressed_light.png
+SHA1-Digest: lojAyvqLuP3HEY1mvj/KIt/nZt8=
+
+Name: res/drawable-ldrtl-sw600dp-xhdpi/btn_dir_prev_disabled_dark.png
+SHA1-Digest: 8OBuM05ZT2/9i4tZ5//xJMeDJgE=
+
+Name: res/drawable-hdpi/btn_dir_prev_focused_dark.png
+SHA1-Digest: qpuZTl9nUJmVPKoVVWZOpu9JI5I=
+
+Name: res/drawable-ldrtl-xhdpi/btn_dir_prev_pressed_light.png
+SHA1-Digest: B1nNugDEJb3gVPPp4/9CTnkrOdM=
+
+Name: res/drawable-xxhdpi/btn_dir_prev_disabled_light.png
+SHA1-Digest: 8NJPvZxOAwcNBArVB8YvfU9HBQI=
+
+Name: res/drawable/btn_dir_next_light.xml
+SHA1-Digest: XKpaSYzCIpaK7dzw5DmxMM6WhIU=
+
+Name: res/drawable-ldrtl-sw600dp-xhdpi/btn_dir_next_normal_dark.png
+SHA1-Digest: Ea1y07ll8iyChGi2HKULUtDDWeE=
+
+Name: res/drawable-ldrtl-hdpi/btn_dir_prev_normal_light.png
+SHA1-Digest: OJBHqXtI/Ziry6Fi8yEphl+6404=
+
+Name: res/drawable-hdpi/btn_dir_prev_normal_dark.png
+SHA1-Digest: Rel6UxoXSRv8NESZHxJdga7lgB0=
+
+Name: res/drawable-ldrtl-sw600dp-xxhdpi/btn_dir_next_pressed_dark.png
+SHA1-Digest: CJ/1aJdt+MtGNctBZGZKBkTUzms=
+
+Name: res/drawable-sw600dp-hdpi/btn_start_complete_pressed_light.png
+SHA1-Digest: eMwkpKAclCM0T2IP3l7SQTxtMtY=
+
+Name: res/drawable-xhdpi/bg_make_it_google.png
+SHA1-Digest: DtAK2o2IfNGHiYT9wDtkIlG8dOc=
+
+Name: res/layout/login_activity.xml
+SHA1-Digest: RF9SZq7sIKaIfLJw7QErJ2awzWk=
+
+Name: res/drawable-xhdpi/btn_dir_prev_normal_light.png
+SHA1-Digest: bkZUCGUdGeYZSxikZX1h9ILEIFI=
+
+Name: AndroidManifest.xml
+SHA1-Digest: QQowv52mQJJ3bWpuf1raRODTYaA=
+
+Name: res/color/common_signin_btn_text_light.xml
+SHA1-Digest: kXQ1kepXbDrbLeF1TddQBPoYCVc=
+
+Name: res/anim/setup_wizard_rotate_arrow_next.xml
+SHA1-Digest: mzPgg4u8cI2CIVgeQDpYf7HrP2E=
+
+Name: res/drawable-hdpi/ic_btn_back.png
+SHA1-Digest: lHIhN3zVoBdCxBw4kTdgCXDe7M8=
+
+Name: res/layout/name_activity_lastfirst.xml
+SHA1-Digest: 23qtgfM6+jk7i+bCEkTruMmnDhk=
+
+Name: res/drawable-ldrtl-sw600dp-xxhdpi/btn_dir_next_pressed_light.png
+SHA1-Digest: kiVYeCFim29Pgi2mXdyzvd8kN2c=
+
+Name: res/drawable-sw600dp-xxhdpi/btn_dir_next_pressed_dark.png
+SHA1-Digest: gyj11tw/MOVvP1kZFnwhHqc4OSk=
+
+Name: res/drawable/btn_dir_next_dark.xml
+SHA1-Digest: n36yEFnQufdjbjF417RGmwUy3ow=
+
+Name: classes.dex
+SHA1-Digest: tIcXTT1hjAS/xQXOMLapyWG4dRo=
+
+Name: res/drawable-xxhdpi/common_signin_btn_text_focus_light.9.png
+SHA1-Digest: re+zLFhPUMSpBod/+8AnbiOF95E=
+
+Name: res/drawable-hdpi/common_signin_btn_text_normal_dark.9.png
+SHA1-Digest: /w/b5Ahd692RhVH4wOIahCMTR9s=
+
+Name: res/drawable-hdpi/btn_dir_next_normal_dark.png
+SHA1-Digest: OJBHqXtI/Ziry6Fi8yEphl+6404=
+
+Name: res/drawable-xhdpi/ic_text_dot.png
+SHA1-Digest: UD0Qa90P5tYK7OSBR73SiBBXkWE=
+
+Name: res/drawable-ldrtl-xhdpi/btn_dir_prev_focused_dark.png
+SHA1-Digest: zT6ODzvAfKRpuvOhCh9vLnCdVTU=
+
+Name: res/drawable-ldrtl-sw600dp-xxhdpi/btn_start_complete_normal_dark
+ .png
+SHA1-Digest: Dg8qHf1QhBkAurA4r4Y5bC6wC0c=
+
+Name: res/layout/bad_name_activity.xml
+SHA1-Digest: rh0Di8Whrlim5f5zWjyH64GbRqM=
+
+Name: res/drawable-hdpi/btn_dir_next_disabled_dark.png
+SHA1-Digest: /wzu2znOIuyqq/nJxPLHNDetMss=
+
+Name: res/drawable-hdpi/ic_emergency_dial_light.png
+SHA1-Digest: IXqkvmk51MwW/kRnngQghzhWfkk=
+
+Name: res/drawable-xhdpi/common_signin_btn_text_normal_light.9.png
+SHA1-Digest: rk4+RrLhcP6lThhrsLhux6sOaW0=
+
+Name: res/drawable-sw600dp-xxhdpi/btn_dir_next_pressed_light.png
+SHA1-Digest: yHD036lvfd15lcYPPrAB1AvXwIY=
+
+Name: res/drawable-ldrtl-hdpi/btn_dir_prev_disabled_dark.png
+SHA1-Digest: /wzu2znOIuyqq/nJxPLHNDetMss=
+
+Name: res/layout/account_pre_intro_activity.xml
+SHA1-Digest: wu+SQ0iveVheOu+ThrFcgUPbFa0=
+
+Name: res/drawable-hdpi/btn_dir_prev_disabled_light.png
+SHA1-Digest: 5ixiywuY3j3FmR5Hd9ohwVs9zrg=
+
+Name: res/drawable-hdpi/btn_dir_prev_pressed_dark.png
+SHA1-Digest: GDiLwNaNvC2XMN5UZO2ZJKoLztY=
+
+Name: res/drawable-ldrtl-xhdpi/btn_start_complete_focused_light.png
+SHA1-Digest: 7HR7M6xT1AMnfSKP0uM54Ka5XPc=
+
+Name: res/drawable-hdpi/btn_start_complete_focused_dark.png
+SHA1-Digest: Qvfa4bm9haX6UeHUzssidZnz0dY=
+
+Name: res/drawable-ldrtl-sw600dp-xxhdpi/btn_dir_prev_normal_dark.png
+SHA1-Digest: JD+uD7wpkn0C3hOXbo8v9k1y/jY=
+
+Name: res/drawable-ldrtl-sw600dp-xxhdpi/btn_dir_prev_pressed_light.png
+SHA1-Digest: yHD036lvfd15lcYPPrAB1AvXwIY=
+
+Name: res/layout/permissions_package_list_item.xml
+SHA1-Digest: JupFtky1W3WLu1cKnOibxgvVsT4=
+
+Name: res/xml/account_preferences.xml
+SHA1-Digest: Ui2zBU8XAtUCaAoELd7yq/u087k=
+
+Name: res/drawable-ldrtl-hdpi/btn_dir_next_focused_light.png
+SHA1-Digest: MuqrXfbA3ijj3c0aanap28TJWxc=
+
+Name: res/drawable-sw600dp-hdpi/btn_start_complete_normal_dark.png
+SHA1-Digest: cSOelvHuxqwssR1IIWFKEMDIZqQ=
+
+Name: res/drawable-hdpi/ic_hangouts_color_48.png
+SHA1-Digest: FdVYXh7qKwwI9ltg0eb1JfRjRwg=
+
+Name: res/drawable-hdpi/ic_circles_color_48.png
+SHA1-Digest: 8lkgIa5e0y2VqNthco4qf53le9Y=
+
+Name: res/drawable-ldrtl-sw600dp-xxhdpi/btn_start_complete_pressed_lig
+ ht.png
+SHA1-Digest: ElPqEzdY+4rwYnDi35892vdkOAA=
+
+Name: res/drawable-xhdpi/common_signin_btn_icon_disabled_light.9.png
+SHA1-Digest: 1Hnpvj2UzKDvPZv175SFBfp0Gn8=
+
+Name: res/drawable-xhdpi/common_signin_btn_text_disabled_focus_light.9
+ .png
+SHA1-Digest: /ps9lLPOdDdwDt2YyGRRyGkRCMw=
+
+Name: res/drawable-ldrtl-sw600dp-xhdpi/btn_start_complete_normal_light
+ .png
+SHA1-Digest: 6t+F6Ed6KFZ42kgFLulCxAWiMrg=
+
+Name: res/drawable-xxhdpi/common_signin_btn_icon_focus_dark.9.png
+SHA1-Digest: QvCsDHmHTCeFtKK23z0HRetpRJI=
+
+Name: res/drawable-ldrtl-xhdpi/btn_dir_prev_disabled_dark.png
+SHA1-Digest: O6z8IFhZdxCakp6KRphd1uKzbwU=
+
+Name: res/drawable-sw600dp-hdpi/btn_dir_next_focused_light.png
+SHA1-Digest: Deqw5oNrFvOeRb3LyEnXIXKVin8=
+
+Name: res/drawable-sw600dp-hdpi/btn_dir_prev_pressed_dark.png
+SHA1-Digest: h4AYAcRwNkvQzInTpoGu/w0JF50=
+
+Name: res/drawable-ldrtl-sw600dp-hdpi/btn_start_complete_focused_light
+ .png
+SHA1-Digest: 5ZJD/ptV1Lxahme5eK3JL4L6q7I=
+
+Name: res/drawable-sw600dp-xhdpi/btn_dir_next_focused_light.png
+SHA1-Digest: qJDmyxBYqWhkMB5hSqdkx2ge94E=
+
+Name: res/drawable-sw600dp-xxhdpi/btn_start_complete_pressed_light.png
+SHA1-Digest: giXHWYXMZJvpfstY5wAzQm9aYbQ=
+
+Name: res/drawable-xhdpi/ic_location_light.png
+SHA1-Digest: zOPOCW1yJw5tcBX0Efcvz7MY+LM=
+
+Name: res/drawable-ldrtl-xxhdpi/btn_dir_prev_disabled_light.png
+SHA1-Digest: KIzHD5xM1JwE8QTLVelI5iFbVyY=
+
+Name: res/drawable-xxhdpi/common_signin_btn_text_pressed_light.9.png
+SHA1-Digest: zXl4gOYVm22pGbkGC4i82wLIMyg=
+
+Name: res/drawable-hdpi/common_signin_btn_icon_pressed_light.9.png
+SHA1-Digest: w/L+nKDDWadDlwiDybC+JmpbqaI=
+
+Name: res/drawable-xxhdpi/btn_dir_prev_normal_light.png
+SHA1-Digest: O1iTxHBTAYBZTlk6jy8uisBo0wA=
+
+Name: res/drawable-hdpi/common_signin_btn_text_disabled_focus_light.9.
+ png
+SHA1-Digest: YmWnuLFTsxsuwRBtvQiQ6Y6KnsI=
+
+Name: res/drawable-hdpi/common_signin_btn_icon_disabled_focus_light.9.
+ png
+SHA1-Digest: 0ky7hJW6fNsa6m2tmjhllqHXHfg=
+
+Name: res/drawable-sw600dp-xhdpi/btn_dir_prev_disabled_dark.png
+SHA1-Digest: C+8s6n4ZLFF+obbhnV0uCvISmdU=
+
+Name: res/drawable-xhdpi/ic_location_dark.png
+SHA1-Digest: byf9bwNIvTuN1Rux8Sj2SJcRY2w=
+
+Name: res/drawable-xhdpi/ic_instant_upload_blue_48.png
+SHA1-Digest: OIsCbXmItsV/RlW7aFaE0lFIWr4=
+
+Name: res/drawable-hdpi/btn_dir_next_pressed_light.png
+SHA1-Digest: MWckV+QHkjtgGmQugjqnsQiK7Yw=
+
+Name: res/drawable-xhdpi/common_signin_btn_icon_pressed_dark.9.png
+SHA1-Digest: VuHJWuT/6iilvSab3F78/jbS8VQ=
+
+Name: res/drawable-ldrtl-hdpi/btn_dir_next_disabled_light.png
+SHA1-Digest: 5ixiywuY3j3FmR5Hd9ohwVs9zrg=
+
+Name: res/drawable-sw600dp-xxhdpi/btn_dir_prev_focused_dark.png
+SHA1-Digest: ekpT8z3nhIBUnKQ6Lyci9o+DToo=
+
+Name: res/drawable-hdpi/ic_settings_backup.png
+SHA1-Digest: n/XFL+KlOtZ3C9E+VxBBL3cmkvY=
+
+Name: res/drawable/btn_acct_intro_background_normal.9.png
+SHA1-Digest: KtDZl+xvilgirXj3kY6gtfE48BY=
+
+Name: res/drawable-hdpi/ic_communication_dark.png
+SHA1-Digest: vlaaFBG7qs1Xzdi1/YJ1X6/0Jk4=
+
+Name: res/drawable-sw600dp-xxhdpi/btn_dir_next_disabled_focused_light.
+ png
+SHA1-Digest: xrPtzWZ5KkRR9eRAsqAgb1/5VVM=
+
+Name: res/drawable-ldrtl-xhdpi/btn_start_complete_focused_dark.png
+SHA1-Digest: duW9U0u3ZeryEmd9PjPsneDQ/aA=
+
+Name: res/drawable-xhdpi/btn_start_complete_pressed_light.png
+SHA1-Digest: u4GemTrY2xVq4GHpMIgahWrgo7Q=
+
+Name: res/drawable-hdpi/common_signin_btn_icon_focus_dark.9.png
+SHA1-Digest: vo5IER5aYP04fs9WVhNf8ZG8h6g=
+
+Name: res/drawable-ldrtl-sw600dp-xhdpi/btn_start_complete_focused_dark
+ .png
+SHA1-Digest: AwkCy2uLnFgB3//Y0elAmGAo+Xo=
+
+Name: res/drawable-hdpi/common_signin_btn_icon_disabled_focus_dark.9.p
+ ng
+SHA1-Digest: 0ky7hJW6fNsa6m2tmjhllqHXHfg=
+
+Name: res/drawable-sw600dp-xxhdpi/btn_dir_prev_normal_light.png
+SHA1-Digest: vHRTsMs2f9ZXbtxeLodo1DblxGg=
+
+Name: res/drawable-sw600dp-xxhdpi/btn_dir_prev_disabled_focused_light.
+ png
+SHA1-Digest: 8ePGQ9sQ1S4twvsci9xjqTFhVVE=
+
+Name: res/drawable-sw600dp-xxhdpi/btn_start_complete_focused_light.png
+SHA1-Digest: pNPoVIYcaq3CTRml3u7IIWooRDI=
+
+Name: res/drawable-xxhdpi/common_signin_btn_icon_disabled_focus_dark.9
+ .png
+SHA1-Digest: 5te3wznPBVYtZMjVj49FYN5YlRA=
+
+Name: res/drawable-xhdpi/common_signin_btn_icon_normal_light.9.png
+SHA1-Digest: FkxxTiMZkZMXGXmeMfd02TtKL64=
+
+Name: res/drawable-xxhdpi/btn_start_complete_pressed_light.png
+SHA1-Digest: CZwsZKEAGvBN1NuHo938+qaIY4w=
+
+Name: res/drawable-xhdpi/ic_btn_next.png
+SHA1-Digest: vzoyUCKowD1sh4U2Kqa05xqabig=
+
+Name: res/drawable-sw600dp-hdpi/btn_dir_prev_disabled_focused_dark.png
+SHA1-Digest: c4bwRrfT6FjUNjNQUppyMczP30c=
+
+Name: res/drawable-sw600dp-xhdpi/btn_dir_next_disabled_dark.png
+SHA1-Digest: 8OBuM05ZT2/9i4tZ5//xJMeDJgE=
+
+Name: res/drawable-ldrtl-sw600dp-hdpi/btn_dir_next_pressed_dark.png
+SHA1-Digest: h4AYAcRwNkvQzInTpoGu/w0JF50=
+
+Name: res/drawable-xxhdpi/btn_dir_prev_focused_light.png
+SHA1-Digest: rfj6poOVfY19oFHMDAjMa9OuynA=
+
+Name: res/drawable-xhdpi/ic_settings_backup.png
+SHA1-Digest: Gt05t0BQK65qbbjvcFi9vhJCJEQ=
+
+Name: res/drawable-sw600dp-xxhdpi/btn_start_complete_focused_dark.png
+SHA1-Digest: iF7yLj7ki+Z1dxbTpjn5x0DkZzg=
+
+Name: res/drawable-xhdpi/btn_dir_next_focused_dark.png
+SHA1-Digest: zT6ODzvAfKRpuvOhCh9vLnCdVTU=
+
+Name: res/drawable-ldrtl-sw600dp-xxhdpi/btn_dir_next_focused_light.png
+SHA1-Digest: WK2F/1vJPX0Z9cAgbi2vXTj0Vsk=
+
+Name: res/drawable-xxhdpi/btn_dir_next_focused_dark.png
+SHA1-Digest: N18sGsnuZXlZeoBmSuCSt2FEmfI=
+
+Name: res/drawable-xhdpi/common_signin_btn_text_pressed_light.9.png
+SHA1-Digest: zXl4gOYVm22pGbkGC4i82wLIMyg=
+
+Name: res/drawable-sw600dp-xxhdpi/btn_dir_next_disabled_light.png
+SHA1-Digest: Fddt3dCHEpBuDOltRhR742oN4ps=
+
+Name: res/drawable/emergency_dial_background_focused.png
+SHA1-Digest: at7a+TvM8B7XvBqWld0+BqdCvfw=
+
+Name: res/drawable-sw600dp-hdpi/btn_dir_prev_focused_light.png
+SHA1-Digest: 4VY6eqODXlD5ePIXS1nzyUItYVA=
+
+Name: res/drawable-sw600dp-hdpi/btn_dir_next_disabled_focused_light.pn
+ g
+SHA1-Digest: R6qnTzwa8VWYhr+q04GuY4yUGBc=
+
+Name: res/drawable-sw600dp-xxhdpi/btn_dir_next_normal_dark.png
+SHA1-Digest: JD+uD7wpkn0C3hOXbo8v9k1y/jY=
+
+Name: res/drawable-hdpi/ic_text_dot.png
+SHA1-Digest: 9cySMFJ3eVstpBQiDTZM2UkUmts=
+
+Name: res/drawable-hdpi/btn_dir_next_disabled_focused_light.png
+SHA1-Digest: L5CVdtUeX2qf63rUAWeQJGqvjeI=
+
+Name: res/layout/learn_more_activity.xml
+SHA1-Digest: N1nX0xazAtRfpKeUrLiUFm9ORQ0=
+
+Name: res/drawable-sw600dp-xhdpi/btn_dir_prev_pressed_dark.png
+SHA1-Digest: W0kWSDT5b7hJGxY9ZiOgr7uDXYU=
+
+Name: res/drawable-xhdpi/btn_dir_next_disabled_light.png
+SHA1-Digest: 22tUhBuInNnC4GHFAM9C7/CENLo=
+
+Name: res/layout/skip_tryagain_dialog.xml
+SHA1-Digest: 7F1NMpgRAGeBo3mEBSpL13EVorE=
+
+Name: res/drawable-hdpi/bg_make_it_google.png
+SHA1-Digest: 0zC9Y9qtug+dFBOoOrXsm+rpaJY=
+
+Name: res/layout/sync_intro_activity.xml
+SHA1-Digest: EF8KEjwe9e/O5NA2l/bCg7ElLJQ=
+
+Name: res/drawable-hdpi/common_signin_btn_icon_pressed_dark.9.png
+SHA1-Digest: 3+x2t/WZmDnWpRsGihxGb1wjfKk=
+
+Name: res/layout/arrow_buttons.xml
+SHA1-Digest: iDu6g8S5F6h9noefVDbwLpYJRwQ=
+
+Name: res/drawable-ldrtl-hdpi/btn_dir_prev_pressed_light.png
+SHA1-Digest: MWckV+QHkjtgGmQugjqnsQiK7Yw=
+
+Name: res/drawable-xhdpi/btn_dir_prev_pressed_dark.png
+SHA1-Digest: w5oCbYRjzgviSyNxdrhm+M7hGR8=
+
+Name: res/drawable-xhdpi/btn_start_complete_focused_light.png
+SHA1-Digest: StcPTKvQod18pJLd5917bx3X9E8=
+
+Name: res/drawable-ldrtl-xxhdpi/btn_dir_next_pressed_dark.png
+SHA1-Digest: BRpLQtCmhXMHnjzgRou3qYhV2N0=
+
+Name: res/drawable-ldrtl-sw600dp-hdpi/btn_dir_prev_disabled_dark.png
+SHA1-Digest: RJHt2FENyIjw/qe9K2yimzxhT64=
+
+Name: res/drawable-xhdpi/ic_plusone_tall_off_client.png
+SHA1-Digest: znT4P8AI3xcWsBof3ElTFY2hDrk=
+
+Name: res/drawable-ldrtl-sw600dp-hdpi/btn_dir_next_disabled_focused_li
+ ght.png
+SHA1-Digest: 9RX0SqqTUaRGjMR/xTpZxjqMz2A=
+
+Name: res/drawable-sw600dp-xhdpi/btn_dir_next_pressed_light.png
+SHA1-Digest: BKB2jV6Fi18TCAmjWyY+INYERxQ=
+
+Name: res/drawable-hdpi/btn_start_complete_focused_light.png
+SHA1-Digest: Xm2E1YjGUEbanwhrrJISyrn/Svo=
+
+Name: res/drawable-hdpi/ic_google_selected.png
+SHA1-Digest: 4IoTTNMszkm67zOfQVhl74BFexs=
+
+Name: res/xml/authenticator.xml
+SHA1-Digest: g//owPa+yt9eYtttEE4kS1RfUew=
+
+Name: res/drawable-ldrtl-hdpi/btn_dir_next_focused_dark.png
+SHA1-Digest: qpuZTl9nUJmVPKoVVWZOpu9JI5I=
+
+Name: res/drawable-xxhdpi/ic_gplus_color_48.png
+SHA1-Digest: uuIwQLZ7haxQf5ZmD9OZxyblC0A=
+
+Name: res/drawable-hdpi/ic_launcher_settings.png
+SHA1-Digest: xCPE8AWduowJ1RYauTCSQCG8n3I=
+
+Name: res/drawable-xxhdpi/btn_start_complete_normal_light.png
+SHA1-Digest: //b2OYXWFxa2z3pJOQBddBnt7Yk=
+
+Name: res/drawable-ldrtl-sw600dp-hdpi/btn_dir_prev_pressed_light.png
+SHA1-Digest: 00KJA7u0CphuskoWRPtRSFXYGWM=
+
+Name: res/drawable-xhdpi/common_signin_btn_icon_normal_dark.9.png
+SHA1-Digest: vGictS/UYFmX8tbz7DG/BKWlA1A=
+
+Name: res/drawable-xxhdpi/ic_location_light.png
+SHA1-Digest: Kcq00Jv0ARd+Yuz8Uxd93HCCaA8=
+
+Name: res/drawable-xxhdpi/btn_dir_prev_disabled_focused_light.png
+SHA1-Digest: KDqQ/vkAROuN9qmuvBCbk55FN0E=
+
+Name: res/drawable-xhdpi/ic_google_selected.png
+SHA1-Digest: moYic6HKLpaRw6IsL9o99YpGZBU=
+
+Name: res/drawable-ldrtl-sw600dp-xxhdpi/btn_start_complete_normal_ligh
+ t.png
+SHA1-Digest: kpIon2W7UKnCfBwPmct4JB9JdJU=
+
+Name: res/drawable-hdpi/ic_plusone_standard_off_client.png
+SHA1-Digest: 3M2Hwey0trjQpX8kpVoQgSeehjY=
+
+Name: res/drawable-sw600dp-hdpi/bg_make_it_google.png
+SHA1-Digest: z2kHc6Z+paXDqlZJnjj7XyLDWfc=
+
+Name: res/drawable-xxhdpi/btn_start_complete_focused_dark.png
+SHA1-Digest: M3ysRPNhiePJmOuL976nnO8mhbs=
+
+Name: res/drawable-ldrtl-sw600dp-xxhdpi/btn_dir_prev_disabled_light.pn
+ g
+SHA1-Digest: Fddt3dCHEpBuDOltRhR742oN4ps=
+
+Name: res/layout/verify_profile_activity.xml
+SHA1-Digest: Wc5rpsEACvuhghsWiCgovgSuiv8=
+
+Name: res/drawable-ldrtl-sw600dp-hdpi/btn_dir_next_focused_light.png
+SHA1-Digest: 4VY6eqODXlD5ePIXS1nzyUItYVA=
+
+Name: res/drawable-xxhdpi/btn_dir_next_disabled_focused_light.png
+SHA1-Digest: XhDNZ9yKiuSHLYwFcEdVPLNCS2w=
+
+Name: res/drawable-ldrtl-sw600dp-xxhdpi/btn_dir_next_normal_dark.png
+SHA1-Digest: BuybNY5ixUB+E25CC6oDABgYSrw=
+
+Name: res/drawable-ldrtl-sw600dp-xxhdpi/btn_dir_next_disabled_focused_
+ dark.png
+SHA1-Digest: rrhqaHwFppJAkV4HO7NEnJg5jMk=
+
+Name: res/drawable-sw600dp-hdpi/btn_dir_next_normal_dark.png
+SHA1-Digest: h3oz5kxXgdQrHC8KHtulYZ6ybwg=
+
+Name: res/color/common_signin_btn_text_dark.xml
+SHA1-Digest: yMSyXimH3u5y05k8Z0weWaoIxcA=
+
+Name: res/xml/location_settings.xml
+SHA1-Digest: MdsVhWQ9hUQzFVpILw+W+nAzSnY=
+
+Name: res/drawable-sw600dp-hdpi/btn_dir_prev_focused_dark.png
+SHA1-Digest: AqReJzbwBe+Xg5d14TQYJEdGbcw=
+
+Name: res/layout/wait_for_device_country_activity.xml
+SHA1-Digest: /tygGzMWdpGyyFP761CzkyDUh18=
+
+Name: res/drawable-hdpi/ic_btn_next.png
+SHA1-Digest: FURWBfqqseC/4wn0nRZA7he5V/s=
+
+Name: res/drawable-xhdpi/common_signin_btn_text_normal_dark.9.png
+SHA1-Digest: dV3F0Sz7MxTs+Trhe4uXp7Q7aSs=
+
+Name: res/drawable-xxhdpi/btn_dir_next_focused_light.png
+SHA1-Digest: PGzn47hXvOOk9DlkXMr8YtUHRuw=
+
+Name: res/drawable-sw600dp-xxhdpi/btn_start_complete_pressed_dark.png
+SHA1-Digest: 4mW6F3HOsahVAj3XviSzU5UN+DU=
+
+Name: res/layout/choose_password_activity.xml
+SHA1-Digest: rGI6gIfrFnpEoNJUeGMKjt2B730=
+
+Name: res/drawable-xhdpi/stat_notify_email_generic.png
+SHA1-Digest: NFeZSJutc8uiRDWsePWJLA8I9JQ=
+
+Name: res/drawable-ldrtl-sw600dp-xxhdpi/btn_dir_next_normal_light.png
+SHA1-Digest: vHRTsMs2f9ZXbtxeLodo1DblxGg=
+
+Name: res/drawable-ldrtl-xhdpi/btn_dir_prev_normal_dark.png
+SHA1-Digest: LgpUGxkTTxOy+Eo5viOua5YvYKQ=
+
+Name: res/drawable-sw600dp-xhdpi/bg_got_google.png
+SHA1-Digest: DP7HEApQPkEVLxBecwHMOihQpdU=
+
+Name: res/drawable-ldrtl-sw600dp-hdpi/btn_dir_next_normal_dark.png
+SHA1-Digest: ZhJ4EMtnxmif3l03KYxRMX2nkQA=
+
+Name: res/drawable-ldrtl-hdpi/btn_dir_next_disabled_dark.png
+SHA1-Digest: JWFUXM5zvnGPBEadxcETfiNkgIU=
+
+Name: res/drawable-ldrtl-xxhdpi/btn_dir_next_normal_dark.png
+SHA1-Digest: O1iTxHBTAYBZTlk6jy8uisBo0wA=
+
+Name: res/layout/login_agreement_dialog.xml
+SHA1-Digest: egilpsLgIS+hrL/yQ6NxAw/V8Uc=
+
+Name: res/drawable/emergency_dial_background_normal.png
+SHA1-Digest: H65lEIZa4QI2YCuq3o5uGX51f1U=
+
+Name: res/drawable-ldrtl-sw600dp-xxhdpi/btn_start_complete_pressed_dar
+ k.png
+SHA1-Digest: QzrkkjAWsA3RteKxh4/V+6Lm1xQ=
+
+Name: res/drawable-xhdpi/common_signin_btn_text_disabled_dark.9.png
+SHA1-Digest: UbXqMwM30HBljuHn+la04UPzB1Y=
+
+Name: res/drawable-sw600dp-xxhdpi/btn_dir_next_focused_dark.png
+SHA1-Digest: SpO5FJ6WaFWVUt/qmptM+Cs/NT0=
+
+Name: res/drawable-sw600dp-hdpi/btn_start_complete_pressed_dark.png
+SHA1-Digest: Kz3YuxMChoQzJqyJOLNDXh3VXcA=
+
+Name: res/drawable-sw600dp-xxhdpi/btn_dir_prev_disabled_light.png
+SHA1-Digest: +0HLtgb0WkAaSs6mxxoACZauytQ=
+
+Name: res/drawable-ldrtl-xhdpi/btn_dir_next_disabled_focused_light.png
+SHA1-Digest: 1uFKH/I8PfFv/36CYAEBTTI3RgE=
+
+Name: res/drawable-hdpi/ic_menu_info_holo_dark.png
+SHA1-Digest: ++IpbXrrHtrwqTVY2zzJSdBiUAE=
+
+Name: res/drawable-ldrtl-hdpi/btn_start_complete_pressed_dark.png
+SHA1-Digest: JmiIjHbnMW85apvjYSWfqbdTyOY=
+
+Name: res/drawable-ldrtl-sw600dp-xhdpi/btn_dir_next_pressed_light.png
+SHA1-Digest: 6NOKxiSJKJENzT27QYLG1zyLfdY=
+
+Name: res/drawable-ldrtl-hdpi/dialog_bubble_step03.9.png
+SHA1-Digest: eC1XACNQnAZ8gjtwgJE2A+6kdBU=
+
+Name: res/drawable-ldrtl-xhdpi/btn_dir_next_normal_light.png
+SHA1-Digest: bkZUCGUdGeYZSxikZX1h9ILEIFI=
+
+Name: res/drawable-ldrtl-xxhdpi/btn_dir_next_normal_light.png
+SHA1-Digest: O1iTxHBTAYBZTlk6jy8uisBo0wA=
+
+Name: res/drawable-sw600dp-xhdpi/btn_dir_prev_disabled_focused_dark.pn
+ g
+SHA1-Digest: GEipcEk5i98CTMVwyh71ODJ6uaQ=
+
+Name: res/drawable-xhdpi/common_signin_btn_icon_disabled_focus_dark.9.
+ png
+SHA1-Digest: 5te3wznPBVYtZMjVj49FYN5YlRA=
+
+Name: res/drawable-sw600dp-xxhdpi/btn_dir_next_disabled_dark.png
+SHA1-Digest: iaTWlRmWPpAqeTE9GmQ/eeiH9DE=
+
+Name: res/drawable-ldrtl-xhdpi/btn_dir_prev_focused_light.png
+SHA1-Digest: 9Nmc1DbQIwHsQ/paK8ioCNhGZK0=
+
+Name: res/drawable-hdpi/btn_dir_next_pressed_dark.png
+SHA1-Digest: gXyMEykmqaYj6RRTRfZMQHo6lqU=
+
+Name: res/layout/photo_activity.xml
+SHA1-Digest: x+A9bMmVKkcpjNfjAia7Yv5C/vU=
+
+Name: res/anim-ldrtl/setup_wizard_rotate_arrow_down.xml
+SHA1-Digest: J/qRCZmgAdLxHWU7gfC7i8/wlRY=
+
+Name: res/drawable-ldrtl-xhdpi/btn_start_complete_pressed_dark.png
+SHA1-Digest: i5/q3uxPc+FQOmJ8n9TEWMquNfY=
+
+Name: res/drawable-xxhdpi/ic_communication_light.png
+SHA1-Digest: 1QGBJSM+ER8//11HI1iJs4gechg=
+
+Name: res/drawable-hdpi/common_signin_btn_icon_normal_dark.9.png
+SHA1-Digest: uRAyDpH07H9tazGPj+pquxEo+4U=
+
+Name: res/drawable-hdpi/ic_plusone_medium_off_client.png
+SHA1-Digest: NHqkBfIL0tvXQGsGHO91mUCAPyI=
+
+Name: res/drawable-sw600dp-hdpi/btn_dir_next_disabled_focused_dark.png
+SHA1-Digest: uVv5xGux0ka4pAqfMBLhp6ip3gY=
+
+Name: res/drawable-hdpi/common_signin_btn_text_disabled_light.9.png
+SHA1-Digest: 1nB29gilkMG21U2c1UzWz5vtjpc=
+
+Name: res/layout/grant_credentials_permission.xml
+SHA1-Digest: IkhyeHufpSEvDjSwUFqxvsjKgKI=
+
+Name: res/drawable-xxhdpi/ic_emergency_dial_dark.png
+SHA1-Digest: 6rUKBP8UaTRhfZjj7lbxUYJ9f6w=
+
+Name: res/drawable-xxhdpi/common_signin_btn_icon_normal_dark.9.png
+SHA1-Digest: vGictS/UYFmX8tbz7DG/BKWlA1A=
+
+Name: res/drawable-sw600dp-xxhdpi/btn_start_complete_normal_light.png
+SHA1-Digest: hqq2Fukug7kG2es585vftChs54M=
+
+Name: res/drawable-ldrtl-xhdpi/btn_dir_prev_pressed_dark.png
+SHA1-Digest: lK5F4Dw1po4DjOf4RBNyomDMxd4=
+
+Name: res/drawable-sw600dp-hdpi/btn_start_complete_focused_dark.png
+SHA1-Digest: 5qLMfB6g6sfjBsfyYgASa7SM5IU=
+
+Name: res/drawable-xhdpi/ic_launcher_settings.png
+SHA1-Digest: 3kyht+elaeGRD2NqS9WeRCIzceY=
+
+Name: res/drawable-sw600dp-hdpi/btn_dir_prev_pressed_light.png
+SHA1-Digest: M3Fs0WMQCLXAOLB1vfntPIA9ETs=
+
+Name: res/drawable/btn_start_dark.xml
+SHA1-Digest: nIvG4kXNG54QBflT88YbMb4CIwM=
+
+Name: res/drawable-hdpi/ic_plusone_tall_off_client.png
+SHA1-Digest: mKmFlpzPqO2eN1UQWWTrY/HvgmA=
+
+Name: res/drawable-hdpi/stat_notify_email_generic.png
+SHA1-Digest: V9cQyJ5g7bV7UQCPxWBYremh9G8=
+
+Name: res/drawable-ldrtl-sw600dp-xxhdpi/btn_dir_prev_focused_light.png
+SHA1-Digest: 5l/PbQPznGB2otM+aaAT2I9cX6k=
+
+Name: res/drawable-ldrtl-xxhdpi/btn_dir_prev_focused_light.png
+SHA1-Digest: PGzn47hXvOOk9DlkXMr8YtUHRuw=
+
+Name: res/drawable-ldrtl-xxhdpi/btn_start_complete_pressed_dark.png
+SHA1-Digest: Uzsu62qpn40ljVX6ASA/2t18+zI=
+
+Name: res/drawable-xhdpi/btn_dir_prev_disabled_focused_light.png
+SHA1-Digest: 1uFKH/I8PfFv/36CYAEBTTI3RgE=
+
+Name: res/drawable-xhdpi/btn_dir_next_focused_light.png
+SHA1-Digest: 9Nmc1DbQIwHsQ/paK8ioCNhGZK0=
+
+Name: res/drawable-hdpi/btn_dir_next_disabled_focused_dark.png
+SHA1-Digest: DhZDtT8j0jaomgMWp4Ysj9SUwnA=
+
+Name: res/drawable-xxhdpi/btn_dir_next_normal_light.png
+SHA1-Digest: sOl97nskbubT3h+xZg71nSv0rMA=
+
+Name: res/drawable-sw600dp-xhdpi/btn_start_complete_normal_dark.png
+SHA1-Digest: PBQa1LFoDVH3olu8FrG7paD4ego=
+
+Name: res/drawable-xhdpi/ic_backup_dark.png
+SHA1-Digest: MlIAXZpcIplwDdpzjeHaMCHAssk=
+
+Name: res/drawable-ldrtl-sw600dp-hdpi/btn_start_complete_normal_dark.p
+ ng
+SHA1-Digest: P8jnmq2cnNoJUxDyif55VF8M/uY=
+
+Name: res/drawable-xxhdpi/btn_dir_next_disabled_focused_dark.png
+SHA1-Digest: GlcOoBKis28kx5xM6Ef6w56r/i0=
+
+Name: res/drawable-ldrtl-sw600dp-hdpi/btn_dir_prev_disabled_focused_da
+ rk.png
+SHA1-Digest: uVv5xGux0ka4pAqfMBLhp6ip3gY=
+
+Name: res/layout/name_activity.xml
+SHA1-Digest: LrcYIB1BjyUF1yON3F+qgPTDdAc=
+
+Name: res/layout/submission_error_view.xml
+SHA1-Digest: O6ZUz+ct1UStSi+rNy3AZJZ6Qq4=
+
+Name: res/drawable-hdpi/btn_start_complete_pressed_dark.png
+SHA1-Digest: GNWXMhGghddAODVJ5E7PbnfMKOY=
+
+Name: res/drawable-ldrtl-sw600dp-xhdpi/btn_start_complete_focused_ligh
+ t.png
+SHA1-Digest: 0QmPmmFHA9fMQ6xTfb2kUxrpPxc=
+
+Name: res/drawable-xhdpi/btn_dir_next_pressed_dark.png
+SHA1-Digest: lK5F4Dw1po4DjOf4RBNyomDMxd4=
+
+Name: res/drawable-ldrtl-hdpi/btn_dir_next_disabled_focused_light.png
+SHA1-Digest: FNsMyApGUIjBOcqiwKD6CWsj0rI=
+
+Name: res/drawable-ldrtl-hdpi/btn_start_complete_focused_light.png
+SHA1-Digest: 4dWa6wjGeLI0tLGf/yWmxAtyi7o=
+
+Name: res/drawable-xhdpi/btn_dir_next_normal_light.png
+SHA1-Digest: LgpUGxkTTxOy+Eo5viOua5YvYKQ=
+
+Name: res/drawable-xxhdpi/ic_settings_backup.png
+SHA1-Digest: LqU+6zTy/zYgino6DswvNYXXkU0=
+
+Name: res/drawable-xhdpi/ic_bullet_key_permission.png
+SHA1-Digest: W3nwQ8ugrnzEoYPnO+EXEXnOSc4=
+
+Name: res/drawable-ldrtl-sw600dp-xhdpi/btn_dir_prev_disabled_focused_d
+ ark.png
+SHA1-Digest: EDXIY6OPXU2FVFt/nj1MeOGpqWI=
+
+Name: res/drawable-ldrtl-sw600dp-xhdpi/btn_dir_next_normal_light.png
+SHA1-Digest: ye1c+a9itV97nISgu7nZr6F6X/E=
+
+Name: res/drawable-ldrtl-sw600dp-xhdpi/btn_dir_prev_focused_dark.png
+SHA1-Digest: ihZo+sV2dBRqsfbp8O4LQRf29dM=
+
+Name: res/drawable-ldrtl-xxhdpi/btn_dir_next_disabled_focused_dark.png
+SHA1-Digest: REqDMdyJWiBzRuYPRndh6o1OKrk=
+
+Name: res/drawable-xhdpi/ic_menu_account.png
+SHA1-Digest: TQt208I2wrU/d0vnR+6+hdPcTq0=
+
+Name: res/drawable-xhdpi/ic_btn_back.png
+SHA1-Digest: OqViFiE2Wht/i0oSKuXb+MfJhwU=
+
+Name: res/drawable-ldrtl-hdpi/btn_dir_prev_focused_dark.png
+SHA1-Digest: eLJH65ZiIQh7tt3Rgk+DxHN4u8w=
+
+Name: res/drawable-xxhdpi/btn_dir_next_normal_dark.png
+SHA1-Digest: sOl97nskbubT3h+xZg71nSv0rMA=
+
+Name: res/drawable-xxhdpi/ic_photos_color_48.png
+SHA1-Digest: E+b3FxL5oiyPx0A3yUlL0Lu4JAE=
+
+Name: res/drawable-ldrtl-xhdpi/btn_start_complete_normal_dark.png
+SHA1-Digest: J10Sa3p/1HAil0JHurOJc6sUdG8=
+
+Name: res/drawable-sw600dp-xhdpi/btn_dir_next_disabled_focused_light.p
+ ng
+SHA1-Digest: fQzqjACUWaM5+YsJITmL3xfyKoA=
+
+Name: res/drawable-xxhdpi/ic_settings_location.png
+SHA1-Digest: NjRKqYzQxY0HIvxOga+3t+qdQU8=
+
+Name: res/drawable-sw600dp-xhdpi/btn_dir_next_normal_dark.png
+SHA1-Digest: GfezGIsQ0ck43rDVBfTi3UJAjXg=
+
+Name: res/drawable-ldrtl-sw600dp-hdpi/btn_start_complete_focused_dark.
+ png
+SHA1-Digest: US0mqNm9uZwFKjD9Mbki6Qc/X+c=
+
+Name: res/drawable-ldrtl-xxhdpi/btn_dir_next_disabled_focused_light.pn
+ g
+SHA1-Digest: KDqQ/vkAROuN9qmuvBCbk55FN0E=
+
+Name: res/drawable-ldrtl-xxhdpi/btn_dir_prev_normal_dark.png
+SHA1-Digest: sOl97nskbubT3h+xZg71nSv0rMA=
+
+Name: res/drawable-hdpi/common_signin_btn_text_disabled_focus_dark.9.p
+ ng
+SHA1-Digest: YmWnuLFTsxsuwRBtvQiQ6Y6KnsI=
+
+Name: res/drawable-hdpi/ic_bullet_key_permission.png
+SHA1-Digest: 6uwjlqSWp3oVLJiOWFa1LEK5Xrc=
+
+Name: res/drawable-hdpi/btn_dir_next_normal_light.png
+SHA1-Digest: OJBHqXtI/Ziry6Fi8yEphl+6404=
+
+Name: res/drawable-ldrtl-xxhdpi/btn_dir_prev_focused_dark.png
+SHA1-Digest: N18sGsnuZXlZeoBmSuCSt2FEmfI=
+
+Name: res/drawable-sw600dp-xhdpi/btn_start_complete_pressed_dark.png
+SHA1-Digest: luiA2ctEs7Q7uLIxoqHQ3hsP1vc=
+
+Name: res/drawable-xxhdpi/btn_dir_prev_pressed_dark.png
+SHA1-Digest: BRpLQtCmhXMHnjzgRou3qYhV2N0=
+
+Name: res/drawable-sw600dp-xhdpi/btn_start_complete_normal_light.png
+SHA1-Digest: H4OyLLpt73KRZ2k7PzuCJDxWXjk=
+
+Name: res/drawable-sw600dp-xxhdpi/btn_dir_next_disabled_focused_dark.p
+ ng
+SHA1-Digest: fQEjl60TcpHT+sYlFunR02qoQQ0=
+
+Name: res/drawable-ldrtl-xhdpi/btn_dir_prev_disabled_light.png
+SHA1-Digest: 22tUhBuInNnC4GHFAM9C7/CENLo=
+
+Name: res/drawable-ldrtl-hdpi/btn_dir_next_pressed_light.png
+SHA1-Digest: KF3Nqh+Qvn8aHko+f3daHdZe1Lw=
+
+Name: res/drawable-xhdpi/btn_start_complete_normal_dark.png
+SHA1-Digest: WEtjv9uBUG3MpTDw4MURTmzrH2A=
+
+Name: res/drawable-xhdpi/bg_got_google.png
+SHA1-Digest: eUX/0asmp7IYgz3Retey2v/liow=
+
+Name: res/drawable-xxhdpi/common_signin_btn_text_normal_light.9.png
+SHA1-Digest: rk4+RrLhcP6lThhrsLhux6sOaW0=
+
+Name: res/drawable-ldrtl-xhdpi/btn_dir_next_pressed_dark.png
+SHA1-Digest: w5oCbYRjzgviSyNxdrhm+M7hGR8=
+
+Name: res/drawable-ldrtl-xxhdpi/btn_dir_prev_pressed_dark.png
+SHA1-Digest: lAKn/lIfgsfjR0k/uhZaMAP+D2c=
+
+Name: res/drawable-ldrtl-sw600dp-hdpi/btn_dir_next_disabled_focused_da
+ rk.png
+SHA1-Digest: c4bwRrfT6FjUNjNQUppyMczP30c=
+
+Name: res/layout/captcha_activity.xml
+SHA1-Digest: fbfDzNPVpJsJqlvnBzzYN9xrmws=
+
+Name: res/drawable-sw600dp-hdpi/btn_dir_next_pressed_dark.png
+SHA1-Digest: suYNgdGEHL0SdiqYPkkvmoaRVkw=
+
+Name: res/drawable-ldrtl-hdpi/btn_dir_next_pressed_dark.png
+SHA1-Digest: GDiLwNaNvC2XMN5UZO2ZJKoLztY=
+
+Name: res/drawable-xhdpi/btn_start_complete_focused_dark.png
+SHA1-Digest: RarEFPNaLxb3G3/1DbByiTw3RyI=
+
+Name: res/drawable-sw600dp-xhdpi/btn_dir_prev_disabled_light.png
+SHA1-Digest: rv2rwWYLDppgnghlBarGzybI0Ew=
+
+Name: res/drawable-xhdpi/btn_dir_prev_pressed_light.png
+SHA1-Digest: llmrOACINlciTHK5sVxKVwzwb8Y=
+
+Name: res/drawable-sw600dp-xxhdpi/btn_dir_prev_focused_light.png
+SHA1-Digest: WK2F/1vJPX0Z9cAgbi2vXTj0Vsk=
+
+Name: res/drawable-hdpi/common_signin_btn_text_normal_light.9.png
+SHA1-Digest: BPO7rZUizcNQMnWeRsW2OCnWgH4=
+
+Name: res/drawable-xhdpi/btn_dir_prev_disabled_dark.png
+SHA1-Digest: Nr7EMe+SzmX9PwHPusV3yxY8Ppg=
+
+Name: resources.arsc
+SHA1-Digest: MBCTUDxr55x0JrQNMdFYa60DKZs=
+
+Name: res/drawable-ldrtl-xxhdpi/btn_dir_prev_disabled_dark.png
+SHA1-Digest: v6PlEJhsgTm/FgH97Bg0bhdm8K8=
+
+Name: res/drawable-ldrtl-sw600dp-xhdpi/btn_dir_next_disabled_dark.png
+SHA1-Digest: C+8s6n4ZLFF+obbhnV0uCvISmdU=
+
+Name: res/drawable-hdpi/common_signin_btn_text_pressed_light.9.png
+SHA1-Digest: Wx/93xRl4fEGrkADqVPH6ShswfU=
+
+Name: res/drawable-xxhdpi/common_signin_btn_text_focus_dark.9.png
+SHA1-Digest: +YXDOKcowsglHKYLvgWRriKCdQI=
+
+Name: res/drawable-ldrtl-xhdpi/btn_dir_next_disabled_focused_dark.png
+SHA1-Digest: rqOZUFCTJFXqIqX+4yfgADU8yi8=
+
+Name: res/drawable-xhdpi/ic_circles_color_48.png
+SHA1-Digest: ks7K4nYAHP4uGmYIZvNRsDrxtyA=
+
+Name: res/drawable-ldrtl-sw600dp-xhdpi/btn_dir_next_disabled_light.png
+SHA1-Digest: rv2rwWYLDppgnghlBarGzybI0Ew=
+
+Name: res/drawable-ldrtl-xhdpi/btn_start_complete_pressed_light.png
+SHA1-Digest: SWPymYlCbiI4tModVa8F9c0FlJQ=
+
+Name: res/drawable-ldrtl-sw600dp-xhdpi/btn_dir_prev_disabled_light.png
+SHA1-Digest: zcoZRrUYt+KsuWrreOGaqZmilcc=
+
+Name: res/drawable-ldrtl-sw600dp-xxhdpi/btn_dir_next_disabled_dark.png
+SHA1-Digest: qxD9jZoP/DdO0/YcevjeaRc1FKY=
+
+Name: res/drawable-hdpi/btn_dir_next_focused_light.png
+SHA1-Digest: 4jbsTPLhMNOE4P4KueT6NI48g6g=
+
+Name: res/drawable-hdpi/ic_location_light.png
+SHA1-Digest: 0szJ2AcQ9oLsFIzh4IfIa5/eizE=
+
+Name: res/drawable-ldrtl-xxhdpi/btn_dir_prev_pressed_light.png
+SHA1-Digest: lojAyvqLuP3HEY1mvj/KIt/nZt8=
+
+Name: res/drawable-xhdpi/ic_google_minitab_selected.png
+SHA1-Digest: SESaPN6TgCbZvbcMBWdP5NQgT1M=
+
+Name: res/drawable/common_signin_btn_icon_light.xml
+SHA1-Digest: 5lxJl6+WJ0jH2q49wZKVc+MOWB0=
+
+Name: res/drawable-hdpi/common_signin_btn_icon_disabled_light.9.png
+SHA1-Digest: ZDogSdlgVekmFIAbKguvig7+XGg=
+
+Name: res/drawable-ldrtl-sw600dp-xhdpi/btn_dir_next_pressed_dark.png
+SHA1-Digest: W0kWSDT5b7hJGxY9ZiOgr7uDXYU=
+
+Name: res/drawable-xhdpi/ic_backup_light.png
+SHA1-Digest: w4E58zkhTi+1Q48CrWIK3cNTj8g=
+
+Name: res/drawable-hdpi/ic_emergency_dial_dark.png
+SHA1-Digest: x6IJ++dSJLjo/fJO0qsKLvjfdUE=
+
+Name: res/drawable-ldrtl-hdpi/btn_start_complete_focused_dark.png
+SHA1-Digest: lU0oZviLZRYjnLuhtmdB69zQw9k=
+
+Name: res/drawable-ldrtl-xxhdpi/btn_dir_next_disabled_dark.png
+SHA1-Digest: Yy4yT6v7jcM/HRPY9Yl53S+ZZro=
+
+Name: res/drawable/common_signin_btn_text_dark.xml
+SHA1-Digest: 6rMNnXTiemgfukxV04UcSpuLL58=
+
+Name: res/drawable-ldrtl-xhdpi/btn_start_complete_normal_light.png
+SHA1-Digest: O/EizoRm4qbBzlPSDYCSBMr1TPo=
+
+Name: res/drawable-sw600dp-hdpi/btn_dir_prev_disabled_focused_light.pn
+ g
+SHA1-Digest: 9RX0SqqTUaRGjMR/xTpZxjqMz2A=
+
+Name: res/drawable-ldrtl-sw600dp-hdpi/btn_dir_next_pressed_light.png
+SHA1-Digest: M3Fs0WMQCLXAOLB1vfntPIA9ETs=
+
+Name: res/drawable-ldrtl-hdpi/ic_btn_next.png
+SHA1-Digest: viA0kHnOEP2ciOsPuxD3YCoVyQ0=
+
+Name: res/drawable-ldrtl-sw600dp-hdpi/btn_dir_next_disabled_light.png
+SHA1-Digest: sO/h6Gb3DnwJzymNY3/L8d7wjMI=
+
+Name: res/drawable-sw600dp-xhdpi/btn_start_complete_focused_light.png
+SHA1-Digest: Zn+rznsWeVieVw3xLbcS0U+6f1o=
+
+Name: res/drawable-hdpi/common_signin_btn_text_pressed_dark.9.png
+SHA1-Digest: VBdIt82ioiZO0Qmr7/J+8sPnop8=
+
+Name: res/drawable-ldrtl-sw600dp-xhdpi/btn_dir_prev_disabled_focused_l
+ ight.png
+SHA1-Digest: fQzqjACUWaM5+YsJITmL3xfyKoA=
+
+Name: res/drawable-hdpi/ic_location_dark.png
+SHA1-Digest: Q8Nrjr9sW8WFzK73ibuYm2JxfEw=
+
+Name: res/drawable-sw600dp-hdpi/btn_dir_next_disabled_light.png
+SHA1-Digest: K2G52Y6tr1z7U2PCfoUX4IJSFkY=
+
+Name: res/drawable-ldrtl-hdpi/btn_start_complete_pressed_light.png
+SHA1-Digest: ukB73wq3ZPBUiQ2R4rzpP6OjRbQ=
+
+Name: res/drawable-xhdpi/ic_emergency_dial_dark.png
+SHA1-Digest: mtTO6SEiLJ5ubXmxweRhr1e/JDc=
+
+Name: res/drawable-xhdpi/common_signin_btn_text_disabled_light.9.png
+SHA1-Digest: UbXqMwM30HBljuHn+la04UPzB1Y=
+
+Name: res/drawable-sw600dp-xxhdpi/btn_dir_prev_disabled_dark.png
+SHA1-Digest: qxD9jZoP/DdO0/YcevjeaRc1FKY=
+
+Name: res/drawable-sw600dp-hdpi/btn_dir_prev_normal_light.png
+SHA1-Digest: q4AkJqQ3qRjcIa6p4l1grepCjjg=
+
+Name: res/drawable-hdpi/ic_backup_dark.png
+SHA1-Digest: RL5Tbg1nOEs3R3IkX/tUTriPXeY=
+
+Name: res/drawable-ldrtl-xhdpi/btn_dir_prev_disabled_focused_light.png
+SHA1-Digest: BC/Bw5JRohMO29Y87j/uKVSOVcM=
+
+Name: res/drawable-ldrtl-sw600dp-xxhdpi/btn_dir_prev_disabled_dark.png
+SHA1-Digest: iaTWlRmWPpAqeTE9GmQ/eeiH9DE=
+
+Name: res/drawable-sw600dp-xhdpi/bg_make_it_google.png
+SHA1-Digest: PzOBSS+D4xC1K6JhKvTBp4FM73E=
+
+Name: res/drawable-xxhdpi/common_signin_btn_icon_pressed_light.9.png
+SHA1-Digest: UsY+c7jSRS1f1aEh0HgE8187rLI=
+
+Name: res/drawable-xhdpi/common_signin_btn_icon_focus_dark.9.png
+SHA1-Digest: QvCsDHmHTCeFtKK23z0HRetpRJI=
+
+Name: res/drawable-sw600dp-xhdpi/btn_dir_prev_normal_dark.png
+SHA1-Digest: Ea1y07ll8iyChGi2HKULUtDDWeE=
+
+Name: res/drawable-ldrtl-xhdpi/btn_dir_prev_normal_light.png
+SHA1-Digest: LgpUGxkTTxOy+Eo5viOua5YvYKQ=
+
+Name: res/drawable-xxhdpi/ic_backup_light.png
+SHA1-Digest: fpTsidUhHTqv6Me0J0kqfVqjhyk=
+
+Name: res/drawable-xxhdpi/common_signin_btn_icon_disabled_focus_light.
+ 9.png
+SHA1-Digest: 5te3wznPBVYtZMjVj49FYN5YlRA=
+
+Name: res/drawable-hdpi/empty_photo.png
+SHA1-Digest: qldIQHvKsFesw+oGMtZql/HoKSU=
+
+Name: res/drawable-xhdpi/common_signin_btn_icon_pressed_light.9.png
+SHA1-Digest: UsY+c7jSRS1f1aEh0HgE8187rLI=
+
+Name: res/drawable-xhdpi/ic_settings_location.png
+SHA1-Digest: FAz4IzSqzWxyNjMaXydsgerv7xc=
+
+Name: res/drawable-ldrtl-xhdpi/btn_dir_next_pressed_light.png
+SHA1-Digest: llmrOACINlciTHK5sVxKVwzwb8Y=
+
+Name: res/drawable-xhdpi/common_signin_btn_icon_disabled_dark.9.png
+SHA1-Digest: 1Hnpvj2UzKDvPZv175SFBfp0Gn8=
+
+Name: res/drawable-ldrtl-sw600dp-xhdpi/btn_dir_next_disabled_focused_l
+ ight.png
+SHA1-Digest: SLBfvFgwWkqhNwanPPmk6L8YVBo=
+
+Name: res/drawable-ldrtl-hdpi/btn_dir_prev_disabled_focused_dark.png
+SHA1-Digest: DhZDtT8j0jaomgMWp4Ysj9SUwnA=
+
+Name: res/drawable-sw600dp-xhdpi/btn_dir_next_pressed_dark.png
+SHA1-Digest: 2sdreoDV9q4X4Lj1SFaF3FO5L7Q=
+
+Name: res/drawable-ldrtl-sw600dp-hdpi/btn_dir_prev_focused_dark.png
+SHA1-Digest: tTiJ9TqhJzOAm6gVLCw05Ldkcj4=
+
+Name: res/drawable-xhdpi/common_signin_btn_text_disabled_focus_dark.9.
+ png
+SHA1-Digest: /ps9lLPOdDdwDt2YyGRRyGkRCMw=
+
+Name: res/layout/plus_faq_activity.xml
+SHA1-Digest: yy1mDQPAG+rJb6lP8iHFrgVt3hM=
+
+Name: res/drawable-hdpi/bg_got_google.png
+SHA1-Digest: /OA3awd/j6fWLuG7NN1kPOtco8I=
+
+Name: res/drawable-ldrtl-xhdpi/btn_dir_next_disabled_dark.png
+SHA1-Digest: Nr7EMe+SzmX9PwHPusV3yxY8Ppg=
+
+Name: res/drawable-xhdpi/btn_dir_next_disabled_focused_light.png
+SHA1-Digest: BC/Bw5JRohMO29Y87j/uKVSOVcM=
+
+Name: res/layout/gender_spinner_dropdown_item.xml
+SHA1-Digest: wYE6ESnE1tShvExp/ffMAsRr2AA=
+
+Name: res/drawable-sw600dp-xxhdpi/btn_dir_prev_normal_dark.png
+SHA1-Digest: BuybNY5ixUB+E25CC6oDABgYSrw=
+
+Name: res/layout/terms_of_service_activity.xml
+SHA1-Digest: yL8TlLGTfD0vK/nljvNl08wHhtE=
+
+Name: res/drawable-xxhdpi/common_signin_btn_text_disabled_dark.9.png
+SHA1-Digest: UbXqMwM30HBljuHn+la04UPzB1Y=
+
+Name: res/drawable-hdpi/ic_communication_light.png
+SHA1-Digest: 7U5o1GY6GzNtB3ObAa5RKsrR+3M=
+
+Name: res/drawable-sw600dp-xhdpi/btn_start_complete_pressed_light.png
+SHA1-Digest: 3y4CP9urSWw9VmKT+fVaRzb0U2A=
+
+Name: res/drawable-sw600dp-xxhdpi/btn_dir_prev_disabled_focused_dark.p
+ ng
+SHA1-Digest: rrhqaHwFppJAkV4HO7NEnJg5jMk=
+
+Name: res/drawable-xxhdpi/common_signin_btn_icon_disabled_dark.9.png
+SHA1-Digest: 1Hnpvj2UzKDvPZv175SFBfp0Gn8=
+
+Name: res/drawable-xxhdpi/btn_dir_prev_focused_dark.png
+SHA1-Digest: VtHfeJ9JaY1g8x/lTviZnPe+U+w=
+
+Name: res/drawable-sw600dp-xhdpi/btn_dir_prev_disabled_focused_light.p
+ ng
+SHA1-Digest: SLBfvFgwWkqhNwanPPmk6L8YVBo=
+
+Name: res/drawable-hdpi/ic_menu_account.png
+SHA1-Digest: h0y6BlnQC6lBFvp/8pfNtE337TM=
+
+Name: res/drawable-hdpi/ic_google_minitab_selected.png
+SHA1-Digest: uHKbHP2is8xJztNYYLv7aJvesyE=
+
+Name: res/drawable-xhdpi/ic_plusone_medium_off_client.png
+SHA1-Digest: pxNZ8SkEfPjyfAiSKNlW4SZk60Q=
+
+Name: res/drawable-hdpi/dialog_bubble_step03.9.png
+SHA1-Digest: RalLqTTiqubcdPYQdi7R4waTJhY=
+
+Name: res/drawable-sw600dp-xxhdpi/btn_dir_next_normal_light.png
+SHA1-Digest: oPlw/wl1d++pUvQ2xrzvzEV2eqw=
+
+Name: res/layout/create_account_activity.xml
+SHA1-Digest: 58dfu5agqonHjoYbqk3CYNV56bM=
+
+Name: res/drawable-ldrtl-hdpi/btn_dir_prev_pressed_dark.png
+SHA1-Digest: gXyMEykmqaYj6RRTRfZMQHo6lqU=
+
+Name: res/drawable-xhdpi/common_signin_btn_text_focus_light.9.png
+SHA1-Digest: re+zLFhPUMSpBod/+8AnbiOF95E=
+
+Name: res/drawable-xxhdpi/btn_dir_next_pressed_dark.png
+SHA1-Digest: lAKn/lIfgsfjR0k/uhZaMAP+D2c=
+
+Name: res/drawable-xhdpi/btn_dir_next_disabled_focused_dark.png
+SHA1-Digest: G5khfeHzHuGH83VoGr48IUWgAH0=
+
+Name: res/drawable-xhdpi/btn_dir_next_disabled_dark.png
+SHA1-Digest: O6z8IFhZdxCakp6KRphd1uKzbwU=
+
+Name: res/drawable-xxhdpi/ic_communication_dark.png
+SHA1-Digest: /kUW0PseI++17xofdB9ZwkLfFUs=
+
+Name: res/drawable-ldrtl-hdpi/btn_dir_next_normal_light.png
+SHA1-Digest: Rel6UxoXSRv8NESZHxJdga7lgB0=
+
+Name: res/drawable-xhdpi/ic_messenger_color_48.png
+SHA1-Digest: QkZXSg1MlWHwVzkvZOQgu/ng4qI=
+
+Name: res/drawable-ldrtl-xhdpi/btn_dir_next_focused_light.png
+SHA1-Digest: l4NmoEFWkbeXdKcHpvsoCkDqZ9Q=
+
+Name: res/drawable-xhdpi/ic_communication_dark.png
+SHA1-Digest: vThRkTgBiQhUQF2CqdDAn+cgkPM=
+
+Name: res/drawable-ldrtl-hdpi/btn_dir_prev_disabled_light.png
+SHA1-Digest: qdnIo9XQRcSVHm0K2P5y4Gc9vz0=
+
+Name: res/drawable-sw600dp-xhdpi/btn_dir_prev_normal_light.png
+SHA1-Digest: ye1c+a9itV97nISgu7nZr6F6X/E=
+
+Name: res/layout/plus_query_activity.xml
+SHA1-Digest: KayJ+t45EbEnyiC0HeM18PLFYnY=
+
+Name: res/drawable-hdpi/common_signin_btn_text_focus_dark.9.png
+SHA1-Digest: CdS2JYcO2aYMRPs8uE6z0+hK3SA=
+
+Name: res/drawable-ldrtl-sw600dp-hdpi/btn_dir_prev_focused_light.png
+SHA1-Digest: Deqw5oNrFvOeRb3LyEnXIXKVin8=
+
+Name: res/drawable-xhdpi/ic_emergency_dial_light.png
+SHA1-Digest: Y4D+ZhRHN873DwOWExfb6g/7j8k=
+
+Name: res/drawable-sw600dp-xhdpi/btn_dir_prev_focused_dark.png
+SHA1-Digest: g3/BAPVow2rlWjSBZp/WR2rbjaI=
+
+Name: res/drawable-xxhdpi/ic_hangouts_color_48.png
+SHA1-Digest: f9a3ESIFjZ+V3vENGrlczv8L1+M=
+
+Name: res/drawable-ldrtl-xhdpi/btn_dir_next_normal_dark.png
+SHA1-Digest: bkZUCGUdGeYZSxikZX1h9ILEIFI=
+
+Name: res/layout/browser_add_account_activity.xml
+SHA1-Digest: E+F0ZgcVpXrlQXkDtUy9/6zJUJE=
+
+Name: res/drawable-hdpi/ic_photos_color_48.png
+SHA1-Digest: 4ig22pMVFGvCQ0TJCPYSBbl90ug=
+
+Name: res/drawable-sw600dp-xhdpi/btn_start_complete_focused_dark.png
+SHA1-Digest: Dmlbbkbicoh3tmIDBQlw4a5RhS4=
+
+Name: res/drawable-hdpi/bottom_bar.png
+SHA1-Digest: P/vR87SAo/CEtB77uFTXoUdXMFQ=
+

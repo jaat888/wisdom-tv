@@ -1,0 +1,109 @@
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+</head>
+<link rel="stylesheet" href="css/simplepictureslider.css">
+<script type="text/javascript" src="js/jquery-1.8.2.min.js"></script>
+<script type="text/javascript" src="js/jquery.i18n.properties-1.0.9.js"></script>
+<script type="text/javascript" src="js/loadlang.js"></script>
+<script type="text/javascript" src="js/simplepictureslider.js"></script>
+
+<script type="text/javascript">
+var picsliderfocuslist;
+$(document).ready(function() {
+	loadProperties();
+	picsliderfocuslist = new $.SimplePictureSlider($(".pic_slider"));
+	setTimeout('startFlip()',15000);
+});
+function startFlip(){ 
+	setTimeout('startFlip()',15000);
+	picsliderfocuslist.doNext();
+} 
+</script>
+<body>
+	<div class="pic_slider" >
+            <div class="pic_lists">
+                <ul>
+					<li>
+						<div class="pagedesc">
+						<h3 class="step-item-header">
+							<span class="current-order-in-step">1</span>/7
+						</h3>
+							<p id="desc_volume"></p>
+						</div>
+						<img class='bk' src="img/volume.jpg"/>
+						<img class="contentgif" style="top: 22%;width:24%;left: 10%;"  src="img/volume.gif"/>
+					</li>
+                    <li>
+						<div class="pagedesc">
+							<h3 class="step-item-header">
+								<span class="current-order-in-step">1</span>/7
+							</h3>
+							<p id="desc_menulist"></p>
+						</div>
+						<img class='bk' src="img/menulist.jpg"/>
+						<img class="contentgif" style="top: 15%;width:35%;left: 8%;"  src="img/menulist.gif"/>
+                    </li>
+                    <li>
+                        <div class="pagedesc">
+							<h3 class="step-item-header">
+								<span class="current-order-in-step">1</span>/7
+							</h3>
+							<p id="desc_menuitems"></p>
+						</div>
+						<img class='bk' src="img/menuitems.jpg"/>
+						<img class="contentgif" style="top: 5%;width:35%;left: 8%;"  src="img/menuitems.gif"/>
+                    </li>
+					<li>
+						<div class="pagedesc">
+							<h3 class="step-item-header">
+								<span class="current-order-in-step">1</span>/7
+							</h3>
+							<p id="desc_entrance"></p>
+						</div>
+						<img class='bk' src="img/entrance.jpg"/>
+						<img class="contentgif" style="top: 40%;width:85%;left: -10%;"  src="img/entrance.gif"/>
+					</li>
+					<li>
+						<div class="pagedesc">
+							<h3 class="step-item-header">
+								<span class="current-order-in-step">1</span>/7
+							</h3>
+							<p id="desc_multimode"></p>
+						</div>
+						<img class='bk' src="img/multimode.jpg"/>
+						<img class="contentgif" style="width:38%;top:36%;left:13%;" src="img/multimode.gif"/>
+					</li>
+					<li>
+						<div class="pagedesc" style="top: 45%;left:37%;">
+							<h3 class="step-item-header">
+								<span class="current-order-in-step">1</span>/7
+							</h3>
+							<p id="desc_tvinfo"></p>
+						</div>
+						<img class='bk' src="img/tvinfo.jpg"/>
+						<img class="contentgif" style="top: 10%;width:90%;left:5%;" src="img/tvinfo.gif"/>
+					</li>
+					<li>
+						<div class="pagedesc">
+							<h3 class="step-item-header">
+								<span class="current-order-in-step">1</span>/7
+							</h3>
+							<p id="desc_channeledit"></p>
+						</div>
+						<img class='bk' src="img/channeledit.jpg"/>
+						<img class="contentgif" style="top: -15%;width:55%;left: 0%;" src="img/channeledit.gif"/>
+					</li>
+					<li>
+						<div class="pagedesc" style="top: 35%;left:68%;">
+							<h3 class="step-item-header">
+								<span class="current-order-in-step">1</span>/7
+							</h3>
+							<p id="desc_channelsearch"></p>
+						</div>
+						<img class='bk' src="img/channelsearch.jpg"/>
+						<img class="contentgif" style="top: 0%;width:70%;left: 15%;" src="img/channelsearch.png"/>
+					</li>
+                </ul>
+            </div>
+    </div>
+</body>

@@ -1,0 +1,55 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android SignApk)
+SHA1-Digest-Manifest: bblWWL7+7mERnDX/hG9Jp2H2XfA=
+
+Name: res/drawable-hdpi/ic_download_misc_file_type.png
+SHA1-Digest-Manifest: 00WiCMONxthygig2D0cclOu1jfw=
+
+Name: res/menu/download_menu.xml
+SHA1-Digest-Manifest: I1BvlgJ48XJmBWQZBMCYGG1uMOQ=
+
+Name: res/anim/footer_disappear.xml
+SHA1-Digest-Manifest: fHVlJCJM+8L0JGNv8OpC3fgALFc=
+
+Name: res/mipmap-xxxhdpi/ic_launcher_download.png
+SHA1-Digest-Manifest: 8YsHH+rKKTwPn0ZkEKCyQtQJz3I=
+
+Name: res/layout/list_group_header.xml
+SHA1-Digest-Manifest: VMKBmKO1Ez8V3lpBoKG9R/3S6d0=
+
+Name: res/mipmap-xxhdpi/ic_launcher_download.png
+SHA1-Digest-Manifest: TsjJF0+DQb8Z0DQSbSQx+QMDTuQ=
+
+Name: res/layout/download_list.xml
+SHA1-Digest-Manifest: T2Bln5pWtr4gXtRmRhjsgxRzGIU=
+
+Name: res/mipmap-hdpi/ic_launcher_download.png
+SHA1-Digest-Manifest: +B1R99PN4FSahHWY810rT7JftUw=
+
+Name: res/mipmap-xhdpi/ic_launcher_download.png
+SHA1-Digest-Manifest: SlQZj+dkyntFPU7wWeI948PKpNQ=
+
+Name: resources.arsc
+SHA1-Digest-Manifest: G4VCpSBMKs2j4/9vZgUcxOX8tRk=
+
+Name: res/layout/download_list_item.xml
+SHA1-Digest-Manifest: kv1RE5Pa+Z21DEcA3ZvUrMIPq7I=
+
+Name: classes.dex
+SHA1-Digest-Manifest: SQyLalYRPpfgL0PW1qFxhEmbvc0=
+
+Name: res/drawable-hdpi/ic_launcher_drm_file.png
+SHA1-Digest-Manifest: fDp7tCrYYU6IQe8b4oXARqXBZwY=
+
+Name: res/drawable-hdpi/ic_menu_desk_clock.png
+SHA1-Digest-Manifest: a6WcZ0/ABZrTgwv3TowiLpPwKvg=
+
+Name: AndroidManifest.xml
+SHA1-Digest-Manifest: DWCbVaWJqLU4ZP1sT/h/gmRXoso=
+
+Name: res/mipmap-mdpi/ic_launcher_download.png
+SHA1-Digest-Manifest: Ndf9CC/JUa1stKoK0+TBh5gv9Z8=
+
+Name: res/anim/footer_appear.xml
+SHA1-Digest-Manifest: xORmjBxFttuybcOEhC2THylg6ak=
+

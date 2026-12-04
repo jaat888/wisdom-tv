@@ -1,0 +1,193 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android SignApk)
+SHA1-Digest-Manifest: TEfUwReJdRhCVGjjgVRfO4Wn/Yw=
+
+Name: res/drawable-xhdpi/ic_launcher.png
+SHA1-Digest-Manifest: rHsuBovk5J3tXDFhOBIDAO9LvM0=
+
+Name: res/anim/push_bottom_in.xml
+SHA1-Digest-Manifest: x0ZdiXBLwyAqzuWdIwKAavquQxY=
+
+Name: res/drawable-hdpi/uninstall.png
+SHA1-Digest-Manifest: rV/9J+cf4SJKvYKhZ1W1UoPnggo=
+
+Name: res/drawable-nodpi/upgrade_mark.9.png
+SHA1-Digest-Manifest: QwEoSR9oC/OsmbRpfFxkXBF40CY=
+
+Name: res/drawable-1920x1080/dlg_bg.9.png
+SHA1-Digest-Manifest: Kq3JYC9pXSjhlzN3wtJquvFpj48=
+
+Name: res/drawable-nodpi/i2_bg_v2_f.9.png
+SHA1-Digest-Manifest: dsCvAunl+tq6uS17V6q0p6XDzXI=
+
+Name: res/drawable-1920x1080/uninstall.png
+SHA1-Digest-Manifest: EhBQ2ADw6nQpN9/+qedzX8v7Z84=
+
+Name: res/drawable-1280x720/uninstall.png
+SHA1-Digest-Manifest: Dov+xt9wPlijAfdWIf20nVfG0b0=
+
+Name: res/layout/layout_empty_view.xml
+SHA1-Digest-Manifest: bMVpL7wn76N/cetUMsqEDAJVISQ=
+
+Name: assets/cfg.json
+SHA1-Digest-Manifest: Xchs5CcoTWZ5RzE1m6Q0JMkqzGU=
+
+Name: res/layout/fragment_install_page.xml
+SHA1-Digest-Manifest: VEv15wuAd3bpxUIQFEjNaVSAiQE=
+
+Name: res/layout/layout_packet_progressbar.xml
+SHA1-Digest-Manifest: ARWm6djp9fi989NnHqGQ8Ti5Ol8=
+
+Name: res/layout/layout_dialog_waiting.xml
+SHA1-Digest-Manifest: 8/ZQv8wtkayS4THi97vcPVz0lRQ=
+
+Name: res/layout/fragment_appmanager_main.xml
+SHA1-Digest-Manifest: qMcMIOhSQKbYUUcW2JnXQRm5Vvg=
+
+Name: res/drawable/dialog_btn_selector.xml
+SHA1-Digest-Manifest: DwqoFroj5TgOgxqjE/Ig+27GKIo=
+
+Name: res/layout/layout_metrolist_widget.xml
+SHA1-Digest-Manifest: HL9EiuKuLYOtjc0nPviqE6/JbZ4=
+
+Name: res/drawable-nodpi/i2_bg_v2.9.png
+SHA1-Digest-Manifest: wJJvSwgv5iaFwh0KV4MlWM7IblE=
+
+Name: res/drawable-hdpi/download.png
+SHA1-Digest-Manifest: tiVkGZdOwtuaLs7bhfyWfJUOZQg=
+
+Name: res/drawable-xhdpi/dialog_button_normal.9.png
+SHA1-Digest-Manifest: z2NfkuBBxVtQyCsEqJ0/4ZZ7TM4=
+
+Name: res/drawable-1280x720/ic_launcher.png
+SHA1-Digest-Manifest: cfBwvQtjq4PD2KYKDt7V6UCIz/Q=
+
+Name: res/layout/layout_card_image_view.xml
+SHA1-Digest-Manifest: OdlDoOiIxG3+RhiI3bfXI5e2wVY=
+
+Name: res/drawable-hdpi/dialog_button_normal.9.png
+SHA1-Digest-Manifest: pIgKbI2clhOlAkB5TryYc7Gi1vc=
+
+Name: res/drawable-1920x1080/ic_launcher.png
+SHA1-Digest-Manifest: qtZhE6j9gwS7I1vyA9eW4h2+rAA=
+
+Name: res/layout/layout_apkinstall_dialog.xml
+SHA1-Digest-Manifest: KrD4DCEuiJOBLox3wxciyzLVn9U=
+
+Name: res/layout/layout_circular_progressbar.xml
+SHA1-Digest-Manifest: mJk83MUAaIrTEhtn2fOiZQY+ruY=
+
+Name: res/drawable-1280x720/dlg_bg.9.png
+SHA1-Digest-Manifest: RV8+MHobrOKwQP4We8GntnYxfLM=
+
+Name: res/layout/custome_dialog.xml
+SHA1-Digest-Manifest: K4TGzrnC15CX7hpEg5Tidyz5RdY=
+
+Name: res/layout/layout_download_info_view.xml
+SHA1-Digest-Manifest: iRIQUul7rBlfPdl+/4KcVv2gz94=
+
+Name: res/drawable-1920x1080/download.png
+SHA1-Digest-Manifest: KafCcq1SekZWXlXkPD3DmpcmjEE=
+
+Name: res/drawable-hdpi/install.png
+SHA1-Digest-Manifest: bdruSrCQUq/xmRa+9LN0QuPZsxg=
+
+Name: res/layout/activity_appmanager_main.xml
+SHA1-Digest-Manifest: GErDTHiHSSvrEdXWX98uNXvWzMk=
+
+Name: res/drawable-nodpi/focus_border.9.png
+SHA1-Digest-Manifest: MRheUvJjeeKd4ZTiJwGJZSmkkdM=
+
+Name: res/drawable-hdpi/ic_launcher.png
+SHA1-Digest-Manifest: Exx7dc6R8kkOHovgOq/YlKveep4=
+
+Name: res/layout/layout_installed_app_vertical_scrollview.xml
+SHA1-Digest-Manifest: MpWRuf8xJyU+oKBn1F0FpExW1HU=
+
+Name: res/layout/fragment_download_page.xml
+SHA1-Digest-Manifest: GQMULTlmakW37xo8TzEIQLnY5uI=
+
+Name: resources.arsc
+SHA1-Digest-Manifest: xqe7QbALeRkQd4156J6Juizon/g=
+
+Name: res/layout/fragment_uninstall_page.xml
+SHA1-Digest-Manifest: MrN8DcdlYzyHW4Ifb0nZ3tB4Syg=
+
+Name: AndroidManifest.xml
+SHA1-Digest-Manifest: gFQS0z2A2Qxbn66qXfTHLNJmmp8=
+
+Name: res/drawable-1280x720/download.png
+SHA1-Digest-Manifest: oM/RrwUpY6WDMMwvgl9yAdz1LqE=
+
+Name: res/drawable-1280x720/install.png
+SHA1-Digest-Manifest: FT6IDSZcAObzomj3oA7ydtPj61Q=
+
+Name: res/anim/push_bottom_out.xml
+SHA1-Digest-Manifest: OZcGj/QObjvuxEWXut97PHmrGho=
+
+Name: res/drawable-hdpi/dialog_button_disable.9.png
+SHA1-Digest-Manifest: Jqcb3Gne/ZQw3ev+abgAEA4PEnk=
+
+Name: res/drawable-nodpi/installed_mark.9.png
+SHA1-Digest-Manifest: yyhT6DVjFN/hrEKbM3Bu+UfAFJ4=
+
+Name: res/drawable-1280x720/empty.png
+SHA1-Digest-Manifest: QSta1UHpzfKjHNbaJreEt9L9KsI=
+
+Name: res/drawable-1920x1080/install.png
+SHA1-Digest-Manifest: WdhhL+Zs+vUPv/45ShEjf4DsCvw=
+
+Name: res/drawable/gradient_line.xml
+SHA1-Digest-Manifest: 1xTJYVpBFPejch5x4VtSo4VaR9c=
+
+Name: res/anim/push_top_out.xml
+SHA1-Digest-Manifest: UYQktPGbjTm/YjuTDJyypepE6eQ=
+
+Name: res/drawable-nodpi/bg.jpg
+SHA1-Digest-Manifest: F+NE+hIH2FHdw8GJypmbHvOYAAk=
+
+Name: res/drawable-1920x1080/corner_mark.png
+SHA1-Digest-Manifest: JGdnKRxjFD/sMvSDIrblMPESxwk=
+
+Name: res/drawable-1920x1080/empty.png
+SHA1-Digest-Manifest: yGkPQ46PKVDGzcNDIZ3iti/WoSA=
+
+Name: res/drawable-xhdpi/dialog_button_focus.9.png
+SHA1-Digest-Manifest: G/Hgj7VC804RTeZgs9TZwJqUr7o=
+
+Name: classes.dex
+SHA1-Digest-Manifest: 8NJKhWPxCoMsHb6YyPXdeS5cxME=
+
+Name: res/drawable-hdpi/corner_mark.png
+SHA1-Digest-Manifest: VLQHzA1ni2KfLTkC0IMZFCHgEzI=
+
+Name: res/drawable-hdpi/dlg_bg.9.png
+SHA1-Digest-Manifest: LOknschp3h7/OeJxKh3jmb+ekOw=
+
+Name: res/drawable-hdpi/empty.png
+SHA1-Digest-Manifest: 63aEFhCDEl+vjiNlIslr9QUILaQ=
+
+Name: res/drawable-xhdpi/dialog_button_disable.9.png
+SHA1-Digest-Manifest: dUTFkej1B5lx6GejKz+9SB6t8do=
+
+Name: res/drawable-1280x720/corner_mark.png
+SHA1-Digest-Manifest: 3NBiWT3LF+QnxqMVlPfZFvqmzxg=
+
+Name: res/anim/pocket_interpolator.xml
+SHA1-Digest-Manifest: wUBqBMG/6E1t+rV3De9awg8nIoQ=
+
+Name: res/drawable/line_splitter.xml
+SHA1-Digest-Manifest: NvUnx/mITrS63/1e7OMZJjR1i6w=
+
+Name: res/drawable-hdpi/dialog_button_focus.9.png
+SHA1-Digest-Manifest: lC2sV02K5jvHOrrTo1A8lHA78jU=
+
+Name: res/anim/push_top_in.xml
+SHA1-Digest-Manifest: 4M86MS4d43d2wmPdS350k+DUhjc=
+
+Name: res/drawable/i2_selector_bg_button.xml
+SHA1-Digest-Manifest: guE2Y8fablSsCMSo+0VOC7bFH74=
+
+Name: res/layout/layout_appcard_view.xml
+SHA1-Digest-Manifest: GRKHVX5qOLmVaSBFxVQmljWwIyM=
+

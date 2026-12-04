@@ -1,0 +1,285 @@
+Manifest-Version: 1.0
+Created-By: 1.6.0_45 (Sun Microsystems Inc.)
+
+Name: res/layout/activity_input_source.xml
+SHA1-Digest: or6EUgFy9aGSwgUsWRLJkdmBkpc=
+
+Name: res/drawable-hdpi/keypad_bg.png
+SHA1-Digest: gUdX95ThuZKBHHwi5wyu7aDUYZ4=
+
+Name: res/layout/layout_activity_3dsetting.xml
+SHA1-Digest: GuozX47LKjaP5OxUsD10oHT8T2Y=
+
+Name: res/drawable-hdpi/button_source.png
+SHA1-Digest: IPz/438vmN5cxw1Ny7mfq69Br5A=
+
+Name: res/layout/tcl5key.xml
+SHA1-Digest: E/pX0/xPPHzRw8OaWn1D5MUH9KA=
+
+Name: res/layout/layout_activity_storage_test.xml
+SHA1-Digest: kgwluUyXL8cLwgN3Ldl8iwAWUzs=
+
+Name: res/drawable-hdpi/button_caixun_source.png
+SHA1-Digest: kVBblgVJTAbeaNNeItfY8tEls3Y=
+
+Name: res/layout/activity_input_source_mhl.xml
+SHA1-Digest: UdO1LeUTakwwE3fusXV++UNYu3U=
+
+Name: res/drawable-hdpi/triangle_left.png
+SHA1-Digest: psV8Nrr5G+QBJx5KifpSr8PmP/k=
+
+Name: res/drawable/shape_rectangle_list_menu_bg.xml
+SHA1-Digest: 77IdznW0o79xWoC29K/RohIUNX4=
+
+Name: assets/setting_options_config.xml
+SHA1-Digest: CeBPuhR6wls6lolasH0Naljh7xE=
+
+Name: res/drawable-hdpi/button_menu.png
+SHA1-Digest: NbmQ2bZwgNJrDHqlyYY3ceWEnRg=
+
+Name: res/drawable-hdpi/list_menu_bg.9.png
+SHA1-Digest: 9OPVybCSWtGYOLOpJToq9PxPKE0=
+
+Name: res/layout/menu_item_text.xml
+SHA1-Digest: XatEf0OUfQHdZLBKByvB3OeTuMY=
+
+Name: res/drawable/item_image_selector_default.xml
+SHA1-Digest: zP9qkBz5SOyoecjMGqmcd2ez1F4=
+
+Name: res/drawable-hdpi/source_scart.png
+SHA1-Digest: HmMFu8r2UCkPQ9zPK+Qp5HkceKc=
+
+Name: res/animator/item_grid_zoom_out.xml
+SHA1-Digest: yelPIP2DDaCOpSYD/I5Qr6M1a6A=
+
+Name: res/drawable-hdpi/keypad_right.png
+SHA1-Digest: FQNumRmfspYVI3LsOVWcmtGK8Lg=
+
+Name: res/layout/shortcut_menu.xml
+SHA1-Digest: Gc6+6K1GQl4b8f1f2qaWpbklfWQ=
+
+Name: res/layout/layout_activity_remain_time.xml
+SHA1-Digest: vxpmjrFt7cNzLWOH/P/EbrSDMtk=
+
+Name: res/drawable/line_splitter_vertical.xml
+SHA1-Digest: wTG3eEl8YJ4FkI3m4hqNYZyI5js=
+
+Name: assets/hotkey.properties
+SHA1-Digest: hYK5evhlpQIn+Avq7wCFq9/n5tA=
+
+Name: res/drawable-hdpi/button_home.png
+SHA1-Digest: 7wP+zaYCCen5EiFKXdLPsx0xoGc=
+
+Name: res/layout/remain_time.xml
+SHA1-Digest: oEmDnut2OZfMkRGDAHKhVQ27PTo=
+
+Name: res/drawable/dialog_btn_selector.xml
+SHA1-Digest: ylhXAerwi4gKRWDFa+6YswKXPF4=
+
+Name: res/drawable/shape_rectangle_transparent.xml
+SHA1-Digest: IY7fa7dFyzOqZWNXcn0M27VUM0s=
+
+Name: res/layout/caixun_onekey.xml
+SHA1-Digest: QiHwdRm5N4yqVYWl35alpeE5Kps=
+
+Name: res/drawable-hdpi/button_caixun_menu.png
+SHA1-Digest: +WI8KrikH//29w/KePesKJ0T0fE=
+
+Name: res/drawable-hdpi/ic_shortcut_vol_unmute.png
+SHA1-Digest: NLIOFTy6o3G+T84QpXdITdCcjSo=
+
+Name: res/layout/mute.xml
+SHA1-Digest: 9frOukhJcT6suhS9tJtDt/imCNs=
+
+Name: res/drawable-hdpi/source_sv.png
+SHA1-Digest: 2sCMNiRkvWPQ1wVzbr+52jS3K3U=
+
+Name: res/drawable-hdpi/check_icon.png
+SHA1-Digest: K4hSg8Apb3kGs/eizTLa/BdI4fQ=
+
+Name: res/drawable-hdpi/ic_shortcut_vol_mute.png
+SHA1-Digest: eidLq9bjL2z40r52oZnE1UDWV1E=
+
+Name: res/drawable-hdpi/icon_source_small.png
+SHA1-Digest: YyI98cdXS/1R4X8cXjvF4l7tOHQ=
+
+Name: res/drawable-hdpi/item_focus_bg.9.png
+SHA1-Digest: 9AsSvcp3Anj2Prf392M5J5aGIcY=
+
+Name: res/drawable-hdpi/dialog_button_normal.9.png
+SHA1-Digest: paLW2yczup7fF/stUhpv9BrQwM0=
+
+Name: res/drawable-hdpi/button_caixun_power.png
+SHA1-Digest: q9gCJmWagifEyS1v5kiY9/dOzRU=
+
+Name: res/drawable-hdpi/ic_shortcut_aspect.png
+SHA1-Digest: L+inhdv+DZplrzVkGqA/RMOW87U=
+
+Name: res/drawable-hdpi/source_dtv.png
+SHA1-Digest: MXfqhYIQGTJ7PpyT2OpYY09uChA=
+
+Name: res/drawable/dialog_bg.xml
+SHA1-Digest: pJ7JaN7Wglkrj6AEiASyKdPAWJs=
+
+Name: res/layout/custome_dialog.xml
+SHA1-Digest: uLY0cK8SpXOsYieygqJf2FWdjGg=
+
+Name: res/drawable-hdpi/keypad_selected.png
+SHA1-Digest: uGQkSFCluP8kI7fTN5KqQ84Y9Q4=
+
+Name: res/drawable/menu_item_bg_focus.xml
+SHA1-Digest: Y2rXnSMh9o4k3hEiaQ6Z4lHNxi0=
+
+Name: res/drawable-hdpi/button_caixun_press_down.png
+SHA1-Digest: H309s8MS17QsErPjrggcppqHcIU=
+
+Name: res/layout/dialog_custom_view_editext.xml
+SHA1-Digest: z5AkyVKttTaVpwouTcwJwUak0+8=
+
+Name: res/drawable-hdpi/keypad_enter.png
+SHA1-Digest: Clk7jWa0jnnIDRql3IBl2VhuiHA=
+
+Name: res/layout/freeze.xml
+SHA1-Digest: m8RQQwM25otiWb8GD+n1sWYEJxk=
+
+Name: res/drawable-hdpi/source_tv.png
+SHA1-Digest: izUlW4VM00zbaNKYbK0lt+F33N8=
+
+Name: res/drawable-hdpi/ic_launcher.png
+SHA1-Digest: UCzYT6RE8m1+z99KNVBkhnl38jY=
+
+Name: res/drawable-hdpi/nav_mute.png
+SHA1-Digest: U6fQ/Rh/wyGNC9SVX3N5nntahg0=
+
+Name: res/layout/volume_adjust.xml
+SHA1-Digest: zcU9FIXw1lu7V8iXA0uZ7QuemnQ=
+
+Name: res/layout/menu_item_input_source.xml
+SHA1-Digest: SnSPlRgfraBHog97K9i0Xq+QO2E=
+
+Name: res/drawable-hdpi/keypad_down.png
+SHA1-Digest: hIhLRj3GGjlLH38cOuzQu7HZwQE=
+
+Name: res/drawable-hdpi/button_back.png
+SHA1-Digest: UkHn9SS1yiKgQ3qa8bBAdwKTvcI=
+
+Name: res/drawable-hdpi/ic_shortcut_sound_mode.png
+SHA1-Digest: CzNjHSHD50YCvbMP1HQiU5N0XuY=
+
+Name: resources.arsc
+SHA1-Digest: zNgtNZa3RMTdoaVRMxHhcuHlNXo=
+
+Name: res/layout/stop_pvr.xml
+SHA1-Digest: YKcz05ZbcCaoGU0CogTgPnignqk=
+
+Name: res/layout/activity_agingmode.xml
+SHA1-Digest: srA2jzHFOojQpBITrMB8REVpExA=
+
+Name: res/animator/item_grid_zoom_in.xml
+SHA1-Digest: p+NtLH54gBjIZuOcw4ORJYahrB8=
+
+Name: res/drawable-hdpi/ic_shortcut_volume_bg.png
+SHA1-Digest: 8D36VGYMirfyRHf7DIHYNfNf3U0=
+
+Name: res/drawable-hdpi/keypad_up.png
+SHA1-Digest: bbBEXCu2mHDNAjouSck1HlRkPKU=
+
+Name: res/drawable-hdpi/triangle_right.png
+SHA1-Digest: bsSHIODKM35E437iqRJEngP/W2c=
+
+Name: res/drawable-hdpi/ic_shortcut_sleep.png
+SHA1-Digest: xfAeiPDg+ag9iugh35FVmidXv1w=
+
+Name: AndroidManifest.xml
+SHA1-Digest: KDtuMgCvskqisNYT/D68ZFF8CwE=
+
+Name: res/drawable-hdpi/button_power.png
+SHA1-Digest: 97bm3D6ExLwdPvtnXfJa3B1DkjA=
+
+Name: res/drawable-hdpi/source_av.png
+SHA1-Digest: WDMdMKrav5Nm5jS1W98dn7bOOg0=
+
+Name: res/drawable-hdpi/dialog_button_disable.9.png
+SHA1-Digest: 7Hv0TuuJmZzaRen9nWFJFoHNfDA=
+
+Name: res/drawable-hdpi/button_caixun_vol_up.png
+SHA1-Digest: QaqMDExrFQglOwRDfnPqYblWdLo=
+
+Name: res/layout/layout_fragment_list_menu.xml
+SHA1-Digest: eCTzAs6Y1C/Z+QCAqKNPVa5Xs8c=
+
+Name: res/drawable-hdpi/button_caixun_ch_down.png
+SHA1-Digest: BUEUIqnl4injNFPysgl/MxxxhzE=
+
+Name: res/layout/caixun_onekey_with_note.xml
+SHA1-Digest: R1iTI82wwbPQLCAnZrqR4f89sh4=
+
+Name: res/drawable-hdpi/button_caixun_ch_up.png
+SHA1-Digest: hOHKBKCfmnd9nU4FFUqnQWAt1zI=
+
+Name: res/drawable-hdpi/ic_shortcut_picture_mode.png
+SHA1-Digest: iILucECeEUzaOVR+Lm0CuU7emWI=
+
+Name: res/drawable-hdpi/button_caixun_vol_down.png
+SHA1-Digest: QjC+iXfTUBB+nD1RDj7a6XByBK8=
+
+Name: res/drawable-hdpi/caixun_keypad_selected.png
+SHA1-Digest: s9SpppaCHkL/kzJ89I2L33Z98QY=
+
+Name: res/animator/item_list_menu_zoom_in.xml
+SHA1-Digest: Vkzmnocx+Vw/rzEjUV78p2t/PFI=
+
+Name: res/drawable-hdpi/source_ypbpr.png
+SHA1-Digest: lEfm/CSt34ysc1NB9kEx7JPS/G0=
+
+Name: res/drawable-hdpi/source_atv.png
+SHA1-Digest: kRcPvXjEeuVtP9qfPox1kFyOO2A=
+
+Name: res/animator/item_list_menu_zoom_out.xml
+SHA1-Digest: yXznjZsv4ybj6RXlT7Mj6Yh1cZ0=
+
+Name: res/layout/ch_5_keypad.xml
+SHA1-Digest: 5y7Bg27h4aSSnNNfQAB3XZEgPPA=
+
+Name: classes.dex
+SHA1-Digest: D5ou1xzSsyXiFY2dysFUbx0U7DI=
+
+Name: res/layout/shortcut_item_view.xml
+SHA1-Digest: lXgh/pOczu0IOfxtjHojfR6hDFQ=
+
+Name: res/layout/layout_activity_keypad_test.xml
+SHA1-Digest: qfjGLWgsg7tnR/8+1KYwtADM6i8=
+
+Name: res/drawable-hdpi/dlg_bg.9.png
+SHA1-Digest: QzEhaFCDks8q3om54ksDbcuWpWc=
+
+Name: res/drawable-hdpi/source_vga.png
+SHA1-Digest: gVxV8IQgeHyj7krA9u7np4/RGnE=
+
+Name: res/drawable-hdpi/keypad_left.png
+SHA1-Digest: qhv+8lmAx6oaIgM1jojXrhF71+w=
+
+Name: res/drawable-hdpi/source_hdmi.png
+SHA1-Digest: WPh3vQ8XBXOb6GnvgpXV7qWXjv4=
+
+Name: res/drawable/line_splitter.xml
+SHA1-Digest: iiI1bibD5aKoY+yD8NTD3qZVgyU=
+
+Name: res/drawable-hdpi/dialog_button_focus.9.png
+SHA1-Digest: SB0XFcfOVSBNBCCyHyIVAc0usVg=
+
+Name: res/drawable-hdpi/bg_item_focus.9.png
+SHA1-Digest: 9AsSvcp3Anj2Prf392M5J5aGIcY=
+
+Name: res/drawable-hdpi/source_eshare.png
+SHA1-Digest: qyTtrbadmZFOl0O2jmKw0Ldua7k=
+
+Name: res/drawable-hdpi/keypad_not_select.png
+SHA1-Digest: m7D9dlsCLdOcBHhT2Sg/AdhXpiI=
+
+Name: res/drawable/static_icon.png
+SHA1-Digest: WPw4agtDBK5CZ7HdZF80YduGIpI=
+
+Name: res/drawable-hdpi/ic_shortcut_volume_bar.png
+SHA1-Digest: jOmYxpSPrwTmM92a+uAX9uUBNJs=
+

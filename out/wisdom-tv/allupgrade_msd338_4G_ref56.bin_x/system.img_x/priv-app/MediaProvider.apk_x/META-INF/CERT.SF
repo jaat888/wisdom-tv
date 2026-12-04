@@ -1,0 +1,31 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android SignApk)
+SHA1-Digest-Manifest: TpXmUG/YquQLG7+xj8szVj+epIM=
+
+Name: AndroidManifest.xml
+SHA1-Digest-Manifest: VEIDI+cPq8C54DxxNbwNEt9nO3A=
+
+Name: res/mipmap-hdpi/ic_launcher_gallery.png
+SHA1-Digest-Manifest: 8Hjzc4qmPC7e1OkqedMYe22XprQ=
+
+Name: res/mipmap-xhdpi/ic_launcher_gallery.png
+SHA1-Digest-Manifest: bKn0lCnaCyiyXDZcUGFOc+tasS4=
+
+Name: res/drawable-hdpi/ic_search_category_music_album.png
+SHA1-Digest-Manifest: 00ALVNYbgAC3m+H2B7/O2PhzJYs=
+
+Name: res/mipmap-mdpi/ic_launcher_gallery.png
+SHA1-Digest-Manifest: EPrjm9RoZYgqgBzmnCg2OkfrH5g=
+
+Name: resources.arsc
+SHA1-Digest-Manifest: ghNocBdAb0gGDP8QtrihSrBLi8g=
+
+Name: classes.dex
+SHA1-Digest-Manifest: +z1tzRhI7YVMeV31klBtWAhO5c4=
+
+Name: res/drawable-hdpi/ic_search_category_music_artist.png
+SHA1-Digest-Manifest: biLJXec7YuLk+rcFARuMufErtWw=
+
+Name: res/drawable-hdpi/ic_search_category_music_song.png
+SHA1-Digest-Manifest: fL8nO2hl7xrd55/ZWDbyKZ4eW8g=
+

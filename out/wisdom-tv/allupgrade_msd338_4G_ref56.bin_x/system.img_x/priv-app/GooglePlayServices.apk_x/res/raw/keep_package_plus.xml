@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- see: b/21407182
+     http://tools.android.com/tech-docs/new-build-system/resource-shrinking -->
+<!-- For information about whitelisted resources, see b/23420454 -->
+
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@drawable/global_count_bubble_*,
+                @drawable/ic_plusone_*,
+                @drawable/plus_iconic_ic_public_*,
+                @drawable/plus_one_button_popup_bg,
+                @string/plus_one_description*" />

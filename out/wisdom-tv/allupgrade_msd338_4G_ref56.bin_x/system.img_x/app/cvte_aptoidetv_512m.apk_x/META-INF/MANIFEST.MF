@@ -1,0 +1,5878 @@
+Manifest-Version: 1.0
+Built-By: Generated-by-ADT
+Created-By: Android Gradle 2.3.2
+
+Name: lombok/eclipse/handlers/HandleLog$LoggingFramework.SCL.lombok
+SHA1-Digest: o4U8Mn9LdveCRJGsgwRFaTKrkNE=
+
+Name: res/layout/lb_picker.xml
+SHA1-Digest: gEEtf0xfAUyZYQ13IePFE7GCPpU=
+
+Name: res/drawable/ic_preferences_normal.png
+SHA1-Digest: rLvxBl/Fb1lQ5MrTMnknH7mSU+Q=
+
+Name: lombok/delombok/DelombokApp$1.SCL.lombok
+SHA1-Digest: DfUlhS1EZ55lpPpz+vsDIf847No=
+
+Name: Class50/lombok/launch/PatchFixesHider$ValPortal.SCL.lombok
+SHA1-Digest: 3cQfknzPYio4pULZDyeCEiUJHKY=
+
+Name: lombok/eclipse/handlers/HandleLog$HandleLog4j2Log.SCL.lombok
+SHA1-Digest: +abtqK4kqvumr6nIJ/k2vYtHBEU=
+
+Name: res/transition-v21/lb_enter_transition.xml
+SHA1-Digest: lsU29H89+XMWEKQ7WBEVUe4xhSQ=
+
+Name: res/drawable/all_apps.png
+SHA1-Digest: j5dvQpHJH/ptjLRleNNOM6eJGQs=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_text_dark_normal.9
+ .png
+SHA1-Digest: XwI93Zyt8z66HPZuqkd2z20Acik=
+
+Name: lombok/installer/eclipse/EclipseLocation$1.SCL.lombok
+SHA1-Digest: 3JSS3OqD3veKYF0KZ8YQqd+cqPE=
+
+Name: res/layout/lb_search_fragment.xml
+SHA1-Digest: bY4cs7ChyaFzHB6pctKO8MJehsk=
+
+Name: res/drawable/notification_bg_low.xml
+SHA1-Digest: 9ZxC9hw4s8EnxZUmDXqHZ3oZDEs=
+
+Name: res/drawable-xhdpi-v4/abc_ic_star_black_48dp.png
+SHA1-Digest: pUh1yzyRb6c3D0mL7cI4wKExeTI=
+
+Name: res/drawable-mdpi-v4/ic_person_add_dark.png
+SHA1-Digest: 6IKf5s71FtRSEl6kxhnLe4FDJvo=
+
+Name: org/objectweb/asm/Item.SCL.lombok
+SHA1-Digest: nKN4QQtvjPhwY4xo2eDHk3GYAK0=
+
+Name: res/drawable/abc_list_selector_background_transition_holo_light.
+ xml
+SHA1-Digest: AdlBQF7mCKx3VlJQ4HaRjQeNXyo=
+
+Name: res/layout-v21/layout_dialog_reply_comment.xml
+SHA1-Digest: a3Xw9UU28cxkO7y0YFd/+6Wd7fo=
+
+Name: res/drawable-nodpi-v4/splashscreen.png
+SHA1-Digest: 06HtH4dBRvO1Vd+xS8pNCmxdLpE=
+
+Name: lombok/javac/handlers/JavacHandlerUtil$GetterMethod.SCL.lombok
+SHA1-Digest: 54KIngZb4dj9w8TBJvVYy3PPlbw=
+
+Name: lombok/installer/InstallerGUI$3.SCL.lombok
+SHA1-Digest: u0yu2t6ToXaiyFTZTGpHI8yhsls=
+
+Name: lombok/javac/java7/CommentCollectingScannerFactory.SCL.lombok
+SHA1-Digest: oVu5AsVWPIkh6XGXAbsEwfrSaDM=
+
+Name: res/drawable-nodpi-v4/brand.png
+SHA1-Digest: /xxvrQsN6lcmEGtFl+WAVNzSILc=
+
+Name: lombok/javac/JavacTransformer$AnnotationVisitor.SCL.lombok
+SHA1-Digest: vjXTkn/XSfdtByjMC8tPfwMlutg=
+
+Name: lombok/eclipse/handlers/HandleSneakyThrows$DeclaredException.SCL
+ .lombok
+SHA1-Digest: ZbehtlnWItBllYmMLNkfpZoRIhM=
+
+Name: res/drawable-xhdpi-v4/grid_item_star_empty_dark.png
+SHA1-Digest: vM43YH+WjiTvhoQ4BOXbOfwB9Ts=
+
+Name: res/drawable-xhdpi-v4/abc_btn_radio_to_on_mtrl_000.png
+SHA1-Digest: x44uUsdD5wnS8x1uTf9WTb3Fux4=
+
+Name: lombok/eclipse/handlers/HandleUtilityClass.SCL.lombok
+SHA1-Digest: PI4FGSFRqpX0+Yiq/zxP4O7VTCg=
+
+Name: lombok/core/TypeLibrary.SCL.lombok
+SHA1-Digest: L/PBNWqATNaW2KehVEC7TmXVb7E=
+
+Name: res/drawable-hdpi-v4/abc_tab_indicator_mtrl_alpha.9.png
+SHA1-Digest: NJuMq0n7Coq8s/ff6QHhDQhI9uw=
+
+Name: res/drawable-mdpi-v4/ic_pencil_dark.png
+SHA1-Digest: v4fuuBajyVqrWMgIER7gVvxc1ao=
+
+Name: res/drawable/com_facebook_button_icon.xml
+SHA1-Digest: Xb2NfZv6h6wQ9mCdd4rQRrXM+x0=
+
+Name: lombok/core/Main$VersionApp.SCL.lombok
+SHA1-Digest: jxY/f8Gt0C4llsQ0drmab16YJSY=
+
+Name: res/drawable-xxxhdpi-v4/abc_ic_menu_copy_mtrl_am_alpha.png
+SHA1-Digest: 99GkU44EvefOaxLCiFW5KAUEIJQ=
+
+Name: res/color/abc_primary_text_material_light.xml
+SHA1-Digest: iVKqgP+8kgZSUWw7YZmzHM/5luQ=
+
+Name: lombok/javac/handlers/HandleLog$HandleCommonsLog.SCL.lombok
+SHA1-Digest: 5YWcZqthVCn+9yBpG4dZ0Smxcds=
+
+Name: lombok/bytecode/AsmUtil.SCL.lombok
+SHA1-Digest: jUwxGoNrsJ+l0H5zY7xjdC7SsWU=
+
+Name: lombok/core/DiagnosticsReceiver$1.SCL.lombok
+SHA1-Digest: +ntDu09Sqsklpo/gj31cQc4NNPU=
+
+Name: res/drawable-xxhdpi-v4/lb_ic_in_app_search.png
+SHA1-Digest: RzdgzK1BgjGxlyhKKhi1P4h0V9o=
+
+Name: res/drawable-hdpi-v4/ic_check_white_48dp.png
+SHA1-Digest: cq9sJ0CjS+BSlj0PfsgwP2fqmWc=
+
+Name: res/color/abc_primary_text_disable_only_material_light.xml
+SHA1-Digest: 37z71sq3oDfh6BK4KTZvP5SOd6Q=
+
+Name: lombok/core/LombokConfiguration$3.SCL.lombok
+SHA1-Digest: z2V1CK3XZFHeHPnEthLFgiQ7fow=
+
+Name: lombok/eclipse/handlers/singulars/EclipseJavaUtilMapSingularizer
+ .SCL.lombok
+SHA1-Digest: QZQZaK4oUxbdrgo8pZYNPdvMe9g=
+
+Name: lombok/eclipse/handlers/SetGeneratedByVisitor.SCL.lombok
+SHA1-Digest: ydU+1BUXRSy68o8jRsQ7xA7mtQ8=
+
+Name: res/layout/fragment_webview.xml
+SHA1-Digest: VlVKlas2umAnsHx5lclf+dI98h8=
+
+Name: res/anim/abc_popup_exit.xml
+SHA1-Digest: DQ9i9rVJ4V/H+vmUDObuyKZNc38=
+
+Name: res/drawable-ldrtl-hdpi-v17/abc_spinner_mtrl_am_alpha.9.png
+SHA1-Digest: 2gdfs4MdNrmZ5fPzRYQKwf3z8nA=
+
+Name: res/layout/lb_shadow.xml
+SHA1-Digest: uifY7xEwYFmvxwZymSaixQF3nGc=
+
+Name: res/layout/lb_action_2_lines.xml
+SHA1-Digest: 75Qhfsk9tgyyYqtR6JLAftiRKos=
+
+Name: res/drawable-xxhdpi-v4/ic_update_all_light.png
+SHA1-Digest: nc96pZyKy5U/4oW+cDGZtkZRaSs=
+
+Name: lombok/core/configuration/ConfigurationDataType$6.SCL.lombok
+SHA1-Digest: 4nJknP3v4+0RFp4g4A/U4FywAIo=
+
+Name: res/drawable-mdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png
+SHA1-Digest: wTxntWArKB7sDc4M27U+PpjZhyU=
+
+Name: res/drawable-hdpi-v4/messenger_button_send_round_shadow.png
+SHA1-Digest: Pp/NjWEADLvC+WlUQEOHhUVshf4=
+
+Name: res/drawable-xxhdpi-v4/abc_scrubber_control_to_pressed_mtrl_005.
+ png
+SHA1-Digest: dOjymfO7tQPa8kQCGNculrdtmzM=
+
+Name: lombok/javac/handlers/HandleConstructor$HandleNoArgsConstructor.
+ SCL.lombok
+SHA1-Digest: roPeL6q7CY00xZXwxnDyiG5N/bA=
+
+Name: res/drawable-mdpi-v4/lb_in_app_search_shadow_focused.9.png
+SHA1-Digest: sWiCtrSUrndJCpsRzQyLLES52IU=
+
+Name: res/drawable-xxhdpi-v4/abc_text_select_handle_middle_mtrl_dark.p
+ ng
+SHA1-Digest: RFU8ebcpWdq1WfG1+5m0rjD3S0w=
+
+Name: lombok/eclipse/agent/EclipsePatcher$4.SCL.lombok
+SHA1-Digest: 6X4jFuJs1SHiZgqQi7uKmOl3sbY=
+
+Name: res/drawable-mdpi-v4/com_facebook_button_like_icon_selected.png
+SHA1-Digest: q9mdgmi8gCrfH3Z06y4bGK+cCLA=
+
+Name: res/drawable-xxxhdpi-v4/abc_ic_star_half_black_36dp.png
+SHA1-Digest: dd2zj6sr+xRmZWNPRjYGn37/Nm8=
+
+Name: res/drawable/abc_ic_voice_search_api_material.xml
+SHA1-Digest: N6Ai5gFADRadnKpwjtTxi3AkY20=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_text_light_normal
+ .9.png
+SHA1-Digest: dKIcEa8pKdFs5yfkfZOV6SD1Qvg=
+
+Name: lombok/javac/handlers/singulars/JavacGuavaMapSingularizer.SCL.lo
+ mbok
+SHA1-Digest: d9GNGdGG3Bzy1Wgv8EXXKKOklek=
+
+Name: res/layout/lb_guidedactions_datepicker_item.xml
+SHA1-Digest: HhjvnynTf3c0/JagerTCjEdSn0c=
+
+Name: res/layout/fragment_appview_reviews_comments.xml
+SHA1-Digest: t61ALhY3tsNt06tWYMSzswqGuWI=
+
+Name: META-INF/services/lombok.core.PostCompilerTransformation
+SHA1-Digest: DzIczoA529wufZTAVbmDH2P/fzU=
+
+Name: lombok/javac/handlers/HandleVal.SCL.lombok
+SHA1-Digest: j5ExStS7TOpKqOGrIT9YJF8V8so=
+
+Name: res/drawable/common_google_signin_btn_icon_light.xml
+SHA1-Digest: am7iMv+afe1GaFUX+hBgH+WHv4w=
+
+Name: res/drawable-xhdpi-v4/messenger_bubble_small_white.png
+SHA1-Digest: wf9Rsz2a/BUuQR2Jeio0wje7e40=
+
+Name: res/drawable/ic_games_light.png
+SHA1-Digest: ExGlq8Lc+6C7D6tuOZTJsvDrkr0=
+
+Name: res/drawable-mdpi-v4/com_facebook_button_send_icon_blue.png
+SHA1-Digest: X+h8J9BmRtXwwc0Otq8FVE4qqxM=
+
+Name: res/drawable-xhdpi-v4/ic_pencil_dark.png
+SHA1-Digest: /1pVpMYzamV1kE4KJKHq/qjaCo4=
+
+Name: res/drawable-v21/lb_selectable_item_rounded_rect.xml
+SHA1-Digest: ViMoagR/u1X7EDp0LsxgMnaUB20=
+
+Name: res/drawable-xxhdpi-v4/ic_person_add_dark.png
+SHA1-Digest: zL9xFPi6TwyZ7HYk6zL1cc8gglk=
+
+Name: res/drawable-hdpi-v4/abc_ic_star_black_36dp.png
+SHA1-Digest: vgGy8pBTjoL/yJmNDQQ42DiT8vg=
+
+Name: lombok/eclipse/agent/PatchExtensionMethod$PostponedNoMethodError
+ .SCL.lombok
+SHA1-Digest: ZOO+vH7nLZCkKAzbrO0oWakyk1s=
+
+Name: lombok/installer/InstallerGUI$IdesList.SCL.lombok
+SHA1-Digest: ZxbANvyTt8HKIIhrjTqlGu+i7RM=
+
+Name: res/drawable-hdpi-v4/abc_text_select_handle_middle_mtrl_light.pn
+ g
+SHA1-Digest: 10kBvBUte2AZyag/8SjtRBJJBog=
+
+Name: lombok/javac/HandlerLibrary$AnnotationHandlerContainer.SCL.lombo
+ k
+SHA1-Digest: bhSbOIvJplSPndJAyT2HsyooHRc=
+
+Name: res/drawable/review_star_full_light.png
+SHA1-Digest: v+5Q3t3Vjrhb83sLeXePamZTBnw=
+
+Name: res/drawable-xhdpi-v4/abc_ic_menu_share_mtrl_alpha.png
+SHA1-Digest: eobI6VkMzG98QREBV+/eaTz00LY=
+
+Name: res/drawable-hdpi-v4/abc_ic_commit_search_api_mtrl_alpha.png
+SHA1-Digest: GsekZVTmqt7NzcA9FoawMuFDm0E=
+
+Name: res/drawable/ic_myapps_5_light.png
+SHA1-Digest: y+Ry10xjH+NXNMyZU+UPcuLeWBM=
+
+Name: res/drawable-hdpi-v4/toast_frame.9.png
+SHA1-Digest: OaqFtMPUk/lBLZtl32k/nm1pkm4=
+
+Name: lombok/javac/apt/LombokFileObject.SCL.lombok
+SHA1-Digest: 1Tb6hfjuNnH78kbOl0G9GuPauAA=
+
+Name: lombok/eclipse/agent/PatchExtensionMethodCompletionProposal$Refl
+ ection.SCL.lombok
+SHA1-Digest: f4A2yQ/8d9hihPyjYO9gPDzU7rM=
+
+Name: fabric/io.fabric.sdk.android.fabric.properties
+SHA1-Digest: cJ6HEsiLjiw0FWEXPh4YTAoGHrQ=
+
+Name: lombok/installer/eclipse/jbds.png
+SHA1-Digest: TIQjsMyezP9GcUTWuIZ35z66pZg=
+
+Name: res/layout-v21/lb_fullwidth_details_overview.xml
+SHA1-Digest: QYvsngwjwFwu9L5eWiXSeMlNqtI=
+
+Name: lombok/installer/InstallerGUI$11.SCL.lombok
+SHA1-Digest: fiCjuSwMprv2i32pIwmrC5S4Ca4=
+
+Name: lombok/eclipse/EclipseASTVisitor$Printer.SCL.lombok
+SHA1-Digest: 4bGY3p4mXRAY4ivqHYtu0lEzt8U=
+
+Name: res/drawable-xxhdpi-v4/abc_scrubber_control_off_mtrl_alpha.png
+SHA1-Digest: rciAiTdJ+MRPTsG/UvNRmHGoqCA=
+
+Name: res/drawable-xhdpi-v4/abc_text_select_handle_right_mtrl_light.pn
+ g
+SHA1-Digest: MoCkoRXaiGThFVhhLr4wDS0VuM4=
+
+Name: res/drawable-xhdpi-v4/ic_email_light.png
+SHA1-Digest: jOkMqChgzsIuVYobaQVgDwhN+Jg=
+
+Name: res/anim/abc_popup_enter.xml
+SHA1-Digest: khmOxQpdEuaMpQAhMaZRNNSlsWc=
+
+Name: lombok/eclipse/DeferUntilPostDiet.SCL.lombok
+SHA1-Digest: AWwIkhVjRIKLmEukO0v5NcBt/w0=
+
+Name: res/color/abc_tint_switch_track.xml
+SHA1-Digest: GvDlzq1oOFJeBFzP+9uvf0QJ6OA=
+
+Name: lombok/javac/handlers/HandleToString.SCL.lombok
+SHA1-Digest: DmDh79CpNlyFKHyvZDl3UbmJFNc=
+
+Name: lombok/javac/JavacTreeMaker$MethodId.SCL.lombok
+SHA1-Digest: g8s2jzZJ48wvemlB4d9xoRvKj+U=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_icon_light_disable
+ d.9.png
+SHA1-Digest: e5sAcvCut6H6EMW0EnTfHFeDLt4=
+
+Name: res/drawable-xhdpi-v4/ic_error_outline_white_48dp.png
+SHA1-Digest: gZmNVN7TNAwSVr+pg3neSdCryE0=
+
+Name: Class50/lombok/launch/PatchFixesHider.SCL.lombok
+SHA1-Digest: gkOduNFNWF4I+VSGL9H7S2f0w6A=
+
+Name: res/drawable-mdpi-v4/ic_plusone_small_off_client.png
+SHA1-Digest: u0C9B0prE7LOVJSE/MXr8daVpp8=
+
+Name: lombok/core/configuration/ConfigurationApp$2.SCL.lombok
+SHA1-Digest: JgX+5CehrEj40koQ9e1wGENcWuU=
+
+Name: res/drawable-xhdpi-v4/com_facebook_button_icon_white.png
+SHA1-Digest: //XVsZ3nj6Js3Bub9L4AI7RJu9A=
+
+Name: lombok/core/configuration/ExampleValueString.SCL.lombok
+SHA1-Digest: 5pbSnRQnmeXIpehsjBz8D0nzZTg=
+
+Name: res/drawable-xxhdpi-v4/ic_facebook_dark.png
+SHA1-Digest: /T7T3OWV1swhGTLAmsXrvsPyzPg=
+
+Name: res/drawable-xhdpi-v4/review_grid_item_star_half_light.png
+SHA1-Digest: vdoe4h/ResEA5LLVQNak1t9iZ3M=
+
+Name: res/drawable-xxxhdpi-v4/grid_item_star_full_dark.png
+SHA1-Digest: bSUnHL17qNfdSSnmCnfAyAl5dQs=
+
+Name: res/drawable-mdpi-v4/com_facebook_tooltip_blue_topnub.png
+SHA1-Digest: Y5u1xivYvN5hE8F7feOwtT02xkw=
+
+Name: lombok/javac/handlers/HandleAccessors.SCL.lombok
+SHA1-Digest: wKU5QGGJLaBhGx8diVm8gZvukMQ=
+
+Name: res/drawable-xxhdpi-v4/abc_btn_check_to_on_mtrl_000.png
+SHA1-Digest: 0kKvPwdj7zBzN9UX4+jHAPKwyCA=
+
+Name: lombok/eclipse/handlers/EclipseSingularsRecipes$1.SCL.lombok
+SHA1-Digest: 4KyuPVqQzltQjkX0iORfE6mpH+k=
+
+Name: res/layout-v21/lb_guidedstep_background.xml
+SHA1-Digest: 4YbwHJB6EZuJ6CZ8xKHzh/KNhmc=
+
+Name: lombok/eclipse/agent/PatchDelegate$DelegateReceiver$1.SCL.lombok
+SHA1-Digest: WETa9SyMyd4y0HjZXWkvC6gonKI=
+
+Name: res/drawable-hdpi-v4/com_facebook_button_icon_white.png
+SHA1-Digest: atXihtinifOvIceRKa83mZTaYY4=
+
+Name: lombok/installer/WindowsDriveInfo.SCL.lombok
+SHA1-Digest: NDcGt7Oira4nqIOjRl6ziWQQOLM=
+
+Name: res/drawable-xhdpi-v4/lb_ic_thumb_up_outline.png
+SHA1-Digest: q2k+Ju8xjkVxS51tdUqxbQGQWoE=
+
+Name: lombok/javac/handlers/HandleDelegate$DelegateRecursion.SCL.lombo
+ k
+SHA1-Digest: QSZ5m97REvQchzW+KMbazlE5Xq4=
+
+Name: res/drawable-xhdpi-v4/abc_ic_menu_selectall_mtrl_alpha.png
+SHA1-Digest: zLtLDGOiJ207WrTCsWah2jkG/84=
+
+Name: res/drawable-v21/abc_ratingbar_small_material.xml
+SHA1-Digest: BADt3Ef1toHfWLOP4cHWQg7zFsc=
+
+Name: res/drawable-xxxhdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png
+SHA1-Digest: byuQvpWXS6brcdPpZzFwfkUGtWE=
+
+Name: lombok/javac/Javac$JCNoType.SCL.lombok
+SHA1-Digest: 3JTFIDHIJyBPB9JcKmeV/azSnc0=
+
+Name: res/drawable-mdpi-v4/com_facebook_tooltip_black_background.9.png
+SHA1-Digest: uxEQ5CeVdDLdVI/wV2UpqEvNpQ4=
+
+Name: res/drawable-xxhdpi-v4/ic_arrow_down_dark.png
+SHA1-Digest: /AJbiiv4zeeRyyFFbTzJnLSCDh8=
+
+Name: lombok/javac/Javac8BasedLombokOptions.SCL.lombok
+SHA1-Digest: FD8wvoT8WDCvmQq4cTnflpjDdgE=
+
+Name: lombok/javac/handlers/JavacSingularsRecipes$JavacSingularizer.SC
+ L.lombok
+SHA1-Digest: zZVEhToATqI1YPqALuavGZXWwbc=
+
+Name: lombok/core/configuration/StringConfigurationSource.SCL.lombok
+SHA1-Digest: fcx4dzJqMpNSMiDD+uLMX9jcTZI=
+
+Name: lombok/javac/java7/CommentCollectingParser.SCL.lombok
+SHA1-Digest: Uv89ol6mxJdZwbPlL4pw5okam38=
+
+Name: jsr305_annotations/Jsr305_annotations.gwt.xml
+SHA1-Digest: qleKQAEaDWtvjqExBwBTQxblfek=
+
+Name: res/drawable-xxhdpi-v4/abc_text_select_handle_right_mtrl_light.p
+ ng
+SHA1-Digest: Fv+MHn2EjJlYrnRlsip5/7aL0Wg=
+
+Name: lombok/eclipse/handlers/HandleEqualsAndHashCode$1.SCL.lombok
+SHA1-Digest: ZgoJoCryv9VB3jfXxltwBLfChYE=
+
+Name: lombok/core/FieldAugment$MapFieldAugment.SCL.lombok
+SHA1-Digest: JzED+WTXtP8cseT5xscR2JHaHJc=
+
+Name: lombok/installer/lombokText.svg
+SHA1-Digest: ct+0l99rgzpYvkqXIjb3+8XvWbY=
+
+Name: lombok/javac/handlers/HandleDelegate$DelegateReceiver$1.SCL.lomb
+ ok
+SHA1-Digest: ys/eDJ5rQEhbOXntxmY3A8QfdMc=
+
+Name: lombok/javac/handlers/JavacSingularsRecipes$1.SCL.lombok
+SHA1-Digest: qVSr9RoxPI3VW0YH5pV/9AZ7N90=
+
+Name: res/drawable-mdpi-v4/ic_check_white_48dp.png
+SHA1-Digest: mDWgH1Cy57oBVsJloU09Z995AsQ=
+
+Name: res/drawable-hdpi-v4/background_card_dark.9.png
+SHA1-Digest: DFTTrsgGWgDpDyDXVF8RyxJyIe8=
+
+Name: res/drawable-xxxhdpi-v4/abc_text_select_handle_left_mtrl_dark.pn
+ g
+SHA1-Digest: FavPjuk6olEZey6sIq7rywmBBwY=
+
+Name: res/drawable-mdpi-v4/abc_popup_background_mtrl_mult.9.png
+SHA1-Digest: JKV8P+rg3eY4lfp/aRgwOCFBeL0=
+
+Name: lombok/core/PrintAST.SCL.lombok
+SHA1-Digest: p9WY/zdgMJl3OCu+BEYJDFlvkio=
+
+Name: res/drawable-ldrtl-hdpi-v17/abc_ic_menu_cut_mtrl_alpha.png
+SHA1-Digest: h4G5TeOQ9xufiMtoFfAe3fINBds=
+
+Name: lombok/javac/handlers/HandleUtilityClass$1.SCL.lombok
+SHA1-Digest: QmE2LzojdJAcJP6x2zjMKGa4gB8=
+
+Name: lombok/patcher/scripts/WrapMethodCallScript.SCL.lombok
+SHA1-Digest: /l2ktMZlxMGYc66SHqCfeh7wO9Q=
+
+Name: res/drawable-xhdpi-v4/abc_tab_indicator_mtrl_alpha.9.png
+SHA1-Digest: BmwsKC3uNvwcF8agRRgehS1CAm0=
+
+Name: res/drawable/ic_myapps_4_dark.png
+SHA1-Digest: AqaKdQvvrVmgh5EcuYaf70WfLkw=
+
+Name: res/drawable-xxhdpi-v4/review_grid_item_star_empty_light.png
+SHA1-Digest: IihUIhyOSQYnGvWGnqndQZJPqgc=
+
+Name: res/drawable/ic_myapps_dark.png
+SHA1-Digest: ZSsBCuNtQnxZvnWU/dMkJ78XLyM=
+
+Name: res/drawable-xxxhdpi-v4/ic_email_light.png
+SHA1-Digest: NIFhPk21XhnC8yUhEXMpqQziGhw=
+
+Name: res/drawable-nodpi-v4/brand_light.png
+SHA1-Digest: hirqpCIRVovkJ8cizFpwUzebt7U=
+
+Name: lombok/installer/Installer$GraphicalInstallerApp.SCL.lombok
+SHA1-Digest: biHfd2xZDRVw7nM7RgoyPaq/kfM=
+
+Name: res/color-v23/abc_tint_switch_thumb.xml
+SHA1-Digest: pbMZRYK6LQTZcnfUiynb3clKJQc=
+
+Name: res/layout/abc_alert_dialog_material.xml
+SHA1-Digest: aoHMV2IZYmjmrxtWR8LEgTsxDWY=
+
+Name: res/drawable-xhdpi-v4/lb_card_shadow_normal.9.png
+SHA1-Digest: 4QNn4VVHyup3nNVxAQ9/dWPuJO0=
+
+Name: res/drawable-xhdpi-v4/abc_text_select_handle_middle_mtrl_dark.pn
+ g
+SHA1-Digest: 2yBDAHgYTM0FfiL8gWf0VdNXNwA=
+
+Name: lombok/javac/handlers/HandleDelegate$DelegateReceiver$2.SCL.lomb
+ ok
+SHA1-Digest: UKWZ3eXWltf+q1aGjtL+byqjzyc=
+
+Name: res/drawable-xhdpi-v4/ic_writereview_dark.png
+SHA1-Digest: 34570NDnWacT+AxQ1UdGuKUdylY=
+
+Name: lombok/javac/handlers/HandleLog$LoggingFramework.SCL.lombok
+SHA1-Digest: tQrsWiqKU0FAvCxOceRXGiJmMgc=
+
+Name: lombok/javac/handlers/HandleConstructor$HandleAllArgsConstructor
+ .SCL.lombok
+SHA1-Digest: 3hyc8LezSrZScR4XlOe/1mieSlE=
+
+Name: res/drawable-xxxhdpi-v4/abc_btn_radio_to_on_mtrl_000.png
+SHA1-Digest: ++0JraYcPG1W6gax2v1T4h5rv9E=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_text_dark_pressed
+ .9.png
+SHA1-Digest: Z47Ytqk1ljeVWpMZQ9eu2WmC2h4=
+
+Name: lombok/delombok/Delombok.SCL.lombok
+SHA1-Digest: E8i+0TKtcdFxkykgvouqFLXzuhA=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_text_light_disabl
+ ed.9.png
+SHA1-Digest: 57iMngghSSeK35fXJXF7KvHkbIg=
+
+Name: res/layout/messenger_button_send_white_small.xml
+SHA1-Digest: CCxDTj84NFFwr7oCqEJ8wc5E818=
+
+Name: res/drawable-xhdpi-v4/abc_textfield_default_mtrl_alpha.9.png
+SHA1-Digest: L12XNgC05BSQghB6JCrs8Us9eEo=
+
+Name: res/drawable-mdpi-v4/com_facebook_tooltip_black_xout.png
+SHA1-Digest: 6inwHFsApb5P5zEgJ/JGxngAERY=
+
+Name: res/drawable-xxhdpi-v4/messenger_bubble_large_white.png
+SHA1-Digest: Q8t/4HDQYKAfHMsTU7aF/wZ+lDA=
+
+Name: res/drawable-hdpi-v4/ic_writereview_light.png
+SHA1-Digest: 0L/p2EFnxHrW0yjbY5MgCDJwc+8=
+
+Name: lombok/core/debug/DebugSnapshot.SCL.lombok
+SHA1-Digest: lUqNDRiZ7mX+pBsaqz819/lCZBY=
+
+Name: lombok/installer/CorruptedIdeLocationException.SCL.lombok
+SHA1-Digest: qoViodXekQVx+HgFHaL+8ohM8i0=
+
+Name: res/drawable-xxhdpi-v4/review_grid_item_star_empty_dark.png
+SHA1-Digest: gNujHWQVkPcxTHbhGjAVpLz+Seo=
+
+Name: lombok/javac/handlers/JavacHandlerUtil$FieldAccess.SCL.lombok
+SHA1-Digest: WekPcZ+S/IL2fQB0LSWJCWB0PyE=
+
+Name: lombok/core/LombokImmutableList$1.SCL.lombok
+SHA1-Digest: jeykvIT+SipRmyMb2STC14FtKVc=
+
+Name: lombok/javac/handlers/JavacResolver.SCL.lombok
+SHA1-Digest: l1HTryD5oHVzYEAwV3hthajLi9M=
+
+Name: res/drawable/ic_myapps_partners_5_light.png
+SHA1-Digest: h6JE+jJtPQsgQRqaFCqvslMM6Zg=
+
+Name: org/objectweb/asm/commons/SimpleRemapper.SCL.lombok
+SHA1-Digest: ULVprPUT1zUMu7xEDZ0UtGsd5Wc=
+
+Name: META-INF/services/lombok.installer.IdeLocationProvider
+SHA1-Digest: fXUozckp+0h9YZbv9Jn3Vhr/TIs=
+
+Name: res/drawable-v21/notification_action_background.xml
+SHA1-Digest: HToY1Jo/CZZMLP5CIYohjQfOnaQ=
+
+Name: org/objectweb/asm/tree/VarInsnNode.SCL.lombok
+SHA1-Digest: 9w9o1OdNmQvInmkSvR5Kc8ZVvYo=
+
+Name: res/anim/abc_slide_out_bottom.xml
+SHA1-Digest: GcBbKJcMWdQ42ssCQexb9kGH6us=
+
+Name: res/transition-v21/lb_vertical_grid_enter_transition.xml
+SHA1-Digest: BosjsAP0TYcT5aheCV0ZLXLJBvE=
+
+Name: lombok/core/TypeResolver.SCL.lombok
+SHA1-Digest: iTaAzJQpuVRX2KyPJ7FpSkPEgHA=
+
+Name: res/animator/lb_onboarding_logo_enter.xml
+SHA1-Digest: r6nMKjPTmRr9RnBv+9KdZ379yRQ=
+
+Name: res/raw/lb_voice_no_input.ogg
+SHA1-Digest: JiCSd2KBJLSTzJe2Bo9PUhpv0Yc=
+
+Name: res/drawable-xxhdpi-v4/ic_facebook_light.png
+SHA1-Digest: OarFIxbG1Yw3fdALh+GsHYeywmY=
+
+Name: res/drawable-hdpi-v4/ic_thumbsdown_light.png
+SHA1-Digest: tPy6Lqwa/DCew18D2pmrqYnY3D4=
+
+Name: lombok/patcher/scripts/AddFieldScript$1.SCL.lombok
+SHA1-Digest: hgKtjH9dxvefdLuHMIgWnNHxH9s=
+
+Name: res/drawable-xxxhdpi-v4/abc_ic_menu_share_mtrl_alpha.png
+SHA1-Digest: uwiP3ApwLduQ11Jf4UyIGf8WaSw=
+
+Name: res/drawable-xxhdpi-v4/ic_plusone_standard_off_client.png
+SHA1-Digest: cpLELQJAPQyeKfzecjK/34R5g6o=
+
+Name: lombok/javac/handlers/JavacHandlerUtil$CopyJavadoc$2.SCL.lombok
+SHA1-Digest: n1Lp4Zj8fSitNtj1RiBi1Jvrhd8=
+
+Name: res/color/abc_btn_colored_borderless_text_material.xml
+SHA1-Digest: kmcWvwWZ1/HlbPRnuKPBD61sz+w=
+
+Name: res/drawable-xhdpi-v4/lb_ic_cc.png
+SHA1-Digest: Ctxmo6rHj7IVGE2eC4ozmt4VHXk=
+
+Name: lombok/core/configuration/AllowHelper.SCL.lombok
+SHA1-Digest: qtaoltc474Sv9Ku1xmaS7ID4sj0=
+
+Name: lombok/core/configuration/ConfigurationApp$3.SCL.lombok
+SHA1-Digest: IGIL1dWeb5jQEatN3BsJMVz+xAg=
+
+Name: res/drawable/abc_item_background_holo_light.xml
+SHA1-Digest: fDShwzepkR49aya4UNh+v22s1Nw=
+
+Name: org/objectweb/asm/Frame.SCL.lombok
+SHA1-Digest: hRXAh0iVJGIYKRRmGcDGTlxl3M4=
+
+Name: res/drawable-hdpi-v4/comment_star_empty.png
+SHA1-Digest: pxSHtIFCFOa2/TtRg/O8KvuEtYk=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_text_light_normal.
+ 9.png
+SHA1-Digest: vKOIeJu8N7w/3us3rCupC1YrXlY=
+
+Name: lombok/eclipse/handlers/singulars/EclipseJavaUtilListSetSingular
+ izer.SCL.lombok
+SHA1-Digest: 7whvvJnW9j+dIoP80tXozstxsak=
+
+Name: lombok/eclipse/EclipseAST$ParseProblem.SCL.lombok
+SHA1-Digest: hPC+1D6C1LcZjURuB8oqPWYR9wE=
+
+Name: res/drawable/focused_background_dark.xml
+SHA1-Digest: qrlBonWMddiFItlk7Gp0sJZXfOA=
+
+Name: res/layout/lb_speech_orb.xml
+SHA1-Digest: kYXuPryy+a8+UHES4PXjAnqmgJ4=
+
+Name: res/drawable/ic_myapps_partners_5_dark.png
+SHA1-Digest: pXSWsaoKFYu2oi63UKeM7h6b6sI=
+
+Name: lombok/installer/package-info.SCL.lombok
+SHA1-Digest: ott3cDfkDeNZGY1ty64llpvBdP4=
+
+Name: lombok/core/AST.SCL.lombok
+SHA1-Digest: jRbzM7MogzI9kldXrWp3SVRoGzI=
+
+Name: lombok/javac/apt/LombokFileObjects$Compiler.SCL.lombok
+SHA1-Digest: HfBkiBSjBncH6Mmp1TBrxNxOG98=
+
+Name: res/layout/lb_playback_controls.xml
+SHA1-Digest: QTaLqLSwx6khE1snDjXkfgQTgIE=
+
+Name: lombok/patcher/Hook.SCL.lombok
+SHA1-Digest: c1lti0kVGZ0YIqhjiJbz2sdqNZ4=
+
+Name: res/drawable-nodpi-v4/ic_no_screenshots_light.png
+SHA1-Digest: l/3GtsOA387d5htZMM/SZEoe1a4=
+
+Name: res/animator/lb_onboarding_title_enter.xml
+SHA1-Digest: iNb38oD7WE+OgLbQIUQ7p6Qnrec=
+
+Name: lombok/javac/handlers/HandleNonNull.SCL.lombok
+SHA1-Digest: aMnVSWDgmvGXN956TOfSnb1Pn5U=
+
+Name: lombok/eclipse/handlers/EclipseHandlerUtil$3.SCL.lombok
+SHA1-Digest: L6WAJa4LQso3OBqtYz7hFxA4Hy0=
+
+Name: res/drawable-xhdpi-v4/com_facebook_tooltip_blue_bottomnub.png
+SHA1-Digest: DwXYFfK5q0iroB9tQ021vKi8buQ=
+
+Name: res/drawable/abc_text_cursor_material.xml
+SHA1-Digest: e08kbab0hCmZ+bodjZ7WbbBG5g4=
+
+Name: res/drawable-hdpi-v4/ic_google_dark.png
+SHA1-Digest: gvITJm9tm9mh1+NSfo+rBtI+fR8=
+
+Name: res/layout/messenger_button_send_blue_large.xml
+SHA1-Digest: BVYunVvPjgRWoJ7RX59a5iBHBZE=
+
+Name: res/drawable-xxxhdpi-v4/abc_ic_star_black_16dp.png
+SHA1-Digest: otncOZG21mw8ew/aFY/F4swt8TY=
+
+Name: res/layout/abc_list_menu_item_layout.xml
+SHA1-Digest: M1L9IUUTXeZlajKzMNBisYO2HWg=
+
+Name: res/drawable-hdpi-v4/abc_list_pressed_holo_light.9.png
+SHA1-Digest: 8fFdZoyOA0FyEP0K/a0QnLk0bbE=
+
+Name: res/drawable-xhdpi-v4/ic_badge_warning.png
+SHA1-Digest: av0/GcV1sX16HO3nQjkcdCCFpVw=
+
+Name: res/animator/lb_onboarding_logo_exit.xml
+SHA1-Digest: vRwO6soaEApiyeaeRq1ZTPxShuE=
+
+Name: res/layout/abc_list_menu_item_radio.xml
+SHA1-Digest: EVjYJHOd79NAzzmQlfm1fPf5EiE=
+
+Name: lombok/eclipse/handlers/HandleToString.SCL.lombok
+SHA1-Digest: M26yAkKwqvMpWoW9/uclxnunAAs=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_icon_dark_normal.
+ 9.png
+SHA1-Digest: Hb6MgqhWpoOmdUTygaGRcKTLi3c=
+
+Name: res/transition-v21/lb_guidedstep_activity_enter_bottom.xml
+SHA1-Digest: 5eizoyw1DnZ0PFqDUrbPJXcgpps=
+
+Name: lombok/patcher/scripts/SetSymbolDuringMethodCallScript$WrapWithS
+ ymbol.SCL.lombok
+SHA1-Digest: uOKVFNW5huicQBeelc2Wmjm1QXk=
+
+Name: lombok/javac/java7/CommentCollectingScanner.SCL.lombok
+SHA1-Digest: IOKGeVxIwa1JiEMm4RMkG7QhRYs=
+
+Name: res/color/abc_tint_switch_thumb.xml
+SHA1-Digest: AA0JxMEoPioDM5tXDQE+prB2e8U=
+
+Name: res/drawable-xxhdpi-v4/ic_plusone_small_off_client.png
+SHA1-Digest: dHogIqmhntoTFGkdZK9dYurCa+c=
+
+Name: res/transition-v21/lb_browse_return_transition.xml
+SHA1-Digest: Szie7BmX7/6/aFMjFf/Few4GZJA=
+
+Name: res/layout/abc_action_menu_layout.xml
+SHA1-Digest: vVSBOko9/O2ndX5fzVbd2O1DXz4=
+
+Name: lombok/javac/handlers/HandleLog$HandleLog4jLog.SCL.lombok
+SHA1-Digest: pfhhPi4xpMDRpF0AyfZBMUqsZLI=
+
+Name: lombok/eclipse/agent/PatchDelegate$DelegateReceiver$2.SCL.lombok
+SHA1-Digest: S+kPRllc0OIMpHEWf/v6Rg8w5dc=
+
+Name: res/drawable-xxhdpi-v4/messenger_bubble_small_white.png
+SHA1-Digest: DWJrBos1kcyp+N3aq2wDJc/7EJs=
+
+Name: res/animator/lb_onboarding_page_indicator_fade_in.xml
+SHA1-Digest: K/CvbvBM2KZvB25186fWVjMTpDs=
+
+Name: res/drawable/focused_link.xml
+SHA1-Digest: PMvz2stotodFrw/HAZWmx1WVChg=
+
+Name: res/layout/lb_background_window.xml
+SHA1-Digest: jT38tYcl7RU0Mj4BNXfBtvXGoBo=
+
+Name: res/drawable-hdpi-v4/ic_gmshard.png
+SHA1-Digest: jGIVzEPQQVWhSQCsmYbw61Wh2xA=
+
+Name: res/layout/com_facebook_activity_layout.xml
+SHA1-Digest: sPJdIfZwIH6fO913m6NzRrOchyA=
+
+Name: res/drawable-xxhdpi-v4/lb_in_app_search_shadow_normal.9.png
+SHA1-Digest: FOsecLXRWJDDdG5DfxzrIporG7A=
+
+Name: res/drawable-mdpi-v4/abc_text_select_handle_middle_mtrl_light.pn
+ g
+SHA1-Digest: izNlbouSIXW9/WiRR/UlgyT9VEs=
+
+Name: lombok/core/configuration/ConfigurationSource.SCL.lombok
+SHA1-Digest: OH4TBqrx1kNpsUcNMr9xIIPmRho=
+
+Name: res/drawable/star_empty_dark.png
+SHA1-Digest: NeZIrOhnas1KAdxv6UnZIti7LkE=
+
+Name: res/drawable-xxxhdpi-v4/grid_item_star_half_dark.png
+SHA1-Digest: nuvhJivMVJlCRcJNQXLhmHuyHqc=
+
+Name: lombok/eclipse/handlers/HandleConstructor.SCL.lombok
+SHA1-Digest: ymhLVqrfszEVQJK4rgFsrqGHVD8=
+
+Name: org/objectweb/asm/tree/TypeInsnNode.SCL.lombok
+SHA1-Digest: OGlS6YVBDaMOB3UVwENvHXiXGK8=
+
+Name: res/drawable-ldrtl-xxhdpi-v17/abc_spinner_mtrl_am_alpha.9.png
+SHA1-Digest: LRWlMCeV4/Lq+wNklDndVFmtRHU=
+
+Name: res/drawable/ic_myapps_partners_1_dark.png
+SHA1-Digest: LUQ/c9+myp5Q7VawVf27uy3PYTQ=
+
+Name: lombok/javac/handlers/HandleDelegate.SCL.lombok
+SHA1-Digest: 2kg/JakFoHn90OyiTiBWjbGGdnE=
+
+Name: res/layout/lb_guidedstep_fragment.xml
+SHA1-Digest: X8iwA/yxqhlN4vkM04K1sf8rX5A=
+
+Name: lib/arm64-v8a/librealm-jni.so
+SHA1-Digest: 5bEH9OI0YNXAglIFID414RLB69o=
+
+Name: res/drawable/common_google_signin_btn_text_dark_focused.xml
+SHA1-Digest: che2vWNNznNUYzYyw9jvcxT6TRA=
+
+Name: lombok/javac/handlers/HandleConstructor$1.SCL.lombok
+SHA1-Digest: 3GWcNL0mzh9WpeVcQAdjoeo3uZM=
+
+Name: lombok/patcher/PatchScript$NoopClassVisitor.SCL.lombok
+SHA1-Digest: x6rwdjXVbXQH68AWr5Z/PLS0Rjg=
+
+Name: res/drawable-ldrtl-xxxhdpi-v17/abc_ic_menu_copy_mtrl_am_alpha.pn
+ g
+SHA1-Digest: ZMTKws3Yf0EOK1CpWECY7+yKtn0=
+
+Name: lombok/javac/TreeMirrorMaker.SCL.lombok
+SHA1-Digest: xezQ6iLXEhok6iuXVySi5LNwn2Q=
+
+Name: res/drawable-xxxhdpi-v4/abc_tab_indicator_mtrl_alpha.9.png
+SHA1-Digest: 3kAOCvPKDybNG1/Fr21Y+cg522o=
+
+Name: lombok/javac/handlers/HandleSneakyThrows.SCL.lombok
+SHA1-Digest: /y/+v703Od/Jcc42u9z2cbKdDOQ=
+
+Name: lombok/installer/eclipse/STSLocation.SCL.lombok
+SHA1-Digest: 0T/YDyIYY/EaoeL0+5BS7QUvOGE=
+
+Name: res/layout/abc_action_bar_view_list_nav_layout.xml
+SHA1-Digest: uCWVpqT4BHS1akvEXDCLlsuEcBk=
+
+Name: res/drawable-xxxhdpi-v4/ic_launcher.png
+SHA1-Digest: +cE30iuGup8oBA9mFMWZ36ZmRaw=
+
+Name: org/objectweb/asm/tree/LineNumberNode.SCL.lombok
+SHA1-Digest: Gzdhyuqah4WfpCpECqGRH/Ocgrg=
+
+Name: lombok/javac/java8/CommentCollectingScanner.SCL.lombok
+SHA1-Digest: 39jmTeFBJr6eOruqy5xa5H7WUbs=
+
+Name: lombok/eclipse/agent/PatchDelegate$Reflection.SCL.lombok
+SHA1-Digest: kZp/YWFcPvKa33qcFjfnhiSxEVs=
+
+Name: lombok/javac/handlers/HandleHelper$1.SCL.lombok
+SHA1-Digest: Q7qz8m6HjhzyZ3K7m9a7TlcURfo=
+
+Name: res/drawable-hdpi-v4/abc_ic_star_black_48dp.png
+SHA1-Digest: nrSR6Cj5AAFhLDBo5XOuCzzOUCE=
+
+Name: res/layout/layout_dialog_badge.xml
+SHA1-Digest: LB8sZRCIoJZjd9slyvU5nPvtGYo=
+
+Name: res/animator/lb_decelerator_4.xml
+SHA1-Digest: VW3VeW5sXYhZ1wbMFWcAz1vauw8=
+
+Name: lombok/installer/InstallerGUI$4.SCL.lombok
+SHA1-Digest: ZSCgYd7ezY8EyCteY5YFVNSzqbg=
+
+Name: lombok/delombok/LombokOptionsFactory.SCL.lombok
+SHA1-Digest: k5FAmfuTHLuiAlZ/3UvCArPTFB0=
+
+Name: res/drawable-xxxhdpi-v4/ic_pencil_dark.png
+SHA1-Digest: 2Z7BfgxXwbeyIn9HB5zeRDczgFs=
+
+Name: res/drawable-hdpi-v4/lb_ic_sad_cloud.png
+SHA1-Digest: DSO5jK17PWGtUGYxlaZhz0oHlIU=
+
+Name: lombok/delombok/LombokOptionsFactory$1.SCL.lombok
+SHA1-Digest: QlP0zlFTJ9scHtfLL3/OZNhA2uw=
+
+Name: res/drawable-xxxhdpi-v4/ic_notification.png
+SHA1-Digest: X3icYnLQ95ad8JoxSZAdhvhrlSk=
+
+Name: AndroidManifest.xml
+SHA1-Digest: RsT4QMD5r7QZaUiPm+V/PF1KgHI=
+
+Name: lombok/installer/InstallerGUI$9.SCL.lombok
+SHA1-Digest: ifEHckOynWf1wUlfPH/aoj73utk=
+
+Name: lombok/core/LombokConfiguration.SCL.lombok
+SHA1-Digest: XOaLbgugkPhHqkxGiDFxUvxNJSA=
+
+Name: lombok/installer/eclipse/JbdsLocationProvider.SCL.lombok
+SHA1-Digest: s2CLVQz/NfCVPi3bUCpwON8Ajk8=
+
+Name: res/layout/lb_control_button_secondary.xml
+SHA1-Digest: vRj6XNH/U5V1rsMizL0n7LuA8Go=
+
+Name: res/drawable-mdpi-v4/ic_plusone_standard_off_client.png
+SHA1-Digest: VrBW/ECPGH0I3BWPENgjSE07OEs=
+
+Name: res/drawable-xxhdpi-v4/abc_ic_star_black_36dp.png
+SHA1-Digest: 4eyqloBe4i++Lnjut9rv30zXGjc=
+
+Name: lombok/javac/JavacNode.SCL.lombok
+SHA1-Digest: BHyHnHMKABUMge87X3PIYEoDZv0=
+
+Name: res/color-v11/abc_background_cache_hint_selector_material_dark.x
+ ml
+SHA1-Digest: 0rzYHT0qB9n8V4f8v2vVDQ3rQ3o=
+
+Name: res/drawable-xhdpi-v4/ic_arrow_down_dark.png
+SHA1-Digest: dQWtlWpUkmWQBap1sodLAojQgKI=
+
+Name: lombok/core/configuration/ConfigurationProblemReporter$1.SCL.lom
+ bok
+SHA1-Digest: u7TZPuTgehevmKYJ0UUPn7FuJ48=
+
+Name: res/drawable-xhdpi-v4/ic_check_white_48dp.png
+SHA1-Digest: 50QsGn2M8YYf74cEGUSagBuOT7I=
+
+Name: lombok/eclipse/EclipseAST$EcjReflectionCheck.SCL.lombok
+SHA1-Digest: xnoolf3W68UFzAuJ2eOYL4umjdI=
+
+Name: res/transition-v21/lb_details_return_transition.xml
+SHA1-Digest: 17T3l+ngQvrWtYOItx0cWMWIIyA=
+
+Name: lombok/eclipse/handlers/HandleWither.SCL.lombok
+SHA1-Digest: RM685znCqWWhAWB8A53tv2hYA2k=
+
+Name: res/layout/com_facebook_smart_device_dialog_fragment.xml
+SHA1-Digest: RuxUR7X1xaSfQq4XXd1AYiui6Sg=
+
+Name: res/drawable-xhdpi-v4/notification_bg_low_normal.9.png
+SHA1-Digest: dnObiFrk1DvtR5VGgJWQwE6oNeo=
+
+Name: res/drawable-xhdpi-v4/lb_ic_fast_forward.png
+SHA1-Digest: itzsb+LtkXB8fS5U/7j0VIGR19Q=
+
+Name: lombok/eclipse/handlers/HandleDelegate.SCL.lombok
+SHA1-Digest: mOV1kqgZunt+H7m50/LuhQk4sso=
+
+Name: res/drawable/com_facebook_send_button_icon.xml
+SHA1-Digest: Yd8J9tMK0YsOnXrNYJs5Z5wHkx8=
+
+Name: lombok/eclipse/agent/PatchDiagnostics.SCL.lombok
+SHA1-Digest: pLqelk1iOfaXU8eII0DxmA0m4kg=
+
+Name: res/drawable-xhdpi-v4/messenger_bubble_large_white.png
+SHA1-Digest: hROa33V5Yd8veiHVqx3fztW0n7g=
+
+Name: res/drawable-hdpi-v4/ic_pointer.png
+SHA1-Digest: KHxko/c+B0zfYgW7ZViB2POHUdY=
+
+Name: lombok/installer/eclipse/EclipseFinder$1.SCL.lombok
+SHA1-Digest: BRMcLJx5qnhpViE5diI2hphag1I=
+
+Name: lombok/javac/java6/CommentCollectingScannerFactory$1MyFactory.SC
+ L.lombok
+SHA1-Digest: 3umBh6BmRvGHaZHEfQ36iAmcAbo=
+
+Name: res/drawable-xhdpi-v4/abc_text_select_handle_middle_mtrl_light.p
+ ng
+SHA1-Digest: NlZeJG8MEHDXkZ6eZeHaVGnlZgM=
+
+Name: lombok/core/LombokConfiguration$2.SCL.lombok
+SHA1-Digest: 0APIayGaGgZ8TPJYys/uVlGdY5I=
+
+Name: res/drawable-xhdpi-v4/ic_warning_outline_white.png
+SHA1-Digest: gsF7qK4z1/c4I6r1Bt6MlQLBafo=
+
+Name: lombok/core/runtimeDependencies/CreateLombokRuntimeApp.SCL.lombo
+ k
+SHA1-Digest: TfR52Gk+2X8FUX4jL0RnqdhrjwM=
+
+Name: res/animator/lb_playback_bg_fade_out.xml
+SHA1-Digest: fpomPQ2C/ORds97bYcNpnKDl9ag=
+
+Name: res/drawable-hdpi-v4/ic_gamepad.png
+SHA1-Digest: CTu4a2aPJOWzgW8NUVBDiGB0Y7Y=
+
+Name: res/animator/lb_onboarding_page_indicator_enter.xml
+SHA1-Digest: pdMGNPJYTDitJuvyP2KVqhKwn1Q=
+
+Name: res/layout/lb_error_fragment.xml
+SHA1-Digest: /fcDsJgWtkgdZMGcVsQLdaI+vv0=
+
+Name: res/drawable-mdpi-v4/lb_in_app_search_bg.9.png
+SHA1-Digest: gqKuzwCVtH5GStILOsbK/h8JQYA=
+
+Name: res/drawable-xxxhdpi-v4/abc_btn_check_to_on_mtrl_000.png
+SHA1-Digest: 4yQp5RGqcPJVhL3STB21W1r3uqI=
+
+Name: lombok/javac/handlers/JavacResolver$3.SCL.lombok
+SHA1-Digest: bxGOgEy27OnGvtDmLwHYg/nPDkU=
+
+Name: res/drawable-mdpi-v4/abc_text_select_handle_left_mtrl_light.png
+SHA1-Digest: 8guTAEXvUmh+eaLeokeYvH7643o=
+
+Name: res/drawable/notification_bg.xml
+SHA1-Digest: I6qrzMAm/lSJrOKxG+3EeVf0S00=
+
+Name: res/transition-v21/lb_guidedstep_activity_enter.xml
+SHA1-Digest: TjlDSR3ay0HPyKD2ToGgnKWMbmM=
+
+Name: res/drawable-mdpi-v4/ic_more.png
+SHA1-Digest: pV+XKAg1PvZXSeLqK0j8UYjFd9k=
+
+Name: lombok/core/handlers/singulars.txt
+SHA1-Digest: pVT2sbBsgKIjnVpvl8+4zQEUbek=
+
+Name: res/drawable-xhdpi-v4/abc_ic_star_black_36dp.png
+SHA1-Digest: lP85nXzNzaRJULgljjBQBBKL824=
+
+Name: res/drawable-mdpi-v4/messenger_bubble_small_blue.png
+SHA1-Digest: j3iI9X1a6QUbiERcZ9lmf1vQG3k=
+
+Name: res/drawable-mdpi-v4/abc_btn_radio_to_on_mtrl_015.png
+SHA1-Digest: xc9EUi8JbA506uG62boWpLo9DB8=
+
+Name: res/drawable-xxhdpi-v4/ic_reply_light.png
+SHA1-Digest: ztnHBVMnOxJgKMB2vs9SKvd9Vbg=
+
+Name: lombok/javac/handlers/singulars/JavacGuavaTableSingularizer.SCL.
+ lombok
+SHA1-Digest: tepPWJ6nCcXT+L75V/I9Nzg04Zc=
+
+Name: lombok/javac/handlers/HandleLog.SCL.lombok
+SHA1-Digest: 6bMZ27letdF+43agIcV52Pr9xWs=
+
+Name: res/layout/lb_section_header.xml
+SHA1-Digest: /S2ct409cFujiWuzYERGR+v8wnw=
+
+Name: res/drawable-xhdpi-v4/abc_list_focused_holo.9.png
+SHA1-Digest: Kw0Qo9eKlw06/oxLHYSWR6VftBw=
+
+Name: res/layout-v21/lb_headers_fragment.xml
+SHA1-Digest: kHrohuoPk1uAhuOCJVi29TawBmw=
+
+Name: lombok/javac/handlers/JavacHandlerUtil$CopyJavadoc.SCL.lombok
+SHA1-Digest: 5vpaTPDY4l9u7AUzkFDO2NlZPR8=
+
+Name: lombok/patcher/scripts/SetSymbolDuringMethodCallScript$2.SCL.lom
+ bok
+SHA1-Digest: VUCG/0wQgNR8o+nv6qDHPSs+5rI=
+
+Name: res/layout/lb_picker_separator.xml
+SHA1-Digest: HOL3V4M7dgv/SJy27KjYBGQxRsM=
+
+Name: res/drawable-xxhdpi-v4/com_facebook_button_send_icon_white.png
+SHA1-Digest: Lmffz50xbtHRUH8x2+UHb7icTos=
+
+Name: res/drawable-xhdpi-v4/lb_ic_skip_previous.png
+SHA1-Digest: pzpHSftnwk/Yq0+aDz0eZvyeC8k=
+
+Name: res/drawable-xxhdpi-v4/ic_email_light.png
+SHA1-Digest: w5hmwn0T++f/0NYB1xBtL/G8WRE=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_icon_light_pressed
+ .9.png
+SHA1-Digest: fPmD5X73y/qXCvJ2Cqvt4E3OU6w=
+
+Name: res/layout/abc_action_mode_bar.xml
+SHA1-Digest: 1lyMbL7/nqglHkdhmkfcuMI+HZg=
+
+Name: lombok/installer/eclipse/EclipseFinder$MacFinder.SCL.lombok
+SHA1-Digest: 2B/xGOWaAjRZenIm38Wwf+R5Ep4=
+
+Name: res/drawable-mdpi-v4/lb_ic_search_mic.png
+SHA1-Digest: dgrXy6QtHWJMUJwhJ1sMZOOV2f8=
+
+Name: res/layout/notification_media_action.xml
+SHA1-Digest: vlIxxKKEPtwe1CI8BkluTVhPL8Y=
+
+Name: lombok/core/runtimeDependencies/CreateLombokRuntimeApp$CmdArgs.S
+ CL.lombok
+SHA1-Digest: MY3DfIZ8taZqt15NRmJwri91MHU=
+
+Name: lombok/core/debug/ProblemReporter$1.SCL.lombok
+SHA1-Digest: HMmY3lnwHGDSy00MKtKEfC7gMpk=
+
+Name: lombok/patcher/scripts/WrapMethodCallScript$WrapMethodCall.SCL.l
+ ombok
+SHA1-Digest: UK4pk199dxnBC804gbqipuDvi2I=
+
+Name: lombok/eclipse/handlers/HandleFieldDefaults.SCL.lombok
+SHA1-Digest: jgRuih3ui9B2qS+VEwNcKTjn1eg=
+
+Name: res/drawable-xhdpi-v4/abc_ic_star_half_black_16dp.png
+SHA1-Digest: OBELUky/hMRu50hd+fRgMPXT3ZE=
+
+Name: res/layout/messenger_button_send_white_round.xml
+SHA1-Digest: vZ3txQoPTsz4oVxmR9Fvt6lMD8c=
+
+Name: res/drawable-xhdpi-v4/ic_google_light.png
+SHA1-Digest: xCCSDqEB4sBHx6nzAOSXtuqBmVs=
+
+Name: lombok/core/handlers/Singulars.SCL.lombok
+SHA1-Digest: dUX4C6chKN/PECpoytNRAZuvL2Y=
+
+Name: res/color/abc_tint_seek_thumb.xml
+SHA1-Digest: d/E7qarG0pyWRYbCGNN5d+m1X+4=
+
+Name: res/drawable/ic_updates_normal.png
+SHA1-Digest: Q9e06MNnkBUPZy5Tp6upPECvi6g=
+
+Name: res/layout/abc_list_menu_item_checkbox.xml
+SHA1-Digest: C782WCWTaBRfICm11xm749iIybo=
+
+Name: lombok/installer/InstallerGUI$6$1.SCL.lombok
+SHA1-Digest: sp21sazEm7TVZMdculMGZSjT4c4=
+
+Name: res/drawable-xxhdpi-v4/ic_launcher.png
+SHA1-Digest: 4ody1Lk7x0fMyvtKuzHObGNU1MA=
+
+Name: lombok/eclipse/agent/PatchDelegate$CantMakeDelegates.SCL.lombok
+SHA1-Digest: 9cpayg5d2WqDey1xnvnRWSXjL0c=
+
+Name: lombok/bytecode/SneakyThrowsRemover.SCL.lombok
+SHA1-Digest: fz9MhYvWhOa04P0J2FUTZfnZJAc=
+
+Name: res/color/abc_secondary_text_material_dark.xml
+SHA1-Digest: x02UGQkSwhCAI2OfGD+eXU2p9o0=
+
+Name: org/objectweb/asm/commons/RemappingMethodAdapter.SCL.lombok
+SHA1-Digest: T/p7/R9NUtM1gN8nsNd56TVtLPY=
+
+Name: res/drawable-xxxhdpi-v4/abc_btn_check_to_on_mtrl_015.png
+SHA1-Digest: 0OG2GgwzcQVFzj+BwQ+1UYki6vU=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_text_dark_disabl
+ ed.9.png
+SHA1-Digest: H/FphPQvP7MRDwA9c33JDKyJVtY=
+
+Name: Class50/lombok/launch/PatchFixesHider$Transform.SCL.lombok
+SHA1-Digest: IPwgEzmAnLyOt/lTUfyMUEDOBK4=
+
+Name: res/drawable-hdpi-v4/abc_btn_radio_to_on_mtrl_015.png
+SHA1-Digest: doXTq0PGlseahO7qxrAxAjB7JIA=
+
+Name: lombok/javac/JavacAugments.SCL.lombok
+SHA1-Digest: zmpR03qMHdOUinhLpMXXgrK9SQU=
+
+Name: res/drawable-xxhdpi-v4/abc_popup_background_mtrl_mult.9.png
+SHA1-Digest: qQpaYoGWL908h/WoyV81hrJSp9E=
+
+Name: res/layout/lb_details_description.xml
+SHA1-Digest: Znr0d4M6TEbkHWM0Y7mb/Jt28W8=
+
+Name: lombok/core/AgentLauncher$AgentLaunchable.SCL.lombok
+SHA1-Digest: 9jmg2IMiAneK0/uG6BUk3q66mb8=
+
+Name: res/drawable/ic_myapps_4_light.png
+SHA1-Digest: yRFJK/IT9crnZJxnVW4NEflR9Nw=
+
+Name: res/drawable-xxhdpi-v4/grid_item_star_full_dark.png
+SHA1-Digest: fOG5GmD44LjXXoGabtOdMlN5myg=
+
+Name: lombok/eclipse/EclipseAstProblemView.SCL.lombok
+SHA1-Digest: NDe9fdSmvONMTsxB44ZHnBYurUM=
+
+Name: res/drawable-xxhdpi-v4/abc_ic_menu_cut_mtrl_alpha.png
+SHA1-Digest: vs5sXFVGnqpXFZuXg+uY+nALal4=
+
+Name: res/drawable-hdpi-v4/abc_list_divider_mtrl_alpha.9.png
+SHA1-Digest: B+V5QEOwy10ghi7uX5XLTPFJGJs=
+
+Name: res/anim/abc_slide_in_top.xml
+SHA1-Digest: YBdDQbyB2IFfhjwKI6NSPOXqz7g=
+
+Name: res/layout/messenger_button_send_white_large.xml
+SHA1-Digest: fNhcBYwWjqDpC+9B0jkwmY0HaPg=
+
+Name: lombok/javac/java8/CommentCollectingTokenizer.SCL.lombok
+SHA1-Digest: ZlHueEtaOA/ncc+ViSH2DkZWaOg=
+
+Name: res/drawable/com_facebook_auth_dialog_background.xml
+SHA1-Digest: GTF9S449P0u6JA1Q8SVzplUqQQ0=
+
+Name: res/drawable-mdpi-v4/ic_facebook_light.png
+SHA1-Digest: m3/l611BkAd5WLIPsi/mQpQnb/Y=
+
+Name: lombok/delombok/PrettyPrinter$UncheckedIOException.SCL.lombok
+SHA1-Digest: kNGk+GYt7dBz9qUQYwZcmM8BEPY=
+
+Name: res/drawable-xhdpi-v4/com_facebook_tooltip_blue_xout.png
+SHA1-Digest: C1VO73bS/b0q2qwglqTdywqh7Rc=
+
+Name: lombok/eclipse/handlers/HandlePrintAST.SCL.lombok
+SHA1-Digest: z6QOh9GIWgii8Nk0i4ZdvB1/1yM=
+
+Name: res/drawable-hdpi-v4/com_facebook_tooltip_blue_bottomnub.png
+SHA1-Digest: 1idabk+1WFJpgGM/DGw6UToZ9sU=
+
+Name: org/objectweb/asm/tree/LookupSwitchInsnNode.SCL.lombok
+SHA1-Digest: 22nRhlmwCbMZakaql7RiTH/G6ek=
+
+Name: res/drawable-xhdpi-v4/ic_more.png
+SHA1-Digest: k2kKfqP3kak34TWBQp7WShsEcRs=
+
+Name: res/layout/lb_action_1_line.xml
+SHA1-Digest: pk84RARbPOtnavXG+UvzkQ8gjA4=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_icon_light_pressed
+ .9.png
+SHA1-Digest: tcKpnutDtq0cLY89MOMNYq63koY=
+
+Name: res/drawable/messenger_button_white_bg_round.xml
+SHA1-Digest: ljawiuw39uvtbmJFxmZIUVo+0Pc=
+
+Name: res/drawable/messenger_button_blue_bg_selector.xml
+SHA1-Digest: C0/2VmpZbH4uEws/UvIi1LvEOzg=
+
+Name: res/drawable-xxhdpi-v4/abc_text_select_handle_right_mtrl_dark.pn
+ g
+SHA1-Digest: NlLE4WLe09sFAjGcYGx9OeUuyzA=
+
+Name: lombok/javac/CapturingDiagnosticListener.SCL.lombok
+SHA1-Digest: ZBSORb03mTE0FRlPQxKxeQ+RbOk=
+
+Name: res/animator/lb_playback_rows_fade_in.xml
+SHA1-Digest: h0eIdPv69vgRKG6nY6ESHmh90MQ=
+
+Name: com/zwitserloot/cmdreader/Description.SCL.lombok
+SHA1-Digest: aXMr9yZPDHh98NMoZwa9ez170QE=
+
+Name: lombok/javac/handlers/JavacHandlerUtil$CopyJavadoc$3.SCL.lombok
+SHA1-Digest: sjD5o+VlpBa7HFQWftL2xaayhHI=
+
+Name: lombok/core/debug/ProblemReporter$ErrorLogger.SCL.lombok
+SHA1-Digest: lwhkw+dYuSZ/Bh3Xbqv6yJIGDZ4=
+
+Name: lombok/javac/JavacASTVisitor$Printer.SCL.lombok
+SHA1-Digest: Mg/4nHnAYzTNAqWquVj8imH1kQA=
+
+Name: org/objectweb/asm/commons/RemappingAnnotationAdapter.SCL.lombok
+SHA1-Digest: EIVeD7kAj4wpJbE62cSI93ggNAs=
+
+Name: res/drawable-xhdpi-v4/lb_ic_pip.png
+SHA1-Digest: 72BDee85+97NpZQ172c9435sBgE=
+
+Name: lombok/javac/HandlerLibrary$VisitorContainer.SCL.lombok
+SHA1-Digest: CzpOMj/kNTMXBl7sHQ2EmsW5PqE=
+
+Name: res/drawable-mdpi-v4/abc_text_select_handle_middle_mtrl_dark.png
+SHA1-Digest: sk0rERRHxBHTLx83NS6FqhClw8o=
+
+Name: res/drawable-v21/abc_ratingbar_indicator_material.xml
+SHA1-Digest: V8JrLj4745FQ4gUvuKziXuLT2Ac=
+
+Name: res/drawable-xhdpi-v4/lb_ic_stop.png
+SHA1-Digest: E2VMqNokr+7ZZ0GQFfmHtqX9rJQ=
+
+Name: res/drawable/abc_textfield_search_material.xml
+SHA1-Digest: 8giC/fE0IdR99JkjVckRfEKYAc0=
+
+Name: res/layout/lb_list_row.xml
+SHA1-Digest: 8MauC20nxosSnyaPRjpRjW/wsyU=
+
+Name: res/drawable-mdpi-v4/ic_update_all_dark.png
+SHA1-Digest: 30NuJOK0e/fKa++g5Z9MSkMTILI=
+
+Name: lombok/core/configuration/ConfigurationDataType$7.SCL.lombok
+SHA1-Digest: xcSMcRrlP4/r5WFi0PWJW61h8bc=
+
+Name: res/drawable-hdpi-v4/ic_reply_dark.png
+SHA1-Digest: wQLgUIkMpNAvrIXAsnA78DoW6gM=
+
+Name: lombok/core/PostCompiler$1.SCL.lombok
+SHA1-Digest: wQPjwBBWBPRG9hLcGY5wBnqkdH0=
+
+Name: res/drawable-v23/abc_control_background_material.xml
+SHA1-Digest: +rxUZF8Rw1lJqBC3abPtuhbgJ2A=
+
+Name: res/drawable-xxhdpi-v4/ic_person_add_light.png
+SHA1-Digest: FGuqndQlY5fk50hxl+zoUiooKRY=
+
+Name: res/drawable-v21/abc_btn_colored_material.xml
+SHA1-Digest: 54BqQwo1BIx2v0PDeO1LvgdvpQY=
+
+Name: lombok/patcher/scripts/WrapMethodCallScript$1.SCL.lombok
+SHA1-Digest: B7D9luW/ouPsuwzlcrIOFs9B57o=
+
+Name: res/layout/lb_guidedstep_background.xml
+SHA1-Digest: iPI66Os9RPCC72tVnMztL3Zi3dw=
+
+Name: res/drawable-mdpi-v4/abc_list_longpressed_holo.9.png
+SHA1-Digest: GFCjouEOsx2zwJ4qrfooYQ63590=
+
+Name: res/drawable-xhdpi-v4/lb_ic_thumb_down.png
+SHA1-Digest: PKc2EhzSuJQB6hNukKdmuGaovEc=
+
+Name: lombok/javac/JavacAST$PackageName.SCL.lombok
+SHA1-Digest: ySXs+VGclG7Sc50YwN+HRtegPkc=
+
+Name: res/drawable-xhdpi-v4/lb_ic_sad_cloud.png
+SHA1-Digest: kUovQ84tSfheuQG8cOwVMCLsPUw=
+
+Name: lombok/core/FieldAugment$MapWeakFieldAugment.SCL.lombok
+SHA1-Digest: pPr8kaIq5P/0AOYVK+Himrip1B4=
+
+Name: res/layout/fragment_about.xml
+SHA1-Digest: DmCpD/08FnpCO8VWUW6U+jqpFZM=
+
+Name: lombok/core/PublicApiCreatorApp.SCL.lombok
+SHA1-Digest: h/jkacpQal9Bhst9lpBbXIjo4Ec=
+
+Name: lombok/patcher/ScriptManager$1.SCL.lombok
+SHA1-Digest: pFAwfA7fayTZzHm5I22Z/xx76VQ=
+
+Name: lombok/delombok/Delombok$CmdArgs.SCL.lombok
+SHA1-Digest: gDsEFCCNMwEQWejIAru023ciPNQ=
+
+Name: res/drawable/ic_settings_dark.png
+SHA1-Digest: QxKk7a+65fBpkroJ+dIPZRBDsTM=
+
+Name: res/drawable-xhdpi-v4/com_facebook_button_like_icon_selected.png
+SHA1-Digest: GMDSoWb/QFeua7q/UxOYu8cnl4M=
+
+Name: res/layout/abc_action_bar_up_container.xml
+SHA1-Digest: +F1HiC/dGj+TQZBLsvYFnpo9nSM=
+
+Name: res/drawable/lb_playback_progress_bar.xml
+SHA1-Digest: NYOK1p39XdyIl8ckzLytzyRNjfg=
+
+Name: lombok/javac/handlers/HandlePrintAST.SCL.lombok
+SHA1-Digest: fle1XiWieQNIu3OvwRz7jhsGUN0=
+
+Name: res/drawable-nodpi-v4/ic_no_screenshots_dark.png
+SHA1-Digest: stZracIMGwJjFAch3wLrZ4QuhOw=
+
+Name: res/drawable-xhdpi-v4/toast_frame.9.png
+SHA1-Digest: lbcHoqC+eu4LFA/k0tf7a85cFLs=
+
+Name: lombok/eclipse/agent/PatchFixesShadowLoaded.SCL.lombok
+SHA1-Digest: 1JhIQ6L8XyLLTRmrTyri1Y0dJ4c=
+
+Name: lombok/javac/handlers/singulars/JavacJavaUtilListSetSingularizer
+ .SCL.lombok
+SHA1-Digest: NDD4aa02g9udWcymSt02u4IqHh4=
+
+Name: res/drawable-ldrtl-mdpi-v17/abc_spinner_mtrl_am_alpha.9.png
+SHA1-Digest: nhOdszX2MHoKx6H7uBb+tEWPyJ0=
+
+Name: res/drawable-hdpi-v4/abc_ic_menu_copy_mtrl_am_alpha.png
+SHA1-Digest: MMW5ShwB1m9oRvGdlbR//t0h77U=
+
+Name: res/drawable-mdpi-v4/ic_google_light.png
+SHA1-Digest: 6C+zE/iVdvJ8v7LkXJgtWRKEEcU=
+
+Name: res/drawable/abc_ic_menu_overflow_material.xml
+SHA1-Digest: giAdrbwuJvRXAgiC2xMM/spedek=
+
+Name: lombok/core/ImportList.SCL.lombok
+SHA1-Digest: Cp4DnjgoXetpMmJqcyJUM3T7qJ4=
+
+Name: res/drawable-hdpi-v4/common_full_open_on_phone.png
+SHA1-Digest: 1X+zxf28Nny7aOkIHQF77KboqLs=
+
+Name: lombok/eclipse/agent/EclipsePatcher$3.SCL.lombok
+SHA1-Digest: N6xd/i66j69qdLLKeTeSi9dsyvQ=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_icon_dark_normal
+ .9.png
+SHA1-Digest: /qyna22b0UfuR1r/ko6aN1OcROY=
+
+Name: lombok/installer/InstallerGUI$IdesList$1.SCL.lombok
+SHA1-Digest: /k0zs7BQIC+xje1DGqQFm15QZnY=
+
+Name: lombok/core/JavaIdentifiers.SCL.lombok
+SHA1-Digest: wLX3AQnOIuoWrVP2fzniIEht/qs=
+
+Name: lombok/eclipse/EclipseASTVisitor.SCL.lombok
+SHA1-Digest: 9WG0UgPiX+MF0C2wycswhj3cNrQ=
+
+Name: res/layout/messenger_button_send_blue_small.xml
+SHA1-Digest: bUui7RXWkK5VW4yVzwK1JbMthI0=
+
+Name: res/drawable-xxhdpi-v4/abc_textfield_default_mtrl_alpha.9.png
+SHA1-Digest: p9584WImSwr0082/N/zkcvVq7yo=
+
+Name: lombok/eclipse/handlers/HandleHelper$1.SCL.lombok
+SHA1-Digest: bw3t+CQjqz/UTWvfJsXV9C5vHqY=
+
+Name: res/drawable/lb_onboarding_start_button_background.xml
+SHA1-Digest: QcZYPDbegMBQYvs1oZwsVaOiLZE=
+
+Name: com/zwitserloot/cmdreader/FullName.SCL.lombok
+SHA1-Digest: Tmwr02RlceMgCXVK8RloxyVFJRM=
+
+Name: res/drawable-xxxhdpi-v4/review_grid_item_star_full_dark.png
+SHA1-Digest: QQSyHzln0k2rNoFTso4KiUUzHFA=
+
+Name: res/drawable/abc_edit_text_material.xml
+SHA1-Digest: kdaWripWF6UJRYPi8dl4OXl5ejc=
+
+Name: lombok/core/configuration/BubblingConfigurationResolver.SCL.lomb
+ ok
+SHA1-Digest: h86G/I7lkeJ+uOGrb4JIYWCK0c8=
+
+Name: res/drawable-xxxhdpi-v4/abc_text_select_handle_right_mtrl_dark.p
+ ng
+SHA1-Digest: 1cl/IsP/z8hq0fSoUb3Z29rLRVM=
+
+Name: res/drawable-mdpi-v4/com_facebook_profile_picture_blank_portrait
+ .png
+SHA1-Digest: HFYNmPQ3SUprso/dYMAdtqMPoVs=
+
+Name: res/drawable-hdpi-v4/ic_info_outline_white_48dp.png
+SHA1-Digest: XBwLBxSonpQByrry2M7UyipN7Ss=
+
+Name: res/drawable-hdpi-v4/grid_item_star_empty_light.png
+SHA1-Digest: g/UClRY9KxpXmWGBJ5GzmoXyPHA=
+
+Name: lombok/javac/apt/LombokProcessor.SCL.lombok
+SHA1-Digest: fJLPRZ4AEgiuNnOTRaHAOPEVmpg=
+
+Name: res/drawable-xxxhdpi-v4/ic_badge_unknown.png
+SHA1-Digest: PsG0Qqu6kDhyU2jxacSVlKAHKuQ=
+
+Name: lombok/patcher/MethodTarget.SCL.lombok
+SHA1-Digest: NFkF3qINGUVQmH6WNKKA8op1t1c=
+
+Name: res/drawable-v21/abc_ratingbar_material.xml
+SHA1-Digest: rf6f8HRUlLAVKAAEFPxwQP5tJB4=
+
+Name: res/layout/lb_row_container.xml
+SHA1-Digest: jTH74BDL4oKH5QLuxfTTDJ9XTvU=
+
+Name: res/drawable-xhdpi-v4/grid_item_star_half_dark.png
+SHA1-Digest: mStBDiP4LroJlT/k89dentPvwdc=
+
+Name: res/color/switch_thumb_material_dark.xml
+SHA1-Digest: d2CvUb9uLleBm+TIvPzpC6rMltU=
+
+Name: res/drawable/lb_playback_now_playing_bar.xml
+SHA1-Digest: dofAS+EwtGQn1WcRcEkRTYGlST0=
+
+Name: lombok/installer/eclipse/rhds.png
+SHA1-Digest: TIQjsMyezP9GcUTWuIZ35z66pZg=
+
+Name: res/drawable-hdpi-v4/com_facebook_close.png
+SHA1-Digest: iXyu9ufEFsnXJ1J6PxwfbiVc8pw=
+
+Name: res/drawable-xhdpi-v4/lb_action_bg_focused.9.png
+SHA1-Digest: //h1+rLztruNKrqyLnAoIGSQuP4=
+
+Name: lombok/javac/JavacNode$1.SCL.lombok
+SHA1-Digest: ADs7GNn9jMm3yfamwHRiSqvVtpg=
+
+Name: lombok/delombok/LombokOptionsFactory$LombokOptionCompilerVersion
+ $1.SCL.lombok
+SHA1-Digest: GuobG5Av70ES+J/FGEOMgMopviQ=
+
+Name: res/drawable-hdpi-v4/notify_panel_notification_icon_bg.png
+SHA1-Digest: inKyhhyZgO65645KR/OH06l6dAc=
+
+Name: res/drawable/review_grid_item_rating_bar_dark.xml
+SHA1-Digest: XZ7AzvRKoUM7eOgbHjT4NqXV39U=
+
+Name: lombok/core/AST$Kind.SCL.lombok
+SHA1-Digest: JnacljfRlP0JBV/Ko0QzyBRT9AA=
+
+Name: lombok/installer/InstallerGUI$10$2.SCL.lombok
+SHA1-Digest: YSvjSP6cxpFgbPL/2v1tZfKdx88=
+
+Name: res/drawable-hdpi-v4/abc_ic_star_half_black_16dp.png
+SHA1-Digest: pS2IISWVF11RXQXLyxHF6AODLJQ=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_text_dark_pressed.
+ 9.png
+SHA1-Digest: 1UB6PKVRdqcEFc5qAOfH4P8Ubq8=
+
+Name: res/layout/lb_browse_title.xml
+SHA1-Digest: macVNV9kdNzdHMZxpPx1Rybe8C8=
+
+Name: res/drawable-xxxhdpi-v4/ic_thumbsup_light.png
+SHA1-Digest: Kx3kLRzDBR5pOkyQ+K63zxEzIqE=
+
+Name: res/animator/lb_decelerator_2.xml
+SHA1-Digest: eelJru/07bOXOOKQcnc7GYT1mg0=
+
+Name: res/drawable/ic_myapps_5_dark.png
+SHA1-Digest: ENaBpCs7kDS3ARrGUyHZeKuFP2A=
+
+Name: META-INF/services/lombok.eclipse.EclipseAnnotationHandler
+SHA1-Digest: NCNrcDbp2Nl5X2wNJl/MLKyCCdA=
+
+Name: org/objectweb/asm/commons/GeneratorAdapter.SCL.lombok
+SHA1-Digest: YjCMbkAFkHrjd769r3+E65V7rD4=
+
+Name: lombok/javac/ResolutionResetNeeded.SCL.lombok
+SHA1-Digest: B7hj5gp4Mxt63xE+yf9Bej9/K3c=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_icon_dark_disable
+ d.9.png
+SHA1-Digest: 8RhCMjluPXRIovky5gX1EUZxhuk=
+
+Name: org/objectweb/asm/commons/Remapper.SCL.lombok
+SHA1-Digest: mI0euEUyNmoaywmEZNdHMYZcQF0=
+
+Name: res/layout-v21/lb_guidedstep_fragment.xml
+SHA1-Digest: kvnUgV4thaIrFfkv4KTB8wr7t7g=
+
+Name: res/drawable/review_star_half_light.png
+SHA1-Digest: jaqyqsq6bGJzeTZGe6dv/sJfwwQ=
+
+Name: res/drawable-xxhdpi-v4/review_grid_item_star_full_light.png
+SHA1-Digest: ywKy0bba9GcZXPNYHRaLcgLRHVI=
+
+Name: lombok/patcher/scripts/ScriptBuilder$WrapMethodCallBuilder.SCL.l
+ ombok
+SHA1-Digest: fWi/KJ2uJrK9BaAYmdpopDFPai8=
+
+Name: lombok/javac/CompilerMessageSuppressor.SCL.lombok
+SHA1-Digest: AsQ0bx48jGCkn9TE6K9eA9BhWVw=
+
+Name: lombok/javac/handlers/package-info.SCL.lombok
+SHA1-Digest: eI4JDxDkncoBG2MwXGwabkOux+k=
+
+Name: res/drawable-mdpi-v4/abc_ic_star_half_black_48dp.png
+SHA1-Digest: YWbbt9prsOJPwsIvkwmEAQ9AjM4=
+
+Name: lombok/javac/handlers/HandleDelegate$1.SCL.lombok
+SHA1-Digest: RPQj1hk+sFIKB36U5JRo3nXWmwc=
+
+Name: lombok/installer/InstallerGUI$10.SCL.lombok
+SHA1-Digest: RQHHxFCENc6/JCWizHX2kABvXqo=
+
+Name: res/drawable-mdpi-v4/com_facebook_button_icon_blue.png
+SHA1-Digest: Z7xVgTgqFPSHVotSIRwGooK8j+A=
+
+Name: res/drawable-hdpi-v4/notification_bg_low_pressed.9.png
+SHA1-Digest: NP77wvGcwseigxPz8Z8jideVqXk=
+
+Name: res/drawable-xxhdpi-v4/review_star_full_dark.png
+SHA1-Digest: cvMkux/AUQdp/NtGf7Oofbj0PyQ=
+
+Name: classes.dex
+SHA1-Digest: WPStrRLjKOfgTse+iR44IwWJZDM=
+
+Name: res/drawable-mdpi-v4/ic_facebook_dark.png
+SHA1-Digest: L9CO2E3DZK40Qc5LfsdHa5KVE3U=
+
+Name: res/drawable-hdpi-v4/abc_list_longpressed_holo.9.png
+SHA1-Digest: KQunCQh0E4bP0utgN0cHdQr9OwA=
+
+Name: lombok/core/FieldAugment$ReflectionFieldAugment.SCL.lombok
+SHA1-Digest: 2iFG/eMjclAAuGjMOkTAH/s74F0=
+
+Name: lombok/installer/Installer$1.SCL.lombok
+SHA1-Digest: VL3Pjj8clqMRsiVhrNXB5ymgc9A=
+
+Name: res/drawable/ic_topapps_dark.png
+SHA1-Digest: y7S3gBZJ7+ftTQ7g2VksntHtI38=
+
+Name: res/drawable-xxhdpi-v4/ic_notification.png
+SHA1-Digest: F7anhvi3KiKJEu/S0+q7oMSexqo=
+
+Name: res/drawable-xhdpi-v4/notification_bg_low_pressed.9.png
+SHA1-Digest: 9MYmMKRnfwttaoRGc1WDg0jzgyY=
+
+Name: res/layout/item_screenshot.xml
+SHA1-Digest: +i0qU6Sgwnfb7fzCpiSXqtbOf+g=
+
+Name: org/objectweb/asm/ByteVector.SCL.lombok
+SHA1-Digest: l38DDBdFzDSsv8EZ3VY0GCIljSY=
+
+Name: res/drawable-xxxhdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png
+SHA1-Digest: eQ8hrqPRD0qhhaJWghhXuxRIxBA=
+
+Name: res/drawable-hdpi-v4/ic_thumbsup_light.png
+SHA1-Digest: uUl0JRR9C6vUe+292MFvtZhweJI=
+
+Name: res/drawable-xxxhdpi-v4/ic_exit_to_app_white_48dp.png
+SHA1-Digest: uSXwMLcISzBPdo9U+0sPq/s7sZo=
+
+Name: res/transition-v21/lb_return_transition.xml
+SHA1-Digest: mcVw3ZglAju/tzkarDjV6QrOdqc=
+
+Name: res/drawable/ic_myapps_3_dark.png
+SHA1-Digest: RhMySO2a6XvVyS1WoH/AQixlL5Q=
+
+Name: lombok/eclipse/agent/PatchDelegate$1.SCL.lombok
+SHA1-Digest: maKvt2DJBYay+KdvKqE81suh5ys=
+
+Name: res/drawable-xxhdpi-v4/abc_textfield_search_default_mtrl_alpha.9
+ .png
+SHA1-Digest: bHADGZ86aGisr0oBfZBoU7RHX/g=
+
+Name: res/drawable-hdpi-v4/abc_ic_star_half_black_48dp.png
+SHA1-Digest: xgnROefed1vgMaxaqCgtRMAIU/Q=
+
+Name: res/drawable-mdpi-v4/grid_item_star_half_dark.png
+SHA1-Digest: 6pdgTcc78NR8zHQgj+z6d09b8TA=
+
+Name: lombok/installer/IdeFinder$OS.SCL.lombok
+SHA1-Digest: 7MLdfVr9eYYv1rRlCtEe4IlM/rg=
+
+Name: res/layout/abc_alert_dialog_button_bar_material.xml
+SHA1-Digest: oaEfYvAz1di9bNkArweqCCSHmdY=
+
+Name: lombok/core/configuration/ConfigurationApp$4.SCL.lombok
+SHA1-Digest: D2lh9Y7RmuVMaOJZqB/gFP0ZzjM=
+
+Name: lombok/eclipse/HandlerLibrary.SCL.lombok
+SHA1-Digest: MdWhZ2BznwwY4xJEsDI03gnzs7A=
+
+Name: lombok/eclipse/agent/PatchVal.SCL.lombok
+SHA1-Digest: s6eA7A9YPumhezL3brL8E57jq7o=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_icon_light_norma
+ l.9.png
+SHA1-Digest: GFBU1MtrxnqiFzu1VUviSJcYiI0=
+
+Name: res/drawable-mdpi-v4/abc_scrubber_primary_mtrl_alpha.9.png
+SHA1-Digest: bZVk/7JyPqpb9FPgqFjfBJURWhA=
+
+Name: res/drawable-xhdpi-v4/abc_list_selector_disabled_holo_light.9.pn
+ g
+SHA1-Digest: bwjSzuahpvwVgJavscLUKen/ZqQ=
+
+Name: res/drawable-xxxhdpi-v4/ic_person_add_dark.png
+SHA1-Digest: lB1Y5o3trwa3fINsZ1dlpyEt4qE=
+
+Name: res/drawable-mdpi-v4/abc_list_pressed_holo_dark.9.png
+SHA1-Digest: MoCLKmenbTlsz905dAkmwWiKKG0=
+
+Name: org/objectweb/asm/signature/SignatureReader.SCL.lombok
+SHA1-Digest: lnnG8NHf38Rvx8/l57hftcC5Xos=
+
+Name: res/drawable-xxhdpi-v4/abc_list_pressed_holo_dark.9.png
+SHA1-Digest: VPmKAqmLJ6ke7a8XellbYKiIBh8=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_text_dark_normal.
+ 9.png
+SHA1-Digest: avqP5Jr+JRygbHxllR1AQbtpb+g=
+
+Name: res/drawable/selectable_item_background_dark.xml
+SHA1-Digest: lD1W3w+kEv90s5iYZiFuq3qjIq4=
+
+Name: res/drawable-xxhdpi-v4/review_grid_item_star_half_dark.png
+SHA1-Digest: 6UBQqjcEMukx2pcVbQFBlXas1lU=
+
+Name: res/drawable-hdpi-v4/ic_arrow_down_light.png
+SHA1-Digest: IatCTmZYNhMCWpwcPCuL0e11z60=
+
+Name: lombok/javac/handlers/HandleCleanup.SCL.lombok
+SHA1-Digest: ogYkAq3nW2yY6uSXNMA/Esfu1U8=
+
+Name: res/drawable/appview_rating_bar_light.xml
+SHA1-Digest: kILdXwVpLUcBD3p4E1ThzzfqX24=
+
+Name: res/layout/lb_search_bar.xml
+SHA1-Digest: dF99JZzKf50vpP5akD17gADgR68=
+
+Name: res/drawable/ic_myapps_partners_dark.png
+SHA1-Digest: m3Levsc9T8Hb3dXzUACGJMqCO2M=
+
+Name: res/layout/abc_screen_simple_overlay_action_mode.xml
+SHA1-Digest: rNheovwQAF1Ufz/ywht4hn/PhsU=
+
+Name: res/drawable-mdpi-v4/messenger_button_send_round_shadow.png
+SHA1-Digest: L0z4yJA14BqMapaKVRfPUfUmKxw=
+
+Name: res/drawable/ic_myapps_3_light.png
+SHA1-Digest: AY0SKRHI+DCZKg5op/wryDzEnuA=
+
+Name: res/drawable-xxhdpi-v4/abc_cab_background_top_mtrl_alpha.9.png
+SHA1-Digest: QqPpbBwEr9nywoEL/OHp+2+gZ1Q=
+
+Name: lombok/javac/JavacResolution$EnvFinder.SCL.lombok
+SHA1-Digest: VQiUaCvojG7UYKsBguQjockSzTg=
+
+Name: res/drawable-xxxhdpi-v4/abc_ic_star_black_48dp.png
+SHA1-Digest: lZvYglov/F7rh1bqR+gIZerpDBA=
+
+Name: lombok/eclipse/handlers/HandleBuilder.SCL.lombok
+SHA1-Digest: rw4/XoRIytEHLdDyCjjbbL7LN9g=
+
+Name: res/layout/activity_main.xml
+SHA1-Digest: jLPo3XF1R1nmQ+u+6KArIUZZbR0=
+
+Name: META-INF/services/lombok.javac.handlers.JavacSingularsRecipes$Ja
+ vacSingularizer
+SHA1-Digest: NcK+Kwa0q3pF0PEeT6SGDPz9jhU=
+
+Name: lombok/core/configuration/ConfigurationDataType$4.SCL.lombok
+SHA1-Digest: HiqyVKAeTI/bKIvRt59kf/UuGYk=
+
+Name: lombok/core/runtimeDependencies/package-info.SCL.lombok
+SHA1-Digest: WFC3A675oyI5Wvh3ovNafZ79Okk=
+
+Name: lombok/patcher/scripts/ScriptBuilder$ExitEarlyBuilder.SCL.lombok
+SHA1-Digest: rMslSpUUW+y7ryLxrjY6GNiBgMQ=
+
+Name: res/drawable-xhdpi-v4/lb_card_shadow_focused.9.png
+SHA1-Digest: 1HWo360QLm9/sFdo4r9/i+H5LSc=
+
+Name: res/drawable-xhdpi-v4/lb_text_dot_one.png
+SHA1-Digest: jTQONBlZBzQxCb0AIe8VPlnKB1w=
+
+Name: res/drawable-xxxhdpi-v4/ic_user_light.png
+SHA1-Digest: qQTQ92wl0fISINEpBvddcJNkH8Y=
+
+Name: lombok/delombok/FormatPreferences.SCL.lombok
+SHA1-Digest: jRktdhgHI6x9OP24qJl7vmwLY10=
+
+Name: lombok/core/SpiLoadUtil.SCL.lombok
+SHA1-Digest: 4OTphmL96UXiRWHsVY/mx/b9heA=
+
+Name: res/drawable-xhdpi-v4/abc_textfield_activated_mtrl_alpha.9.png
+SHA1-Digest: aGoDqShCvfRBOcYadujzbODhe1U=
+
+Name: res/transition-v21/lb_vertical_grid_return_transition.xml
+SHA1-Digest: JwAJY4vD6yzJGdEgAMMS0wnGYu4=
+
+Name: res/animator/lb_guidedstep_slide_down.xml
+SHA1-Digest: Hg2mPKe4P01049grg2rWqR1K/HU=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_text_dark_normal.9
+ .png
+SHA1-Digest: BtBZbFT3VPvi+qaEJu0REVsW9GQ=
+
+Name: res/drawable-xhdpi-v4/lb_ic_search_mic_out.png
+SHA1-Digest: Tz/iIt5labxghkgJfz2N1DDhYgs=
+
+Name: res/drawable-hdpi-v4/review_grid_item_star_empty_light.png
+SHA1-Digest: mcVAXEzld9CZi6yYuocx3yzNZSE=
+
+Name: lombok/core/configuration/ConfigurationApp.SCL.lombok
+SHA1-Digest: V2SZC2UncqRHXaPegJFqFSSQjGg=
+
+Name: res/layout/lb_divider.xml
+SHA1-Digest: Gq8mJLXG/WaETi5DA5FEtT9rvsU=
+
+Name: lombok/installer/eclipse/JbdsFinder.SCL.lombok
+SHA1-Digest: TherbhDjUyWbFby1JXvXUDa6LuQ=
+
+Name: res/drawable/review_star_hollow.png
+SHA1-Digest: OTVcM//mmR1kMLbGC57Jrw7F1eQ=
+
+Name: res/drawable/abc_ratingbar_material.xml
+SHA1-Digest: eEVopjQX6W514WoHxn9rLKQ1T5Y=
+
+Name: lombok/core/AgentLauncher$1.SCL.lombok
+SHA1-Digest: H8+F7imWl5qMYvxk5aHuEYFtYFM=
+
+Name: res/drawable-mdpi-v4/ic_arrow_down_light.png
+SHA1-Digest: ZeHC9+hvI22IGev7ymh//jUfLFQ=
+
+Name: res/layout/lb_picker_item.xml
+SHA1-Digest: somSjMT75FdG9ywbp1TP81Irb5E=
+
+Name: res/drawable-xhdpi-v4/ic_writereview_light.png
+SHA1-Digest: QPbcDvGIrqo0WJPR1/FYK/2U5NY=
+
+Name: res/drawable-xhdpi-v4/abc_btn_radio_to_on_mtrl_015.png
+SHA1-Digest: IKtTqnzlIY7DpFmknZLDUcK+O3s=
+
+Name: res/drawable/review_grid_item_rating_bar_light.xml
+SHA1-Digest: oWKuBaqJj2V3QgJ+ulrHpjlWN9s=
+
+Name: res/drawable-xxxhdpi-v4/ic_arrow_down_dark.png
+SHA1-Digest: Qjbx4zm+62/9Jmak7IGYy1EhqCw=
+
+Name: res/drawable-mdpi-v4/toast_frame.9.png
+SHA1-Digest: LxhF//+4z0zxKsamOjF0Zuy0Shc=
+
+Name: res/layout-v21/lb_title_view.xml
+SHA1-Digest: 2vx2y3wQM+soMc1sEw4BjFV+LD0=
+
+Name: lombok/delombok/FormatPreferenceScanner.SCL.lombok
+SHA1-Digest: 4IHsC1MinGdF/ucTmKfjFCe7pAM=
+
+Name: res/drawable-hdpi-v4/abc_textfield_search_default_mtrl_alpha.9.p
+ ng
+SHA1-Digest: Uaax8TsSlV1ssfdd4JM/P9lAyjc=
+
+Name: res/drawable-hdpi-v4/lb_action_bg_focused.9.png
+SHA1-Digest: LHFSEfR6lKzBs1dP7NdXvucJ/Sc=
+
+Name: res/drawable-xhdpi-v4/com_facebook_button_send_icon_white.png
+SHA1-Digest: IppST1qcL170sQfCTWkbvn7sAzw=
+
+Name: res/drawable-xhdpi-v4/ic_user_light.png
+SHA1-Digest: uWj/d+6Aabjy4XbC2ceknnlLK9s=
+
+Name: res/transition-v19/lb_browse_headers_in.xml
+SHA1-Digest: 27lIae1J9F1puQcDcwUstT3W/OE=
+
+Name: res/drawable-xhdpi-v4/lb_ic_search_mic.png
+SHA1-Digest: FHVM5pGV0+/mcoK2IXHU9WyI0gQ=
+
+Name: res/drawable/ic_myapps_partners_4_dark.png
+SHA1-Digest: XtPjCThbP0z+APtowGs6xySLY0w=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_text_dark_presse
+ d.9.png
+SHA1-Digest: eKq/DqDx4HHKIqyqalzgBgMY2ww=
+
+Name: res/drawable-xhdpi-v4/lb_ic_nav_arrow.png
+SHA1-Digest: 8y191KdtY8B+XSi5DV/rG4MpuOQ=
+
+Name: res/layout/layout_image_card.xml
+SHA1-Digest: Kx9oE0YcDDOvLnkMCVtjfvcQ85E=
+
+Name: res/layout/abc_dialog_title_material.xml
+SHA1-Digest: 3bd8kmBC/IBUCb5muw/m4SCVNPc=
+
+Name: org/objectweb/asm/ClassVisitor.SCL.lombok
+SHA1-Digest: 47qHRVOWt36vcVUaJRQn+bfxLhw=
+
+Name: res/drawable-xxhdpi-v4/abc_ic_star_half_black_48dp.png
+SHA1-Digest: ELHP/ybr6BY6lvp/69V+RfkZTGQ=
+
+Name: res/drawable-mdpi-v4/abc_spinner_mtrl_am_alpha.9.png
+SHA1-Digest: sc2f/SwoJ8sOO1ziZCDS+WfNDhI=
+
+Name: res/drawable-xxhdpi-v4/grid_item_star_half_dark.png
+SHA1-Digest: TrL+pV1wHopqPoCyQrSciE08aR0=
+
+Name: res/drawable-mdpi-v4/ic_error_outline_white_48dp.png
+SHA1-Digest: fJdOemWI9C++XsEmvIqgnNVsbGM=
+
+Name: res/drawable-xxxhdpi-v4/abc_scrubber_control_to_pressed_mtrl_000
+ .png
+SHA1-Digest: WvHioMVsEnLk1hJoq6dqHvhFfjA=
+
+Name: lombok/javac/FindTypeVarScanner.SCL.lombok
+SHA1-Digest: pK9M/n4Hwk4Gq7/ig/m/DEVX8vs=
+
+Name: lombok/installer/eclipse/EclipseFinder$DirectoryFinder.SCL.lombo
+ k
+SHA1-Digest: 4glQEYXe7RoHem4HHjfQSITfhfo=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_icon_light_press
+ ed.9.png
+SHA1-Digest: fcRHSznS0klBue7f/7VPl7CCnTM=
+
+Name: res/drawable-hdpi-v4/abc_list_focused_holo.9.png
+SHA1-Digest: zND8CPcT8wBLOji5D5ZGNvi5kR8=
+
+Name: res/drawable-xxhdpi-v4/lb_ic_sad_cloud.png
+SHA1-Digest: FY1tjb2Zsbv4Lu6ztYcM8/AWnHE=
+
+Name: res/drawable-xhdpi-v4/com_facebook_button_icon_blue.png
+SHA1-Digest: M1BpzzxWh4B0X1LXb+MPPX64Mig=
+
+Name: res/drawable/ic_games_dark.png
+SHA1-Digest: fX1+3NQtNxx/hu++qauPn7SUArY=
+
+Name: res/drawable/lb_control_button_primary.xml
+SHA1-Digest: kucu+YPpwIk3/KsunxoJj9aDo8A=
+
+Name: lombok/delombok/DocCommentIntegrator.SCL.lombok
+SHA1-Digest: tmOmSCDFnBntkle/ARM2dICvcnY=
+
+Name: lombok/installer/eclipse/EclipseLocationProvider$1.SCL.lombok
+SHA1-Digest: z/UKxf83BUnRQyvkL7MsqG2HjnY=
+
+Name: lombok/eclipse/agent/PatchDelegate$DelegateReceiver.SCL.lombok
+SHA1-Digest: zQT6ihH0M+y91/BMom3gB4KM7YA=
+
+Name: res/drawable-nodpi-v4/ic_review_light.png
+SHA1-Digest: c2QR1snrFR1drVTUbYUknrb05Ws=
+
+Name: res/drawable-xhdpi-v4/ic_gmshard.png
+SHA1-Digest: I1SwYVSdElvgl0oZdsIgN98j+5A=
+
+Name: res/layout/fragment_moreinfo.xml
+SHA1-Digest: W910+qV4hwjtRZ5od2v02vX6jXE=
+
+Name: res/color-v23/abc_tint_spinner.xml
+SHA1-Digest: mVbtfNI2Uxqd+UDv+F32znbdiFc=
+
+Name: res/drawable-hdpi-v4/ic_google_light.png
+SHA1-Digest: kTRMdZfUPCctqrmZ57QVCGtUvqc=
+
+Name: res/drawable-xhdpi-v4/ic_reply_dark.png
+SHA1-Digest: reuiUUfTrOUjoEcfgYQS4soC7mI=
+
+Name: res/drawable-mdpi-v4/abc_ic_star_black_36dp.png
+SHA1-Digest: 0pZEH/xvvGcZULZXlcabKxti6Jk=
+
+Name: res/drawable-xxxhdpi-v4/ic_writereview_light.png
+SHA1-Digest: o0sG1GbyMXQ7USHGhuwAgYny7pc=
+
+Name: res/layout/abc_search_view.xml
+SHA1-Digest: lgbT7IpRTPOGJIWEi/cTodinu5E=
+
+Name: res/drawable-v21/lb_action_bg.xml
+SHA1-Digest: PTGcTezA7ous67ZyNbJpo6yQHDA=
+
+Name: lombok/eclipse/handlers/HandleSetter$1.SCL.lombok
+SHA1-Digest: i7H1PEtnB0I0D5xCHJK+o0g/yBY=
+
+Name: res/drawable-xxhdpi-v4/grid_item_star_full_light.png
+SHA1-Digest: PLqin9+MuKXHs72tAHf5LBQFBKU=
+
+Name: res/drawable-xxhdpi-v4/abc_ic_commit_search_api_mtrl_alpha.png
+SHA1-Digest: Ouio2uWvH7XLWYfqzUwzwmjm/jM=
+
+Name: lombok/eclipse/agent/EclipsePatcher.SCL.lombok
+SHA1-Digest: OUq0vSnQhJrdTXyOsYnpwwNxNoY=
+
+Name: res/drawable/review_star_half_dark.png
+SHA1-Digest: jaqyqsq6bGJzeTZGe6dv/sJfwwQ=
+
+Name: fabric/com.crashlytics.sdk.android.beta.properties
+SHA1-Digest: zXfjuEpEHPEF9UKXi6Ol+/JWuMQ=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_text_dark_disabled
+ .9.png
+SHA1-Digest: Db9O/OPoWTXYL7sBk/ND4aU7ECs=
+
+Name: res/drawable-xhdpi-v4/notification_bg_normal.9.png
+SHA1-Digest: URz3Lz/tIjMAtXfNHimWcDQLTtQ=
+
+Name: res/animator/lb_guidedactions_item_unpressed.xml
+SHA1-Digest: NB12sFlo+r8JwKYLqHG41YDEjbY=
+
+Name: lombok/installer/eclipse/EclipseLocationProvider.SCL.lombok
+SHA1-Digest: v7z+oU7CuhynUSYA4x/mPfj99GI=
+
+Name: lombok/patcher/PatchScript$2.SCL.lombok
+SHA1-Digest: o7xqfeTH4+b+7CepxRHqiiwqyoo=
+
+Name: res/drawable/comment_rating_bar.xml
+SHA1-Digest: H2ZNNTMRlQrA5U0Cmd5yzY11TI0=
+
+Name: org/objectweb/asm/commons/Method.SCL.lombok
+SHA1-Digest: 8CMJZ5xNQLngLsz+p3psjav0+6Y=
+
+Name: lombok/javac/handlers/HandleConstructor$SkipIfConstructorExists.
+ SCL.lombok
+SHA1-Digest: tVTieNrRmJLm3pHqoV+DeQl+BRw=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_icon_dark_disabled
+ .9.png
+SHA1-Digest: XDsh/LanVTEuOq61G/pr8afDNcQ=
+
+Name: res/drawable-mdpi-v4/abc_scrubber_track_mtrl_alpha.9.png
+SHA1-Digest: F8nLQoXKGiQPJCjl3TNIR/eklGw=
+
+Name: res/drawable/lb_headers_right_fading.xml
+SHA1-Digest: ODJaudml0SKqw/ODovh45zsE2HU=
+
+Name: lombok/eclipse/handlers/singulars/EclipseGuavaSingularizer.SCL.l
+ ombok
+SHA1-Digest: MK9Kzd0vfQC4dv1oPLSrJ2l6uxk=
+
+Name: res/drawable-hdpi-v4/ic_exit_to_app_white_48dp.png
+SHA1-Digest: p5VhUikEhKAJlmCQrhO1fzHRDZg=
+
+Name: res/drawable-xxhdpi-v4/review_grid_item_star_full_dark.png
+SHA1-Digest: e5+v8Vdd0QO2KLRxtEDDNbR9gxA=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_icon_dark_pressed
+ .9.png
+SHA1-Digest: yL3BEjoZFVrHSDq3W5KlS0UBvSI=
+
+Name: res/drawable-mdpi-v4/review_grid_item_star_empty_light.png
+SHA1-Digest: 1RbyO6cb+r1fZBYEtAqQa/8eaao=
+
+Name: lombok/javac/handlers/JavacResolver$1.SCL.lombok
+SHA1-Digest: JI6q2KaJSgWppCf95M3wEt0i1Eo=
+
+Name: res/drawable-hdpi-v4/com_facebook_tooltip_black_bottomnub.png
+SHA1-Digest: ZO31F92yq079DJUZm4pm+lJspWc=
+
+Name: lombok/patcher/scripts/ReplaceMethodCallScript$ReplaceMethodCall
+ .SCL.lombok
+SHA1-Digest: rr99FKK17qXxYy5TaDbCEI/NP54=
+
+Name: res/layout/abc_expanded_menu_layout.xml
+SHA1-Digest: UaiFd/S4mU8EAEfkza4bjAFi49E=
+
+Name: res/drawable-mdpi-v4/ic_reply_light.png
+SHA1-Digest: V9OKFNHdBXOmWurzG7wimE644Yk=
+
+Name: res/drawable-xxhdpi-v4/ic_person_light.png
+SHA1-Digest: 1hsGmyECThbYvR62gfKcun4Hq0M=
+
+Name: lombok/delombok/LombokOptionsFactory$LombokOptionCompilerVersion
+ .SCL.lombok
+SHA1-Digest: M+5iuCRmT3D2qnQnKyU9WSD3wfs=
+
+Name: lombok/javac/java8/CommentCollectingParser.SCL.lombok
+SHA1-Digest: CUMnYKPjJIv3crVPtvH3nWTWJ1M=
+
+Name: res/xml/provider_paths.xml
+SHA1-Digest: SePvcJlJPboh0ouZjneihmtmHaY=
+
+Name: lombok/installer/eclipse/RhdsLocation.SCL.lombok
+SHA1-Digest: AdDBEaz2WMEChPXL3iJlOOUnUp8=
+
+Name: res/drawable-xxxhdpi-v4/ic_writereview_dark.png
+SHA1-Digest: xhnejH2RQxbkTPsNjlFCpKl7lds=
+
+Name: res/drawable-mdpi-v4/review_grid_item_star_empty_dark.png
+SHA1-Digest: eC8RzgoRKoaQIfFfCQHRMlikWss=
+
+Name: lombok/javac/JavacTransformer.SCL.lombok
+SHA1-Digest: KhgdOZ+Oj73WKrNxiTTvehEWbYk=
+
+Name: org/objectweb/asm/tree/TableSwitchInsnNode.SCL.lombok
+SHA1-Digest: VPYTlv16ypNfqsJ41P3zqxImcGQ=
+
+Name: res/drawable-xhdpi-v4/abc_scrubber_control_to_pressed_mtrl_000.p
+ ng
+SHA1-Digest: mEMOENu6EbIk3bOPlINzieiI52k=
+
+Name: res/drawable-xxhdpi-v4/ic_google_light.png
+SHA1-Digest: sp5jn6jgy8uuP1gdfXGrThp7gZE=
+
+Name: res/drawable-xxxhdpi-v4/ic_person_add_light.png
+SHA1-Digest: EPh08UmwJ281YZHMOL9uxXgeiZk=
+
+Name: res/drawable-xhdpi-v4/lb_ic_play_fit.png
+SHA1-Digest: zgnxC6P2YpRLsPwwBqQM29l6kzg=
+
+Name: res/drawable-xxhdpi-v4/abc_ab_share_pack_mtrl_alpha.9.png
+SHA1-Digest: 07+MMsIKk8a3BObx9eEkeKwYSSk=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_icon_light_presse
+ d.9.png
+SHA1-Digest: xZRteKqA5SUTkatnOvxZNLFrzEc=
+
+Name: res/drawable-xxhdpi-v4/abc_tab_indicator_mtrl_alpha.9.png
+SHA1-Digest: K3ucg8inS6QEpdWRjFnNMV6IIbo=
+
+Name: res/drawable-hdpi-v4/com_facebook_button_send_icon_blue.png
+SHA1-Digest: KFM7MS8S30HdL/KzLc93zrOu9N8=
+
+Name: res/drawable-xxxhdpi-v4/ic_info_outline_white_48dp.png
+SHA1-Digest: jdRtTeS1Q8qQ0SxVT6BxqNBQuH0=
+
+Name: res/drawable-mdpi-v4/review_grid_item_star_full_dark.png
+SHA1-Digest: 89w+t1baykCAcAi77MPgsEOIouY=
+
+Name: lombok/eclipse/TransformEclipseAST$AnnotationVisitor.SCL.lombok
+SHA1-Digest: paWbdxVoluOs+V23RIptwQsc4KQ=
+
+Name: res/drawable-xhdpi-v4/ic_person_add_light.png
+SHA1-Digest: FYj1UJZvvAfxl9cKvbafP6yqMfs=
+
+Name: lombok/javac/apt/LombokFileObjects.SCL.lombok
+SHA1-Digest: o+9Nma+d16SceHFzCfkWy5BIJRo=
+
+Name: res/drawable-xhdpi-v4/abc_ic_menu_copy_mtrl_am_alpha.png
+SHA1-Digest: 5ThZFP/+iYVybD8ENFXZKyOzbaU=
+
+Name: lombok/core/PostCompilerTransformation.SCL.lombok
+SHA1-Digest: 7m/RYlEJ+J4Bzxflnrt61TFsS4k=
+
+Name: res/drawable-xxhdpi-v4/abc_list_selector_disabled_holo_light.9.p
+ ng
+SHA1-Digest: iN/uNjBfhVbAIr76ujTy7rKk9Iw=
+
+Name: lombok/eclipse/agent/PatchDelegate$ClassScopeEntry.SCL.lombok
+SHA1-Digest: kLBOUZg1sSaEttbhPN4pwbUlzKI=
+
+Name: org/objectweb/asm/commons/SerialVersionUIDAdder.SCL.lombok
+SHA1-Digest: MqcyPoPIZuCM2tNNqsBpiAmEjAM=
+
+Name: res/layout-v21/notification_template_icon_group.xml
+SHA1-Digest: UZr70IJa10Oen+/97asInbEEGg0=
+
+Name: res/drawable-ldpi-v4/toast_frame.9.png
+SHA1-Digest: +Dsqo2qTC13Wn3vGEyXRtWgF5p0=
+
+Name: res/drawable-xhdpi-v4/review_grid_item_star_empty_light.png
+SHA1-Digest: QPSM3dPNYZOKggslrSb+S20yXWI=
+
+Name: org/objectweb/asm/tree/MethodNode$1.SCL.lombok
+SHA1-Digest: eHCFvZuc4Rhc2ajvqhJeA2/HMg4=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_text_dark_disable
+ d.9.png
+SHA1-Digest: lWGz9pmUk6lcLBiS+tgQY4zTp6M=
+
+Name: res/layout/abc_activity_chooser_view_list_item.xml
+SHA1-Digest: YeKEvNU1o0uCG5wVILNuxJSFyfA=
+
+Name: res/color/abc_tint_edittext.xml
+SHA1-Digest: bKifvdHA7iSCgGC7G6RdADTrCl8=
+
+Name: org/objectweb/asm/tree/AbstractInsnNode.SCL.lombok
+SHA1-Digest: mjs73kKMS91Iqi0x2EXB7r0DvIQ=
+
+Name: res/layout/lb_rows_fragment.xml
+SHA1-Digest: yskRe2nv1hzVIXkZJ3RKs7BBSD4=
+
+Name: lombok/javac/handlers/HandleLog$LoggingFramework$1.SCL.lombok
+SHA1-Digest: TwHiNCrX2EcquV+h7Xs+sbhp2no=
+
+Name: lombok/eclipse/HandlerLibrary$AnnotationHandlerContainer.SCL.lom
+ bok
+SHA1-Digest: e9RH4/YBMJRLEaF9kpx8BMhgnAw=
+
+Name: lombok/eclipse/package-info.SCL.lombok
+SHA1-Digest: e7FgoR6MeKZpc7i4SNWT6hgeGQI=
+
+Name: lombok/eclipse/handlers/EclipseSingularsRecipes$SingularData.SCL
+ .lombok
+SHA1-Digest: QxkXIStB25iCErt3Jl+GFN3vj2o=
+
+Name: lombok/javac/handlers/JavacHandlerUtil$MarkingScanner.SCL.lombok
+SHA1-Digest: ZR50D9QW63AivzXqteOicZOvXoU=
+
+Name: res/layout/abc_action_bar_title_item.xml
+SHA1-Digest: zH/Vrn+UCVSQA/hRcC19VF2bgno=
+
+Name: res/layout/lb_playback_fragment.xml
+SHA1-Digest: m6J9NDCpcYNMDcozuhIYv0V9/Cw=
+
+Name: org/objectweb/asm/commons/TableSwitchGenerator.SCL.lombok
+SHA1-Digest: uDeFVjgaJrgjaMReXp+zeITLiog=
+
+Name: res/drawable/abc_btn_check_material.xml
+SHA1-Digest: 4XHnecusACTIgtImUjC7bQ9HNM8=
+
+Name: lombok/core/LombokConfiguration$1.SCL.lombok
+SHA1-Digest: 2k41gz1I5/qK+K3oCp9JG4M10QY=
+
+Name: lib/x86/librealm-jni.so
+SHA1-Digest: fjqz3iE9sKX1+BZb2IKCMyK8wfw=
+
+Name: res/drawable-xxxhdpi-v4/abc_btn_radio_to_on_mtrl_015.png
+SHA1-Digest: goxOqApFWDjSlcueZaQmSCez9dk=
+
+Name: res/drawable-xxhdpi-v4/ic_plusone_tall_off_client.png
+SHA1-Digest: 2MhTyjcVrMFPowrZ3ViYgvlZ+gs=
+
+Name: res/drawable-hdpi-v4/ic_person_light.png
+SHA1-Digest: hG27CvFW1rnV0daw05ya6oFXuWc=
+
+Name: res/drawable-xxhdpi-v4/ic_thumbsup_light.png
+SHA1-Digest: YS+vqu0Mt+A0Sa2A/pQEsEV4SS8=
+
+Name: res/drawable-hdpi-v4/lb_ic_search_mic.png
+SHA1-Digest: bF9aqQN8JSTPw3LGhJGLRZqtNSI=
+
+Name: lombok/javac/handlers/HandleConstructor.SCL.lombok
+SHA1-Digest: BHdadaJhxfFMAGoWe9hbqGA4plM=
+
+Name: res/drawable-xxhdpi-v4/abc_list_longpressed_holo.9.png
+SHA1-Digest: VJa6PrhxyIRS2huzDuIN1KH+I2c=
+
+Name: res/drawable-ldrtl-hdpi-v17/abc_ic_menu_copy_mtrl_am_alpha.png
+SHA1-Digest: 3f2Gmy7pGZPASiGf+ZPR/zDMdpY=
+
+Name: res/drawable-mdpi-v4/com_facebook_tooltip_black_topnub.png
+SHA1-Digest: o9Bqb0hgo8pXjwB5/vNrCMHoBt8=
+
+Name: lombok/javac/JavacTreeMaker$1.SCL.lombok
+SHA1-Digest: +wqDTYpUFSeEfL3rzrqXb0KGLIw=
+
+Name: res/layout-v21/notification_action_tombstone.xml
+SHA1-Digest: t5Ut6rr+qsZWcmx/U4YvoNI9sw0=
+
+Name: res/layout/layout_dialog_review.xml
+SHA1-Digest: lMezX8g23k1lHlVgfaXAUd5YSFY=
+
+Name: res/drawable-hdpi-v4/grid_item_star_half_light.png
+SHA1-Digest: am9SPERGYrr9ziihNHoZcMLYghc=
+
+Name: res/drawable-xxhdpi-v4/comment_star_full.png
+SHA1-Digest: ZY9NTPQTqa2Y7ZpngIN4X/gFOE8=
+
+Name: lombok/javac/handlers/HandleConstructor$HandleRequiredArgsConstr
+ uctor.SCL.lombok
+SHA1-Digest: SRSTXx70oxgZ+BjP3AiH1lmQ268=
+
+Name: res/layout/lb_vertical_grid_fragment.xml
+SHA1-Digest: B9XkNMCsvcMpFmPsRl2I85/Hq4U=
+
+Name: res/drawable-mdpi-v4/abc_textfield_activated_mtrl_alpha.9.png
+SHA1-Digest: tB4B5H9j3pm0Xv62OAovdHEjuyk=
+
+Name: changelog.txt
+SHA1-Digest: XI0R3ah/xusOnJ+aQGebVEtvbE0=
+
+Name: res/drawable/abc_seekbar_track_material.xml
+SHA1-Digest: 17M1OyJgbSyvZxbg3tUg5REGwOg=
+
+Name: res/drawable/review_star_empty_dark.png
+SHA1-Digest: v+5Q3t3Vjrhb83sLeXePamZTBnw=
+
+Name: res/drawable-xhdpi-v4/ic_launcher.png
+SHA1-Digest: xKegh1uYpU2mAAQC/3JBvoKlW6U=
+
+Name: lombok/installer/eclipse/eclipse.png
+SHA1-Digest: dOrl0FtX4RAgQ1l1xcyMMoZFe6E=
+
+Name: res/drawable-xxhdpi-v4/ic_update_all_dark.png
+SHA1-Digest: Hhws2nK/vvl63lgCWqRpIy1uDlM=
+
+Name: res/drawable-hdpi-v4/abc_switch_track_mtrl_alpha.9.png
+SHA1-Digest: +BAInzzGimhbNKEsUcg4H+12pT0=
+
+Name: res/drawable-mdpi-v4/messenger_bubble_large_blue.png
+SHA1-Digest: lZCcnyfT7kWgZMIwE7+SFDA8ZiQ=
+
+Name: res/drawable-hdpi-v4/abc_ic_star_half_black_36dp.png
+SHA1-Digest: q5BP6iz9no2ZdX9wgjUfIjqk8OY=
+
+Name: res/layout/select_dialog_item_material.xml
+SHA1-Digest: yU99HWSRY6XDYML61NEf0UqUNcc=
+
+Name: res/drawable-xhdpi-v4/abc_ic_menu_cut_mtrl_alpha.png
+SHA1-Digest: jUXes5sBIdjAuvOfVrnJvHW7r+w=
+
+Name: res/drawable-mdpi-v4/lb_ic_actions_right_arrow.png
+SHA1-Digest: r+aOxcIGznZS/TqLVZOlD0fEQ14=
+
+Name: res/drawable-tvdpi-v4/ic_plusone_small_off_client.png
+SHA1-Digest: bANUipRjmNIjOK7kpTC0SWcFOEo=
+
+Name: res/drawable-hdpi-v4/ic_launcher.png
+SHA1-Digest: xcQUEHWtkGTRtye3CqRi8VFfv74=
+
+Name: lombok/installer/Installer$CommandLineInstallerApp.SCL.lombok
+SHA1-Digest: e2XFcmefF8OwuxF1OZvi+Qntbvc=
+
+Name: res/drawable-xhdpi-v4/lb_ic_loop_one.png
+SHA1-Digest: wimkNbdInTcarI9a4dkB2pYhgyo=
+
+Name: res/drawable/ic_myapps_partners_3_light.png
+SHA1-Digest: +HzgmScxGFQdM6SiQVgAhhaxC8M=
+
+Name: lombok/javac/JavacResolution$1.SCL.lombok
+SHA1-Digest: 6EFc2wfaeOmZZMkQBFyI2haATHU=
+
+Name: res/drawable-xhdpi-v4/review_grid_item_star_full_light.png
+SHA1-Digest: /R/XRsGgxH84ymL7uMaicg3wh0E=
+
+Name: res/color/abc_secondary_text_material_light.xml
+SHA1-Digest: um/z6l8hQUH0mHTFX/y+ZsGAkAI=
+
+Name: res/color/switch_thumb_material_light.xml
+SHA1-Digest: 1fCYkWNTbDVFri2Y2PDf3J7tBKI=
+
+Name: res/drawable-xhdpi-v4/messenger_button_send_round_shadow.png
+SHA1-Digest: aLARO2uzZOubSkaWP3tkMoTSnww=
+
+Name: lombok/core/configuration/NullCheckExceptionType.SCL.lombok
+SHA1-Digest: 1Wu1zAbgPy+GP0CZPpwTndurQsg=
+
+Name: lombok/eclipse/agent/PatchValEclipsePortal$Reflection.SCL.lombok
+SHA1-Digest: PiyCQ1qtk6Q3ogzm+esVGA9dzyE=
+
+Name: res/layout/lb_fullwidth_details_overview_logo.xml
+SHA1-Digest: ZA5XEfBLyhyZFnWnDUX9YjHPgNM=
+
+Name: lombok/eclipse/agent/PatchDelegate$EclipseTypeBindingScanner.SCL
+ .lombok
+SHA1-Digest: j+WdPINPuSbG6FPYf01NPfqvq4c=
+
+Name: lombok/patcher/Filter.SCL.lombok
+SHA1-Digest: UFa7y8M5O4K895aY02pXnO3HC4w=
+
+Name: res/layout/abc_screen_simple.xml
+SHA1-Digest: 13jKWmVKvBf0sdIAx5cSoMPK/HY=
+
+Name: com/zwitserloot/cmdreader/Sequential.SCL.lombok
+SHA1-Digest: JAApuMAQT2zHl3D5XeE0uCLYjT8=
+
+Name: res/drawable-mdpi-v4/abc_tab_indicator_mtrl_alpha.9.png
+SHA1-Digest: z0xEJNNl6qN3MKa3Uq4y93mF7Cw=
+
+Name: res/color-v23/abc_tint_seek_thumb.xml
+SHA1-Digest: Wkd28rr720gavzK7L4Sv8REUSOo=
+
+Name: res/layout/lb_browse_fragment.xml
+SHA1-Digest: JuJSuliRxKM+RXgWL2KUTKd4PfY=
+
+Name: res/drawable-hdpi-v4/ic_notification.png
+SHA1-Digest: h1vzUFIwxJ+0vKFNu8sGqgFDNoo=
+
+Name: res/drawable/abc_switch_thumb_material.xml
+SHA1-Digest: sujPDGksEdg29cR87ymiy/LIS08=
+
+Name: res/color-v23/abc_tint_edittext.xml
+SHA1-Digest: mVbtfNI2Uxqd+UDv+F32znbdiFc=
+
+Name: res/drawable-xxhdpi-v4/com_facebook_button_icon_white.png
+SHA1-Digest: r9reWLkwWCZ4nVy7fnH5j/Z0R18=
+
+Name: lombok/core/configuration/NullCheckExceptionType$1.SCL.lombok
+SHA1-Digest: 4FbSwHJ4aQLOYRZMa/uzIMqk/G8=
+
+Name: res/layout/lb_onboarding_fragment.xml
+SHA1-Digest: GOCI/Rsd1qCWpfb5I2p2lJ5OYmk=
+
+Name: res/drawable/ic_myapps_partners_2_dark.png
+SHA1-Digest: UJ2roy2E1iN4rWpL8RrjJycpeOk=
+
+Name: res/layout/lb_picker_column.xml
+SHA1-Digest: gbxm9msSb35jIHB4o54KC5I5FqE=
+
+Name: res/drawable-mdpi-v4/abc_ic_commit_search_api_mtrl_alpha.png
+SHA1-Digest: bjw5Qfj9OrAUagjyW3bicEthmg4=
+
+Name: lombok/core/package-info.SCL.lombok
+SHA1-Digest: euBKpV5BWzr8jJXUJHF3U20Fz7A=
+
+Name: lombok/eclipse/agent/PatchValEclipsePortal.SCL.lombok
+SHA1-Digest: on/IjuTRnnzOArtKcuBgWykAZnQ=
+
+Name: res/drawable-mdpi-v4/ic_plusone_medium_off_client.png
+SHA1-Digest: aNbJl9ahMS6S8UKcc8Drl3ms+2c=
+
+Name: res/drawable-xxxhdpi-v4/ic_error_outline_white_48dp.png
+SHA1-Digest: JUgJuvfv5a3uLsbWj10VdpKO8rI=
+
+Name: res/drawable-hdpi-v4/review_grid_item_star_half_light.png
+SHA1-Digest: OzO4PT5oFLIqx6/9uXjvBwn36Xo=
+
+Name: lombok/installer/InstallerGUI$12.SCL.lombok
+SHA1-Digest: SH5bQz3wo5OlfEu6nJ5Lsis9grc=
+
+Name: META-INF/INDEX.LIST
+SHA1-Digest: M/pdgybu/xlG6hpCwuurKhfBFWc=
+
+Name: lombok/installer/eclipse/EclipseFinder$WindowsFinder.SCL.lombok
+SHA1-Digest: /xdcjvRR2OW9wijouYINte2HBR4=
+
+Name: res/drawable-xxhdpi-v4/abc_list_divider_mtrl_alpha.9.png
+SHA1-Digest: tC6uw2w2e+vYOuhd45mTIYRtoKE=
+
+Name: res/drawable-tvdpi-v4/ic_plusone_tall_off_client.png
+SHA1-Digest: vDV2ogN2AMbNAAGx9E3jIvjog5E=
+
+Name: META-INF/services/lombok.javac.JavacASTVisitor
+SHA1-Digest: iQGnTYs2lIqyby4JpjwpaBgvg3U=
+
+Name: res/animator/lb_guidedactions_item_pressed.xml
+SHA1-Digest: SIkQE40xMhU4zEjcQ+GG5BzUyiE=
+
+Name: lombok/delombok/LombokOptionsFactory$LombokOptionCompilerVersion
+ $2.SCL.lombok
+SHA1-Digest: ktEyzsDXxAPpL96t4rgUj9np1F8=
+
+Name: res/drawable-ldrtl-xxhdpi-v17/abc_ic_menu_copy_mtrl_am_alpha.png
+SHA1-Digest: QyrilM6n+5uQi4WyzI0NsxXANtA=
+
+Name: res/drawable-hdpi-v4/abc_scrubber_control_to_pressed_mtrl_000.pn
+ g
+SHA1-Digest: 69Uq0XVEEDCz62q7/piNqhuoD7Q=
+
+Name: res/transition-v21/lb_browse_headers_out.xml
+SHA1-Digest: s3Uqe3zcL6OCrn5BwrXee5UYR7Y=
+
+Name: org/objectweb/asm/ClassReader.SCL.lombok
+SHA1-Digest: LbpIuQbh91OWvhH4by8qYrdLDvA=
+
+Name: res/layout-v21/lb_details_overview.xml
+SHA1-Digest: BvuP7ekw0Beygc7pRRG30Le8cJ4=
+
+Name: res/drawable-xhdpi-v4/abc_list_pressed_holo_light.9.png
+SHA1-Digest: 5rSZbdJDOTdM5kJhhIdl8m8briI=
+
+Name: org/objectweb/asm/commons/JSRInlinerAdapter$Instantiation.SCL.lo
+ mbok
+SHA1-Digest: tHAgRbJX/xZk7+us1LO27W7STFw=
+
+Name: lombok/installer/eclipse/JbdsLocation.SCL.lombok
+SHA1-Digest: xBc5aPo2EFoZGJIyxHw2Pk6Tmg4=
+
+Name: lombok/installer/UninstallException.SCL.lombok
+SHA1-Digest: bwC5FtDRwN/wajUSUruChdEuPLQ=
+
+Name: res/drawable-mdpi-v4/lb_in_app_search_shadow_normal.9.png
+SHA1-Digest: 07GOVsjdSBd6+uWepzgOF5qQZCc=
+
+Name: lombok/javac/apt/InterceptingJavaFileObject.SCL.lombok
+SHA1-Digest: ULx6u6unu6I/4G0GGuGScQ2g0Vc=
+
+Name: com/zwitserloot/cmdreader/Mandatory.SCL.lombok
+SHA1-Digest: FYuVeaG9aqujOtOwEMjeLR+Ndtw=
+
+Name: res/layout-v21/lb_guidedbuttonactions.xml
+SHA1-Digest: Fx2AKahvB2Fut80CJNffbBKCMlc=
+
+Name: res/drawable-xxhdpi-v4/ic_pencil_dark.png
+SHA1-Digest: qvWZmGCLTgB9fQPBuDDUosYVzq0=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_icon_light_normal
+ .9.png
+SHA1-Digest: HihHAcXSJV42NtJ0bX0aNnjGTg0=
+
+Name: res/drawable/lb_speech_orb.xml
+SHA1-Digest: QKXWvgOwP2XjbM4ZIArJUh4XkjY=
+
+Name: res/drawable-xhdpi-v4/ic_user_dark.png
+SHA1-Digest: Q4OW8LtmQbkbiJpbWLWt+xTCz7Y=
+
+Name: res/drawable-hdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png
+SHA1-Digest: OGTAGSMNcF0Z/ZC0uBc4qemdptI=
+
+Name: lombok/javac/handlers/HandleDelegate$MethodSig.SCL.lombok
+SHA1-Digest: jjFCbBXdYzE655+m8HooiUOT/lc=
+
+Name: lombok/core/LombokImmutableList.SCL.lombok
+SHA1-Digest: 4TyK11MFSg7tZ2RXN+GBvU7dF6w=
+
+Name: lombok/eclipse/agent/PatchDelegate$DelegateRecursion.SCL.lombok
+SHA1-Digest: GBp3aoech21XFi2r0cYE8SLH5U8=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_icon_light_disable
+ d.9.png
+SHA1-Digest: /9TedBWY3hVupugid7vn6Iby41w=
+
+Name: res/drawable-xhdpi-v4/lb_ic_hq.png
+SHA1-Digest: slGJivqUGwhBby01JfcfeldX6GI=
+
+Name: lombok/javac/handlers/HandleBuilder.SCL.lombok
+SHA1-Digest: ei1rxY500hYuRbXJNhIOnXxYHwY=
+
+Name: res/drawable-xhdpi-v4/lb_ic_pause.png
+SHA1-Digest: I/UvA6DdELx81aB3dxCQcxYgpUY=
+
+Name: res/drawable-xhdpi-v4/abc_ab_share_pack_mtrl_alpha.9.png
+SHA1-Digest: 8QLweU4p1rehkS9Zii3jepzESPg=
+
+Name: lombok/delombok/Delombok$InvalidFormatOptionException.SCL.lombok
+SHA1-Digest: xEhz6Im+Zt91HG/yi17npXZxd1c=
+
+Name: res/drawable-hdpi-v4/ic_writereview_dark.png
+SHA1-Digest: 0iLDcDGlg3knEEN19csgcgBAXN0=
+
+Name: lombok/patcher/TargetMatcher.SCL.lombok
+SHA1-Digest: GRGGztRm34mRyuvcR6PJLNU1inU=
+
+Name: res/drawable-xxxhdpi-v4/review_grid_item_star_half_light.png
+SHA1-Digest: gqDA8Si3z2Su/x5njm9sF7EUo4I=
+
+Name: res/drawable/abc_seekbar_thumb_material.xml
+SHA1-Digest: R+zfNUVLkXYZ8GH32A2aK443lBQ=
+
+Name: lombok/core/configuration/ConfigurationSource$Result.SCL.lombok
+SHA1-Digest: LpAF030lQWqxAIA1V9rK2+Mb4g8=
+
+Name: res/drawable/lb_background.xml
+SHA1-Digest: tyPAQMjD66puLvMFTrvGe4mhbcs=
+
+Name: lombok/installer/eclipse/EclipseFinder$UnixFinder.SCL.lombok
+SHA1-Digest: wfYEKQVkNdqHKbAIDJ8d/b0CFf0=
+
+Name: res/drawable-xxxhdpi-v4/abc_ic_menu_selectall_mtrl_alpha.png
+SHA1-Digest: 1/FXt00E0Mr8GUWNIDQCnUx9Qzc=
+
+Name: org/objectweb/asm/MethodWriter.SCL.lombok
+SHA1-Digest: 1+M2qASXnSo7l6pMmOsjdb+IBlo=
+
+Name: res/drawable-xhdpi-v4/abc_scrubber_primary_mtrl_alpha.9.png
+SHA1-Digest: RnQxBqnfZP2w/UH+bBFTojv2UoA=
+
+Name: res/drawable-xxhdpi-v4/abc_ic_menu_copy_mtrl_am_alpha.png
+SHA1-Digest: n8TfpaUDWC1ZG/DnCL+kvaeXf08=
+
+Name: lombok/core/AnnotationProcessor$JavacDescriptor.SCL.lombok
+SHA1-Digest: 1mnl4P1iKMYLUFsdg3bU/9aGcUA=
+
+Name: lombok/core/configuration/ConfigurationDataType$3.SCL.lombok
+SHA1-Digest: K+vbVU1rz4Cc2lCoke4AdKq78uo=
+
+Name: res/drawable-xhdpi-v4/grid_item_star_full_dark.png
+SHA1-Digest: ScXIT1yFkqY5hf588/PK3/NPPZs=
+
+Name: lombok/delombok/DocCommentIntegrator$CommentAttacher_8$1.SCL.lom
+ bok
+SHA1-Digest: BB447esDs84H5i6WqMXTEwKpT68=
+
+Name: res/drawable-hdpi-v4/abc_menu_hardkey_panel_mtrl_mult.9.png
+SHA1-Digest: kv8Z2aiviTOXDoPOY4/vyUE5lng=
+
+Name: res/transition-v21/lb_browse_headers_in.xml
+SHA1-Digest: J0Ss/4vM5tAQl7+qH/zyVlFMIuM=
+
+Name: res/drawable-v21/abc_edit_text_material.xml
+SHA1-Digest: njXFrneFiE4Or2YqhlXkUP82unM=
+
+Name: org/objectweb/asm/commons/RemappingFieldAdapter.SCL.lombok
+SHA1-Digest: 1XmY663+YhEJLcj2Ai9IE6c3axs=
+
+Name: res/layout/fragment_appview_reviews.xml
+SHA1-Digest: e+622EkD6vp5v+OivhJMo4CEQ6c=
+
+Name: res/layout-v21/abc_screen_toolbar.xml
+SHA1-Digest: MA9xIPloNgBYa4Iz2DrYFe1WIAU=
+
+Name: res/drawable-hdpi-v4/abc_scrubber_track_mtrl_alpha.9.png
+SHA1-Digest: dEml7NSraw7t0+4lZ4iFeNS5MxI=
+
+Name: res/drawable-mdpi-v4/ic_launcher.png
+SHA1-Digest: jmcrOy2rHCL9Voz/WMiPdCtlGnA=
+
+Name: org/objectweb/asm/Handle.SCL.lombok
+SHA1-Digest: 9GXhPgwFMhV6ChaZyGrlNHljZxQ=
+
+Name: res/drawable-mdpi-v4/messenger_bubble_small_white.png
+SHA1-Digest: LtUKyBQaDWV62ohi+kR/nAtKqMk=
+
+Name: res/drawable-mdpi-v4/ic_writereview_light.png
+SHA1-Digest: K1jRJbxRkB/mbL0EbHFosGCMp3Y=
+
+Name: res/drawable-mdpi-v4/lb_ic_search_mic_out.png
+SHA1-Digest: U7HdhXAlg3RMfW8afFZaUa1L590=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_icon_light_normal.
+ 9.png
+SHA1-Digest: pcfLWB2i3LHPCG6bzpaMRe4X7YE=
+
+Name: res/layout/dialog_gms_verification.xml
+SHA1-Digest: EWLiFHwccTkpwdaVhjfsgTQf6ow=
+
+Name: res/drawable-mdpi-v4/abc_ic_menu_cut_mtrl_alpha.png
+SHA1-Digest: AfbQuyZF1JMvjiaXDfLvtNLgncI=
+
+Name: res/drawable/ic_topapps_light.png
+SHA1-Digest: Vh0ACxQ/ZMXUOWnyBbhmvAG70NU=
+
+Name: res/drawable-hdpi-v4/ic_plusone_standard_off_client.png
+SHA1-Digest: QBEieZONz+uBKR1XmuOP5Zy5YOg=
+
+Name: res/drawable/ic_myapps_partners_1_light.png
+SHA1-Digest: qe2KEzSW1kXXWsoAt5zULCM1InQ=
+
+Name: org/objectweb/asm/TypeReference.SCL.lombok
+SHA1-Digest: YNYgL3JEQrlPDYlbU58Q2FJl8JM=
+
+Name: lombok/javac/java6/CommentCollectingScanner.SCL.lombok
+SHA1-Digest: i1LWjc90lU0LxTTuQRMH8306NkA=
+
+Name: lombok/eclipse/handlers/EclipseHandlerUtil$2.SCL.lombok
+SHA1-Digest: xteqtKIppkkhaiVkwQr8IqlD7lk=
+
+Name: res/drawable-xhdpi-v4/com_facebook_tooltip_black_background.9.pn
+ g
+SHA1-Digest: 2xgU0++/KN5qhzcL/Lhz8p8cTNU=
+
+Name: res/drawable-hdpi-v4/abc_ic_star_black_16dp.png
+SHA1-Digest: lC47V58n3eYOJicP+Ng5Di5wekE=
+
+Name: res/drawable-hdpi-v4/abc_popup_background_mtrl_mult.9.png
+SHA1-Digest: z7zwna5/785Ly8ahNPOE2jNcEWg=
+
+Name: res/drawable-xxxhdpi-v4/ic_thumbsup_dark.png
+SHA1-Digest: GDabI7owCCzlvCJCWEihlNZZ82Y=
+
+Name: res/drawable-hdpi-v4/abc_textfield_search_activated_mtrl_alpha.9
+ .png
+SHA1-Digest: sM1tzoxIgcK5w/PwGSZxzucCBqY=
+
+Name: lombok/eclipse/EclipseNode.SCL.lombok
+SHA1-Digest: kyQsrF1aPPiL4XHS7p3wFnXi7Wo=
+
+Name: res/drawable-hdpi-v4/abc_ic_menu_selectall_mtrl_alpha.png
+SHA1-Digest: E/mBhY9wNG5VaFmW6qL4iXjAHvY=
+
+Name: res/drawable-mdpi-v4/abc_ic_menu_selectall_mtrl_alpha.png
+SHA1-Digest: c+ieuII6udSDVml51EH3TH6KocA=
+
+Name: lombok/patcher/inject/LiveInjector.SCL.lombok
+SHA1-Digest: nKsytgpf9UUWz0AsIoI7xMYqBJU=
+
+Name: lombok/core/configuration/ConfigurationValueParser.SCL.lombok
+SHA1-Digest: zAMxc9Hra6egTafhVIAP4om7KAQ=
+
+Name: res/drawable-xhdpi-v4/review_grid_item_star_half_dark.png
+SHA1-Digest: +ynMeYrRyKRc3CuwKJEaH2dSxyM=
+
+Name: Class50/lombok/launch/PatchFixesHider$Delegate.SCL.lombok
+SHA1-Digest: PluhqXyeOwk17MubhKmg+3hXBNk=
+
+Name: res/drawable-xhdpi-v4/lb_ic_play.png
+SHA1-Digest: ilpVYpDdey6Kt12DwxuDBLAN3Tc=
+
+Name: res/drawable-mdpi-v4/ic_writereview_dark.png
+SHA1-Digest: 2PIo9yCNjBGgdi+oWAV2WdphPFY=
+
+Name: res/anim/abc_shrink_fade_out_from_bottom.xml
+SHA1-Digest: fKtq6LFfZzGTrwUOmud6ZMyA2gg=
+
+Name: res/drawable-hdpi-v4/lb_in_app_search_shadow_normal.9.png
+SHA1-Digest: RaryKNZja2fhjLGllifZZsvWBdo=
+
+Name: lombok/eclipse/handlers/HandleLog$HandleJulLog.SCL.lombok
+SHA1-Digest: sd4icNo2rVZhemJBy63buugOiCA=
+
+Name: res/drawable-hdpi-v4/com_facebook_button_send_icon_white.png
+SHA1-Digest: UD9up6hzTH3i3SixwEPnJ0RSHDA=
+
+Name: lombok/javac/apt/LombokFileObjects$1.SCL.lombok
+SHA1-Digest: MYxUFkLSdwV38yfyalvtdo+q9J8=
+
+Name: lombok/javac/JavacResolution.SCL.lombok
+SHA1-Digest: s2oKDxJq7XPVP3QONcLdaOvluAU=
+
+Name: lombok/eclipse/handlers/HandleAccessors.SCL.lombok
+SHA1-Digest: AntlC2YrzTs6vUeaIq65Z1hN5fw=
+
+Name: res/drawable-hdpi-v4/notification_bg_low_normal.9.png
+SHA1-Digest: D2PhKM51tYZo8a79riJ3XiUD2nc=
+
+Name: res/drawable-mdpi-v4/ic_email_light.png
+SHA1-Digest: dRpspCt/9HAfdpq0v7k2zCBn0aE=
+
+Name: lombok/eclipse/handlers/HandleCleanup.SCL.lombok
+SHA1-Digest: Om5wyXwdpX3t01GUF83ADtJvIBk=
+
+Name: lombok/core/AnnotationProcessor.SCL.lombok
+SHA1-Digest: dTMhUApGpSsrlxqsyVQhUdmeFXQ=
+
+Name: lombok/installer/lombok.svg
+SHA1-Digest: 30mkhkMeuBmPZbYe5TWNqJCJbK8=
+
+Name: res/color/common_google_signin_btn_text_light.xml
+SHA1-Digest: YV++l8D6iWz1hRuc50hafB+GsRU=
+
+Name: lombok/eclipse/Eclipse.SCL.lombok
+SHA1-Digest: 3WBhsPhd+Jqk91rOuy8ZgyHuyRQ=
+
+Name: res/drawable-xxhdpi-v4/grid_item_star_empty_light.png
+SHA1-Digest: 7m+0vfWuAwRXGS6gMZ8eP8QAVnQ=
+
+Name: res/drawable-xxhdpi-v4/ic_clear_white_48dp.png
+SHA1-Digest: acEzO3FzLdBP0wwY+KJD8vPKdhE=
+
+Name: lombok/javac/handlers/HandleGetter$1.SCL.lombok
+SHA1-Digest: t3GEEp0vKoebDlUyN35ll+c+yVY=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_icon_dark_pressed.
+ 9.png
+SHA1-Digest: qRnIWPOu/MJDV1VVJTM7qf+WQdo=
+
+Name: res/drawable-hdpi-v4/messenger_bubble_large_blue.png
+SHA1-Digest: oZ6/HJD/nVRNpqfII4+t6b0IXaQ=
+
+Name: res/drawable-mdpi-v4/abc_list_selector_disabled_holo_dark.9.png
+SHA1-Digest: +bjkZfnp7jH8HvA5wzYQ85O04Ic=
+
+Name: res/drawable-mdpi-v4/abc_ic_star_half_black_36dp.png
+SHA1-Digest: nEfj0nfPBbqur1eTMAml8UkS7G0=
+
+Name: res/animator/lb_onboarding_page_indicator_fade_out.xml
+SHA1-Digest: 8Lqulzj2dpt3ymdnz/9GNL+QFxc=
+
+Name: org/objectweb/asm/commons/AdviceAdapter.SCL.lombok
+SHA1-Digest: O96DVMpkjaREtVPAzZb7/oVGPnA=
+
+Name: res/drawable-xxxhdpi-v4/abc_spinner_mtrl_am_alpha.9.png
+SHA1-Digest: OqSIVlkrKIYR7cyOW2HdJP/h5io=
+
+Name: org/objectweb/asm/Edge.SCL.lombok
+SHA1-Digest: /U5d78hP2yuR/MFNEmzatt+YG7U=
+
+Name: res/drawable/ic_custom_light.png
+SHA1-Digest: m88UOlCHe9DYEgigki6VXyTMZGs=
+
+Name: res/layout/abc_select_dialog_material.xml
+SHA1-Digest: dIdnMaUV4RQxjR/alVykDEwZofk=
+
+Name: res/layout/notification_template_icon_group.xml
+SHA1-Digest: yocUkX51PhOaqyPMbb08aDNPMmA=
+
+Name: lombok/bytecode/FixedClassWriter.SCL.lombok
+SHA1-Digest: /jtExGT0jzFiKEIBucllL8+XMYc=
+
+Name: res/layout/lb_media_item_number_view_flipper.xml
+SHA1-Digest: GxtA1EEISGgWwxMrVxm/0aIcRuk=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_icon_dark_presse
+ d.9.png
+SHA1-Digest: KGZqA8v1blu83UKCPQIpVppD77g=
+
+Name: lombok/installer/InstallerGUI$10$1.SCL.lombok
+SHA1-Digest: tjvtdbJyfr3qeU/ZbbHd17uRPiY=
+
+Name: res/drawable-hdpi-v4/com_facebook_tooltip_black_topnub.png
+SHA1-Digest: /opAyV2LR6cTmQ4he3wQX6vQFu8=
+
+Name: lombok/javac/handlers/HandleLog$HandleJulLog.SCL.lombok
+SHA1-Digest: T+T2XR1s4+bEo2iTXd1Yi1opgHE=
+
+Name: res/drawable-xxxhdpi-v4/ic_arrow_down_light.png
+SHA1-Digest: cKmHz8Nm+HHC8Oe8uiHpeDTXZD0=
+
+Name: res/drawable-xhdpi-v4/ic_person_light.png
+SHA1-Digest: xAZDTLZlZP1RuYNtD6yZnF7CBw0=
+
+Name: lombok/core/configuration/ConfigurationSource$ListModification.S
+ CL.lombok
+SHA1-Digest: jApx9TXROmr7xdZz9UqPCP3JiHE=
+
+Name: lombok/javac/java7/CommentCollectingParserFactory.SCL.lombok
+SHA1-Digest: PCrlDHKLB+ve+gJpbVDy/peFrXo=
+
+Name: res/layout-v21/lb_guidedactions.xml
+SHA1-Digest: Jg/TB/KH71X/CYrSLZg1T429s5U=
+
+Name: res/drawable-mdpi-v4/ic_plusone_tall_off_client.png
+SHA1-Digest: GRioNOdUnw6QrardlBZIw4JQ0EE=
+
+Name: org/objectweb/asm/tree/MultiANewArrayInsnNode.SCL.lombok
+SHA1-Digest: h3Aabr/U1KCi6v8E81OP4/JoA4A=
+
+Name: org/objectweb/asm/commons/RemappingSignatureAdapter.SCL.lombok
+SHA1-Digest: FYap/HTxUcBe0cnUwNN4TJon8kA=
+
+Name: lombok/installer/eclipse/STS.png
+SHA1-Digest: R9NxSIlXlTQPTTKqeQD7RwM6U+c=
+
+Name: lombok/javac/handlers/HandleValue.SCL.lombok
+SHA1-Digest: 1opmmacBZlfueh+rJq+1BAmE+us=
+
+Name: lombok/core/SpiLoadUtil$1.SCL.lombok
+SHA1-Digest: ZR0y8iNaPBgbaDHfneb7Z13Q6DI=
+
+Name: res/drawable-xhdpi-v4/messenger_bubble_large_blue.png
+SHA1-Digest: y8oGj64jUMQUSVZYvXHyGkJFU0k=
+
+Name: res/drawable-xhdpi-v4/ic_plusone_tall_off_client.png
+SHA1-Digest: Tg8rG9qS6C3GGXqnPIbwhnHcScE=
+
+Name: lombok/eclipse/handlers/HandleValue.SCL.lombok
+SHA1-Digest: SiveM9hlizse79ocr14aiTaGtJc=
+
+Name: res/drawable-xhdpi-v4/grid_item_star_empty_light.png
+SHA1-Digest: olXXaY0Qv3cxj9qlOqsRwLwtr6M=
+
+Name: res/drawable/common_google_signin_btn_text_light.xml
+SHA1-Digest: CjBWM9mTEUh4wUzoYklgHMEiKrk=
+
+Name: res/drawable-xhdpi-v4/ic_facebook_light.png
+SHA1-Digest: /JZ3v0xfvikSkcGYlECk2NFZEfM=
+
+Name: org/objectweb/asm/tree/MethodNode.SCL.lombok
+SHA1-Digest: SRS+IQHpwAgC/DjGaF1MS/4NFvA=
+
+Name: lombok/patcher/scripts/WrapReturnValuesScript$1.SCL.lombok
+SHA1-Digest: f2nB7XtVNFdBpAl9z5ffM2R5lJg=
+
+Name: META-INF/services/lombok.installer.IdeFinder
+SHA1-Digest: /J3H1HGIaXdhgJFz8FyFCqUiQ14=
+
+Name: lombok/core/configuration/ConfigurationKey.SCL.lombok
+SHA1-Digest: 3TbhsefiyILu4ilz3tx+LTLUaao=
+
+Name: lombok/core/FieldAugment$1.SCL.lombok
+SHA1-Digest: hSM9rRJPPz6WdVRIgOQPprzX8ac=
+
+Name: res/drawable/abc_list_selector_holo_dark.xml
+SHA1-Digest: Zlmbg+JWzYfCIIOn1SxRANlh8xo=
+
+Name: res/drawable-xxxhdpi-v4/grid_item_star_half_light.png
+SHA1-Digest: P/08iL6yDJ6S/5QTYrJw0nD1w2g=
+
+Name: res/drawable-ldrtl-xhdpi-v17/abc_ic_menu_cut_mtrl_alpha.png
+SHA1-Digest: +/cT3+0N8I+XSw0FPP5O3x2f5g4=
+
+Name: res/layout/notification_template_big_media_custom.xml
+SHA1-Digest: X8po0oM+/eU0gRj66uWB3Z//XGw=
+
+Name: res/drawable-mdpi-v4/abc_text_select_handle_left_mtrl_dark.png
+SHA1-Digest: Osfw11YL10WQkjXxgGt64AbLp0M=
+
+Name: res/drawable-xhdpi-v4/review_star_full_dark.png
+SHA1-Digest: wbNML/cqvLFeKSqewv/17+6TqVE=
+
+Name: res/drawable-xhdpi-v4/lb_ic_shuffle.png
+SHA1-Digest: vRUNKAOSGxTmIXoh+OxUB+NdJf4=
+
+Name: lombok/javac/apt/Javac6BaseFileObjectWrapper.SCL.lombok
+SHA1-Digest: ntbllgMTUprq93iOXaMCbcVghlw=
+
+Name: res/drawable/abc_ratingbar_small_material.xml
+SHA1-Digest: gaRS2sbjCfcJo3xOrkhIdr9XwZg=
+
+Name: res/drawable-xhdpi-v4/ic_update_all_dark.png
+SHA1-Digest: zBzyULz0dqk8JxmBaP12X4J8dbo=
+
+Name: lombok/delombok/FormatPreferenceScanner$1.SCL.lombok
+SHA1-Digest: uYm7jodSDSO0lJa+C5ithDtWUvo=
+
+Name: res/animator/lb_guidedstep_slide_up.xml
+SHA1-Digest: nSEbRsJhrNlv5zhdDc9q+r8mdXU=
+
+Name: org/objectweb/asm/FieldWriter.SCL.lombok
+SHA1-Digest: hH+7DSdAZ/0c3QSRgJyzmHkGcJU=
+
+Name: res/drawable-xxhdpi-v4/ic_user_light.png
+SHA1-Digest: NNNBHVtf5JXCwyIPxk24LQ/ThU8=
+
+Name: res/drawable-xhdpi-v4/ic_arrow_down_light.png
+SHA1-Digest: wCjqouCa70YRzRXUO5rBe4xzPQM=
+
+Name: lombok/patcher/Symbols.SCL.lombok
+SHA1-Digest: OjVqhkK/9NZt9lZUv3U2Pp6Bqo8=
+
+Name: res/drawable/abc_spinner_textfield_background_material.xml
+SHA1-Digest: KMQrPyYxMhzlBR7r9rBnvPjhGaQ=
+
+Name: res/drawable-hdpi-v4/com_facebook_tooltip_blue_topnub.png
+SHA1-Digest: rc9sL34YwG4YHm2M4ug0VnF2mMU=
+
+Name: lombok/core/LombokNode.SCL.lombok
+SHA1-Digest: pJiGK20TMLHjuqNPVqSNLTRPfkM=
+
+Name: com/zwitserloot/cmdreader/Shorthand.SCL.lombok
+SHA1-Digest: Jz81n2bIs95UKIqJ+DGx1z/f4ac=
+
+Name: lombok/javac/apt/MessagerDiagnosticsReceiver.SCL.lombok
+SHA1-Digest: pSLAK0SbLpEi/wkVFig9tKyho04=
+
+Name: Class50/lombok/launch/PatchFixesHider$Util.SCL.lombok
+SHA1-Digest: g/YKaNE7RKfdwhsnw0eKPcD9g8Q=
+
+Name: lombok/core/AgentLauncher$EclipsePatcherInfo.SCL.lombok
+SHA1-Digest: nfeC+2UKr0lJkOnHKFQbVxkMf60=
+
+Name: res/drawable-xhdpi-v4/ic_warning_white_48dp.png
+SHA1-Digest: 0ErgWV0jE2CsL+Mz4RzWQsJy/4I=
+
+Name: lombok/installer/InstallerGUI$5.SCL.lombok
+SHA1-Digest: 3GrCZl5EVVZCZegW9OlmZvFdtZI=
+
+Name: lombok/javac/handlers/JavacSingularsRecipes$SingularData.SCL.lom
+ bok
+SHA1-Digest: ao24qNRUKAgEM31NNWf9Wj2U/MY=
+
+Name: res/drawable-mdpi-v4/ic_badge_warning.png
+SHA1-Digest: DaC+T1CwTdpoCBBtGtkosGgBd+8=
+
+Name: lombok/eclipse/agent/PatchDelegatePortal$Reflection.SCL.lombok
+SHA1-Digest: MEWZcwr8nhzVyt6p9UgKEFHvz0I=
+
+Name: res/anim/custom.xml
+SHA1-Digest: nwdF2wtfztYkK7wPbxrm9wZi4uM=
+
+Name: res/drawable-xhdpi-v4/abc_btn_check_to_on_mtrl_015.png
+SHA1-Digest: i6pCyKNDkCGzNzTp71ixAq/8VCM=
+
+Name: res/layout/lb_guidedbuttonactions.xml
+SHA1-Digest: pv1cJZkiLJ22wMNbigvAz9UoKdo=
+
+Name: lombok/eclipse/handlers/HandleSneakyThrows$1.SCL.lombok
+SHA1-Digest: C3B1SG+u9RXIwxsVVm1W7BeEbWg=
+
+Name: res/layout/activity_logout.xml
+SHA1-Digest: ynmQ7jj8rJdENIPpcbU89nEafao=
+
+Name: assets/crashlytics-build.properties
+SHA1-Digest: mdPhTNmBcP62yDjjhsAACElIUGQ=
+
+Name: org/objectweb/asm/tree/ClassNode.SCL.lombok
+SHA1-Digest: piVAUGeNufQjixozjKFr8ZYjs80=
+
+Name: lombok/javac/handlers/JavacHandlerUtil$MemberExistsResult.SCL.lo
+ mbok
+SHA1-Digest: /u4qlNJ6BWynJ7/70l73MdGG3kU=
+
+Name: lombok/eclipse/handlers/HandleWither$1.SCL.lombok
+SHA1-Digest: rYq6TZjmz5/QtrdVIGEDlNUIr/Q=
+
+Name: lombok/eclipse/agent/PatchVal$Reflection.SCL.lombok
+SHA1-Digest: 3BbON0Am7H427pb8AJ/X3BYbmHU=
+
+Name: lombok/eclipse/agent/PatchExtensionMethod$PostponedError.SCL.lom
+ bok
+SHA1-Digest: hL+ShOjrIRfNbWvs0ozQ1j8ZTDM=
+
+Name: res/drawable-xxhdpi-v4/lb_in_app_search_shadow_focused.9.png
+SHA1-Digest: 4+0al4rf7byGEjajGmB/amjBqgA=
+
+Name: res/drawable-xxhdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png
+SHA1-Digest: kBG1gtv3r0AKtRMQRJeeGdtStSk=
+
+Name: res/drawable/ic_account_normal.png
+SHA1-Digest: vvJp3656VmaNNVUxt+RroOU7A8E=
+
+Name: res/drawable/common_google_signin_btn_text_dark.xml
+SHA1-Digest: 0n/tSK8PN4vApc6getK9gHUxlls=
+
+Name: res/drawable-mdpi-v4/ic_person_dark.png
+SHA1-Digest: wpAdDaDPwEqKDgVKB5ZI3LGPN84=
+
+Name: org/objectweb/asm/tree/JumpInsnNode.SCL.lombok
+SHA1-Digest: 3MltdH8v9eZUxzWdXviU/hvMArc=
+
+Name: res/layout/com_facebook_login_fragment.xml
+SHA1-Digest: XNMlni4gHyf7vTlR8xopTYcZ3Dk=
+
+Name: lombok/core/debug/HistogramTracker.SCL.lombok
+SHA1-Digest: eZXZmdiG3xLDhqn/UaFUHaYUUsQ=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_text_dark_pressed.
+ 9.png
+SHA1-Digest: q0cFR5EsIwskfG/BKnFT3jGVHFk=
+
+Name: res/drawable-mdpi-v4/com_facebook_profile_picture_blank_square.p
+ ng
+SHA1-Digest: TNhkltiU+9wUPiQ+wKiTnXqN5kA=
+
+Name: lombok/core/configuration/ConfigurationResolverFactory.SCL.lombo
+ k
+SHA1-Digest: pbYaQpAzWvpn+1eVBp3/aBXloXc=
+
+Name: lombok/javac/handlers/JavacResolver$2.SCL.lombok
+SHA1-Digest: hMVtp3O4+MmBRs98+z4AMAcWofc=
+
+Name: lombok/installer/InstallerGUI$6$2.SCL.lombok
+SHA1-Digest: K2Grf/IlIqHjLKAuTOPTPogtK2Y=
+
+Name: res/transition-v21/lb_browse_enter_transition.xml
+SHA1-Digest: BosjsAP0TYcT5aheCV0ZLXLJBvE=
+
+Name: res/drawable-xxxhdpi-v4/comment_star_full.png
+SHA1-Digest: yn2EaDRKj3vbeaTsIbyAzzN6TT4=
+
+Name: res/drawable/com_facebook_favicon_blue.xml
+SHA1-Digest: +XZ1tGdebLzzSO6AuzqkYR0yPVI=
+
+Name: org/objectweb/asm/Context.SCL.lombok
+SHA1-Digest: T8RAdAbsp0GSjk46lLZ95/eZK+Q=
+
+Name: res/drawable-xxxhdpi-v4/abc_ic_menu_paste_mtrl_am_alpha.png
+SHA1-Digest: bvkSnzG+4r12dRWJRd9DLrqCzfU=
+
+Name: res/drawable/placeholder_288x288.png
+SHA1-Digest: m3TpfTnDig9s3ubYzQQrJP3xxcg=
+
+Name: lombok/patcher/PatchScript$3.SCL.lombok
+SHA1-Digest: WR91C3gYQJ2VUlBbQ6qbirFQj5Y=
+
+Name: res/drawable-hdpi-v4/abc_text_select_handle_left_mtrl_dark.png
+SHA1-Digest: Vgi5sEfMVSyu0nd6WWsvBST1nxk=
+
+Name: res/drawable-xhdpi-v4/abc_scrubber_track_mtrl_alpha.9.png
+SHA1-Digest: MtrqRaF9hHgDajQUiUZsdukbh0o=
+
+Name: lombok/core/configuration/StringConfigurationSource$1.SCL.lombok
+SHA1-Digest: YahBEwCgO2WGB9AgBxAB325fXYQ=
+
+Name: res/drawable/abc_btn_default_mtrl_shape.xml
+SHA1-Digest: 9Y89It9Dlu1GMPXlxNkugmFASVQ=
+
+Name: res/drawable-mdpi-v4/ic_person_light.png
+SHA1-Digest: pHfnM154PKn3eWGWy8TRFSPO2Y4=
+
+Name: res/drawable-mdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png
+SHA1-Digest: e//ti7f9UjoZyXMyT5IRTahD3PQ=
+
+Name: lombok/core/configuration/ConfigurationKeysLoader.SCL.lombok
+SHA1-Digest: 0ZlxXtNN5VCK8o6FJiV6J/W8Pdo=
+
+Name: res/drawable-mdpi-v4/ic_thumbsup_dark.png
+SHA1-Digest: KR7G3SDJ0JxkX7jhKbVcX7zp4to=
+
+Name: res/drawable-xxxhdpi-v4/ic_person_light.png
+SHA1-Digest: Nk/e09hO5mt1Q7gYpkyOCGDoCi4=
+
+Name: lombok/eclipse/handlers/EclipseHandlerUtil.SCL.lombok
+SHA1-Digest: DawSQ/piHcbXL+Wg7Rp3nGIlbss=
+
+Name: res/drawable/ic_apps_dark.png
+SHA1-Digest: tmdPO7L9bgYSwZ0nVReR3bFvJqk=
+
+Name: res/drawable-xhdpi-v4/abc_btn_check_to_on_mtrl_000.png
+SHA1-Digest: ivpLQ63tfOD0ISnUmDRNp3o0jBk=
+
+Name: lombok/javac/handlers/HandleSynchronized.SCL.lombok
+SHA1-Digest: tg/Z6/AvRz0vQO64nusCdiNMPHc=
+
+Name: res/drawable-xxhdpi-v4/messenger_button_send_round_shadow.png
+SHA1-Digest: 4vkAj22baK382YRIPtDPnSmlUQg=
+
+Name: res/drawable-mdpi-v4/com_facebook_tooltip_blue_background.9.png
+SHA1-Digest: catelxgP4Vurpy+V7+L3PNxSwKk=
+
+Name: res/layout/layout_comment_row.xml
+SHA1-Digest: 6lchXE/+M0BYpFPXk62PUKM5PQU=
+
+Name: res/drawable-xhdpi-v4/common_full_open_on_phone.png
+SHA1-Digest: DFef/yan8ly1VCWwCwiTc+Z/RHQ=
+
+Name: res/layout/notification_template_big_media_narrow.xml
+SHA1-Digest: ZEv3q/recG1H/Gr759YUq5sRf5Q=
+
+Name: res/drawable-hdpi-v4/com_facebook_button_like_icon_selected.png
+SHA1-Digest: S+6IL6g0+6QMZHEwW/kXRPMz/yA=
+
+Name: res/drawable/abc_seekbar_tick_mark_material.xml
+SHA1-Digest: pzdeXxAWV84AlqtAGcyiGKlJIus=
+
+Name: lombok/bytecode/PostCompilerApp$CmdArgs.SCL.lombok
+SHA1-Digest: mDyf7QeuFhvV6WZ/SfVMYkGTBw0=
+
+Name: res/layout/lb_media_list_header.xml
+SHA1-Digest: Sz3QdOxv4p0uqdHJGyUJ3vfy618=
+
+Name: res/drawable-xxhdpi-v4/abc_ic_star_half_black_16dp.png
+SHA1-Digest: EikVyBT5I7pmbJO2k8qF0V5hUc0=
+
+Name: lombok/javac/handlers/HandleGetter.SCL.lombok
+SHA1-Digest: 5U5Fb4QiSUl0j0OhMduNP2wov7s=
+
+Name: res/drawable/ic_myapps_partners_light.png
+SHA1-Digest: V11uLh0MASDthjA5CaCKtrsN5Ys=
+
+Name: res/drawable/ic_myapps_1_light.png
+SHA1-Digest: G/hfBtkvl1b6umsIOQ7OKkYkGIM=
+
+Name: res/drawable-xhdpi-v4/ic_plusone_medium_off_client.png
+SHA1-Digest: q6jQidgK9UdUYU5UYJX6hPbbXOM=
+
+Name: res/drawable-xxhdpi-v4/lb_ic_actions_right_arrow.png
+SHA1-Digest: SBMHzL2ssK8VX/VDFg+QsSi2Low=
+
+Name: lombok/javac/handlers/HandleSetter.SCL.lombok
+SHA1-Digest: JYerLcJBvAs62Cl3qApNUd0Gxw4=
+
+Name: res/layout/lb_header.xml
+SHA1-Digest: TpnVneYSZgTBCYVUXZQO/49Htmo=
+
+Name: lombok/installer/InstallerGUI$JHyperLink.SCL.lombok
+SHA1-Digest: +a4tpxoYtX6FUmVOFC1oBD9oH5A=
+
+Name: lombok/installer/eclipse/EclipseFinder.SCL.lombok
+SHA1-Digest: PwM7+EWg5kepevx6QfbtjCFdHxA=
+
+Name: lombok/installer/InstallException.SCL.lombok
+SHA1-Digest: 51OcJxnnticgLwoW/BhrEofcQew=
+
+Name: res/drawable-xhdpi-v4/messenger_bubble_small_blue.png
+SHA1-Digest: H5xdZrIwVDvmAfKw5d22VSPPbxU=
+
+Name: res/drawable-xxxhdpi-v4/ic_pointer.png
+SHA1-Digest: cZO01KFB4PjYuuaa+yKAxDe/YeA=
+
+Name: res/layout/lb_image_card_view_themed_title.xml
+SHA1-Digest: CKLm9z8421CO+8L06lb2eQd2Szk=
+
+Name: org/objectweb/asm/tree/LabelNode.SCL.lombok
+SHA1-Digest: V1p6QFEuqfQdHsTYl9qaG29fqXY=
+
+Name: lombok/core/runtimeDependencies/CreateLombokRuntimeApp$Fail.SCL.
+ lombok
+SHA1-Digest: aA4Gt1Gi80JyOgqC8fLjigpGVJ8=
+
+Name: res/drawable/selectable_item_background_light.xml
+SHA1-Digest: k72bhHxIfUiNhHuXX5CbNfSTS68=
+
+Name: res/drawable-mdpi-v4/ic_google_dark.png
+SHA1-Digest: jMn8VFa4xVLTBEJQq6QKtS4MG6E=
+
+Name: res/drawable-mdpi-v4/messenger_bubble_large_white.png
+SHA1-Digest: j6WOr4nTi+vJnHnUpzxbnw+3hX0=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_text_light_normal.
+ 9.png
+SHA1-Digest: zgte2j1HJORn1wmz6Tfql3ZhrSw=
+
+Name: res/drawable-xxxhdpi-v4/ic_gamepad.png
+SHA1-Digest: IE3AHUi1LhrIxrfVEmQWi04JfC0=
+
+Name: lombok/core/debug/ProblemReporter$EclipseWorkspaceLogger.SCL.lom
+ bok
+SHA1-Digest: HlMKTfiyiH0MDrrsVh0H0APHL1Y=
+
+Name: lombok/core/AnnotationProcessor$ProcessorDescriptor.SCL.lombok
+SHA1-Digest: 0nSkSS8IX/bFiLWGg41KQE/s6X4=
+
+Name: res/color/abc_primary_text_disable_only_material_dark.xml
+SHA1-Digest: laYeVciwj7bw2gRap5Jr2oFkDEE=
+
+Name: res/drawable-mdpi-v4/ic_thumbsdown_dark.png
+SHA1-Digest: 7CLsHO2fJBOQYk4izoXAfGm5wFY=
+
+Name: res/drawable-xxhdpi-v4/ic_more.png
+SHA1-Digest: L9QuIUDWr5tvpVT6+mgBDvTXl/8=
+
+Name: res/drawable-mdpi-v4/ic_info_outline_white_48dp.png
+SHA1-Digest: 1mh0wksHhNx24g6YWFLlP/vBCKE=
+
+Name: res/drawable-xxhdpi-v4/grid_item_star_half_light.png
+SHA1-Digest: QQRZi/P2vWaaKBXrArjYHuVR4bw=
+
+Name: lombok/javac/handlers/JavacHandlerUtil$2.SCL.lombok
+SHA1-Digest: /1sR5HQX3mo2thEtw/XYog/dWyA=
+
+Name: res/drawable-xxhdpi-v4/abc_ic_star_black_16dp.png
+SHA1-Digest: 1y+vuoD2qUEyG9rLg5RKbDNziXo=
+
+Name: res/layout/lb_control_button_primary.xml
+SHA1-Digest: lAPNyQWF94oyNIPQ5Fa4cQViCz0=
+
+Name: lombok/javac/apt/LombokProcessor$1.SCL.lombok
+SHA1-Digest: MdQlIsvWwN/AVyxRhX4i2vDub8g=
+
+Name: lombok/eclipse/handlers/EclipseHandlerUtil$FieldAccess.SCL.lombo
+ k
+SHA1-Digest: FRkRjbuHwPrvLQEZIE429FyzLUU=
+
+Name: res/drawable-hdpi-v4/lb_in_app_search_shadow_focused.9.png
+SHA1-Digest: VN162dFg99gTYNc0UmzHY0A8BcY=
+
+Name: res/drawable/ic_myapps_partners_3_dark.png
+SHA1-Digest: 5mpahPo4gtei5u3J061pqjLl50s=
+
+Name: com/zwitserloot/cmdreader/Requires.SCL.lombok
+SHA1-Digest: Es9RSoyaPRYtUrFv/0qRrQDjtjc=
+
+Name: res/drawable-xhdpi-v4/ic_person_dark.png
+SHA1-Digest: 0tCshRjOct1hU8JiATK4c+4B+bw=
+
+Name: res/drawable-mdpi-v4/ic_notification.png
+SHA1-Digest: IzVPljdbRO82Sq+M7ZyttnMNBk4=
+
+Name: lombok/eclipse/handlers/HandleExtensionMethod.SCL.lombok
+SHA1-Digest: o3z7c5nqZTugMFN3gtgJTe5wYfo=
+
+Name: lombok/patcher/PatchScript$3$1.SCL.lombok
+SHA1-Digest: LHxNA5vXZp1peNwPTCqJk8n/560=
+
+Name: res/drawable-xxhdpi-v4/ic_pencil_light.png
+SHA1-Digest: T2V348TVREpfUFbYtwNpoTI97Z8=
+
+Name: lombok/eclipse/handlers/HandleLog$1.SCL.lombok
+SHA1-Digest: bB0rYs07wKugw7iTeLQkACEQxrE=
+
+Name: lombok/patcher/scripts/ExitFromMethodEarlyScript.SCL.lombok
+SHA1-Digest: bU5oQPWiPeW5vjcvX1fl5//WUzc=
+
+Name: res/drawable/abc_cab_background_top_material.xml
+SHA1-Digest: gLHAZPEH/WYlWCNIPwRV1Ypbx70=
+
+Name: res/transition-v21/lb_title_out.xml
+SHA1-Digest: 2lsV/YL0Ummu4NDjZagswdGQ1gw=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_icon_light_disabl
+ ed.9.png
+SHA1-Digest: V3e9Fl537skkuNM50YXSITM9hP4=
+
+Name: res/drawable-xxhdpi-v4/com_facebook_button_like_icon_selected.pn
+ g
+SHA1-Digest: ANV8xGc0Maw3lw/rIOUQ4VjBDsM=
+
+Name: res/drawable-mdpi-v4/ic_user_light.png
+SHA1-Digest: IFddO5Bve2QTREXQvZwgwTjensU=
+
+Name: res/animator/lb_playback_description_fade_out.xml
+SHA1-Digest: DisfjiSy9tVzUxBoDRo5ji65grU=
+
+Name: lombok/bytecode/PreventNullAnalysisRemover$1.SCL.lombok
+SHA1-Digest: ZKsorruWxTrjg0s7MUNg6wSOx08=
+
+Name: lombok/eclipse/handlers/HandleEqualsAndHashCode.SCL.lombok
+SHA1-Digest: 9mRZ/PLDtq9kqv3ibqgOX4gB8Pk=
+
+Name: AUTHORS
+SHA1-Digest: t7isq6b51A8EtTRQ+3FpcsOSMY8=
+
+Name: res/raw/lb_voice_failure.ogg
+SHA1-Digest: xYfzu/2L255HDPnjNl9Ba5XhUQI=
+
+Name: res/drawable-nodpi-v4/ic_review_dark.png
+SHA1-Digest: F+cB92gPGZL5Lv4BwnLryTgG5EU=
+
+Name: res/drawable-mdpi-v4/abc_ic_star_half_black_16dp.png
+SHA1-Digest: LJhGIJ9ykH+SLTXwcnjoa1J97NE=
+
+Name: res/drawable-xhdpi-v4/review_grid_item_star_full_dark.png
+SHA1-Digest: pMqyqGv+p/b22tTEBtXZKkoZiYU=
+
+Name: res/layout/lb_image_card_view_themed_content.xml
+SHA1-Digest: Vps/VqpHhKSQ+UCvSPiQLsqc9m4=
+
+Name: lombok/javac/JavacTreeMaker$TreeTag.SCL.lombok
+SHA1-Digest: Ioebv9BO5y5Nxu5GKDrvJJfUaas=
+
+Name: res/layout/lb_control_bar.xml
+SHA1-Digest: KLqxU6BfKKIS+xcDlZ+OIGEOu6w=
+
+Name: res/drawable-xxxhdpi-v4/abc_text_select_handle_left_mtrl_light.p
+ ng
+SHA1-Digest: sbqUAnAP9Ic0aSxtt345LLubAZ0=
+
+Name: lombok/javac/java8/CommentCollectingParserFactory.SCL.lombok
+SHA1-Digest: E+LyC0iGEdnvtPskbfhV0mQq88Q=
+
+Name: res/drawable-hdpi-v4/abc_cab_background_top_mtrl_alpha.9.png
+SHA1-Digest: J10MbRypNxo+JeKfGf61OMkWgdY=
+
+Name: res/drawable/abc_ic_ab_back_material.xml
+SHA1-Digest: Ae58lKhpY/Lw04zNu6cdUUCnIFY=
+
+Name: res/drawable-hdpi-v4/ic_person_add_light.png
+SHA1-Digest: MClVfS3n5GTge2zUZ8pNkN82uHQ=
+
+Name: lombok/eclipse/agent/EclipsePatcher$1.SCL.lombok
+SHA1-Digest: ME/PsVdFvTB2TaPQRqGr4uhgU9I=
+
+Name: res/animator/lb_onboarding_start_button_fade_out.xml
+SHA1-Digest: 8HXW54cuQPurx7vtPwJvTOST3zU=
+
+Name: res/drawable-mdpi-v4/grid_item_star_full_light.png
+SHA1-Digest: +MnZBuQ4fags2d7Xy0L5uFTbx1s=
+
+Name: res/layout-v21/fragment_guided_signup.xml
+SHA1-Digest: RnF1KOCpR5MpKHS68KZh5kIKayw=
+
+Name: res/drawable-xxxhdpi-v4/ic_clear_white_48dp.png
+SHA1-Digest: sPvKxZCGR8bbHN9PSfpyi0lXwRQ=
+
+Name: res/drawable-hdpi-v4/messenger_bubble_large_white.png
+SHA1-Digest: +UtsZZHkIWKCsrcwfaJU+nnjrKg=
+
+Name: res/drawable-xxhdpi-v4/ic_thumbsdown_dark.png
+SHA1-Digest: +KpKUc8ni4L1RN8hAXrHC0WJzcg=
+
+Name: org/objectweb/asm/commons/LocalVariablesSorter.SCL.lombok
+SHA1-Digest: 82gNX4ThF0FyNizvrYtFFD/JCJ4=
+
+Name: res/drawable/com_facebook_button_background.xml
+SHA1-Digest: Bb8k5oHQoOu2DN8nRnDLVaHv+hc=
+
+Name: lombok/javac/CommentInfo$EndConnection.SCL.lombok
+SHA1-Digest: 41F8osU8Vg6NpKQOqgv/nykpOnw=
+
+Name: res/drawable-mdpi-v4/comment_star_empty.png
+SHA1-Digest: NLkw/SIzJ2y9+6L5UAJ83JH2IKc=
+
+Name: lombok/eclipse/agent/EclipseLoaderPatcher.SCL.lombok
+SHA1-Digest: 4OiWpgaBhMfvxMYHOnOxzBfsscM=
+
+Name: lombok/eclipse/handlers/HandleBuilder$1.SCL.lombok
+SHA1-Digest: 7drKApUqxBWY+GJU8O4J4SJQ0wM=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_text_light_disab
+ led.9.png
+SHA1-Digest: MgWZDNe7Li5Ae6XULZm4fW9SlGo=
+
+Name: res/drawable/star_full_dark.png
+SHA1-Digest: ztHUL9cP9gFqkFrJpoz7YqmFBVQ=
+
+Name: res/drawable-mdpi-v4/ic_person_add_light.png
+SHA1-Digest: IG5OPiiG8kFfDbMQHtv0rWa/e/Y=
+
+Name: res/drawable-xxhdpi-v4/ic_exit_to_app_white_48dp.png
+SHA1-Digest: JC4qF8w52cAzamJligNYQAuOkMc=
+
+Name: res/color/abc_hint_foreground_material_light.xml
+SHA1-Digest: F182LqceNjY1DJo3aiRPJkEAiso=
+
+Name: lombok/patcher/Version.SCL.lombok
+SHA1-Digest: ZqvdZ6+0OCbUBomGvGdZ8xOXebY=
+
+Name: res/layout/fragment_guided_login.xml
+SHA1-Digest: Uef5Ub8AcAa1OpLAwfjgxuOLno8=
+
+Name: res/drawable/review_appview_rating_bar_dark.xml
+SHA1-Digest: Hl/yDbMmdNjBS31Ha/ElDz7fJNA=
+
+Name: res/layout-v21/lb_fullwidth_details_overview_logo.xml
+SHA1-Digest: 6IfYC57pdDREFVODTkxjC3rfLtI=
+
+Name: res/animator/lb_playback_controls_fade_out.xml
+SHA1-Digest: az4QdXcd2S4RJzlE2wFvpWp8fZQ=
+
+Name: res/layout/lb_guidedactions_item.xml
+SHA1-Digest: sYdqTYOPvmra5MruQeVI/WpbwBg=
+
+Name: lombok/core/configuration/NullCheckExceptionType$2.SCL.lombok
+SHA1-Digest: ZmCF3dpXuaEHhW16mWxSWGG7Wvo=
+
+Name: res/drawable-mdpi-v4/ic_update_all_light.png
+SHA1-Digest: JUxwbGX2nyZvY3PLb39v3+z9hOA=
+
+Name: res/layout/fragment_search_base.xml
+SHA1-Digest: r5EKUGcRvRu5i+0oWxCQyrv1+e0=
+
+Name: lombok/core/Main$LicenseApp.SCL.lombok
+SHA1-Digest: fITiQWwVk97kxe2xuq/0DsQUc3g=
+
+Name: res/drawable-xxhdpi-v4/abc_list_focused_holo.9.png
+SHA1-Digest: FsvLP65iWVfEfIkCPXw4wimwY7M=
+
+Name: res/drawable-hdpi-v4/ic_arrow_down_dark.png
+SHA1-Digest: TydkV/an+xvZLf+5LlWoXFr3MMU=
+
+Name: res/drawable-mdpi-v4/abc_ic_menu_paste_mtrl_am_alpha.png
+SHA1-Digest: jnLnSBDt0id1WrhEiz1zra3RW6M=
+
+Name: res/drawable-mdpi-v4/ic_reply_dark.png
+SHA1-Digest: JZLHOwkEn+n2goOXDq1GqCi4gJM=
+
+Name: res/color/common_google_signin_btn_text_dark.xml
+SHA1-Digest: qgadGhaAH+MGkdNQIsDLt2jQX2o=
+
+Name: res/drawable-xhdpi-v4/lb_text_dot_one_small.png
+SHA1-Digest: wcKG/3kzRqy3i+0clGPAnLh89fI=
+
+Name: lib/mips/librealm-jni.so
+SHA1-Digest: jGbOKUSQ7Qd4tyu9Epc2RnoPNg8=
+
+Name: res/drawable-mdpi-v4/grid_item_star_empty_light.png
+SHA1-Digest: EadeDiEYZR51lEU8W5wVjo4Q4DU=
+
+Name: lombok/core/configuration/FileSystemSourceCache$1$1.SCL.lombok
+SHA1-Digest: NCv0FtS8VRbC++rGMwWtlEPgnfo=
+
+Name: res/raw/lb_voice_success.ogg
+SHA1-Digest: rs06RlEzjG3AeTvbSpvU58SUXtU=
+
+Name: lombok/eclipse/agent/PatchExtensionMethodPortal$Reflection.SCL.l
+ ombok
+SHA1-Digest: mzD6CPhtyo4IYGMRwamr//GZfSk=
+
+Name: lombok/delombok/DelombokResult.SCL.lombok
+SHA1-Digest: g6LBVIyCWmQf+HYUZpogr/ISKSY=
+
+Name: res/drawable-ldrtl-xxxhdpi-v17/abc_spinner_mtrl_am_alpha.9.png
+SHA1-Digest: dT9O498/3E1mpkpzpSmdy7tcxxU=
+
+Name: res/drawable-xhdpi-v4/abc_ic_star_half_black_48dp.png
+SHA1-Digest: Mv+KiFiSaa+WMki+npzbbru9CxE=
+
+Name: res/drawable-xhdpi-v4/lb_ic_fast_rewind.png
+SHA1-Digest: 8d2arVZc1WJhpzrih2Q/j7DWZ44=
+
+Name: lombok/javac/Javac6BasedLombokOptions.SCL.lombok
+SHA1-Digest: +IOoo+P8YMBGGXKlMAHYlvRWN1U=
+
+Name: res/drawable-mdpi-v4/ic_gamepad.png
+SHA1-Digest: quS6NYGIg92X6bTbZnrMrP/QRSs=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_icon_light_normal.
+ 9.png
+SHA1-Digest: yvIm6PBIMaQeXjG9OhXxxQ9BlU0=
+
+Name: lombok/eclipse/agent/PatchValEclipse.SCL.lombok
+SHA1-Digest: afrrimev2JCjEdk0mbEogM1UbGE=
+
+Name: lombok/core/configuration/ConfigurationProblemReporter.SCL.lombo
+ k
+SHA1-Digest: uBu/AVUxweqepVveQRZS6slwVzs=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_text_light_pressed
+ .9.png
+SHA1-Digest: l4hOf2PQjAma4dDfgcEDCthD1Ng=
+
+Name: res/layout/abc_popup_menu_item_layout.xml
+SHA1-Digest: BaXkrZnqNjg1y6ZS+kKWVv6rX88=
+
+Name: res/drawable-tvdpi-v4/ic_plusone_medium_off_client.png
+SHA1-Digest: PoINFKIuXVoW30pA5p8wRNMRkm4=
+
+Name: res/drawable/abc_ic_clear_material.xml
+SHA1-Digest: t0ZAA1Tjlz9gUlkLjdTvh3CFV0s=
+
+Name: res/drawable/button_border.xml
+SHA1-Digest: DDfQfWMTZtukOuXueONDgLBB1sY=
+
+Name: lombok/eclipse/handlers/HandleLog$LoggingFramework$1.SCL.lombok
+SHA1-Digest: o+K5tKUhaXxHat3vJMX/+/drGfM=
+
+Name: res/drawable-hdpi-v4/ic_badge_unknown.png
+SHA1-Digest: C3GKhAamhHNeFwipR+B7YL9XymI=
+
+Name: res/drawable/ic_apps_light.png
+SHA1-Digest: LHMOotxNxOohxlFSSfrgN8Mo/EA=
+
+Name: res/drawable-xhdpi-v4/abc_spinner_mtrl_am_alpha.9.png
+SHA1-Digest: EWsVhp6Fuj87sih/RyDRPr/vOxY=
+
+Name: org/objectweb/asm/AnnotationVisitor.SCL.lombok
+SHA1-Digest: exQEO84kjiR8leTjhA0l71sH41I=
+
+Name: res/drawable-hdpi-v4/grid_item_star_half_dark.png
+SHA1-Digest: G95P098Ryu5p01L0yJZrn9wdtuI=
+
+Name: res/drawable-xxxhdpi-v4/ic_user_dark.png
+SHA1-Digest: /ldZv5Y66SHEuGudyWUPsg3qtdY=
+
+Name: res/drawable-mdpi-v4/review_grid_item_star_half_dark.png
+SHA1-Digest: yHtDf7B3hDYP2yO8KodGH0NCBa0=
+
+Name: lombok/bytecode/PreventNullAnalysisRemover$1PreventNullAnalysisV
+ isitor.SCL.lombok
+SHA1-Digest: VYH03ahNJaXLR3aYjB3Cej4Bzko=
+
+Name: lombok/installer/eclipse/STSLocationProvider$1.SCL.lombok
+SHA1-Digest: KaH6DWeFAcZsC6eYeNJ8WbamwV0=
+
+Name: lombok/installer/InstallerGUI$11$1.SCL.lombok
+SHA1-Digest: qCGuUQWu+rnXi8PtxzQ+9lqpUNI=
+
+Name: lombok/patcher/scripts/WrapperMethodDescriptor.SCL.lombok
+SHA1-Digest: JUujfFl64aA7qINIFqVspnJ0MDE=
+
+Name: lombok/core/configuration/ConfigurationDataType$2.SCL.lombok
+SHA1-Digest: SaUrQigJNhNFlK9ZYl+nbEHuovQ=
+
+Name: res/drawable-xxxhdpi-v4/ic_more.png
+SHA1-Digest: oGX7i8UiI+mIt+v5wwf9PL8fYBQ=
+
+Name: res/animator-v21/lb_playback_bg_fade_in.xml
+SHA1-Digest: DE8NAyY+Cu0J3GehFNXPIbzIs4g=
+
+Name: res/color/abc_tint_default.xml
+SHA1-Digest: V0ZU5zmqTAvHmpkog4BVyASGUGk=
+
+Name: lombok/installer/InstallerGUI$6.SCL.lombok
+SHA1-Digest: LUkzKmqZZOAbN8LLd1ahag8sjz4=
+
+Name: lombok/eclipse/EclipseNode$1.SCL.lombok
+SHA1-Digest: 76z4Jw9mQR7uiF/7uPg44YuNQSo=
+
+Name: res/drawable-xhdpi-v4/com_facebook_tooltip_black_topnub.png
+SHA1-Digest: TvQIgYh571qqiZ0ikboQehJyQ/g=
+
+Name: lombok/core/configuration/FileSystemSourceCache$1.SCL.lombok
+SHA1-Digest: jMqGkJ2rU0eVxdgjhtUtZju/xJk=
+
+Name: lombok/core/DiagnosticsReceiver.SCL.lombok
+SHA1-Digest: h8YIIFYxNKtAatM3pkQrVY3sSZc=
+
+Name: res/drawable-xxhdpi-v4/ic_badge_unknown.png
+SHA1-Digest: kwx0F2ti+KALBc0xSgeX4vflx28=
+
+Name: lombok/eclipse/handlers/singulars/EclipseGuavaTableSingularizer.
+ SCL.lombok
+SHA1-Digest: zINpGeZgmPPmfZIARSdb6h5UB6k=
+
+Name: res/drawable-hdpi-v4/grid_item_star_full_light.png
+SHA1-Digest: nNG2YsHY+a4RlMsTXpUc4WXyE1U=
+
+Name: res/drawable-hdpi-v4/review_grid_item_star_half_dark.png
+SHA1-Digest: 8gP3eFeUjr6r/v1lwjTgJbqWQwg=
+
+Name: lombok/eclipse/handlers/HandleVal.SCL.lombok
+SHA1-Digest: lGHGqToys52mVw8RT6kQ0Pes9ZE=
+
+Name: res/drawable-mdpi-v4/abc_ic_star_black_16dp.png
+SHA1-Digest: h+GglN330bwjpagOTZFJ9KD8WhY=
+
+Name: res/drawable/star_half_dark.png
+SHA1-Digest: GL9t487OPLtIcy7sQacQPJq7R4U=
+
+Name: lombok/installer/InstallerGUI$7.SCL.lombok
+SHA1-Digest: mHZkfD5nJIJjH7uIOI7MrWIW2iU=
+
+Name: res/drawable-xhdpi-v4/abc_textfield_search_activated_mtrl_alpha.
+ 9.png
+SHA1-Digest: 3u3fLmehvZBhy/5ikwcph94VGWM=
+
+Name: lombok/javac/handlers/HandleData.SCL.lombok
+SHA1-Digest: M01LmZf9E2BgpSXCIpTmABUVbcc=
+
+Name: res/transition-v21/lb_shared_element_enter_transition.xml
+SHA1-Digest: fnF3Z8Q8dJXZcb1XAXJhKXLqEGY=
+
+Name: res/layout/lb_image_card_view_themed_badge_left.xml
+SHA1-Digest: F3jCYiYQtJ67Ej0Lxr5Bo7bJkLA=
+
+Name: res/drawable-hdpi-v4/ic_pencil_dark.png
+SHA1-Digest: zr7MQJvFhIeQeUEbJqOkRhRVi9g=
+
+Name: res/drawable-xhdpi-v4/lb_text_dot_two_small.png
+SHA1-Digest: okumPVWHNQZtxGiMPxEzTMiSFeg=
+
+Name: res/drawable-xxxhdpi-v4/ic_badge_warning.png
+SHA1-Digest: r2YOxAj1NAl07VGDhyrIAe9eymw=
+
+Name: res/drawable-hdpi-v4/ic_facebook_light.png
+SHA1-Digest: pK4pXPSlXjKiUEhBMraliLaM2gg=
+
+Name: res/transition-v21/lb_browse_entrance_transition.xml
+SHA1-Digest: +q+kZwhM52zLMuiMFxjSec1WX0M=
+
+Name: res/drawable/ic_myapps_partners_2_light.png
+SHA1-Digest: NI2J08KYQSs/VLIl2xiZKlAqvGA=
+
+Name: lombok/eclipse/handlers/HandleConstructor$HandleNoArgsConstructo
+ r.SCL.lombok
+SHA1-Digest: gdcMnIR2BoaBNCBWQvS567Y6LLw=
+
+Name: lombok/patcher/scripts/ScriptBuilder.SCL.lombok
+SHA1-Digest: cFuIbklz15zF0M1l+JAQUDTu8Q8=
+
+Name: res/xml/authenticator.xml
+SHA1-Digest: 69469ZrIay2xg7Bl8aIH8BRQmA4=
+
+Name: res/drawable-hdpi-v4/ic_email_light.png
+SHA1-Digest: lEHRS24HOGLFeVJhr7uo67K3kiE=
+
+Name: res/drawable-xhdpi-v4/banner.png
+SHA1-Digest: DlZcyzO/F+tlOdBdvu49Y2VxlCc=
+
+Name: lombok/core/GuavaTypeMap.SCL.lombok
+SHA1-Digest: jHVqH1lO2GFM22MXBEoIXnfNEGQ=
+
+Name: res/drawable-mdpi-v4/com_facebook_close.png
+SHA1-Digest: mMIYL6dajEsmnw3NkOJEn1pJC8o=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_icon_dark_normal.9
+ .png
+SHA1-Digest: b9G5LhyMfLbYSUqr6XnKfPsGw70=
+
+Name: lombok/core/debug/FileLog$1.SCL.lombok
+SHA1-Digest: VYs6UMtC9iK0XQzzPT47ZAZnz0Y=
+
+Name: res/drawable/grid_item_rating_bar_light.xml
+SHA1-Digest: 5KDn+ojjrKeJaiIvf1wSBD9cCNM=
+
+Name: org/objectweb/asm/tree/LocalVariableAnnotationNode.SCL.lombok
+SHA1-Digest: iSjvszFpk6x4l7YpAAMHVbYFivs=
+
+Name: Class50/lombok/launch/PatchFixesHider$PatchFixes.SCL.lombok
+SHA1-Digest: XFrLoM5f8C8CEu96jrlJqwICVLw=
+
+Name: res/drawable-xxhdpi-v4/comment_star_empty.png
+SHA1-Digest: MVSR3uzUyu9waqpIXY+HySDfWGo=
+
+Name: lombok/patcher/scripts/ScriptBuilder$WrapReturnValueBuilder.SCL.
+ lombok
+SHA1-Digest: +Xn24V8+050UKp42/AaX5i1F0RE=
+
+Name: res/drawable-hdpi-v4/review_grid_item_star_full_light.png
+SHA1-Digest: H6L+4AM6QoI6dCbp71KGhT2bbg8=
+
+Name: lombok/eclipse/handlers/HandleConstructor$HandleAllArgsConstruct
+ or.SCL.lombok
+SHA1-Digest: i19ud4Hmj/DC5YfcsmHZJ8ajrsI=
+
+Name: lombok/eclipse/handlers/HandleSneakyThrows.SCL.lombok
+SHA1-Digest: BYdM+k+LxNjrBjgCuJxoHp6XjP0=
+
+Name: lombok/eclipse/handlers/HandleConstructor$HandleRequiredArgsCons
+ tructor.SCL.lombok
+SHA1-Digest: 813chKzOw10+Wa2GqHOsTzU6EGM=
+
+Name: lombok/patcher/PatchScript$1.SCL.lombok
+SHA1-Digest: Vv8YmdClJcCyqTDUNHDXGyLOdZ4=
+
+Name: res/drawable-ldrtl-xhdpi-v17/abc_spinner_mtrl_am_alpha.9.png
+SHA1-Digest: xzR4QYhDLijnhAqvCWT+8WMmqNQ=
+
+Name: res/drawable-xxhdpi-v4/abc_ic_menu_paste_mtrl_am_alpha.png
+SHA1-Digest: ZqCBR70J+G8APLB6odEE4sbBMrY=
+
+Name: res/layout/layout_image_fullscreen.xml
+SHA1-Digest: L21NdHBPSwM6usSsJRMh9CihptE=
+
+Name: res/layout/com_facebook_tooltip_bubble.xml
+SHA1-Digest: LiaOxWStjGHlAaQRhqWHBKMylK0=
+
+Name: res/drawable-xhdpi-v4/abc_list_longpressed_holo.9.png
+SHA1-Digest: C4a5xmVEzcIJxede0Urh0qZwCmg=
+
+Name: res/transition-v21/lb_vertical_grid_entrance_transition.xml
+SHA1-Digest: rxIy3guTLA7Rf+SK3X5JEuJUkxk=
+
+Name: res/drawable-hdpi-v4/ic_pencil_light.png
+SHA1-Digest: J36EAcrX/lpNyZn5Pb1ukCzToqE=
+
+Name: res/drawable-xxxhdpi-v4/ic_gmshard.png
+SHA1-Digest: zylXo4DiXNKMITlPBkG/SJeH/1k=
+
+Name: res/drawable-xxhdpi-v4/ic_thumbsdown_light.png
+SHA1-Digest: drlfKn1RM4TFuOaFeWkFLo1+BzE=
+
+Name: res/drawable-mdpi-v4/abc_ic_menu_copy_mtrl_am_alpha.png
+SHA1-Digest: O6eAL2M6qoFDRV9peChQYqmfUZk=
+
+Name: res/drawable-ldrtl-xhdpi-v17/abc_ic_menu_copy_mtrl_am_alpha.png
+SHA1-Digest: gHqcnosKJ3hj1qyF5PECFPe1Z9A=
+
+Name: res/drawable/notification_tile_bg.xml
+SHA1-Digest: rwHWbk9wTVQQvEZjOAT6/4e91cc=
+
+Name: lombok/patcher/StackRequest.SCL.lombok
+SHA1-Digest: sYqo/TbmemJayeBrIKfRwCPuQ74=
+
+Name: lombok/eclipse/handlers/HandleData.SCL.lombok
+SHA1-Digest: 0IOdZN1MvIk+Ls5ETh6AR81IpH8=
+
+Name: lib/x86_64/librealm-jni.so
+SHA1-Digest: URwlUXA303P3t2OqMN8Dwexeh/A=
+
+Name: res/drawable/abc_btn_colored_material.xml
+SHA1-Digest: c1kBk3kYH1Q2Zf0o2yN8Btg8MFI=
+
+Name: res/drawable-mdpi-v4/abc_scrubber_control_off_mtrl_alpha.png
+SHA1-Digest: u6bTvtbDXJXOGa13pLv0kzefZXk=
+
+Name: res/drawable-xhdpi-v4/com_facebook_close.png
+SHA1-Digest: 8KOiYoUMNvNT+KUY8NKOPRHipzE=
+
+Name: Class50/lombok/eclipse/agent/EclipseLoaderPatcherTransplants.SCL
+ .lombok
+SHA1-Digest: JaoPxVFX7mOVFZAXpiFUGQsI+PM=
+
+Name: res/drawable-mdpi-v4/abc_ab_share_pack_mtrl_alpha.9.png
+SHA1-Digest: deH5E0yKjBo6CYdnvx70e1ZcVb4=
+
+Name: res/color/abc_hint_foreground_material_dark.xml
+SHA1-Digest: TcwAewqq4tcxb+k5oqINeMd6CRY=
+
+Name: lombok/installer/eclipse/STSLocationProvider.SCL.lombok
+SHA1-Digest: l2LTV2A5mXBzX9oyk8s6+D5wV+A=
+
+Name: lombok/javac/handlers/JavacHandlerUtil$CopyJavadoc_8$1.SCL.lombo
+ k
+SHA1-Digest: 6pY+7s4K4KgNcoAevUrYHAvJqGQ=
+
+Name: res/drawable-hdpi-v4/abc_text_select_handle_right_mtrl_light.png
+SHA1-Digest: 0Gfqa0wEfQSI0mKJkwlXlJWSicQ=
+
+Name: lombok/patcher/TransplantMapper.SCL.lombok
+SHA1-Digest: zUojrdth2nW94ZoSQvDLLp9QKDw=
+
+Name: res/drawable-mdpi-v4/lb_ic_in_app_search.png
+SHA1-Digest: 3ByO0DzqYPoJrx2TPlePXywAiKw=
+
+Name: lombok/eclipse/handlers/HandleToString$1.SCL.lombok
+SHA1-Digest: 9DWvRcRtchiPAmrDzmLasRMx7lM=
+
+Name: lombok/javac/java7/CommentCollectingScannerFactory$1MyFactory.SC
+ L.lombok
+SHA1-Digest: fJuK2e+eo3tBtiIa8kT8lGzueqk=
+
+Name: res/layout/abc_list_menu_item_icon.xml
+SHA1-Digest: bLtRwe43Xv74OpEBcFxWDNl/DKA=
+
+Name: lombok/eclipse/agent/PatchExtensionMethod.SCL.lombok
+SHA1-Digest: wVRy3OzPrbAkvxN4kchGTmB/98A=
+
+Name: lombok/core/PublicApiCreatorApp$Fail.SCL.lombok
+SHA1-Digest: 59y9Tr0sw+0DjAyPo264IvuhQfE=
+
+Name: res/layout/notification_action.xml
+SHA1-Digest: Rioo0A5DYDOur4fhDK4V8EkGXNg=
+
+Name: res/drawable-xhdpi-v4/abc_scrubber_control_to_pressed_mtrl_005.p
+ ng
+SHA1-Digest: I9s6aQ5VyOLrNo4odqSij549Oyo=
+
+Name: res/drawable-mdpi-v4/ic_badge_unknown.png
+SHA1-Digest: VlLpHKl8yzl+x5bd+tO+ZwkAI/c=
+
+Name: lombok/core/Augments.SCL.lombok
+SHA1-Digest: XPCJd7gEW0R77tgYZ077ImtgyFo=
+
+Name: res/drawable-mdpi-v4/abc_textfield_search_default_mtrl_alpha.9.p
+ ng
+SHA1-Digest: D6dilO+UMcglambujyMOhNbLZuY=
+
+Name: res/drawable-xhdpi-v4/ic_thumbsdown_dark.png
+SHA1-Digest: jVl56rrEfu6IN1Iwh4QEn5y6hL0=
+
+Name: res/layout/video_surface_fragment.xml
+SHA1-Digest: KtKRklkmvBYgj+i9+uNL7PLKkf8=
+
+Name: res/drawable-xxxhdpi-v4/ic_pencil_light.png
+SHA1-Digest: YmatIe7wFRtDOcPxUG1/rpusBN0=
+
+Name: res/drawable-mdpi-v4/abc_scrubber_control_to_pressed_mtrl_005.pn
+ g
+SHA1-Digest: NW/i+ex7+hXHYfPT2kBfhzB79kE=
+
+Name: res/layout/lb_row_media_item_action.xml
+SHA1-Digest: 8vqPeUl+3Mkf7VhO3dB80HGs9aM=
+
+Name: res/layout/item_reviews_comment.xml
+SHA1-Digest: 5FkbOW9SIhhlCcH8qyQ/v+mXuwk=
+
+Name: res/drawable/ic_editors_light.png
+SHA1-Digest: RLSXim4nQtZ8w4aPTVCX1q0/63g=
+
+Name: res/drawable-mdpi-v4/notify_panel_notification_icon_bg.png
+SHA1-Digest: cz2cTpSbxUR34pkCMo3M7a+mSXk=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_icon_dark_pressed.
+ 9.png
+SHA1-Digest: 2phsQPMXg+pfp1ogpbFp5OMTCSM=
+
+Name: res/layout/lb_row_media_item.xml
+SHA1-Digest: Mt088gtr+vwaW7s5YsrEP5MJKzk=
+
+Name: res/layout/lb_title_view.xml
+SHA1-Digest: Ia8E6FXqhtCTJGEEYJl8KjAsAlA=
+
+Name: res/drawable-xhdpi-v4/abc_switch_track_mtrl_alpha.9.png
+SHA1-Digest: DnUPb3c/aCYMPIdhLVRqT1eh/J8=
+
+Name: res/drawable-xhdpi-v4/lb_ic_guidedactions_item_chevron.png
+SHA1-Digest: xcpHkgrPVYdoOUA+K9EZwFvj3NY=
+
+Name: lombok/javac/handlers/JavacHandlerUtil$3.SCL.lombok
+SHA1-Digest: dAICWltMBZHTSmzvp3GdaLkJWEU=
+
+Name: lombok/javac/CompilerMessageSuppressor$1.SCL.lombok
+SHA1-Digest: htFCi5XwLC6Q3YyfbqtaMzFrpmo=
+
+Name: res/drawable-xxxhdpi-v4/review_star_full_dark.png
+SHA1-Digest: DiVtQZPQzm1V8AMmeBIwf+U0L3A=
+
+Name: lombok/core/handlers/package-info.SCL.lombok
+SHA1-Digest: 967tyxTkFJCjf77pcWgfLICmDBQ=
+
+Name: res/drawable-hdpi-v4/abc_text_select_handle_middle_mtrl_dark.png
+SHA1-Digest: jF6QKRBg9OvlnbeWqmX8Uqm8bg8=
+
+Name: lombok/core/AST$FieldAccess.SCL.lombok
+SHA1-Digest: geSfq/LqDvidfEESKXWEP8smMX0=
+
+Name: res/drawable-xxhdpi-v4/ic_check_white_48dp.png
+SHA1-Digest: qOftLJo8Vx509nADwz4urXP2xno=
+
+Name: res/drawable-xhdpi-v4/ic_email_dark.png
+SHA1-Digest: KIFXTNXoGgvo5dIvXvDKkQQZc/Y=
+
+Name: res/drawable-xxhdpi-v4/lb_ic_search_mic.png
+SHA1-Digest: znx8G2jBesdLe8AwPriI4pHQYns=
+
+Name: lombok/core/configuration/TypeName.SCL.lombok
+SHA1-Digest: neFCEZmpkANmhbKihL6svVMnSYk=
+
+Name: res/anim/abc_slide_in_bottom.xml
+SHA1-Digest: ZliTihZ+8kHBA4SfvPIPI00Y7uE=
+
+Name: res/drawable-mdpi-v4/abc_textfield_default_mtrl_alpha.9.png
+SHA1-Digest: 6BStYFTiYO5hj6qjB+1tC6u+FNA=
+
+Name: lombok/patcher/PatchScript$InsertBodyOfMethodIntoAnotherVisitor.
+ SCL.lombok
+SHA1-Digest: EsxBrtfinWEM1JsMTdBvonDR8Is=
+
+Name: lombok/javac/handlers/HandleDelegate$DelegateReceiver.SCL.lombok
+SHA1-Digest: nYq3fGIcOvsIBcQB7FOD9IPtLiM=
+
+Name: res/layout/notification_template_part_chronometer.xml
+SHA1-Digest: wjEquLXi3/wdleQz/xAB694vc6c=
+
+Name: lombok/core/configuration/ConfigurationParser.SCL.lombok
+SHA1-Digest: d+KLREYDmJ5S5T5vevG8RyjPN6g=
+
+Name: lombok/bytecode/ClassFileMetaData.SCL.lombok
+SHA1-Digest: R3rz052rf64jM//i6S6rIjONLOU=
+
+Name: res/drawable/ic_myapps_2_light.png
+SHA1-Digest: QiHod1rI7233803nWPZzG99Iauk=
+
+Name: res/drawable-mdpi-v4/notification_bg_normal_pressed.9.png
+SHA1-Digest: qf8Bo3OrZFOkS8OQT2FTwy3VSA8=
+
+Name: res/drawable-xxxhdpi-v4/ic_thumbsdown_light.png
+SHA1-Digest: Gcz4KxvegdeZzqYxOGQFoPN+HwA=
+
+Name: lombok/eclipse/EclipseImportList.SCL.lombok
+SHA1-Digest: ceXBgBlsDJkupY3ieMmKSqoRdGo=
+
+Name: lombok/installer/lombok.png
+SHA1-Digest: Bv6iVynTSG348wo1A7O9dG3ntA0=
+
+Name: res/drawable-mdpi-v4/review_star_full_dark.png
+SHA1-Digest: MGd+MWuNbeJulest9dq8Zwv3r2Y=
+
+Name: res/drawable-xhdpi-v4/com_facebook_tooltip_blue_topnub.png
+SHA1-Digest: 7/j362bEm4wbP5BpE/+5SZkb1pc=
+
+Name: res/drawable-xhdpi-v4/abc_list_pressed_holo_dark.9.png
+SHA1-Digest: WYYEXP9zXPHmkO70T8BA20aSj+U=
+
+Name: lombok/patcher/scripts/SetSymbolDuringMethodCallScript.SCL.lombo
+ k
+SHA1-Digest: J84W1EztZ9E1pFWZQfVuSo4f5YY=
+
+Name: lombok/eclipse/handlers/singulars/EclipseJavaUtilSetSingularizer
+ .SCL.lombok
+SHA1-Digest: RZy2pUSrN4vyPhOL5irjCBFQ6FI=
+
+Name: org/objectweb/asm/Type.SCL.lombok
+SHA1-Digest: 5YJmzCx9mLHH6TUtd2cdixn/qFo=
+
+Name: lombok/javac/Javac.SCL.lombok
+SHA1-Digest: pN+ZA9DGjx5Z5Pd2lbZP6RFWcv0=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_text_light_pressed
+ .9.png
+SHA1-Digest: StQSehtOA5sc/D7y/PEZK/Wt+Q8=
+
+Name: res/drawable-xhdpi-v4/comment_star_empty.png
+SHA1-Digest: JN7RMh6N1DMk+rdt/W3L8bcb/xc=
+
+Name: res/layout/abc_search_dropdown_item_icons_2line.xml
+SHA1-Digest: MJaVQe89gVzx96lx1czZWGsiJ/g=
+
+Name: lombok/patcher/PatchScript.SCL.lombok
+SHA1-Digest: P/zoQjdchJjQxd69Y5zxZIZyFlo=
+
+Name: org/objectweb/asm/tree/MethodInsnNode.SCL.lombok
+SHA1-Digest: P1yE9yJcUCriesoHz0aJHH4RTQA=
+
+Name: res/drawable-xxhdpi-v4/ic_person_dark.png
+SHA1-Digest: w1zRwlP8SoPr7nuWpSZj7kYPUyY=
+
+Name: res/drawable/ic_custom_dark.png
+SHA1-Digest: LoEl7P/BTlD71s9C9dGqa59MyXw=
+
+Name: res/drawable-xxxhdpi-v4/abc_ic_star_black_36dp.png
+SHA1-Digest: BlslH4QYPV8tPkeyq5iFkcDXUkc=
+
+Name: lombok/javac/handlers/HandleUtilityClass.SCL.lombok
+SHA1-Digest: oJKoQN/hhjeF5WjUb5Vj/ETJbks=
+
+Name: res/drawable-xhdpi-v4/abc_list_selector_disabled_holo_dark.9.png
+SHA1-Digest: e6ZxO30OB+oHpoct3gGLBY0gYXA=
+
+Name: res/drawable-xhdpi-v4/grid_item_star_half_light.png
+SHA1-Digest: nIwTTh5vrbJ4Zy249DiLB/kJIlA=
+
+Name: res/drawable-xxxhdpi-v4/review_grid_item_star_full_light.png
+SHA1-Digest: VW836qEMiTq8y3+6mDU4GpbLzsI=
+
+Name: res/layout/layout_dialog_reply_comment.xml
+SHA1-Digest: Z/3pBB+S/qqV0OHWcxViI1cmwos=
+
+Name: res/drawable/all_games.png
+SHA1-Digest: JDbE98TYYrl3lKGh1Z5zea3fJxU=
+
+Name: lombok/core/AgentLauncher$AgentInfo.SCL.lombok
+SHA1-Digest: zI1hvfHtdZQcP6B2kSI7faQYR2I=
+
+Name: lombok/javac/JavacAnnotationHandler.SCL.lombok
+SHA1-Digest: BDp2MG5soOkUskb/yVmuA/YjK2k=
+
+Name: lombok/installer/Installer$CmdArgs.SCL.lombok
+SHA1-Digest: gDOdHolQr8i/8cPuFh9Hf+tkDqk=
+
+Name: lombok/javac/java8/CommentCollectingScannerFactory.SCL.lombok
+SHA1-Digest: vUsHJfEJy7tOd6H8CHVwtUjhhZw=
+
+Name: res/drawable-xhdpi-v4/lb_ic_actions_right_arrow.png
+SHA1-Digest: k9cwWPayVbh8Mfoytr8hmmCkHtY=
+
+Name: res/drawable-xxhdpi-v4/messenger_bubble_large_blue.png
+SHA1-Digest: HoK4TM/UvP94xhXqvO3qaHofiU8=
+
+Name: res/drawable-mdpi-v4/lb_action_bg_focused.9.png
+SHA1-Digest: 5DuhyUXJdhVi83agLeCOjcs6OCE=
+
+Name: res/drawable-xhdpi-v4/com_facebook_tooltip_blue_background.9.png
+SHA1-Digest: ewmojyQLbwcPjW/HwZL3ryTwxZQ=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_icon_dark_disabl
+ ed.9.png
+SHA1-Digest: aXB1WZ3yQ8Bcndz7Mq9HySre+70=
+
+Name: res/drawable-mdpi-v4/review_grid_item_star_half_light.png
+SHA1-Digest: 6hAZdN0SVtjs7hbirkffMfGwyyc=
+
+Name: res/drawable-ldrtl-mdpi-v17/abc_ic_menu_cut_mtrl_alpha.png
+SHA1-Digest: pSQWRqoWzxoeprY+bJcbqPYnS9w=
+
+Name: res/layout/notification_template_lines_media.xml
+SHA1-Digest: 4QN4G/2nRxuGz3sp/QniQF5dfXE=
+
+Name: lombok/delombok/PrettyPrinter$1.SCL.lombok
+SHA1-Digest: HLNn8P0YANRVj7EWRDZIjWtBSUI=
+
+Name: lombok/patcher/Symbols$1.SCL.lombok
+SHA1-Digest: i24Ui75FEoYc9JQ9gFabn95KOf0=
+
+Name: res/drawable-hdpi-v4/ic_more.png
+SHA1-Digest: zphTjGDhRn5rboJ5ZON+8EnSqMg=
+
+Name: org/objectweb/asm/commons/RemappingClassAdapter.SCL.lombok
+SHA1-Digest: 4qDeC6yqb2t7CXPuuBKlSrwIanM=
+
+Name: lombok/eclipse/handlers/singulars/EclipseJavaUtilSingularizer.SC
+ L.lombok
+SHA1-Digest: v6S7ZZ9/51OWkp7bPjTDj7iK9v8=
+
+Name: res/drawable-hdpi-v4/abc_ic_menu_paste_mtrl_am_alpha.png
+SHA1-Digest: KcAKbOCiTO5UMcKfzx/+vncLmXg=
+
+Name: res/layout-v21/lb_playback_fragment.xml
+SHA1-Digest: DUfqIMIECFDhYvQqJetFgeAh9ug=
+
+Name: res/drawable-mdpi-v4/ic_email_dark.png
+SHA1-Digest: zuvFxc6UqYe33k1Rk3cAx9xpONs=
+
+Name: res/layout/lb_fullwidth_details_overview.xml
+SHA1-Digest: hDUObUdJYUcQyPErfycnK+XCTIY=
+
+Name: res/drawable/ic_installed_apps_normal.png
+SHA1-Digest: EuWNelWcxJ8QOeABIsa+yXQIbDY=
+
+Name: res/drawable-hdpi-v4/abc_btn_radio_to_on_mtrl_000.png
+SHA1-Digest: cjcTLuyFor2apZdbjPAaXPzqPvQ=
+
+Name: lombok/installer/eclipse/STSFinder.SCL.lombok
+SHA1-Digest: Lx5exXqZp1d+lTeUGrER8hUCzfI=
+
+Name: lombok/javac/handlers/HandleLog$HandleXSlf4jLog.SCL.lombok
+SHA1-Digest: 9r3VZAzBIJm0VGhP2nH1Hq/5MCA=
+
+Name: res/drawable-xhdpi-v4/lb_ic_thumb_up.png
+SHA1-Digest: Q1/2alySTMzgr+cR4N0Ben9yAxg=
+
+Name: lombok/eclipse/handlers/HandleNonNull.SCL.lombok
+SHA1-Digest: AolJ4tutl1lq98ddyrzbBLsGTB4=
+
+Name: res/layout/com_facebook_device_auth_dialog_fragment.xml
+SHA1-Digest: 9qtuNtHd8PMpJDhJyiPpn94Y7lc=
+
+Name: res/drawable-hdpi-v4/ic_email_dark.png
+SHA1-Digest: 1PuhwEoQIDJP4mM+oWkt6d2J4ns=
+
+Name: res/drawable/abc_ic_arrow_drop_right_black_24dp.xml
+SHA1-Digest: eK7yBz6b+zX03+o90vB/8CVMhn8=
+
+Name: res/layout/fragment_reviews.xml
+SHA1-Digest: dyd6FXSeIGhNcgZmaG4BoTjpLE8=
+
+Name: res/drawable/abc_list_selector_holo_light.xml
+SHA1-Digest: y4DqLE9ZMUXA7mpN9gzH7cgYblE=
+
+Name: lombok/javac/handlers/HandleBuilder$1.SCL.lombok
+SHA1-Digest: 4TbtsPmWJTKd9+oANuINO/5iayA=
+
+Name: lombok/javac/java6/CommentCollectingParserFactory.SCL.lombok
+SHA1-Digest: TduK9XdE9fJs9JLri84kHRfIKfE=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_text_light_norma
+ l.9.png
+SHA1-Digest: BP/j1fz0QCVrLN8pzcjvv9RMNEE=
+
+Name: res/drawable-xxxhdpi-v4/ic_facebook_dark.png
+SHA1-Digest: fhDLjuPTMM/fhIaYV+9ragsnaeo=
+
+Name: res/drawable-hdpi-v4/ic_plusone_tall_off_client.png
+SHA1-Digest: bWKkeM2p5YmvRWle+m3wpt+4rV0=
+
+Name: res/drawable-hdpi-v4/ic_person_add_dark.png
+SHA1-Digest: vf3gPhpNaWJaiL3IuND1GqRo5Q0=
+
+Name: org/objectweb/asm/tree/LocalVariableNode.SCL.lombok
+SHA1-Digest: OjIQQGAyauQpYFAHeXOXUysL3eE=
+
+Name: res/drawable-mdpi-v4/ic_pointer.png
+SHA1-Digest: 2OIT6/61Kqo2yNaR1KPRJhGHCGM=
+
+Name: res/drawable-xxhdpi-v4/abc_switch_track_mtrl_alpha.9.png
+SHA1-Digest: IgT0lCbG3uY9vQQnsJCrHog+mlg=
+
+Name: lombok/patcher/PatchScript$MethodPatcher.SCL.lombok
+SHA1-Digest: LAjW0qhmIZ44ZGhcorzj8Yi9G9Q=
+
+Name: lombok/installer/IdeLocationProvider.SCL.lombok
+SHA1-Digest: azlouY0xDv50SsF36l4eOf5heeQ=
+
+Name: res/drawable-hdpi-v4/ic_update_all_light.png
+SHA1-Digest: 9KmHyHNrZcJxtIaebUtF7DCYLqU=
+
+Name: lombok/eclipse/agent/PatchExtensionMethodCompletionProposal.SCL.
+ lombok
+SHA1-Digest: cQYBsVBij0QfYi5mmYJ2GuKNd2Y=
+
+Name: org/objectweb/asm/tree/InsnList.SCL.lombok
+SHA1-Digest: xcbDc0nk+1ibyNYOOW+Ed/Nj8jM=
+
+Name: res/layout/select_dialog_multichoice_material.xml
+SHA1-Digest: S1Wrwg2OU4ciuUDQTlOKQwfSVlc=
+
+Name: res/drawable-mdpi-v4/abc_btn_radio_to_on_mtrl_000.png
+SHA1-Digest: 21KY7k5nhCbUYd/od+FyqRUvm2Q=
+
+Name: lombok/eclipse/agent/PatchExtensionMethod$Extension.SCL.lombok
+SHA1-Digest: pC/80QY5hzi4QEgQusAkY3aH17g=
+
+Name: res/drawable-xhdpi-v4/abc_popup_background_mtrl_mult.9.png
+SHA1-Digest: hjf9hvwtitJD8jRTc+L89zr4i1I=
+
+Name: lombok/javac/JavacASTAdapter.SCL.lombok
+SHA1-Digest: PRXoj5dv2eLZmQrYuX5f2rFKVng=
+
+Name: res/drawable-xxxhdpi-v4/ic_person_dark.png
+SHA1-Digest: KIGP9SOUgBmOXsRMdMe2iiuIqEw=
+
+Name: res/drawable-xxhdpi-v4/abc_textfield_search_activated_mtrl_alpha
+ .9.png
+SHA1-Digest: Ay1qOaJ2aLiCf8NAaujbkp0H1cQ=
+
+Name: res/drawable-mdpi-v4/abc_menu_hardkey_panel_mtrl_mult.9.png
+SHA1-Digest: 6odRFxWrjmo6tHxritbB5cYdjWI=
+
+Name: lombok/patcher/scripts/WrapMethodCallScript$ReplaceMethodCall.SC
+ L.lombok
+SHA1-Digest: 2VSv7bnqJNWJyvFiAlbjVdtGxRM=
+
+Name: res/drawable-xxhdpi-v4/abc_ic_menu_selectall_mtrl_alpha.png
+SHA1-Digest: K1fb6Q4Ss1JZ+SleO0yJcwwYiRw=
+
+Name: org/objectweb/asm/tree/FieldInsnNode.SCL.lombok
+SHA1-Digest: JZZC8ikvIL0ZJVjNxl6BPzI64Yg=
+
+Name: res/drawable-xhdpi-v4/ic_gamepad.png
+SHA1-Digest: uVoxKepf5AqOe0FCUrbdBcZqj9I=
+
+Name: lombok/eclipse/EclipseASTAdapter.SCL.lombok
+SHA1-Digest: Rz0GzNbe2h7nWvWg0dUjyXSTCWA=
+
+Name: lombok/installer/eclipse/EclipseLocation.SCL.lombok
+SHA1-Digest: lpFcC9AIDJib7EhlUgepHbz321w=
+
+Name: lombok/eclipse/handlers/HandleLog$HandleLog4jLog.SCL.lombok
+SHA1-Digest: rVX8Hvy8mQ2oi1BgdaLf+dKsbiY=
+
+Name: lombok/installer/eclipse/RhdsLocationProvider$1.SCL.lombok
+SHA1-Digest: EeWOOsosC772UZa6ff1d0CU5Erw=
+
+Name: res/drawable-mdpi-v4/abc_ic_menu_share_mtrl_alpha.png
+SHA1-Digest: uftsHSNmkb7m90jrsRX95EC5rJ4=
+
+Name: res/drawable-hdpi-v4/ic_user_dark.png
+SHA1-Digest: p4ZYXa6iWND52oIzqWL1ox/WtAQ=
+
+Name: lombok/core/LombokInternalAliasing.SCL.lombok
+SHA1-Digest: dGNvGw2fw/O9ngHsDVZHEydwbOY=
+
+Name: res/drawable-mdpi-v4/abc_list_divider_mtrl_alpha.9.png
+SHA1-Digest: B+V5QEOwy10ghi7uX5XLTPFJGJs=
+
+Name: res/drawable/review_star_empty_light.png
+SHA1-Digest: HpEcCVud1U40VtSs4dbNd64zBss=
+
+Name: res/drawable/common_google_signin_btn_text_light_focused.xml
+SHA1-Digest: vvpVrPKch/X0GfM6a5R+vGthRgg=
+
+Name: res/layout/notification_template_media.xml
+SHA1-Digest: tHksZht5vlsL+DIBV2PiirwqdhY=
+
+Name: res/drawable-xhdpi-v4/ic_google_dark.png
+SHA1-Digest: dYHsWWBjZ4Fnz80VO7w3HqJSvKY=
+
+Name: lombok/bytecode/package-info.SCL.lombok
+SHA1-Digest: V5NF6LlpxX1i7l7OJAILy1AtEiw=
+
+Name: res/drawable-hdpi-v4/abc_ic_menu_share_mtrl_alpha.png
+SHA1-Digest: UQXINsxHR6ofvfukurZilM7cjk4=
+
+Name: res/drawable-xxhdpi-v4/ic_plusone_medium_off_client.png
+SHA1-Digest: V/jTGxr6E+NFImzKNcRfJte2Un8=
+
+Name: res/drawable-mdpi-v4/lb_ic_sad_cloud.png
+SHA1-Digest: E68valntIC9EaHjQmVwmidgfjx8=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_text_dark_disabled
+ .9.png
+SHA1-Digest: lbX57R0TzlcHAkHT3GttS2+bT5w=
+
+Name: lombok/javac/handlers/HandleExtensionMethod.SCL.lombok
+SHA1-Digest: Bbm3OntTGgPJ3NIgeUzL381hwbg=
+
+Name: org/objectweb/asm/tree/InsnNode.SCL.lombok
+SHA1-Digest: adpGoYuGW/QfURKVyrBTP/nQywI=
+
+Name: res/drawable-xxhdpi-v4/lb_in_app_search_bg_light.9.png
+SHA1-Digest: eCkAjLK6K5zQsW8sm66H/QvJiwk=
+
+Name: res/drawable-xhdpi-v4/lb_ic_skip_next.png
+SHA1-Digest: mDFlTwASmyzqaab5YB7ulS8BCV0=
+
+Name: org/objectweb/asm/Attribute.SCL.lombok
+SHA1-Digest: GRgDR+4kDHENHjl8R9zoqaiUQKw=
+
+Name: lombok/javac/handlers/JavacHandlerUtil$CopyJavadoc_8.SCL.lombok
+SHA1-Digest: MDn9QdiOkTkbLcqJlsz2MrSuQcU=
+
+Name: res/color/abc_primary_text_material_dark.xml
+SHA1-Digest: 1jE8sUKwZECfC/WjbYKWkY+UHOE=
+
+Name: lombok/core/Version.SCL.lombok
+SHA1-Digest: bGgVfLI+Efng7PVzBnpt7H2MNRI=
+
+Name: org/objectweb/asm/commons/TryCatchBlockSorter$1.SCL.lombok
+SHA1-Digest: xaU2ifD0gEJaNP4OjGXQWN6OMCY=
+
+Name: res/color-v11/abc_background_cache_hint_selector_material_light.
+ xml
+SHA1-Digest: m0PTCT8nzDHOm2G/29ZESqHiO14=
+
+Name: org/objectweb/asm/tree/InnerClassNode.SCL.lombok
+SHA1-Digest: 2wsPj19HNpFtiBA0OhoTSsoBPcU=
+
+Name: res/layout-v16/notification_template_custom_big.xml
+SHA1-Digest: VAM7lgoONH7C8kAMvUSarTR73mo=
+
+Name: lib/armeabi-v7a/librealm-jni.so
+SHA1-Digest: 75oMLCXGZxeOWbF3uuNLY0+Ajwk=
+
+Name: lombok/core/PostCompiler.SCL.lombok
+SHA1-Digest: FcpJFeAalIfSuhO47u0mqLeOBoU=
+
+Name: res/drawable-hdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png
+SHA1-Digest: hOoziuoJ3C2IMcfDzYzmL7E6Tm8=
+
+Name: lombok/eclipse/handlers/EclipseHandlerUtil$1.SCL.lombok
+SHA1-Digest: aEE4DY14xtS4+zgRKygcZJoVS9I=
+
+Name: res/animator/lb_playback_controls_fade_in.xml
+SHA1-Digest: Xpl6tzCLoErpEOFT4jzuo2vBq6A=
+
+Name: res/drawable-xhdpi-v4/ic_exit_to_app_white_48dp.png
+SHA1-Digest: jEoISjChTGsLXlAo8KSLWYIRAtk=
+
+Name: org/objectweb/asm/Label.SCL.lombok
+SHA1-Digest: ySk5Jq//ijIIzDnJ8X3NkiMKpM0=
+
+Name: res/drawable/ic_myapps_light.png
+SHA1-Digest: ZUuS8OZtzPM2/F26i+TI4jfAZWw=
+
+Name: res/layout/fragment_registry.xml
+SHA1-Digest: Mf+HUpeKgEiGCFWElalHEmKgvw8=
+
+Name: res/drawable/com_facebook_button_login_logo.xml
+SHA1-Digest: 3aIb8s9UqQJUPHL8GOX578JDOLk=
+
+Name: lombok/patcher/PatchScript$1$1.SCL.lombok
+SHA1-Digest: fuCwTl60S3BP+K77LxM4X2P2sCQ=
+
+Name: res/drawable-xxhdpi-v4/abc_menu_hardkey_panel_mtrl_mult.9.png
+SHA1-Digest: kjQh/adr8XS+S465gr9pzFibMnM=
+
+Name: res/drawable-xhdpi-v4/abc_ic_star_half_black_36dp.png
+SHA1-Digest: 8XIl4bSeXq0sG4+FeucZZjHT7Qw=
+
+Name: res/color-v23/abc_tint_default.xml
+SHA1-Digest: fa+L0oIlrncR98fhR9zQ2yAhw4Y=
+
+Name: lombok/eclipse/handlers/HandleLog.SCL.lombok
+SHA1-Digest: vVeVdgPaRPrmk2i0cEwMmaYg64M=
+
+Name: lombok/core/configuration/FileSystemSourceCache$Content.SCL.lomb
+ ok
+SHA1-Digest: 1IgpOQzBfFmCcBromqgziY8Yyrs=
+
+Name: org/objectweb/asm/tree/InvokeDynamicInsnNode.SCL.lombok
+SHA1-Digest: Lkm+QxvXGSJJM8tH8b/eeeeyHzc=
+
+Name: res/animator-v21/lb_playback_bg_fade_out.xml
+SHA1-Digest: GJOjgnp36RAemHokpuVWeX4tCY0=
+
+Name: lombok/eclipse/handlers/singulars/EclipseGuavaMapSingularizer.SC
+ L.lombok
+SHA1-Digest: +xrixURBaL4tzeF35xR73yNmIDw=
+
+Name: res/drawable-hdpi-v4/messenger_bubble_small_blue.png
+SHA1-Digest: c0qHHF5A/G5vRQHn3H9ACC3h4gY=
+
+Name: com/zwitserloot/cmdreader/InvalidCommandLineException.SCL.lombok
+SHA1-Digest: n6VTdXgwXGJCnNzuIX9MRl/Qnvk=
+
+Name: lombok/javac/handlers/HandleExtensionMethod$ExtensionMethodRepla
+ ceVisitor.SCL.lombok
+SHA1-Digest: xSnJIljyIAqL3u/13ygVJesdeB4=
+
+Name: org/objectweb/asm/commons/InstructionAdapter.SCL.lombok
+SHA1-Digest: Xtq/gG/JMkPjZeCrgBpfJH6ROu8=
+
+Name: res/animator/lb_playback_description_fade_in.xml
+SHA1-Digest: JfoFvszIDlp4bCwsDa73kwlEaOU=
+
+Name: res/drawable-hdpi-v4/ic_plusone_small_off_client.png
+SHA1-Digest: 3zXJ+5vlwfu0se4r6xt0nDWVJyc=
+
+Name: res/drawable-xxxhdpi-v4/ic_google_light.png
+SHA1-Digest: 9WylYey5oFEp01GTdpaXbQVVlt4=
+
+Name: res/drawable/abc_ic_search_api_material.xml
+SHA1-Digest: sqVV2+LodaCep/h3OwOYkuknqqs=
+
+Name: res/drawable-hdpi-v4/abc_scrubber_control_to_pressed_mtrl_005.pn
+ g
+SHA1-Digest: Fs9wHncn0Hs9X2gBgK72twTeEAg=
+
+Name: lombok/installer/WindowsDriveInfo-x86_64.dll
+SHA1-Digest: pFmKGJ2Crikfrq1MDuxqvyKyVr4=
+
+Name: lombok/installer/Installer$CommandLineUninstallerApp.SCL.lombok
+SHA1-Digest: RN6KoT7+hFZux1M1dO0QqnCr4vs=
+
+Name: lombok/javac/handlers/HandleBuilder$BuilderFieldData.SCL.lombok
+SHA1-Digest: B7zhRYE9lF6+4KbXeDdy8pRGae8=
+
+Name: lombok/core/AnnotationValues.SCL.lombok
+SHA1-Digest: Q1ZR/XewvnWZRx+T/hbLfZYE05I=
+
+Name: lombok/patcher/Filter$1.SCL.lombok
+SHA1-Digest: RHe6jfneQsu7JaSB+EAZYhW587c=
+
+Name: res/drawable-xxhdpi-v4/abc_scrubber_track_mtrl_alpha.9.png
+SHA1-Digest: mXQuXT+E6ctyqZNbnaBtZKfg0ZU=
+
+Name: lombok/javac/handlers/JavacHandlerUtil$1.SCL.lombok
+SHA1-Digest: HRebTTdHd/Iz35pAFQBkDKE4J8E=
+
+Name: res/drawable-hdpi-v4/abc_scrubber_primary_mtrl_alpha.9.png
+SHA1-Digest: 9I5uBrEaa3rXA0AACtIBgaW++Q4=
+
+Name: res/drawable-xxhdpi-v4/abc_text_select_handle_left_mtrl_dark.png
+SHA1-Digest: GHXXmeZJAjb8EUS6oBJoqMQ0Mjg=
+
+Name: lombok/javac/handlers/HandleSneakyThrows$1.SCL.lombok
+SHA1-Digest: BeM/zH8DmPOT+S1i1wYZaYidNo8=
+
+Name: res/drawable-mdpi-v4/abc_btn_check_to_on_mtrl_015.png
+SHA1-Digest: Ub7EVU/MNH+VSjP7k8FYzKJQoQ4=
+
+Name: lombok/javac/JavacTreeMaker$SchroedingerType.SCL.lombok
+SHA1-Digest: hxiV6KWhCwS5xLgG6ojjE9Nm9cw=
+
+Name: res/drawable-xhdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png
+SHA1-Digest: /hpvHveM+a3Mx49n/3P19bBBgiI=
+
+Name: res/drawable-mdpi-v4/grid_item_star_empty_dark.png
+SHA1-Digest: cJigItuCV/vwi28v44VOCGW6fxM=
+
+Name: res/drawable-xhdpi-v4/lb_ic_playback_loop.png
+SHA1-Digest: JoPfcc72c6iLo0D4m3Bc34jKoKo=
+
+Name: res/drawable-xhdpi-v4/abc_ic_star_black_16dp.png
+SHA1-Digest: oKK0tOor4SmX4ORpTg/URmuOtes=
+
+Name: res/drawable-xxhdpi-v4/ic_badge_trusted.png
+SHA1-Digest: Mt3GBZM2cJRD+LVCJTgo2JBKpIE=
+
+Name: res/drawable-mdpi-v4/abc_list_selector_disabled_holo_light.9.png
+SHA1-Digest: S/+WIalIT7QGoZ4J/VOqr0XEGEM=
+
+Name: res/drawable/star_half_light.png
+SHA1-Digest: YekryEB+j0kNZf81uyqpmL+EA+I=
+
+Name: res/anim/abc_grow_fade_in_from_bottom.xml
+SHA1-Digest: yN7dp0VYCajhPnOCn5oYPi5pp38=
+
+Name: res/drawable-mdpi-v4/abc_list_pressed_holo_light.9.png
+SHA1-Digest: tbKOWkoq8X/O9SqZLE2Z7VwIrfw=
+
+Name: res/layout-v21/notification_action.xml
+SHA1-Digest: mZTwrPDnu1bMmQB3uosyg7BCnpI=
+
+Name: res/drawable-hdpi-v4/abc_btn_check_to_on_mtrl_000.png
+SHA1-Digest: 6nL94lpOIDhHAcaZP6Numi9gbpw=
+
+Name: res/drawable-xhdpi-v4/ic_pencil_light.png
+SHA1-Digest: muRdjhOG1SvLX4n7z2rsn1RuD6Q=
+
+Name: res/drawable/ic_active_downloads_normal.png
+SHA1-Digest: tOuxGuxsiFFXsq0TkDV+JGb/iyM=
+
+Name: res/drawable/review_rating_star.xml
+SHA1-Digest: aK0p1iiLBKIRebZSrmR0PxdUpw0=
+
+Name: res/layout/notification_template_media_custom.xml
+SHA1-Digest: B1QVC4/qLsJaYWyRNNv76g1cEVM=
+
+Name: res/drawable-xxxhdpi-v4/grid_item_star_full_light.png
+SHA1-Digest: e4ZQum4x5a+h633/bmfyX9nk+Qg=
+
+Name: res/drawable-mdpi-v4/abc_btn_check_to_on_mtrl_000.png
+SHA1-Digest: 8Sb/L5pJ5dP5LYtTMluOvUh3sug=
+
+Name: fabric/com.crashlytics.sdk.android.crashlytics-core.properties
+SHA1-Digest: bYil7cfTyunPXFtGSmmYml5zKM0=
+
+Name: lombok/javac/HandlerLibrary.SCL.lombok
+SHA1-Digest: 7+K8HzPrsEZINOm87UTdT6ya4Zk=
+
+Name: Class50/lombok/launch/PatchFixesHider$Val.SCL.lombok
+SHA1-Digest: IPDBW6QFlKoiEfESx0KViLXtFlg=
+
+Name: lombok/core/debug/package-info.SCL.lombok
+SHA1-Digest: TlqQEGOJmLvbKgn4m3WzOa9K3+k=
+
+Name: res/layout/abc_action_mode_close_item_material.xml
+SHA1-Digest: fWpYX7rJ+wQj3X4PY5XzfgPdel0=
+
+Name: res/drawable/ic_myapps_2_dark.png
+SHA1-Digest: mciUsaNvx26ZRUG+fdSORa+wk6s=
+
+Name: lombok/installer/eclipse/JbdsLocationProvider$1.SCL.lombok
+SHA1-Digest: fFeSDIEm4pemHBFxlfjvpaOwwWI=
+
+Name: res/drawable-xhdpi-v4/ic_thumbsup_light.png
+SHA1-Digest: Z+2a7FI1cnOvfoKWyM2sOp2Ar4Y=
+
+Name: lombok/eclipse/handlers/HandleGetter.SCL.lombok
+SHA1-Digest: oM87xZdUStEFzOySsejkh9exD3Q=
+
+Name: res/drawable-mdpi-v4/abc_list_focused_holo.9.png
+SHA1-Digest: jJIIxBXFlVwxMesuJlFFhjvLhPM=
+
+Name: res/transition-v21/lb_shared_element_return_transition.xml
+SHA1-Digest: EIDu0v1UdwQpVElDWYYOzbyHA1o=
+
+Name: res/drawable-xxhdpi-v4/lb_action_bg_focused.9.png
+SHA1-Digest: aWz8H3IQt7xA7MnN10u3kWYMcH4=
+
+Name: res/drawable-hdpi-v4/abc_text_select_handle_right_mtrl_dark.png
+SHA1-Digest: OW+ZULMA0miOKqqKj1wk15SSUFQ=
+
+Name: lombok/installer/InstallerGUI$1.SCL.lombok
+SHA1-Digest: 3JbpdJFk7CBpodanabccY2gD7qo=
+
+Name: res/drawable-xhdpi-v4/notification_bg_normal_pressed.9.png
+SHA1-Digest: iJFesSsAAmE1zFB9XbiCZW1cKKU=
+
+Name: res/drawable-nodpi-v4/ic_aptoide_error.png
+SHA1-Digest: 154qsBwzqgg86OQP6E4bcf0f4MY=
+
+Name: org/objectweb/asm/signature/SignatureVisitor.SCL.lombok
+SHA1-Digest: P3xtiC3iohNFoE++kU043TBBIJA=
+
+Name: res/drawable/background_selected.xml
+SHA1-Digest: BicAtm59BIi+NAYcADvsdTL7wao=
+
+Name: res/drawable/lb_card_foreground.xml
+SHA1-Digest: PQvhblPPQzq2lxbq57/GfiH/Qlo=
+
+Name: lombok/core/debug/ProblemReporter$TerminalLogger.SCL.lombok
+SHA1-Digest: A5yxnWhFiqfjML5+oqroeO9qXTE=
+
+Name: META-INF/services/lombok.core.runtimeDependencies.RuntimeDepende
+ ncyInfo
+SHA1-Digest: WZAQiETq97kHV1uGrHo+b62vJRg=
+
+Name: res/layout/abc_activity_chooser_view.xml
+SHA1-Digest: I0JDz62xMiCtAwzW2xIK3zyMo98=
+
+Name: res/drawable-xhdpi-v4/ic_notification.png
+SHA1-Digest: qJVhv6wDtmp+BOdpGAhc4JaHlMI=
+
+Name: res/color/com_facebook_button_text_color.xml
+SHA1-Digest: DIXaQuge/NMBDGGmmNt/kEkeESQ=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_text_light_disable
+ d.9.png
+SHA1-Digest: MELhZ5xGLo3hOMEE/RoSVTp7GOM=
+
+Name: res/layout/lb_vertical_grid.xml
+SHA1-Digest: aOGzpcxn2UErfNaOQzpN73/eD2s=
+
+Name: lombok/eclipse/handlers/HandleSetter.SCL.lombok
+SHA1-Digest: 45+daxINdE+cCD53BA4k2fb2ndk=
+
+Name: lombok/javac/handlers/singulars/JavacGuavaSingularizer.SCL.lombo
+ k
+SHA1-Digest: 4PFvRsFqhL6TEWoO8CTFkTLDeCM=
+
+Name: lombok/patcher/scripts/ScriptBuilder$SetSymbolDuringMethodCallBu
+ ilder.SCL.lombok
+SHA1-Digest: is0k6x8rnyZxIsWSHfzWj45RTE8=
+
+Name: res/drawable-mdpi-v4/com_facebook_tooltip_black_bottomnub.png
+SHA1-Digest: W4EaBoKegn0YFT9B4iheOBbnGW0=
+
+Name: res/drawable-mdpi-v4/abc_ic_star_black_48dp.png
+SHA1-Digest: LYh5wO7mcgtiq4fyzNQBKw1XFk8=
+
+Name: lombok/javac/java6/CommentCollectingScannerFactory.SCL.lombok
+SHA1-Digest: UBxdwfmX95brcb2N8iOre3SyFI0=
+
+Name: res/drawable-hdpi-v4/ic_badge_trusted.png
+SHA1-Digest: 5jaqHikLvEhcEhOoqhn+8da9+ds=
+
+Name: lombok/eclipse/handlers/EclipseHandlerUtil$MemberExistsResult.SC
+ L.lombok
+SHA1-Digest: Yg3ORg3zGTmOzxP0dCRuwl8kqwo=
+
+Name: res/drawable-hdpi-v4/ic_error_outline_white_48dp.png
+SHA1-Digest: Gnnrea0g3CfzUKeOmQWPiqJIMIA=
+
+Name: res/drawable-hdpi-v4/lb_in_app_search_bg.9.png
+SHA1-Digest: MVdLjuYQjEeYO43eb+T2L7VEwBE=
+
+Name: res/layout/lb_image_card_view_themed_badge_right.xml
+SHA1-Digest: vqvgsHuRKo++CDSz0MjwHm09taU=
+
+Name: res/drawable-hdpi-v4/comment_star_full.png
+SHA1-Digest: 8FO68x3FtoaD+0Rg/z3YtAo7fTo=
+
+Name: res/drawable-xxxhdpi-v4/comment_star_empty.png
+SHA1-Digest: t3USrH2E8RUQZO6iC0fQen6DHek=
+
+Name: res/drawable-mdpi-v4/ic_pencil_light.png
+SHA1-Digest: xwMsT1dnT2hiwkrdc7eZSPRT7+g=
+
+Name: org/objectweb/asm/tree/FrameNode.SCL.lombok
+SHA1-Digest: Xi21SCUwQscHS6iT0MYHLtmQQU0=
+
+Name: res/drawable-xhdpi-v4/ic_reply_light.png
+SHA1-Digest: 296zXMMRXxEk52O+vfT1zpgxx4Q=
+
+Name: org/objectweb/asm/ClassWriter.SCL.lombok
+SHA1-Digest: DnQnKUgnvgsa7o5GDF/ZKe9q1UE=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_icon_dark_normal.9
+ .png
+SHA1-Digest: Yaaajh0AXbmjLJOiDxeNBheKc8U=
+
+Name: res/drawable-mdpi-v4/comment_star_full.png
+SHA1-Digest: AX4ma9BiiIOMsKE2OAp1/2xjjCg=
+
+Name: res/drawable-mdpi-v4/ic_thumbsup_light.png
+SHA1-Digest: dGJnNihxt3JtwdD1x2em+Y61leE=
+
+Name: res/drawable-hdpi-v4/com_facebook_tooltip_black_background.9.png
+SHA1-Digest: +DxTpyUKpT11iz68MG1Q0iB2EvA=
+
+Name: lombok/eclipse/handlers/EclipseSingularsRecipes.SCL.lombok
+SHA1-Digest: zesRBl0af9ZgZRCcEp9LZv2vL5U=
+
+Name: lombok/patcher/inject/LiveInjector$LibJVM.SCL.lombok
+SHA1-Digest: H/p8SKUMVBG8n+fYA4gWnFAW2io=
+
+Name: res/layout/layout_fullwidth_details.xml
+SHA1-Digest: jFjX+IOEaPcEFU7pvt0/9vcROKw=
+
+Name: res/layout/messenger_button_send_blue_round.xml
+SHA1-Digest: K3U5z3JNtrIyScLwIBVbc6Kv12g=
+
+Name: res/drawable-xhdpi-v4/com_facebook_tooltip_black_xout.png
+SHA1-Digest: 8GGAyFFwn0Q9Dj1UIJG08Ov0omg=
+
+Name: res/drawable/lb_control_button_secondary.xml
+SHA1-Digest: HcslmFlagdyZYVpFOwcMouEBpZ8=
+
+Name: res/drawable-xxhdpi-v4/ic_gmshard.png
+SHA1-Digest: 0GzPeonio3qTh2pAScnJX9f6pIM=
+
+Name: lombok/core/handlers/SneakyThrowsAndCleanupDependencyInfo.SCL.lo
+ mbok
+SHA1-Digest: CwXSKmup5ETE+IEfk03bG2AdRYY=
+
+Name: lombok/installer/InstallerGUI$11$3.SCL.lombok
+SHA1-Digest: n6hnXKyg9gQEo/KEbgchsBvDJ2k=
+
+Name: res/drawable-xhdpi-v4/ic_thumbsdown_light.png
+SHA1-Digest: fAefroaF6tMMmn7hkP6hSXZTukY=
+
+Name: res/drawable-v21/lb_control_button_secondary.xml
+SHA1-Digest: FpjgS04mGfA6j2OVliULkqBkVks=
+
+Name: lombok/delombok/ant/DelombokTaskImpl.SCL.lombok
+SHA1-Digest: EWf/udHb/I8TDkXhX/xQOhwE8PE=
+
+Name: res/drawable-hdpi-v4/ic_clear_white_48dp.png
+SHA1-Digest: nrqYS9zJTX6r1LUgCpcZy3QkVAk=
+
+Name: lombok/eclipse/agent/PatchDelegate$TypeVarFinder.SCL.lombok
+SHA1-Digest: 1ZeZQqPGwle/cOJtM0B4m6k3Fq0=
+
+Name: res/drawable/all_custom.png
+SHA1-Digest: qDeHaN/42CuAHMG2b4SwhUurRds=
+
+Name: lombok/core/debug/AssertionLogger.SCL.lombok
+SHA1-Digest: ETYZaYnVs1Nh+3Jko1XUHkU3gxw=
+
+Name: res/raw/lb_voice_open.ogg
+SHA1-Digest: 0bzR5Gv58XLpM5kgg2MZhQeavoM=
+
+Name: lombok/eclipse/handlers/HandleHelper.SCL.lombok
+SHA1-Digest: kIuPDX+wjO5xcsSu7RiA62m/9+Y=
+
+Name: res/drawable-xhdpi-v4/com_facebook_tooltip_black_bottomnub.png
+SHA1-Digest: jdZz25bjrnSvfJrPV+oVZQVPfr0=
+
+Name: res/drawable-xxxhdpi-v4/abc_ic_menu_cut_mtrl_alpha.png
+SHA1-Digest: BjYXNIGGhyqIB4Vq4khlEepKSZk=
+
+Name: resources.arsc
+SHA1-Digest: z1/6Yu6ZvcSMlBdEeQQ8zl5NcAA=
+
+Name: lombok/javac/LombokOptions.SCL.lombok
+SHA1-Digest: S9DfDmMZ37xBWMdVwcBLPXmKxXg=
+
+Name: lombok/eclipse/agent/PatchDelegate$BindingTuple.SCL.lombok
+SHA1-Digest: Ystypi3FKP0DCh8PQ4xhR1kj4X8=
+
+Name: META-INF/services/javax.annotation.processing.Processor
+SHA1-Digest: 3rXvDkoLav51VuVUa2C9yRIh9Vo=
+
+Name: res/drawable-xxhdpi-v4/ic_reply_dark.png
+SHA1-Digest: xhs+N5lunGRWLkRYtaVbW51VYIA=
+
+Name: lombok/javac/handlers/HandleEqualsAndHashCode.SCL.lombok
+SHA1-Digest: HpRzKW4j11vtynZ2UP/MLsBGgpQ=
+
+Name: res/drawable/ic_settings_light.png
+SHA1-Digest: NNb30hyw9tOFzbp1OJw8wDrHjnw=
+
+Name: res/drawable-xhdpi-v4/abc_text_select_handle_right_mtrl_dark.png
+SHA1-Digest: GuKSrhMJG9+hk/tPX2xPNfs4cy0=
+
+Name: res/drawable/abc_list_selector_background_transition_holo_dark.x
+ ml
+SHA1-Digest: LVSNyw7X6tB9DukmioIVl33ZyuQ=
+
+Name: res/transition-v21/lb_details_enter_transition.xml
+SHA1-Digest: a58kCIrePN3Ck/arn3EiUzCmpYk=
+
+Name: res/drawable-mdpi-v4/ic_user_dark.png
+SHA1-Digest: qKwxaMRQu/j4+tEcwbtvfvn1PF8=
+
+Name: res/drawable-hdpi-v4/abc_spinner_mtrl_am_alpha.9.png
+SHA1-Digest: HDJoTnQuLh9V9/4kv+/UeX7wGTY=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_text_light_press
+ ed.9.png
+SHA1-Digest: MTe7g8pRIuxRlzCJPLaJYqof918=
+
+Name: res/color/abc_tint_spinner.xml
+SHA1-Digest: MNqdkhXqNIXDylXRIAXqg6tMa/w=
+
+Name: res/drawable-hdpi-v4/abc_btn_check_to_on_mtrl_015.png
+SHA1-Digest: 91+SjRwS48rnNSkJl3hukfpvmrk=
+
+Name: res/drawable-mdpi-v4/com_facebook_button_icon_white.png
+SHA1-Digest: ygRjO8KLc7WxXOdAMTmvut2q17c=
+
+Name: res/drawable-xxhdpi-v4/ic_gamepad.png
+SHA1-Digest: xX8ycsuPAnCLpCunUTB+iIDEMa8=
+
+Name: org/objectweb/asm/tree/InsnList$InsnListIterator.SCL.lombok
+SHA1-Digest: GzfHkfIBnwDLpZcSTnIn7nNTdaE=
+
+Name: lombok/javac/CommentInfo.SCL.lombok
+SHA1-Digest: 6oICur++puOhwUhJVSlHQ4tM54A=
+
+Name: res/drawable-xhdpi-v4/notify_panel_notification_icon_bg.png
+SHA1-Digest: cuJ+cwlm5QO6frAFAjbS9w6zhJ4=
+
+Name: res/layout/fragment_login.xml
+SHA1-Digest: Ex37QOKsErIT71tAJW0x4D74JWQ=
+
+Name: org/objectweb/asm/tree/ParameterNode.SCL.lombok
+SHA1-Digest: 9XXIQ/YNgmvE8tFodjRKZhevfvI=
+
+Name: res/drawable-hdpi-v4/ic_user_light.png
+SHA1-Digest: eVrXu49qOc5Tz6udLLiZbr45fXE=
+
+Name: lombok/bytecode/SneakyThrowsRemover$1.SCL.lombok
+SHA1-Digest: 12040KC61/eVujzx0kRGBZWHbok=
+
+Name: res/layout/fragment_screenshot_viewer.xml
+SHA1-Digest: IHybcYFVKeHTY13S70004ecYYZo=
+
+Name: lombok/patcher/scripts/ReplaceMethodCallScript$1.SCL.lombok
+SHA1-Digest: YQi0Qe32Sk6pbC/qda/hgCg3ePg=
+
+Name: res/anim/abc_fade_in.xml
+SHA1-Digest: ohPEA4mboaFUu9LZMUwk7FmjbPI=
+
+Name: res/drawable-xhdpi-v4/abc_ic_menu_paste_mtrl_am_alpha.png
+SHA1-Digest: +F9A3ApomF++Ccyi3vyA4AvmXMw=
+
+Name: res/drawable-xhdpi-v4/lb_in_app_search_shadow_normal.9.png
+SHA1-Digest: LQev015wGwGLIcGDetJlmYoQYqc=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_icon_dark_disabled
+ .9.png
+SHA1-Digest: KFMFQ3Xyx9ZfPf2w1XN1esJ6xBo=
+
+Name: res/drawable-xxhdpi-v4/ic_pointer.png
+SHA1-Digest: 9kvEE6L+JI1V3rdHbfCpWGSLTdQ=
+
+Name: res/color/abc_search_url_text.xml
+SHA1-Digest: VuRT2AGi2P//NT1kLa2rojJm4Wk=
+
+Name: res/drawable-xxhdpi-v4/ic_error_outline_white_48dp.png
+SHA1-Digest: HxbuCMtpjHBNx8vGLZtZgPJ6I+I=
+
+Name: res/drawable-hdpi-v4/abc_text_select_handle_left_mtrl_light.png
+SHA1-Digest: xikdq0MUk/db6+MwsR0wYysb7nE=
+
+Name: lombok/core/runtimeDependencies/RuntimeDependencyInfo.SCL.lombok
+SHA1-Digest: PnQe5is3R8L/86Vr1zfJl/2wJ2E=
+
+Name: lombok/installer/IdeFinder.SCL.lombok
+SHA1-Digest: 70KCcHtOAwq9JhbSDC1n60ulTsE=
+
+Name: res/drawable/notification_icon_background.xml
+SHA1-Digest: BP5vmtT5xqJBJscZi8/8qYtyCjg=
+
+Name: lombok/eclipse/agent/PatchValEclipse$Reflection.SCL.lombok
+SHA1-Digest: iWalJ9ohwziF0ZaKedQDXPjy9pQ=
+
+Name: lombok/delombok/DelombokApp.SCL.lombok
+SHA1-Digest: TeSwaFqU7rfxj/QPCO8lzKI5sic=
+
+Name: res/drawable-xhdpi-v4/ic_update_all_light.png
+SHA1-Digest: a1v47YYfqtRSZXZChLlBHVUYeQQ=
+
+Name: res/drawable-xhdpi-v4/ic_badge_trusted.png
+SHA1-Digest: 9hEUAQ3BHqgiCCKlGoQtwH6eBNE=
+
+Name: res/layout/fragment_details_main.xml
+SHA1-Digest: QLy/nU7ElLX/mncMEFJr9V6gNTI=
+
+Name: lombok/eclipse/handlers/EclipseHandlerUtil$GetterMethod.SCL.lomb
+ ok
+SHA1-Digest: /pRNmVpvCAjIrJkFAWJiFvzEeSU=
+
+Name: lombok/core/configuration/FileSystemSourceCache$2.SCL.lombok
+SHA1-Digest: qUayDrMdqQSFvtgV+rxF1gzySLQ=
+
+Name: lombok/javac/handlers/singulars/JavacGuavaSetListSingularizer.SC
+ L.lombok
+SHA1-Digest: +Xd3AgNGzz01cw5M39oesE99THw=
+
+Name: lombok/installer/AppleNativeLook.SCL.lombok
+SHA1-Digest: 4A9j+afZbbKd27DTbaccZEgvkmk=
+
+Name: lombok/javac/handlers/HandleFieldDefaults.SCL.lombok
+SHA1-Digest: aWwzZrU+885tTSH7I33BnFziCds=
+
+Name: lombok/patcher/scripts/ExitFromMethodEarlyScript$ExitEarly.SCL.l
+ ombok
+SHA1-Digest: eR8ss1I1nZQGbWFw4qMDzGrAyt4=
+
+Name: res/drawable-xhdpi-v4/abc_text_select_handle_left_mtrl_dark.png
+SHA1-Digest: h2tBvFGRUrlGIzFUqIYNFF4jBTY=
+
+Name: res/drawable/common_google_signin_btn_icon_dark_focused.xml
+SHA1-Digest: 8Yy5kz5U2QcNDOc7ZAaE3L+agqs=
+
+Name: res/drawable/ic_custom.png
+SHA1-Digest: LoEl7P/BTlD71s9C9dGqa59MyXw=
+
+Name: META-INF/services/lombok.eclipse.handlers.EclipseSingularsRecipe
+ s$EclipseSingularizer
+SHA1-Digest: ew0lH1ykVLWLNRzi4HILEEif0DE=
+
+Name: org/objectweb/asm/tree/IincInsnNode.SCL.lombok
+SHA1-Digest: liSYMKtRESpMJmBLYjN0L1DwLZk=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_text_dark_normal
+ .9.png
+SHA1-Digest: QLaJ/RR4JVfoHBH6pJAPN0/FEdE=
+
+Name: res/drawable/com_facebook_auth_dialog_cancel_background.xml
+SHA1-Digest: /mH1qF0zJF+syyC78aQDAYtPPl8=
+
+Name: lombok/javac/handlers/singulars/JavacJavaUtilSingularizer.SCL.lo
+ mbok
+SHA1-Digest: rHrffCHpMEcogQ8w8pju4lCFABE=
+
+Name: lombok/installer/InstallerGUI$10$3.SCL.lombok
+SHA1-Digest: FYijcok29Ww+RqadxpvUv1LsO00=
+
+Name: res/drawable-xxxhdpi-v4/ic_check_white_48dp.png
+SHA1-Digest: ft5Ramfg8J4s0PmQMOYQEfYFVoM=
+
+Name: res/drawable-mdpi-v4/notification_bg_low_normal.9.png
+SHA1-Digest: sUXBSDmIwrVhXMAYtsmpMAdZsVM=
+
+Name: lombok/installer/InstallerGUI$13.SCL.lombok
+SHA1-Digest: 5zYbie/3cfcaP4XkI5mgoUYO6QY=
+
+Name: res/drawable-mdpi-v4/abc_text_select_handle_right_mtrl_dark.png
+SHA1-Digest: 3J5pByYkZRz7TetQA7yaxvDvbrk=
+
+Name: res/layout/lb_row_header.xml
+SHA1-Digest: flfUQTBuTyCipc+3AKrVxz2/fRY=
+
+Name: org/objectweb/asm/FieldVisitor.SCL.lombok
+SHA1-Digest: 2Tp7jjKE2cbLL9dMfMdJCV5Aw8U=
+
+Name: res/layout/notification_template_part_time.xml
+SHA1-Digest: s/6a7StoMKEHsDjSQ1e2lE9l6WI=
+
+Name: res/drawable-xxxhdpi-v4/grid_item_star_empty_light.png
+SHA1-Digest: 6V0Tf6KnB4d0MLgdUD9FNSV/oIA=
+
+Name: res/drawable-hdpi-v4/abc_scrubber_control_off_mtrl_alpha.png
+SHA1-Digest: cjG9sTPDRm4+Q3YgeyRUYPgo2LM=
+
+Name: res/color-v23/abc_btn_colored_borderless_text_material.xml
+SHA1-Digest: gS32Cqg6ftcp+qhzLUGf+bo8qSY=
+
+Name: res/drawable/com_facebook_button_like_background.xml
+SHA1-Digest: hdSOR8HwxqUeAr7Q3xur6pkiPyA=
+
+Name: res/drawable-hdpi-v4/review_grid_item_star_empty_dark.png
+SHA1-Digest: jjvRFDZl29wEe6rQ+PdEOwkI0vY=
+
+Name: res/drawable/lb_search_orb.xml
+SHA1-Digest: QKXWvgOwP2XjbM4ZIArJUh4XkjY=
+
+Name: res/drawable-hdpi-v4/com_facebook_tooltip_blue_xout.png
+SHA1-Digest: zP8da9JtxM6mlFBB5PLXoxiitMc=
+
+Name: lombok/patcher/ClassRootFinder.SCL.lombok
+SHA1-Digest: ob0YxCbSCyPjiVqKH+WxYEBEyo4=
+
+Name: res/drawable-hdpi-v4/messenger_bubble_small_white.png
+SHA1-Digest: 2QTvhYYXqHurGbj69GA7unVmk6g=
+
+Name: res/drawable-xxxhdpi-v4/ic_thumbsdown_dark.png
+SHA1-Digest: Mz6qoogPZMei6w0tyIz/4LLo5sY=
+
+Name: lombok/javac/handlers/JavacHandlerUtil$CopyJavadoc$1.SCL.lombok
+SHA1-Digest: EubTu4b9hmU5pubkkLFiGhCJr4w=
+
+Name: lombok/javac/handlers/singulars/JavacJavaUtilListSingularizer.SC
+ L.lombok
+SHA1-Digest: lGdxN0gszKCl6c8h4I4UA/Rzsq8=
+
+Name: lombok/core/AnnotationValues$AnnotationValueDecodeFail.SCL.lombo
+ k
+SHA1-Digest: idbGuPjJg2l/HDm+Kl3wNtANmRo=
+
+Name: res/drawable-xxhdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png
+SHA1-Digest: NRcHxLdsX/Th2xTrioD1KYFYeK8=
+
+Name: res/drawable/common_google_signin_btn_icon_dark.xml
+SHA1-Digest: 7lXYJw5QdcAeywyxAdhGzgdgKD8=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_text_light_presse
+ d.9.png
+SHA1-Digest: Fj65pApS3DHAIYkMNsn4lY2X67A=
+
+Name: res/drawable-xxxhdpi-v4/review_grid_item_star_empty_dark.png
+SHA1-Digest: +UDP7h9ndVgQgsVnWjexhgxzrAg=
+
+Name: lombok/core/configuration/FlagUsageType.SCL.lombok
+SHA1-Digest: iDw6BlC9hNwQzeWjIh3tyrW9EuU=
+
+Name: res/layout-v21/fragment_guided_login.xml
+SHA1-Digest: KVGAlGbZt43a4slyhuCoN4gb2CU=
+
+Name: res/animator/lb_onboarding_description_enter.xml
+SHA1-Digest: iNb38oD7WE+OgLbQIUQ7p6Qnrec=
+
+Name: release-timestamp.txt
+SHA1-Digest: kYglqzz3DflXOAqc8/whz9Uh7pk=
+
+Name: res/drawable-mdpi-v4/ic_exit_to_app_white_48dp.png
+SHA1-Digest: P+Sd38Y7l+DYtklitcQxND8EN2Y=
+
+Name: lombok/eclipse/handlers/HandleConstructor$SkipIfConstructorExist
+ s.SCL.lombok
+SHA1-Digest: yrhi5PKQPZD4ouvyWdfGenWcyvM=
+
+Name: res/drawable-mdpi-v4/ic_badge_trusted.png
+SHA1-Digest: GEy44kAus2y8Rqe6RnQHkfUMzo0=
+
+Name: fabric/com.crashlytics.sdk.android.answers.properties
+SHA1-Digest: 7VQK+kYH7qceSArmCGJDRg0M8dU=
+
+Name: res/layout/fragment_appview_reviews_rating.xml
+SHA1-Digest: NIKRVYgXTu4nYMBKCo8fDVZ8QJI=
+
+Name: Class50/lombok/launch/PatchFixesHider$ExtensionMethod.SCL.lombok
+SHA1-Digest: h6d/aGYSuR8mqqc6bHSdX7wzKdk=
+
+Name: res/drawable-hdpi-v4/ic_thumbsup_dark.png
+SHA1-Digest: g+Ss4mtMgJ/TtgIexE6tdpyEKQ0=
+
+Name: res/drawable-xhdpi-v4/ic_facebook_dark.png
+SHA1-Digest: 2411iJNdUxGRuiHmz5ZVBGdD9d0=
+
+Name: res/layout/item_icon_header.xml
+SHA1-Digest: 07m4RytAnG/5h01aHRacqsAz7To=
+
+Name: lombok/javac/java6/CommentCollectingParser.SCL.lombok
+SHA1-Digest: LQ4x1HzgJe8YVuZjvWdPYvQYq7M=
+
+Name: res/drawable-xhdpi-v4/abc_cab_background_top_mtrl_alpha.9.png
+SHA1-Digest: RwOTCkvoy8JfKjFQZXnNiOHbxpQ=
+
+Name: org/objectweb/asm/tree/AnnotationNode.SCL.lombok
+SHA1-Digest: VYWYUBFs2UyjSDJYuJ8Zg7vnLXQ=
+
+Name: lombok/javac/CommentInfo$StartConnection.SCL.lombok
+SHA1-Digest: PjkiO0jzFcftbcrJxExEONDM9r8=
+
+Name: lombok/javac/handlers/HandleSetter$1.SCL.lombok
+SHA1-Digest: jSfSjgksPYyqhwv0nGTQPkGZHG4=
+
+Name: lombok/delombok/Delombok$1.SCL.lombok
+SHA1-Digest: 8n6s2kAIQCnx6PMjeA6xCOsTvbk=
+
+Name: res/drawable/abc_ic_go_search_api_material.xml
+SHA1-Digest: SjNxAQMqyhqTrv4cEA+Yt0cQp1M=
+
+Name: res/drawable-xxxhdpi-v4/ic_email_dark.png
+SHA1-Digest: 7aeLPcIzGgv+bVJSeHfRlJOTgm0=
+
+Name: res/animator/lb_playback_rows_fade_out.xml
+SHA1-Digest: e2pzEfMWyQbJxL6V/ouQ229R9so=
+
+Name: res/drawable-xhdpi-v4/ic_pointer.png
+SHA1-Digest: RPuK3+1hsyxVm+ImO0YIvpnhVsI=
+
+Name: lombok/eclipse/EclipseAST$EclipseWorkspaceBasedFileResolver.SCL.
+ lombok
+SHA1-Digest: M1T5QnYU1sV0sFp3yweuUfcuDtA=
+
+Name: res/drawable-xxhdpi-v4/abc_btn_check_to_on_mtrl_015.png
+SHA1-Digest: 6wmuQsGop94sACxKfh+EBLCBjJk=
+
+Name: lombok/patcher/PatchScript$FixedClassWriter.SCL.lombok
+SHA1-Digest: wp0n2AWVgwUHPYCPi4d27xzH3jQ=
+
+Name: res/drawable-xxhdpi-v4/ic_writereview_light.png
+SHA1-Digest: vj/LiIoaBsWBIMp4V2ziNzS3o6g=
+
+Name: res/drawable/review_star_full.png
+SHA1-Digest: TL0hywHb+84HXWMKdnyzw7jsYMI=
+
+Name: res/drawable-xhdpi-v4/abc_textfield_search_default_mtrl_alpha.9.
+ png
+SHA1-Digest: s9/qxuNt34tuDKZEbu3WbQxLGWs=
+
+Name: res/drawable-mdpi-v4/ic_clear_white_48dp.png
+SHA1-Digest: bIlJaAEl2adYRF7WDJvOcf87hv0=
+
+Name: lombok/javac/JavacAST.SCL.lombok
+SHA1-Digest: Tf7bj3xrCrBeR9mJlz4qEI58pcc=
+
+Name: res/drawable-xxxhdpi-v4/abc_switch_track_mtrl_alpha.9.png
+SHA1-Digest: NdBd5wlMLy/yNmcs71lpwiAvUZ8=
+
+Name: lombok/installer/Installer.SCL.lombok
+SHA1-Digest: 5bVXH1l3hewRhMM04dAdtn1cxKI=
+
+Name: lombok/eclipse/handlers/HandleBuilder$BuilderFieldData.SCL.lombo
+ k
+SHA1-Digest: iCAPYUyqDUdTdoEoYj8eUkxHIk8=
+
+Name: res/layout/lb_guidedactions.xml
+SHA1-Digest: sZTYJpH4NAzJriAsNacxXO//xPs=
+
+Name: lombok/core/configuration/ConfigurationDataType$1.SCL.lombok
+SHA1-Digest: O6xX2GX7o/RSXANTC78IXS8kXSU=
+
+Name: res/drawable-ldrtl-mdpi-v17/abc_ic_menu_copy_mtrl_am_alpha.png
+SHA1-Digest: 4Hw7naTONE1358HTJi9mZTJ9Hto=
+
+Name: lombok/eclipse/handlers/HandleUtilityClass$1.SCL.lombok
+SHA1-Digest: MgtCP9IpSGu3ELFK2lSgRBV9WTI=
+
+Name: lombok/core/configuration/ConfigurationApp$CmdArgs.SCL.lombok
+SHA1-Digest: Oo3aLT1yZEiFTtghN7AxvCjL3P4=
+
+Name: res/drawable/ic_myapps_partners_4_light.png
+SHA1-Digest: 2s5sAx/oW4rtYkMo4PjapZR7HuE=
+
+Name: org/objectweb/asm/Handler.SCL.lombok
+SHA1-Digest: mQyuKuec5dAKNudjMTeEMSvgHVU=
+
+Name: res/drawable-mdpi-v4/com_facebook_tooltip_blue_bottomnub.png
+SHA1-Digest: /d83SMUUg3RyOuXWcRh/Jwg7Jg4=
+
+Name: org/objectweb/asm/TypePath.SCL.lombok
+SHA1-Digest: JckMc5/zEfw81eUU9f8b3VjHsdg=
+
+Name: lombok/eclipse/agent/package-info.SCL.lombok
+SHA1-Digest: 4C92p8xFtYhFN+wPCiFZ+VsJWyA=
+
+Name: res/layout/abc_screen_toolbar.xml
+SHA1-Digest: fCxIPPw4jClMYhrBknla55K3k6A=
+
+Name: res/drawable/abc_btn_borderless_material.xml
+SHA1-Digest: rPL1lJzRovUC1nEamnoL6zg2+0U=
+
+Name: res/layout/lb_search_orb.xml
+SHA1-Digest: 4jln4iqk36lEvpHlRCOa1Vp++9k=
+
+Name: res/color-v23/abc_color_highlight_material.xml
+SHA1-Digest: C2cUIoBjYhMtdiarVRSeWyAiFGI=
+
+Name: res/drawable-xhdpi-v4/ic_thumbsup_dark.png
+SHA1-Digest: YnniCvAGbrgHLinJPPU3EMEIuOg=
+
+Name: res/drawable-hdpi-v4/review_star_full_dark.png
+SHA1-Digest: KbSgXUhp58VIysOv+yZWqp31Wtk=
+
+Name: lombok/eclipse/handlers/HandleLog$HandleSlf4jLog.SCL.lombok
+SHA1-Digest: l2lK1+ux8CUDdVV2oy3sgeMzGYg=
+
+Name: lombok/delombok/DocCommentIntegrator$CommentAttacher_8.SCL.lombo
+ k
+SHA1-Digest: kujd7a1rrV3KPGf7BdWVcVY5b2c=
+
+Name: org/objectweb/asm/commons/JSRInlinerAdapter.SCL.lombok
+SHA1-Digest: WLVFzARIe2Af7FHJS2W45mfx9Wk=
+
+Name: res/drawable-hdpi-v4/ic_reply_light.png
+SHA1-Digest: oiSGMyuxbnTU/tFptAk0+79shH0=
+
+Name: res/drawable-xhdpi-v4/lb_ic_in_app_search.png
+SHA1-Digest: EkfBH+7ZKL4/yqHL8IYSW4CiJFg=
+
+Name: res/drawable/abc_tab_indicator_material.xml
+SHA1-Digest: V5veQwsCSGKsSBtGwB7BwIrrJ60=
+
+Name: lombok/javac/apt/LombokFileObjects$Compiler$2.SCL.lombok
+SHA1-Digest: ICgdAoQx5A8sqQiCfQ7KYS1nKJM=
+
+Name: lombok/installer/lombokText.png
+SHA1-Digest: Tv9lI6ru7ezxqM+dTYwlzwJbgJM=
+
+Name: lombok/javac/JavacTreeMaker$TypeTag.SCL.lombok
+SHA1-Digest: /gQSvBt1xXDkvsruXONJrIpQ94g=
+
+Name: lombok/installer/InstallerGUI.SCL.lombok
+SHA1-Digest: jgzmUMU85xRcL8mW1iyxaoG8ets=
+
+Name: lombok/bytecode/PoolConstantsApp$CmdArgs.SCL.lombok
+SHA1-Digest: +e/+rdjg49FlbxNzGqAVqv2eTRY=
+
+Name: res/drawable-xhdpi-v4/ic_plusone_small_off_client.png
+SHA1-Digest: nn4AdYmai9nCToSrjYZvKd4M0Mw=
+
+Name: Class50/lombok/launch/PatchFixesHider$LombokDeps.SCL.lombok
+SHA1-Digest: 32wfvLicIYPp1qhAqOw8+sefXIQ=
+
+Name: org/objectweb/asm/tree/LdcInsnNode.SCL.lombok
+SHA1-Digest: m055cT1L9s1EBiy8LhgPWMQoHYQ=
+
+Name: res/layout/lb_details_fragment.xml
+SHA1-Digest: 6pX3Tc1Wl3YCaZ62s4y6wspwxRM=
+
+Name: res/layout/fragment_details_rating.xml
+SHA1-Digest: G+BtpO2pS0Z8D3R9ZUZfu54BXAk=
+
+Name: lombok/eclipse/agent/EclipsePatcher$2.SCL.lombok
+SHA1-Digest: 7BGRA6kpeI0W6kGsxnBou9rvVAw=
+
+Name: lombok/javac/handlers/singulars/JavacJavaUtilMapSingularizer.SCL
+ .lombok
+SHA1-Digest: rKQ6783kAzyYrnjoATAxLUT9/Mo=
+
+Name: com/zwitserloot/cmdreader/CmdReader.SCL.lombok
+SHA1-Digest: 8zkXUT8hSZgzrEIYGMoLd26wS4c=
+
+Name: res/color/com_facebook_send_button_text_color.xml
+SHA1-Digest: Lf/nbReDLVVgzlTsZEz5km0aL5Q=
+
+Name: lombok/core/configuration/ConfigurationKeysLoader$LoaderLoader.S
+ CL.lombok
+SHA1-Digest: iVOK1452PtZmN1uUiQcrgtWu3SM=
+
+Name: res/drawable/abc_vector_test.xml
+SHA1-Digest: 4yJGw44hdFgotEL2tng9U1c82Mw=
+
+Name: com/zwitserloot/cmdreader/Excludes.SCL.lombok
+SHA1-Digest: YiGRb0VD6a6BO/zPEzprDUbz/XA=
+
+Name: res/drawable-mdpi-v4/abc_cab_background_top_mtrl_alpha.9.png
+SHA1-Digest: 6eRtpYyE2B45gWd2aZtCG4kO5FM=
+
+Name: res/drawable-xhdpi-v4/abc_ic_commit_search_api_mtrl_alpha.png
+SHA1-Digest: cG04d50tDB7eX3k8GXpvzf7ad6k=
+
+Name: res/drawable-xxxhdpi-v4/ic_google_dark.png
+SHA1-Digest: qN1XjVwNSCBtceSjUtiA6w/nhRk=
+
+Name: res/drawable-hdpi-v4/ic_facebook_dark.png
+SHA1-Digest: FDXFNSod0w81GmeNltSHT+4dr1o=
+
+Name: res/layout/lb_guidance.xml
+SHA1-Digest: dpGY3/6nKhdXFN1GRLSOXm2VIVc=
+
+Name: res/layout-v21/layout_dialog_review.xml
+SHA1-Digest: L/hDmNX8HhW7ev+Libc/X1VDQnc=
+
+Name: org/objectweb/asm/tree/TypeAnnotationNode.SCL.lombok
+SHA1-Digest: 0dA/O+tf9TuSpGl7OIQ+a5Yuljk=
+
+Name: res/drawable-xxhdpi-v4/abc_ic_star_black_48dp.png
+SHA1-Digest: P/TePusgUK0jTzJbBXwUqj2ymIs=
+
+Name: org/objectweb/asm/MethodVisitor.SCL.lombok
+SHA1-Digest: VfpYaQT7nnY+tOKpd4tP5KJX2TQ=
+
+Name: res/drawable-xxhdpi-v4/abc_text_select_handle_middle_mtrl_light.
+ png
+SHA1-Digest: ZjoNfwYFY/w1heN9+GIDC4AUjSI=
+
+Name: res/drawable-hdpi-v4/lb_ic_actions_right_arrow.png
+SHA1-Digest: VqSmL25N0AQ2NnMdXPRLIQQ68Cw=
+
+Name: res/drawable/abc_btn_radio_material.xml
+SHA1-Digest: UTYOeeEsntRapgE5ZWUWf1IlU/I=
+
+Name: res/drawable-xxhdpi-v4/ic_arrow_down_light.png
+SHA1-Digest: 0MTVi1C/fGERXLcaF5HwQxBDi/c=
+
+Name: lombok/bytecode/SneakyThrowsRemover$1SneakyThrowsRemoverVisitor.
+ SCL.lombok
+SHA1-Digest: psc1Iy+pRNDGEkPgls44OIfBn9k=
+
+Name: res/layout/notification_template_big_media.xml
+SHA1-Digest: qatixlFbbCy0KXzvuwxwGK3oP0k=
+
+Name: res/layout/layout_toasty.xml
+SHA1-Digest: l/ixvB73LxGnGUGeIB4EDNguVn0=
+
+Name: res/drawable-hdpi-v4/abc_list_selector_disabled_holo_light.9.png
+SHA1-Digest: BLQq1kPx0/JPxPxgp/MrxD6Ft1Q=
+
+Name: res/drawable/common_google_signin_btn_icon_light_focused.xml
+SHA1-Digest: sqPdgi5+hoAp9bkh7jZ0FonzrlQ=
+
+Name: res/drawable/messenger_button_blue_bg_round.xml
+SHA1-Digest: 9xp8IoJ/WLVl0BsSQFHqY1A5Ktk=
+
+Name: res/drawable/abc_cab_background_internal_bg.xml
+SHA1-Digest: 9JWJR0qt9ACSmUHvHpdMc/ljSx0=
+
+Name: lombok/core/configuration/ConfigurationParser$Collector.SCL.lomb
+ ok
+SHA1-Digest: vVBlVA/ZzNpRaqAyP395yAxw8fM=
+
+Name: lombok/core/configuration/CallSuperType.SCL.lombok
+SHA1-Digest: Qvmx+ck+TE2GTt9+5HU/TfKy3Po=
+
+Name: org/objectweb/asm/signature/SignatureWriter.SCL.lombok
+SHA1-Digest: nO9rgbTzubI7idKk3Zpsnzc4UO0=
+
+Name: lombok/patcher/scripts/ScriptBuilder$ReplaceMethodCallBuilder.SC
+ L.lombok
+SHA1-Digest: 25zPT6Ym3sKutfMTX452cZrzb3Y=
+
+Name: lombok/javac/handlers/HandleLog$HandleLog4j2Log.SCL.lombok
+SHA1-Digest: KwWzkA858zj1K0nMNZYKZq2P3rw=
+
+Name: lombok/javac/JavacASTVisitor.SCL.lombok
+SHA1-Digest: 6zF98OMIyuzExnoUxHBUS2dqcEI=
+
+Name: res/drawable-mdpi-v4/notification_bg_low_pressed.9.png
+SHA1-Digest: 58BeVrWmam0XTYtOcBJSh3YmiJQ=
+
+Name: res/layout/progress_dialog.xml
+SHA1-Digest: vpvZeJaF7nqyXUt3kMyPVEgt6bo=
+
+Name: res/drawable/messenger_button_white_bg_selector.xml
+SHA1-Digest: +nNKft6aQcJmQNTaHLQtIPyeMFM=
+
+Name: lombok/javac/handlers/JavacHandlerUtil.SCL.lombok
+SHA1-Digest: mGB2H04FP28ehY2164Rhk8/rWNU=
+
+Name: res/drawable-hdpi-v4/ic_update_all_dark.png
+SHA1-Digest: Nph+hADz3T4q/3OZz+7raQGbHRw=
+
+Name: lombok/javac/handlers/HandleEqualsAndHashCode$1.SCL.lombok
+SHA1-Digest: kBEzshxaUDcMUY0nbl0pHM8e/qQ=
+
+Name: res/drawable-ldrtl-xxxhdpi-v17/abc_ic_menu_cut_mtrl_alpha.png
+SHA1-Digest: C5G74tW2JFPwdcl//FtvBsXTaV8=
+
+Name: lombok/eclipse/agent/EclipseLoaderPatcherTransplants.SCL.lombok
+SHA1-Digest: Q8WCwuLdbf64DmRrZk6jJkg61Pg=
+
+Name: res/drawable-xxxhdpi-v4/grid_item_star_empty_dark.png
+SHA1-Digest: 4yuOrUPZoFe8CbVr+jKWFokhgbY=
+
+Name: res/drawable-xhdpi-v4/lb_text_dot_two.png
+SHA1-Digest: r16hMC2EKgi5SX+RN/roylYf+3E=
+
+Name: lombok/patcher/scripts/SetSymbolDuringMethodCallScript$1.SCL.lom
+ bok
+SHA1-Digest: u9FEEeQLU9PwcZoJpPA+2nqKDF0=
+
+Name: org/objectweb/asm/tree/IntInsnNode.SCL.lombok
+SHA1-Digest: K/YNaKudRywWieQG/BiHA1r9nKQ=
+
+Name: res/drawable-v21/lb_card_foreground.xml
+SHA1-Digest: sDIJLZRhw6BOO4EYY/S5zDrEcE8=
+
+Name: res/drawable-mdpi-v4/abc_textfield_search_activated_mtrl_alpha.9
+ .png
+SHA1-Digest: YsHF4VJihRr1oEZ76cu42zsHjek=
+
+Name: version.properties
+SHA1-Digest: L6Rbl7R0tCYPJ2mCzudAlGDQyCg=
+
+Name: lombok/javac/CommentCatcher.SCL.lombok
+SHA1-Digest: K/lr/M5DUhFqVd46ye5J3BJUaAw=
+
+Name: res/drawable-xxhdpi-v4/abc_spinner_mtrl_am_alpha.9.png
+SHA1-Digest: kKM7t2gcUV2hJsYu4H6GhDJ44Ww=
+
+Name: lombok/patcher/scripts/ReplaceMethodCallScript.SCL.lombok
+SHA1-Digest: XbHxeOI8PhR+LVKC4ZIL4y+4eEU=
+
+Name: lombok/core/debug/ProblemReporter.SCL.lombok
+SHA1-Digest: 0047fS/z5Wi+i+2RFwz22MWa1ns=
+
+Name: res/drawable-v21/lb_control_button_primary.xml
+SHA1-Digest: M8nDoFMrzr950hhPFQOk5OCxvBE=
+
+Name: lombok/patcher/scripts/MethodLevelPatchScript.SCL.lombok
+SHA1-Digest: 7dL4Z5cucMXknbWvxUlvNVn/whI=
+
+Name: lombok/eclipse/agent/PatchDelegate.SCL.lombok
+SHA1-Digest: pys7LviDkCW1rZAuCt28/XX44as=
+
+Name: res/drawable-hdpi-v4/com_facebook_button_icon_blue.png
+SHA1-Digest: k5/RWbmFldXExc1EpbPik52+y5o=
+
+Name: res/drawable-xhdpi-v4/lb_in_app_search_bg.9.png
+SHA1-Digest: wSiP1K5LwhHq2BQvvI62Gos47VA=
+
+Name: res/drawable-xhdpi-v4/abc_menu_hardkey_panel_mtrl_mult.9.png
+SHA1-Digest: Bii9JPddV76dH8va+pLHDS/1H2I=
+
+Name: lombok/patcher/MethodLogistics.SCL.lombok
+SHA1-Digest: /LDfBe7xbtQMWMe8fwpEdzFKu4c=
+
+Name: res/drawable-xxxhdpi-v4/ic_badge_trusted.png
+SHA1-Digest: PnjHXyy3zCpoTEqzgEqsexPsV6o=
+
+Name: lombok/javac/JavacResolution$TypeNotConvertibleException.SCL.lom
+ bok
+SHA1-Digest: RVkhZ8tbf4MESEC6nKHHwL4PDiE=
+
+Name: lombok/delombok/DelombokApp$1$1.SCL.lombok
+SHA1-Digest: iT4x4Jy4H/GIfDtLM5fBa/qFLI8=
+
+Name: res/anim/abc_slide_out_top.xml
+SHA1-Digest: 8TSJifDdlA1J4leugOVG9Peg+k4=
+
+Name: res/layout/notification_action_tombstone.xml
+SHA1-Digest: bGRclmEFK6DH/z8KcvqlG7xj4yI=
+
+Name: lombok/core/debug/HistogramTracker$1.SCL.lombok
+SHA1-Digest: 0TPG5/5rJ9TlbFWRq+Rr+BTrbHg=
+
+Name: res/drawable-mdpi-v4/grid_item_star_half_light.png
+SHA1-Digest: U+v6xpeEEvDhJzSkeedU98OB2fY=
+
+Name: lombok/patcher/scripts/AddFieldScript.SCL.lombok
+SHA1-Digest: Lw9JbvdF/X+kNoWyfUUKW3nTmeo=
+
+Name: lombok/bytecode/PreventNullAnalysisRemover.SCL.lombok
+SHA1-Digest: ziOY4T7PSE+Z1YXfRggxz56Giuo=
+
+Name: lombok/javac/JavacAST$1.SCL.lombok
+SHA1-Digest: +mM2oWlfDbG9QvHaRIW6kCyi40s=
+
+Name: lombok/patcher/equinox/EquinoxClassLoader.SCL.lombok
+SHA1-Digest: IIGy10/Nfyj1eBFc3xCaV4qfsi4=
+
+Name: res/drawable-xxhdpi-v4/messenger_bubble_small_blue.png
+SHA1-Digest: UL53ChTq6LdOyR+Xovrfc9k7Z9w=
+
+Name: res/drawable/placeholder_320x192.png
+SHA1-Digest: HbveptHOOtUNC0cNnBc3lOfM+ZA=
+
+Name: res/drawable-xhdpi-v4/abc_text_select_handle_left_mtrl_light.png
+SHA1-Digest: BrhcG9gnMxL5cZcJ0jDTmMfIM6o=
+
+Name: res/drawable-xhdpi-v4/abc_list_divider_mtrl_alpha.9.png
+SHA1-Digest: B+V5QEOwy10ghi7uX5XLTPFJGJs=
+
+Name: lombok/javac/JavacResolution$ReflectiveAccess.SCL.lombok
+SHA1-Digest: ajFs2Akp+02Sh+b/tzmh30iojcI=
+
+Name: lombok/eclipse/handlers/HandleSynchronized.SCL.lombok
+SHA1-Digest: fZvNgqbGWAXU+t/LU2eqH+6k/nk=
+
+Name: META-INF/services/lombok.javac.JavacAnnotationHandler
+SHA1-Digest: qIhB8SRPcCyqZzaQWdZNiVmA0D8=
+
+Name: res/drawable-xxxhdpi-v4/review_grid_item_star_half_dark.png
+SHA1-Digest: /bshc6FmLGU5TC+equOVWjjTJTE=
+
+Name: lombok/core/configuration/FileSystemSourceCache.SCL.lombok
+SHA1-Digest: FZ7Hnnoi1EvlmBsYZEqbxbr/wQc=
+
+Name: lombok/eclipse/HandlerLibrary$VisitorContainer.SCL.lombok
+SHA1-Digest: zC/Q7/SyvfD0Uuqmx39ZabkmudA=
+
+Name: res/layout/fragment_guided_signup.xml
+SHA1-Digest: jZqUeTlFIihAReum8+kMrwUj3ZY=
+
+Name: res/layout/lb_image_card_view.xml
+SHA1-Digest: 5HzAnHZLTzt2i9qDJepvKvwgN0Q=
+
+Name: lombok/javac/handlers/HandleWither$1.SCL.lombok
+SHA1-Digest: GkMLcVnA5z3b9zbw/rUvz5z4rwg=
+
+Name: lombok/javac/package-info.SCL.lombok
+SHA1-Digest: eGJ+wXP5ReUaceSI8A7u62T/E5A=
+
+Name: res/drawable-hdpi-v4/abc_ic_menu_cut_mtrl_alpha.png
+SHA1-Digest: SaBB1uVR+6oONKiYA0HTOmVsmqE=
+
+Name: lombok/patcher/inject/LiveInjector$LibInstrument.SCL.lombok
+SHA1-Digest: gAOocsHlUn1EzeopUXr5Yb5u8K8=
+
+Name: lombok/core/debug/FileLog.SCL.lombok
+SHA1-Digest: slWapcGAIu37P9lUyAJhHcXerDs=
+
+Name: res/drawable-xxhdpi-v4/abc_scrubber_primary_mtrl_alpha.9.png
+SHA1-Digest: AEtucgE23w85/isDYqNTWlxruFg=
+
+Name: res/layout/lb_playback_controls_row.xml
+SHA1-Digest: 6O+ZMaO4pZMBkl0g52bn58B6XKs=
+
+Name: lombok/installer/InstallerGUI$10$4.SCL.lombok
+SHA1-Digest: UJZSLfLXB3RxCnkliOk4cEjG3nU=
+
+Name: lombok/installer/InstallerGUI$5$1.SCL.lombok
+SHA1-Digest: d9k9b6XcQA7KPB0F1ml7/rXnsWA=
+
+Name: res/drawable-xhdpi-v4/lb_ic_more.png
+SHA1-Digest: WW1UEUP6DA4nOJ7G2/bjcpXAiEk=
+
+Name: res/drawable-hdpi-v4/lb_ic_in_app_search.png
+SHA1-Digest: NtFj9/DdSl/DAM2xrz76IoAtV84=
+
+Name: res/transition-v21/lb_title_in.xml
+SHA1-Digest: yeiTbdx/CNAt0io+nUTW+DFq65w=
+
+Name: lombok/eclipse/handlers/HandleLog$HandleJBossLog.SCL.lombok
+SHA1-Digest: IUfYL49PkVXhF24YLEml73SA+4A=
+
+Name: lombok/javac/handlers/HandleLog$HandleSlf4jLog.SCL.lombok
+SHA1-Digest: xdJTv1jZMBXmmZ9HhEvW81Wby38=
+
+Name: res/drawable/com_facebook_auth_dialog_header_background.xml
+SHA1-Digest: l6REo64A5ujxS2ImqCTqvuqhIGk=
+
+Name: lombok/core/Main.SCL.lombok
+SHA1-Digest: HnQaLQWD8Qlyt22e1IwrGm5F2sM=
+
+Name: lombok/javac/handlers/HandleToString$1.SCL.lombok
+SHA1-Digest: Uy5cUKJ0BHoQhe6ZJ6uZrZQBkng=
+
+Name: lombok/patcher/scripts/WrapReturnValuesScript.SCL.lombok
+SHA1-Digest: NwXuUQ3cLq1QKRiIA557qU32WY8=
+
+Name: res/drawable-mdpi-v4/review_grid_item_star_full_light.png
+SHA1-Digest: t8P6d+JXa1sKHV9hd/pRwghWxeg=
+
+Name: res/drawable-xhdpi-v4/lb_in_app_search_bg_light.9.png
+SHA1-Digest: yQew3JDQ8eOcl+ipjOFbbEmGXJk=
+
+Name: res/drawable-xhdpi-v4/ic_plusone_standard_off_client.png
+SHA1-Digest: hCVNMkzKzAMD4/EBoF/XaeXZCtU=
+
+Name: lombok/installer/eclipse/RhdsLocationProvider.SCL.lombok
+SHA1-Digest: pmfT4UP1ZYUIfMWHkXEPNMuLX9Q=
+
+Name: res/drawable-xxhdpi-v4/abc_ic_star_half_black_36dp.png
+SHA1-Digest: JPdqp3Utz4eGl5Yd4o1J/WbUozw=
+
+Name: res/layout/abc_action_menu_item_layout.xml
+SHA1-Digest: b8kYwGn1Jz+VYZs/cc5lKXGc1DA=
+
+Name: lombok/javac/JavacImportList.SCL.lombok
+SHA1-Digest: DSwxScDLJtKT+tlPhgFK7/kCpd0=
+
+Name: res/layout/lb_headers_fragment.xml
+SHA1-Digest: d8oPrmtAR2XCb64brA1Qu3Io/Ng=
+
+Name: res/drawable-mdpi-v4/com_facebook_button_send_icon_white.png
+SHA1-Digest: R5kOBI5lKCPVcxCeiBi49N367Hk=
+
+Name: res/drawable-hdpi-v4/abc_ab_share_pack_mtrl_alpha.9.png
+SHA1-Digest: cK/LCW7Y07tXQ8e5BdotU64US0I=
+
+Name: res/drawable-xxhdpi-v4/lb_in_app_search_bg.9.png
+SHA1-Digest: jNcF06E0At4uR9CWIo18EvEbXig=
+
+Name: lombok/eclipse/agent/PatchExtensionMethodCompletionProposalPorta
+ l$ReflectionForUi.SCL.lombok
+SHA1-Digest: V3FDF4hDElZxMGlhROd24dPJKlU=
+
+Name: res/drawable-xxxhdpi-v4/ic_update_all_light.png
+SHA1-Digest: 8UF9J5M+a/zNvMvDiS/S2HTTVOw=
+
+Name: res/drawable-xxxhdpi-v4/review_grid_item_star_empty_light.png
+SHA1-Digest: Is5J6JXe+pG0Eya04CO8Ja16S9E=
+
+Name: lombok/javac/apt/EmptyLombokFileObject.SCL.lombok
+SHA1-Digest: ywKdeXfKMq2aY/G4Jm11OLNX3xo=
+
+Name: lombok/core/configuration/ConfigurationDataType$5.SCL.lombok
+SHA1-Digest: ejXxwyvuGSWswGUucF4WOOqsld0=
+
+Name: res/drawable-hdpi-v4/review_grid_item_star_full_dark.png
+SHA1-Digest: MGd+MWuNbeJulest9dq8Zwv3r2Y=
+
+Name: res/layout/lb_details_overview.xml
+SHA1-Digest: kryY1a60BCZqM22bDA9ee0m/fRY=
+
+Name: res/drawable-xhdpi-v4/abc_scrubber_control_off_mtrl_alpha.png
+SHA1-Digest: TE1PNkVCa4/Qe4l6j08Ay94JJoI=
+
+Name: res/drawable-xxxhdpi-v4/abc_ic_star_half_black_48dp.png
+SHA1-Digest: fkHHafZ6woOU+hakgiXNdjO+G0o=
+
+Name: org/objectweb/asm/commons/AnalyzerAdapter.SCL.lombok
+SHA1-Digest: Q1pFi+OAFf7dGU0AMQS0jFnHrUk=
+
+Name: lombok/eclipse/handlers/package-info.SCL.lombok
+SHA1-Digest: Qk2oD5XSs/LmxijyDw63bjtZhkA=
+
+Name: res/drawable/ic_myapps_1_dark.png
+SHA1-Digest: 9eZh88r+NCFHq5LWmLamQci8XnQ=
+
+Name: res/anim/abc_fade_out.xml
+SHA1-Digest: MTJWZc22b5LNeBboqBhxcQh5xHQ=
+
+Name: res/drawable-xhdpi-v4/ic_person_add_dark.png
+SHA1-Digest: 1LkpC4+psVtP7Y4cS5nQT8RE8Fo=
+
+Name: res/drawable-hdpi-v4/grid_item_star_full_dark.png
+SHA1-Digest: HmuBOKMaKdIy/PGcTjKUZYLPWLc=
+
+Name: lombok/javac/JavacTreeMaker.SCL.lombok
+SHA1-Digest: 2QBVHaIRfFdwJt1QfvDfG4oKMIk=
+
+Name: lombok/installer/lombokIcon.png
+SHA1-Digest: /Vse3B28S8N+DRv8QmSS1a2BZWw=
+
+Name: res/drawable-mdpi-v4/grid_item_star_full_dark.png
+SHA1-Digest: 1dN+Zq+59nECnjQ0rd5X/8pVgpg=
+
+Name: org/objectweb/asm/commons/TryCatchBlockSorter.SCL.lombok
+SHA1-Digest: rU/Eq9hn8rVLbUfktwco2H6eFmg=
+
+Name: fabric/com.crashlytics.sdk.android.crashlytics.properties
+SHA1-Digest: uCHw2frNBSJ0AAkuvO+PyNNK0VY=
+
+Name: res/drawable-hdpi-v4/com_facebook_tooltip_black_xout.png
+SHA1-Digest: /bpqqvkoImTYnztsgSCCezbC4KI=
+
+Name: lombok/installer/InstallerGUI$2.SCL.lombok
+SHA1-Digest: pDXm1DD7Tky34EDM03t8I+c88lE=
+
+Name: lombok/javac/handlers/HandleLog$HandleJBossLog.SCL.lombok
+SHA1-Digest: 1MY8/AiNDyBBuFw+e1wkuSAxD2s=
+
+Name: lombok/core/AgentLauncher.SCL.lombok
+SHA1-Digest: uEz8PhcLFE8+4ORiw7i0IMGEm/E=
+
+Name: res/drawable-xxxhdpi-v4/abc_scrubber_control_to_pressed_mtrl_005
+ .png
+SHA1-Digest: LpI9vSEdW/n3iNzTIDS8ecyd2BM=
+
+Name: res/drawable-xhdpi-v4/ic_clear_white_48dp.png
+SHA1-Digest: rQNW2QZQmdHZIP3sfqUfLW5KkQA=
+
+Name: res/drawable-hdpi-v4/lb_in_app_search_bg_light.9.png
+SHA1-Digest: Vgoba++JMhTaUIGZL5BHjPJs598=
+
+Name: lombok/javac/handlers/HandleWither.SCL.lombok
+SHA1-Digest: N7feN4GKI/STIzkJhEIJfaFdRcI=
+
+Name: lombok/patcher/ScriptManager.SCL.lombok
+SHA1-Digest: JCUDzJ90PAs0QnfEEw/fBoyns0I=
+
+Name: lombok/javac/java8/CommentCollectingTokenizer$PositionUnicodeRea
+ der.SCL.lombok
+SHA1-Digest: llz1Jdprq0jUMDpI2LAmw/Yb2lw=
+
+Name: lombok/javac/java8/CommentCollectingScannerFactory$1MyFactory.SC
+ L.lombok
+SHA1-Digest: 3zQoLg7yexMx2q1J+4KbTUoZ65M=
+
+Name: res/drawable-xxxhdpi-v4/ic_reply_light.png
+SHA1-Digest: B4jz5hJ/Sj+OnFpg3gZCm2KnY1o=
+
+Name: lombok/javac/handlers/JavacSingularsRecipes.SCL.lombok
+SHA1-Digest: 6e31ff+4HHrQD5fJJcwXsqrKzKU=
+
+Name: res/drawable-xxhdpi-v4/review_grid_item_star_half_light.png
+SHA1-Digest: sMpGa0AK+dFNVgt9pEzjyjgBj7c=
+
+Name: lombok/eclipse/handlers/HandleLog$HandleCommonsLog.SCL.lombok
+SHA1-Digest: UM47LoNVeB3NMxR4raalIGxNiAo=
+
+Name: lombok/patcher/PatchScript$MethodPatcherFactory.SCL.lombok
+SHA1-Digest: 1JYsF7lrwq+sQcXsV0HsxnQb85w=
+
+Name: res/drawable-hdpi-v4/ic_thumbsdown_dark.png
+SHA1-Digest: u5k3/6LF8VYbPPVB5terhiXmuX8=
+
+Name: res/drawable-v21/abc_action_bar_item_background_material.xml
+SHA1-Digest: VikGrClarpkvTVwTS9DEpzyZFsI=
+
+Name: lombok/core/handlers/HandlerUtil.SCL.lombok
+SHA1-Digest: 0OLAoZS6pU+fVoYmVykvSB155Zs=
+
+Name: res/drawable-xhdpi-v4/lb_ic_replay.png
+SHA1-Digest: KtyUv3TuptKVqQFiIvXjnqiRX7I=
+
+Name: res/drawable-xhdpi-v4/lb_ic_loop.png
+SHA1-Digest: nnEk51ml/GczL8QGBmE0qsJDLGs=
+
+Name: lombok/javac/apt/Javac7BaseFileObjectWrapper.SCL.lombok
+SHA1-Digest: N0ex+oPShCsZna67cxUJ4xNkdWs=
+
+Name: lombok/eclipse/handlers/singulars/EclipseGuavaSetListSingularize
+ r.SCL.lombok
+SHA1-Digest: j9A22Fl3QESLKbcu1EsNq9ulSCE=
+
+Name: res/drawable-hdpi-v4/abc_textfield_default_mtrl_alpha.9.png
+SHA1-Digest: NPD/eXAUHpJIZ0Gue4mGW/Q6oXI=
+
+Name: lombok/eclipse/handlers/singulars/EclipseJavaUtilListSingularize
+ r.SCL.lombok
+SHA1-Digest: PJxSOHKPHRw9O8Q3VfFcdsjMcJM=
+
+Name: res/drawable-mdpi-v4/ic_gmshard.png
+SHA1-Digest: +BiRyriQ9/9gUpc1oq86lGQuDCw=
+
+Name: res/drawable/ic_editors_dark.png
+SHA1-Digest: 45vcuOugwFhinsJKBJFmnPuprG8=
+
+Name: res/drawable-xhdpi-v4/lb_in_app_search_shadow_focused.9.png
+SHA1-Digest: ehiwNJ8k/67QDWS+Yr9JOtbd+5U=
+
+Name: lombok/eclipse/agent/PatchExtensionMethodPortal.SCL.lombok
+SHA1-Digest: DIAXrcQsFi5U3uVhCheXeoL0tHU=
+
+Name: res/drawable-mdpi-v4/notification_bg_normal.9.png
+SHA1-Digest: Wl4jBkhtPS9E+JkWaS0GOyoMbuw=
+
+Name: res/drawable-xhdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png
+SHA1-Digest: O6x52IgsWeKV4Xdu5U2H2IxbVgc=
+
+Name: res/drawable-xxhdpi-v4/abc_list_pressed_holo_light.9.png
+SHA1-Digest: I2JJHnuKjt9jtF8C76fBatEScaE=
+
+Name: lombok/javac/CapturingDiagnosticListener$CompilerMessage.SCL.lom
+ bok
+SHA1-Digest: 6/5H1WEU1oLsjCs38Kul+cTn2OU=
+
+Name: lombok/installer/IdeLocation.SCL.lombok
+SHA1-Digest: ywdcSQfP202dPftkbaFUCWN5gFs=
+
+Name: res/drawable/abc_item_background_holo_dark.xml
+SHA1-Digest: EYfXWBiFkD5pE+x4VQkg8UKkBDw=
+
+Name: res/drawable-xxhdpi-v4/abc_text_select_handle_left_mtrl_light.pn
+ g
+SHA1-Digest: rSwsu8lyFJ2T0/pa5u4O8/J64aI=
+
+Name: res/drawable-xhdpi-v4/grid_item_star_full_light.png
+SHA1-Digest: afx/cBw03C2/qoNvlsr91AkjwcE=
+
+Name: res/layout-v21/notification_template_custom_big.xml
+SHA1-Digest: hvks+YjuYQTRWFhQPjWiWH3Wdbg=
+
+Name: lombok/core/SpiLoadUtil$1$1.SCL.lombok
+SHA1-Digest: UvYUkqbJUxU0+ljNFRmPTdBMy0U=
+
+Name: lombok/core/configuration/ConfigurationResolver.SCL.lombok
+SHA1-Digest: N5fJbPCvJwBQvk9Zw0Dkh6QysIA=
+
+Name: res/layout/abc_popup_menu_header_item_layout.xml
+SHA1-Digest: znNvaGIoLXXJYUtFVOkZc5D4tNA=
+
+Name: res/drawable-hdpi-v4/com_facebook_tooltip_blue_background.9.png
+SHA1-Digest: sC70NtI1TOrQ25tTttVbTOvGpzY=
+
+Name: res/drawable/com_facebook_button_send_background.xml
+SHA1-Digest: 2QAiGAwdGvvNLFvMJ78KDTjECpg=
+
+Name: lombok/eclipse/EclipseAstProblemView$LombokProblem.SCL.lombok
+SHA1-Digest: SfZvt0sI6i5jjv7rrt4j+M7wduY=
+
+Name: res/layout/support_simple_spinner_dropdown_item.xml
+SHA1-Digest: 6ZrfZADCLjRtrG9h2U6mwhs3vmE=
+
+Name: res/drawable/grid_item_rating_bar_dark.xml
+SHA1-Digest: MnowgQTZFQN1E6od+BGPiZOzgkU=
+
+Name: res/drawable-xxhdpi-v4/ic_google_dark.png
+SHA1-Digest: TzOvl+y8gEpl91gTkMh6tqCVeys=
+
+Name: res/drawable-xxhdpi-v4/ic_info_outline_white_48dp.png
+SHA1-Digest: Z181JgRgx/zXTOw5ZqCN/XtjC2k=
+
+Name: lombok/patcher/ScriptManager$OurClassFileTransformer.SCL.lombok
+SHA1-Digest: /06/f5pYrQn/1lH9wi4ubwoGIss=
+
+Name: res/drawable-xxhdpi-v4/abc_list_selector_disabled_holo_dark.9.pn
+ g
+SHA1-Digest: vq3AaVX19jU0c0v1npZsAQOh+CI=
+
+Name: lombok/core/configuration/ConfigurationApp$1.SCL.lombok
+SHA1-Digest: H8lXjH7GfVWplaGYzLeu6YA7LQw=
+
+Name: res/drawable/star_full_light.png
+SHA1-Digest: oxN4UnR9s86HYg7Gvu29RDgvnGg=
+
+Name: res/drawable-hdpi-v4/abc_list_pressed_holo_dark.9.png
+SHA1-Digest: igV6Z9qyPsoUBNkEZPzj+DDt0kE=
+
+Name: lombok/core/LombokApp.SCL.lombok
+SHA1-Digest: IKPEo1w6wY8lyOInRttvq1kw6fg=
+
+Name: res/drawable-hdpi-v4/lb_ic_search_mic_out.png
+SHA1-Digest: W8ehJ3bp4IrQ5PvlqFgU8yGJPFg=
+
+Name: lombok/javac/handlers/HandleExtensionMethod$Extension.SCL.lombok
+SHA1-Digest: cS8fPBfa8IVXEKDPn+qq7AiXxGU=
+
+Name: lombok/eclipse/EclipseAST.SCL.lombok
+SHA1-Digest: 9n6TF/zAk0nO1ugzpMiGL1Ir5lk=
+
+Name: res/color/abc_tint_btn_checkable.xml
+SHA1-Digest: F9w2422w7w6JOeq14h15/HrYb6M=
+
+Name: lombok/eclipse/agent/PatchExtensionMethodCompletionProposalPorta
+ l.SCL.lombok
+SHA1-Digest: J087ykEY+puuSu27ZkItyZ46FuI=
+
+Name: res/drawable-mdpi-v4/com_facebook_tooltip_blue_xout.png
+SHA1-Digest: O7UHuTxpmNQ0VnhjOMvNHq15uVA=
+
+Name: lombok/delombok/UnicodeEscapeWriter.SCL.lombok
+SHA1-Digest: lNdGTTGAKuEhSP246Y5mXUW3c7M=
+
+Name: res/drawable-xxhdpi-v4/ic_thumbsup_dark.png
+SHA1-Digest: ugshsGzp/42Qr++3l4cAvHhbB3A=
+
+Name: res/drawable-xxhdpi-v4/lb_ic_search_mic_out.png
+SHA1-Digest: B2yRktQKbAOqtggSRSdrTAndNn0=
+
+Name: res/drawable-hdpi-v4/btn_movie_play_normal.png
+SHA1-Digest: CkguHsy1xclYIOuVUWVLb78TeTE=
+
+Name: lombok/patcher/scripts/ScriptBuilder$AddFieldBuilder.SCL.lombok
+SHA1-Digest: oDSuGJFvP7sb/RfaVIZUpi0iKHo=
+
+Name: lombok/core/AnnotationValues$AnnotationValue.SCL.lombok
+SHA1-Digest: VhoDcUwsgnv70WmPSXmf2vbh18w=
+
+Name: com/zwitserloot/cmdreader/CmdReader$1State.SCL.lombok
+SHA1-Digest: eul4rq9KtlhUfLLqFuJvQ/kCj6A=
+
+Name: res/drawable-hdpi-v4/ic_person_dark.png
+SHA1-Digest: iw5vhE4HMQGAiOqSk9uV66oq2B0=
+
+Name: res/drawable-ldrtl-xxhdpi-v17/abc_ic_menu_cut_mtrl_alpha.png
+SHA1-Digest: EW/WpNliEy+bQjDuiw+U1mX+yZk=
+
+Name: org/objectweb/asm/commons/CodeSizeEvaluator.SCL.lombok
+SHA1-Digest: mFDj+pMG66Lol/iS7VEl5yTPt9s=
+
+Name: res/drawable-xxhdpi-v4/com_facebook_button_icon_blue.png
+SHA1-Digest: AVcN4KbU9bkIl9Vho9QdcmV2R64=
+
+Name: lombok/javac/apt/InterceptingJavaFileManager.SCL.lombok
+SHA1-Digest: dwHb02mOrQhhffyR9r4dG3r3b6k=
+
+Name: res/drawable-xxxhdpi-v4/ic_update_all_dark.png
+SHA1-Digest: Okedpa10rs2FYGRJaUPLqrL8PGY=
+
+Name: org/objectweb/asm/commons/StaticInitMerger.SCL.lombok
+SHA1-Digest: h/69OHXWl7TWVt5tLkrh9puoTRY=
+
+Name: lombok/javac/handlers/HandleHelper.SCL.lombok
+SHA1-Digest: 5zsKwN/0yh3Dtd+a512IRQcwQAQ=
+
+Name: lombok/eclipse/EclipseAugments.SCL.lombok
+SHA1-Digest: cMf2+SuelcXqJ3E2F1arsLsXtP0=
+
+Name: res/drawable-xhdpi-v4/ic_badge_unknown.png
+SHA1-Digest: ImIN9FIIB1N8ECLP71/zT7RQaBY=
+
+Name: lombok/bytecode/PoolConstantsApp.SCL.lombok
+SHA1-Digest: ruomplmHn6cFD6Pbe7OXobgbUrU=
+
+Name: lombok/bytecode/PostCompilerApp.SCL.lombok
+SHA1-Digest: J7Kg/o+5nHMctReG8aA5jBpCz/s=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_text_light_disable
+ d.9.png
+SHA1-Digest: OA0Fce69H4xvHHf2U1Bxe3VntiA=
+
+Name: lombok/eclipse/EclipseAST$1.SCL.lombok
+SHA1-Digest: /PZNJT+3HGF+AoxAHY9fxtDdXP8=
+
+Name: res/drawable-xxhdpi-v4/abc_btn_radio_to_on_mtrl_015.png
+SHA1-Digest: uWfk23bm97GtczH2YvAwWP/eNOE=
+
+Name: res/layout/notification_template_big_media_narrow_custom.xml
+SHA1-Digest: Nu68tWoHDt/32oMqWgH8wUNAJQE=
+
+Name: lombok/eclipse/agent/PatchDelegatePortal.SCL.lombok
+SHA1-Digest: 7tVwT4wvKIvXvYFT7NucccLa34o=
+
+Name: lombok/bytecode/AsmUtil$1.SCL.lombok
+SHA1-Digest: yyV043hhjFITZWH8iJnzek3TCek=
+
+Name: lombok/eclipse/EclipseAnnotationHandler.SCL.lombok
+SHA1-Digest: JmKlE2sKAyk36W01yNhyqaKSGZY=
+
+Name: lombok/installer/loading.gif
+SHA1-Digest: CnbQZfYr+bpRumZu+jznswNE0FM=
+
+Name: lombok/core/debug/DebugSnapshotStore.SCL.lombok
+SHA1-Digest: vpVdfCGAzFJbhK9CVknR4powaZQ=
+
+Name: res/drawable/abc_ratingbar_indicator_material.xml
+SHA1-Digest: jSCetwmEsQWxASeYyjO7YhmGUG0=
+
+Name: res/drawable-xxhdpi-v4/abc_ic_menu_share_mtrl_alpha.png
+SHA1-Digest: NhH/qNsjwbuGc/0xqPrgqFgo+9o=
+
+Name: res/drawable-hdpi-v4/ic_badge_warning.png
+SHA1-Digest: OWEpzH8/3BTY8iqb8sJnhUL57pI=
+
+Name: res/drawable-xxxhdpi-v4/ic_facebook_light.png
+SHA1-Digest: WDvOafN8IAaFVCYUdVKSwg8JN3s=
+
+Name: lombok/javac/handlers/singulars/JavacJavaUtilSetSingularizer.SCL
+ .lombok
+SHA1-Digest: LyLEigoDPef4KVTS89BHk4GijOg=
+
+Name: res/drawable-xxhdpi-v4/abc_scrubber_control_to_pressed_mtrl_000.
+ png
+SHA1-Digest: pf8Tt2oAabuOsAiSswddcfLUQAQ=
+
+Name: res/drawable-xhdpi-v4/review_grid_item_star_empty_dark.png
+SHA1-Digest: W2V/pNhs/Pqoh3mZORR5azqO1z4=
+
+Name: res/drawable-xxhdpi-v4/abc_btn_radio_to_on_mtrl_000.png
+SHA1-Digest: +TY+I9fpZ38ftBWokyGPSIm59vQ=
+
+Name: lombok/core/FieldAugment.SCL.lombok
+SHA1-Digest: 4cB6inlxdmujMfjnsn8D9N+f2nw=
+
+Name: lombok/eclipse/handlers/HandleLog$HandleXSlf4jLog.SCL.lombok
+SHA1-Digest: m8RrnGkxKCJYKzoYczYGCX0YJ9Q=
+
+Name: lombok/patcher/scripts/ExitFromMethodEarlyScript$1.SCL.lombok
+SHA1-Digest: O4ETW/5RNd7vNbXIkVFNJrA6H2s=
+
+Name: lombok/patcher/scripts/WrapReturnValuesScript$WrapReturnValues.S
+ CL.lombok
+SHA1-Digest: vzBtTIjo+a9AOzEGm8+2Jq0KnCA=
+
+Name: lombok/core/AnnotationProcessor$EcjDescriptor.SCL.lombok
+SHA1-Digest: xJY4VIulkexa1hqTm9S5Wj/bTGU=
+
+Name: org/objectweb/asm/Opcodes.SCL.lombok
+SHA1-Digest: UwzBQKdmwixyl9KyVDuKVhxV1fk=
+
+Name: lombok/core/AnnotationValues$1.SCL.lombok
+SHA1-Digest: OnTk7nf+FLDjc5Ovvew9bAFb7aA=
+
+Name: lombok/javac/apt/LombokFileObjects$Compiler$1.SCL.lombok
+SHA1-Digest: t+Nhj7fMXx8J+75LAfwRj4R8weA=
+
+Name: res/layout/item_search_suggestion_row.xml
+SHA1-Digest: 6GB/YDIw8tRIhWlnR29ox/SGD2M=
+
+Name: res/drawable-mdpi-v4/abc_text_select_handle_right_mtrl_light.png
+SHA1-Digest: VzgmMujgGVTkhZBrXgJyrBpI1fs=
+
+Name: res/transition-v19/lb_browse_headers_out.xml
+SHA1-Digest: O6dceKN1+Qulr98OKonYXCRscxo=
+
+Name: res/drawable/review_appview_rating_bar_light.xml
+SHA1-Digest: 5e2oxoOpvaIG6hfiCJgyLAAVD2w=
+
+Name: res/drawable/star_empty_light.png
+SHA1-Digest: FCIGZAshyp2Ywifyfikv1eWLX0I=
+
+Name: META-INF/services/lombok.core.LombokApp
+SHA1-Digest: qfBq7TM4QjR0a7pJkutKvIfjyWk=
+
+Name: res/drawable-xxhdpi-v4/grid_item_star_empty_dark.png
+SHA1-Digest: 3iVQ9R9r67bNi2hGT2QUxMZa/uo=
+
+Name: res/drawable/abc_dialog_material_background.xml
+SHA1-Digest: l0M3oq0dSvqXzuiDjFty5ess9ic=
+
+Name: lombok/javac/handlers/JavacHandlerUtil$ClassSymbolMembersField.S
+ CL.lombok
+SHA1-Digest: mSsKJXVSkOjAB5kiTL0hhe7oPNo=
+
+Name: lombok/installer/InstallerGUI$8.SCL.lombok
+SHA1-Digest: ZhjwQHrxvApIHYL3iS1KSjF8x3A=
+
+Name: lombok/installer/eclipse/RhdsFinder.SCL.lombok
+SHA1-Digest: 5N+i0PVjFg5owd8d3h/bNGo5q5Q=
+
+Name: res/drawable-xxhdpi-v4/ic_user_dark.png
+SHA1-Digest: JhwlCY7nxH6gYh0iKZc+GPVgF58=
+
+Name: org/objectweb/asm/AnnotationWriter.SCL.lombok
+SHA1-Digest: XFEOv5xtcOOaUleUG2+N9fOYEJY=
+
+Name: res/drawable/com_facebook_button_login_silver_background.xml
+SHA1-Digest: BAY1tHQmtoC8AjEPD0eoAB/xD8A=
+
+Name: res/layout/notification_media_cancel_action.xml
+SHA1-Digest: f27FN3JfyT0G6IsdJAb850rAeOM=
+
+Name: res/animator-v21/lb_playback_description_fade_out.xml
+SHA1-Digest: bM8/8i9T2JSHIB5CVofSWxrkBcs=
+
+Name: com/zwitserloot/cmdreader/ParseItem.SCL.lombok
+SHA1-Digest: qWXMtlsFYnf7xclCXl3ELUbZkOk=
+
+Name: res/drawable-xhdpi-v4/com_facebook_button_send_icon_blue.png
+SHA1-Digest: DOH3jzsXTGeu6sBwj/v30tMnUJk=
+
+Name: lombok/javac/handlers/HandleDelegate$CantMakeDelegates.SCL.lombo
+ k
+SHA1-Digest: xgE8mIskkHm+dEAFXZQflf3QEFg=
+
+Name: res/drawable-mdpi-v4/abc_switch_track_mtrl_alpha.9.png
+SHA1-Digest: Goj79xYi41d5Ug2oovkSjYvLbAI=
+
+Name: res/drawable-xxxhdpi-v4/abc_ic_star_half_black_16dp.png
+SHA1-Digest: zI176QlarHgsgLRcKJcYZrGV9ps=
+
+Name: res/drawable-nodpi-v4/background.png
+SHA1-Digest: 3dH4zqGhKldmG1D9lKgesSuvafo=
+
+Name: res/drawable-xxhdpi-v4/ic_email_dark.png
+SHA1-Digest: TJqyQU2CYwuwQq0HAt4Bced8X50=
+
+Name: res/animator/lb_playback_bg_fade_in.xml
+SHA1-Digest: D2YTqT/ArvOVEhJAp089rAQ9l1E=
+
+Name: lombok/javac/apt/package-info.SCL.lombok
+SHA1-Digest: JRJrnhiTA7FcDz6WwSLAzz6zFg0=
+
+Name: lombok/eclipse/handlers/EclipseSingularsRecipes$EclipseSingulari
+ zer.SCL.lombok
+SHA1-Digest: z3od4b36JzbpIChErNuuz1WMItc=
+
+Name: res/drawable-hdpi-v4/abc_list_selector_disabled_holo_dark.9.png
+SHA1-Digest: h7hNXJrcbvKMv9bbGrTrvd0dOgs=
+
+Name: res/drawable/appview_rating_bar_dark.xml
+SHA1-Digest: ktUH4ztXSU792E8s6iLZnWiJSAk=
+
+Name: res/drawable-xxhdpi-v4/abc_textfield_activated_mtrl_alpha.9.png
+SHA1-Digest: TLfjxp5bknlrmh6zJTSYD2AfmTo=
+
+Name: res/drawable/selectable_link_background.xml
+SHA1-Digest: Kh33RDTAdAShxiyo0F3ogFHwi0c=
+
+Name: lombok/eclipse/agent/PatchExtensionMethod$PostponedInvalidMethod
+ Error.SCL.lombok
+SHA1-Digest: e+GFSiAQKbfd/29CKJ/Xtja8s/U=
+
+Name: res/layout/lb_list_row_hovercard.xml
+SHA1-Digest: Pae54g5s6X3nwdwGQhbFBw4FyEk=
+
+Name: res/drawable/focused_background_light.xml
+SHA1-Digest: tCSzTzS8LP6u0ODbAwwsV7L59oo=
+
+Name: res/drawable-xxhdpi-v4/ic_badge_warning.png
+SHA1-Digest: 2tYOC4jeG3cTEmw5wy4Em3jqv6w=
+
+Name: res/drawable-xxhdpi-v4/ic_writereview_dark.png
+SHA1-Digest: KdMCpd4T6d5wkqoMDDrcYu+jDdk=
+
+Name: res/drawable-xhdpi-v4/lb_ic_thumb_down_outline.png
+SHA1-Digest: EFfLb1fuMk5ElIEAj7z6jr6ZH8Q=
+
+Name: res/drawable/com_facebook_button_login_background.xml
+SHA1-Digest: /d/ftBVhuVMv3hvFWzEB8GgbUI8=
+
+Name: res/drawable-xxxhdpi-v4/abc_text_select_handle_right_mtrl_light.
+ png
+SHA1-Digest: svcMy3RUKynkEHwirQYPCICt1tI=
+
+Name: res/layout/lb_video_surface.xml
+SHA1-Digest: hZbOLecTtk92MawRr8RkehPqBGM=
+
+Name: res/layout/abc_screen_content_include.xml
+SHA1-Digest: LPWtyf0MI/RPbFxS1PWiNRQPtkI=
+
+Name: lombok/eclipse/TransformEclipseAST.SCL.lombok
+SHA1-Digest: Nh+welGg8KinEXDKeP+0iGka53w=
+
+Name: res/drawable-xxhdpi-v4/toast_frame.9.png
+SHA1-Digest: 9FNtuQdGE1xUKpYWOByCkEIytQ0=
+
+Name: res/animator/lb_onboarding_start_button_fade_in.xml
+SHA1-Digest: khvY1hfARiL5K9I3o40+9ye44Wo=
+
+Name: lombok/installer/WindowsDriveInfo-i386.dll
+SHA1-Digest: Y6wWNDa4QA3MJffRPnqGMT/Sipg=
+
+Name: res/drawable-hdpi-v4/notification_bg_normal_pressed.9.png
+SHA1-Digest: 4j+L3Jzr2U70TU9dUenWhtYe/lU=
+
+Name: res/drawable-xxxhdpi-v4/ic_reply_dark.png
+SHA1-Digest: WsaxSKzt1oP54ry2AXtqPnvso6E=
+
+Name: lombok/installer/InstallerGUI$11$2.SCL.lombok
+SHA1-Digest: VBk4XRzJuPCBwZrfsHBVDThvL3k=
+
+Name: res/layout/lb_playback_now_playing_bars.xml
+SHA1-Digest: g21oqZcxFzN0FP1jpC1FtzXIVWc=
+
+Name: res/color-v23/abc_tint_switch_track.xml
+SHA1-Digest: 9aoEGWq0kxZ/4/fInJPzKjFMdIk=
+
+Name: lombok/javac/handlers/HandleLog$1.SCL.lombok
+SHA1-Digest: +vfB70uE6B1uEv3aFcETaLYzVYw=
+
+Name: res/drawable-mdpi-v4/abc_scrubber_control_to_pressed_mtrl_000.pn
+ g
+SHA1-Digest: 1Sq+VOFFXYaggLRmUPg5CpP+b1M=
+
+Name: res/drawable-hdpi-v4/ic_plusone_medium_off_client.png
+SHA1-Digest: KoRBA5Geg06Ln65UERmwIBkkmeY=
+
+Name: lombok/installer/InstallerGUI$14.SCL.lombok
+SHA1-Digest: c2b8Vi/1p7y5mnMJhr6kgDdzeFY=
+
+Name: res/drawable-mdpi-v4/ic_thumbsdown_light.png
+SHA1-Digest: Nko8pOdn8owu7JuqiXVU97jKwds=
+
+Name: res/layout/select_dialog_singlechoice_material.xml
+SHA1-Digest: tjzYJj1IuCmiOOl7z3sCjXg1r30=
+
+Name: res/drawable-xhdpi-v4/comment_star_full.png
+SHA1-Digest: k9t5fW+9RQgS+WM0S55loypJ31s=
+
+Name: res/drawable-xhdpi-v4/ic_info_outline_white_48dp.png
+SHA1-Digest: Y2P2+Gbllz7E4ue6Hgycp0EgYr0=
+
+Name: res/drawable-mdpi-v4/ic_arrow_down_dark.png
+SHA1-Digest: /Mz9edLxevFuMJ51AKZIg3YQ+wE=
+
+Name: lombok/core/HandlerPriority.SCL.lombok
+SHA1-Digest: 5fHXN4WMHQ+ze3OpD9ihH2lDJMQ=
+
+Name: lombok/core/configuration/ConfigurationDataType.SCL.lombok
+SHA1-Digest: 8A2X+57o1BT39x7uswIS/dtLwHs=
+
+Name: res/drawable-hdpi-v4/grid_item_star_empty_dark.png
+SHA1-Digest: 35WOd0bhiwomNoBDnUCswb2OXbU=
+
+Name: lombok/patcher/TransplantMapper$1.SCL.lombok
+SHA1-Digest: dOozcyG1Q/c83+bwphCXncB4GNY=
+
+Name: META-INF/services/lombok.eclipse.EclipseASTVisitor
+SHA1-Digest: xY53w2KQ4slJK6P50hegq5+14Tw=
+
+Name: org/objectweb/asm/tree/FieldNode.SCL.lombok
+SHA1-Digest: hXgeNmBF/I1HSDmLiadEnkCV2NM=
+
+Name: res/drawable-tvdpi-v4/ic_plusone_standard_off_client.png
+SHA1-Digest: 4dxGEYL5vz7JubbA89rqKMhybiI=
+
+Name: build-data.properties
+SHA1-Digest: 6cTFcAFXyNCv/umHCtgPlOQDovg=
+
+Name: org/objectweb/asm/tree/TryCatchBlockNode.SCL.lombok
+SHA1-Digest: gLKDngEpFV+r6Uifx+JVOhef4iE=
+
+Name: lombok/eclipse/handlers/HandleGetter$1.SCL.lombok
+SHA1-Digest: B/K1RdBNDRn+i3+BMhZtVpXfS3I=
+
+Name: org/objectweb/asm/commons/SerialVersionUIDAdder$Item.SCL.lombok
+SHA1-Digest: 8k4pXsQ7DR2rj2QunUrWO/O3rfY=
+
+Name: res/color-v23/abc_tint_btn_checkable.xml
+SHA1-Digest: DXPtd8S21Rqsvf6NzYvS9rpIHIw=
+
+Name: lombok/delombok/PrettyPrinter.SCL.lombok
+SHA1-Digest: VAMoGXm7cj4KZD8aXw3i84i5Uq0=
+
+Name: lombok/eclipse/agent/ExtensionMethodCompletionProposal.SCL.lombo
+ k
+SHA1-Digest: L/jnzzOATz42R3mCiPu9wu8BTss=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_icon_light_disab
+ led.9.png
+SHA1-Digest: 58Og/fmpU60HQnWtVOw7395bTkw=
+
+Name: res/drawable-hdpi-v4/abc_textfield_activated_mtrl_alpha.9.png
+SHA1-Digest: H53d9SOkoWezKsVvcOALraOdTFo=
+
+Name: res/drawable-hdpi-v4/notification_bg_normal.9.png
+SHA1-Digest: ralFi/xjLzZzimSmlAGCFAUgfbE=
+

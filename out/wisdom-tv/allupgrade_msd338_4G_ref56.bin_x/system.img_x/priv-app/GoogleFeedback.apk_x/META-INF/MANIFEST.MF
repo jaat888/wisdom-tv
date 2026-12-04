@@ -1,0 +1,81 @@
+Manifest-Version: 1.0
+Created-By: 1.6.0_26 (Sun Microsystems Inc.)
+
+Name: res/drawable-hdpi/preview_normal.png
+SHA1-Digest: eDWzj36kpJxiSUqGaEshynsQ+ho=
+
+Name: res/drawable-hdpi/preview_focused.png
+SHA1-Digest: qmRhXWBvSMdqtcJW3VrmNM/VIxY=
+
+Name: resources.arsc
+SHA1-Digest: UMLjZXV6ijMpCCRX0fjlUEJcn0s=
+
+Name: res/layout/show_text_activity.xml
+SHA1-Digest: anvVZmVULnm9r8t+NGd9piOhLpA=
+
+Name: AndroidManifest.xml
+SHA1-Digest: 9BegCb2V9DdUCq/EUdpmjjfvhiU=
+
+Name: res/drawable-hdpi/expand.png
+SHA1-Digest: fkzOGd9MfRnPky0srLZHJ14gmws=
+
+Name: res/layout/section_header_row.xml
+SHA1-Digest: Dc3q7PhhFgDDnGQ1xmObuXS0DfQ=
+
+Name: res/layout/expandable_row.xml
+SHA1-Digest: XgZWGpWmptU9MnUp1cIl+QYADWs=
+
+Name: res/layout/show_list_activity.xml
+SHA1-Digest: x3+QtOGxY8PZwuklsaLC6sbNmE8=
+
+Name: res/drawable-hdpi/cancel_focused.png
+SHA1-Digest: 4r4mkbJvwJ3bgqLtIbAKbJKHHOk=
+
+Name: res/drawable/preview.xml
+SHA1-Digest: s4KJfefKSxLFl0FpDkeOwy3CICY=
+
+Name: res/drawable-hdpi/accept_focused.png
+SHA1-Digest: cvNFDYX1RqEkffBCNsdKHAR5aks=
+
+Name: res/drawable-hdpi/back_normal.png
+SHA1-Digest: 5lzzDt+QiJZ/Kie9wD2sMlBLtHw=
+
+Name: classes.dex
+SHA1-Digest: eKhoYMWkHwSfYfjgA9VOyxVdQmE=
+
+Name: res/drawable/cancel.xml
+SHA1-Digest: 5gzojvT5za5Lad136e4+SwJBYrE=
+
+Name: res/layout/label_value_row.xml
+SHA1-Digest: NFjjodYsQsP2h0iSyoAWVo0aFrA=
+
+Name: res/layout/userfeedback_account_spinner.xml
+SHA1-Digest: yTBT1NKzHQ1WCnW62UCEO+PvD1Q=
+
+Name: res/drawable-hdpi/back_focused.png
+SHA1-Digest: dTJ1wU/41BZX2krJo6u+bIr18fk=
+
+Name: res/layout/button_bar.xml
+SHA1-Digest: lEBv/WlJnVdCvdw0E/6/7ws7KA0=
+
+Name: res/drawable-hdpi/cancel_normal.png
+SHA1-Digest: G4tQm3QHa5TLZ7YyBs0lVexN7lg=
+
+Name: res/drawable/back.xml
+SHA1-Digest: J36obdk7H5hu1QbEWBCTFRGu6AU=
+
+Name: res/layout/feedback_activity.xml
+SHA1-Digest: g0dIuM2wNX6YTeXeWFCVjmBVulk=
+
+Name: res/drawable/accept.xml
+SHA1-Digest: /qBvMo0+Lbo9PdXQQhD7WkFtTmE=
+
+Name: res/layout/screenshot_row.xml
+SHA1-Digest: FFvhDm0rql0SDcPjW9IXuGBcjHQ=
+
+Name: res/drawable-hdpi/accept_normal.png
+SHA1-Digest: udeb2h4nJ9XOGM7a+CSb1aCIjTM=
+
+Name: res/drawable-hdpi/icon.png
+SHA1-Digest: DIHUcvKsbDluq+gsjpOvDB6idFA=
+

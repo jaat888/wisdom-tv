@@ -1,0 +1,502 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android SignApk)
+SHA1-Digest-Manifest: R3YwTVeUWImVShydHSjeLfAr6Us=
+
+Name: res/drawable-hdpi/ic_lockscreen_glowdot.png
+SHA1-Digest-Manifest: xHL1tePo5F2TpupiJP/Zg4HhXwA=
+
+Name: res/layout/keyguard_message_area.xml
+SHA1-Digest-Manifest: zvc/oqLsyjx5r37gPNCUg2KUjbc=
+
+Name: res/drawable/lockscreen_emergency_button.xml
+SHA1-Digest-Manifest: dYzHDd87QY8rFRq0tG+8Kc69B2Q=
+
+Name: res/drawable-xhdpi/ic_lockscreen_ime.png
+SHA1-Digest-Manifest: +LhiTOkA2wy7VWFRq3dzMZqdhWA=
+
+Name: res/drawable-xhdpi/scrubber_primary_holo.9.png
+SHA1-Digest-Manifest: S7C6pyGzYR+XswVLF5VX1PJIIwM=
+
+Name: res/drawable-xhdpi/ic_lockscreen_soundon_focused.png
+SHA1-Digest-Manifest: d+z8iwjRGjQIcPPsYRQco05JDjE=
+
+Name: res/layout/keyguard_account_view.xml
+SHA1-Digest-Manifest: TbDiQHbi3jCTb+2hm71T6ynM6O0=
+
+Name: res/drawable-xhdpi/ic_lockscreen_handle_normal.png
+SHA1-Digest-Manifest: ev0UJ0ZRibAJRKaFoggoE9w/0Ps=
+
+Name: res/drawable-hdpi/kg_widget_bg_padded.9.png
+SHA1-Digest-Manifest: 9FpnLh0o7kVPgK0vS1d2YZlmbXM=
+
+Name: res/drawable-xhdpi/ic_media_play.png
+SHA1-Digest-Manifest: QmxAqI3TvQhewZRr2Y0dPpGyaoM=
+
+Name: res/drawable-xhdpi/kg_security_lock_normal.png
+SHA1-Digest-Manifest: OuW7IsPYc6pMcaWwooLYwsVVEJ8=
+
+Name: res/layout/keyguard_multi_user_avatar.xml
+SHA1-Digest-Manifest: pF7Y9t46Cx2Ql1FywlSRL5jHO1Y=
+
+Name: res/drawable-sw600dp-hdpi/ic_lockscreen_handle_normal.png
+SHA1-Digest-Manifest: QnWjKYX6c1tlPz4AHt2V5UocQ/k=
+
+Name: res/drawable-xhdpi/ic_media_next.png
+SHA1-Digest-Manifest: /aeHLcSF24/EA2Cj9taB9AxTh/o=
+
+Name: res/drawable-sw600dp-xhdpi/ic_lockscreen_handle_pressed.png
+SHA1-Digest-Manifest: RJxWE8PQsGsaRHuN+qnKKkw9jMQ=
+
+Name: res/drawable/ic_lockscreen_camera.xml
+SHA1-Digest-Manifest: qE0Xr3O3+KsK0xGrOGWOdN2itFk=
+
+Name: res/drawable/ic_lockscreen_handle.xml
+SHA1-Digest-Manifest: SgJPlaeawbntWZ11xiUloScr0bw=
+
+Name: res/drawable-hdpi/lockscreen_protection_pattern.png
+SHA1-Digest-Manifest: A+HpxqfEF9F2thywibZAYKsIfLM=
+
+Name: res/drawable-hdpi/ic_lockscreen_soundon_normal.png
+SHA1-Digest-Manifest: aQkyCs46+fWnwyXLXpzGMmeLQuc=
+
+Name: res/anim/keyguard_action_assist_exit.xml
+SHA1-Digest-Manifest: MJC+Gg+3FKRGLCQ3B6r98kF3v9M=
+
+Name: res/drawable-hdpi/kg_security_lock_pressed.png
+SHA1-Digest-Manifest: 5fBA7FZS9chht9KrpWimEL2qays=
+
+Name: res/drawable-hdpi/ic_lockscreen_lock_pressed.png
+SHA1-Digest-Manifest: 7Ns41bu9C3bqPR+lvvTh/cSH2Io=
+
+Name: res/drawable-hdpi/ic_media_next.png
+SHA1-Digest-Manifest: dNLpr8p/iNamxzbnrEjoIU/dD9Q=
+
+Name: res/layout/keyguard_status_area.xml
+SHA1-Digest-Manifest: OaR67jISZ16B895pyevHMm/64F4=
+
+Name: res/drawable/ic_lockscreen_outerring.xml
+SHA1-Digest-Manifest: NTv5kWP4YKFwTKQDmRvxcFMf7dQ=
+
+Name: res/drawable-xhdpi/progress_bg_holo_light.9.png
+SHA1-Digest-Manifest: kRy0NNK1sRyQjgNPS5NO/32JEJ8=
+
+Name: res/drawable-hdpi/ic_lockscreen_emergencycall_pressed.png
+SHA1-Digest-Manifest: ShkKX94JvcAGBYjxxHfeFajhjL4=
+
+Name: res/layout/keyguard_glow_pad_view.xml
+SHA1-Digest-Manifest: gQHEMSbNR/Ykq13uhFsHBXk/y3Q=
+
+Name: res/drawable-hdpi/ic_lockscreen_player_background.9.png
+SHA1-Digest-Manifest: KNWWbow4zojTYy+MdTRvtt7tbYU=
+
+Name: res/anim/lock_screen_enter.xml
+SHA1-Digest-Manifest: 6W9fyrX+BLNFjaL8BH7sbVSNQOI=
+
+Name: res/layout/keyguard_pin_view.xml
+SHA1-Digest-Manifest: BXWuM/754xQDyOCjrneW26e9Sq0=
+
+Name: res/layout/keyguard_password_view.xml
+SHA1-Digest-Manifest: CQnpM1VFEHF6eNOa12z/eC6phiw=
+
+Name: res/drawable-hdpi/ic_action_assist_generic_activated.png
+SHA1-Digest-Manifest: mG8MjlvdLfhquo/S1Nzh1TDZagU=
+
+Name: res/drawable-xhdpi/lockscreen_protection_pattern.png
+SHA1-Digest-Manifest: BfB9yOxXjcyuvsheZrer4wsf3NI=
+
+Name: res/drawable-xhdpi/ic_facial_backup.png
+SHA1-Digest-Manifest: hDQ+hzIUj9cprMtBoy+CMIaQtWQ=
+
+Name: res/drawable-xhdpi/scrubber_track_holo_light.9.png
+SHA1-Digest-Manifest: z2bE+07MzFLdBErNHZD+pGCkCMo=
+
+Name: res/drawable-hdpi/kg_widget_delete_drop_target.png
+SHA1-Digest-Manifest: VcVGeGvC/u8QdoXvV7FTqTWIiHM=
+
+Name: res/drawable-xhdpi/ic_lockscreen_unlock_normal.png
+SHA1-Digest-Manifest: 1X20cek/3jqInflupyESt2wzANA=
+
+Name: res/drawable-xhdpi/kg_bouncer_bg_white.9.png
+SHA1-Digest-Manifest: hG9fYzzY+R2tIXl1mRQjZijQ3Nc=
+
+Name: res/drawable-hdpi/scrubber_control_pressed_holo.png
+SHA1-Digest-Manifest: EIqz8bWD2dFWQ8UrZLHiYWQLh9o=
+
+Name: res/drawable-xhdpi/scrubber_secondary_holo.9.png
+SHA1-Digest-Manifest: STmcud8iGEYBh0GujtzHP2JyVGU=
+
+Name: resources.arsc
+SHA1-Digest-Manifest: iM+89SuZs84jCmSgKU9tuXyWWTo=
+
+Name: res/drawable-hdpi/scrubber_control_focused_holo.png
+SHA1-Digest-Manifest: sBDaYq9annn4OUXWdYvsGsZy/ak=
+
+Name: res/drawable-xhdpi/scrubber_control_focused_holo.png
+SHA1-Digest-Manifest: rWIm9rzwKhAuDshMHpvCWxKjT7g=
+
+Name: res/drawable-hdpi/ic_media_play.png
+SHA1-Digest-Manifest: 8KufnOoVVVtfLvVVi6gnK8mgXX0=
+
+Name: res/drawable-hdpi/kg_add_widget.png
+SHA1-Digest-Manifest: kFo9FTc5gGPgHve0t7ZLIhRV7tA=
+
+Name: res/drawable-hdpi/ic_lockscreen_silent_focused.png
+SHA1-Digest-Manifest: NSts99OQxLO2qVYQ46p81o9nls4=
+
+Name: AndroidManifest.xml
+SHA1-Digest-Manifest: 5uunBiBXHS5N9XeniZYjSVYU4AI=
+
+Name: res/drawable-xhdpi/kg_widget_delete_drop_target.png
+SHA1-Digest-Manifest: WuIApPWGU2nRLRSRGX2QfQpODzc=
+
+Name: res/drawable-xhdpi/ic_alarm_small.png
+SHA1-Digest-Manifest: cj/tG+BmnVuZn7M9k1vbf05mOXg=
+
+Name: res/drawable-xhdpi/sym_keyboard_return_holo.png
+SHA1-Digest-Manifest: Sd+1FxEyW72LP83gZfams2DWols=
+
+Name: res/drawable-hdpi/sym_keyboard_return_holo.png
+SHA1-Digest-Manifest: +SkvFtluGcpKdxw5antQARhtQjc=
+
+Name: res/drawable/ic_lockscreen_unlock.xml
+SHA1-Digest-Manifest: A4loVWWQlpLfWRUVn8E1gY43jUY=
+
+Name: res/layout/keyguard_add_widget.xml
+SHA1-Digest-Manifest: 16gKR9vCgy7dVqaFuPdmOd1osFo=
+
+Name: res/layout/keyguard_emergency_carrier_area.xml
+SHA1-Digest-Manifest: grG/hS4oP0imOF2exlIh1l+l77E=
+
+Name: res/drawable-hdpi/kg_add_widget_pressed.png
+SHA1-Digest-Manifest: OmGgXELMNsdXzI7UemrLrx68Vyc=
+
+Name: res/drawable-hdpi/ic_lockscreen_google_focused.png
+SHA1-Digest-Manifest: U5U3OsIBI8swpRdDtWZK2lWfXiY=
+
+Name: res/drawable/scrubber_progress_horizontal_holo_light.xml
+SHA1-Digest-Manifest: WtvESo8KtkqqPCc+JHsA8SK8kq8=
+
+Name: res/drawable-xhdpi/intro_bg.png
+SHA1-Digest-Manifest: wX7ug1kjU3I9aItLPJ04DebSXJ4=
+
+Name: res/drawable-xhdpi/ic_lockscreen_glowdot.png
+SHA1-Digest-Manifest: NInnN8Mrk79kJHJEHtJjH4aaMPw=
+
+Name: res/drawable-xhdpi/ic_lockscreen_sim.png
+SHA1-Digest-Manifest: kQiVw/c0LrF8Kdi0TvtDftMMhk8=
+
+Name: classes.dex
+SHA1-Digest-Manifest: 2aw995ZvVFSTIGlgsC+JllYF6CA=
+
+Name: res/drawable-hdpi/ic_lockscreen_emergencycall_normal.png
+SHA1-Digest-Manifest: pYtSC/XGUVbxb0nXq+EyaRQz9jU=
+
+Name: res/drawable-sw600dp-hdpi/ic_alarm_small.png
+SHA1-Digest-Manifest: JXCYzT1BsX4UwsELS/I/ij4IJVs=
+
+Name: res/drawable-xhdpi/ic_lockscreen_handle_pressed.png
+SHA1-Digest-Manifest: 2PJ6plICeFbKJbQQne3dfRhYlnE=
+
+Name: res/drawable-xhdpi/ic_lockscreen_player_background.9.png
+SHA1-Digest-Manifest: tt42h7IBJcntd0plANt3+1TYHPk=
+
+Name: res/drawable-xhdpi/ic_lockscreen_silent_focused.png
+SHA1-Digest-Manifest: 8a0zRN5fIHhoUzzi1nJpJBeeO90=
+
+Name: res/layout-land/keyguard_widget_pager.xml
+SHA1-Digest-Manifest: /6TVGXgTWiGZHbVoSlqEfEBPv/U=
+
+Name: res/drawable/ic_lockscreen_soundon.xml
+SHA1-Digest-Manifest: T3eF/ErXZBWmWRMJYJ6z6Unh8RA=
+
+Name: res/drawable-xhdpi/ic_lockscreen_silent_normal.png
+SHA1-Digest-Manifest: ZLaZQhZV1QyEpjF4bLpWdERjgAQ=
+
+Name: res/drawable-xhdpi/kg_security_lock_pressed.png
+SHA1-Digest-Manifest: 6YUXLoGY0bffqIJZF4Uh/OMldco=
+
+Name: res/drawable-hdpi/ic_lockscreen_search_activated.png
+SHA1-Digest-Manifest: KGeTIM+eOraJmdFMG1qHjuVA8dU=
+
+Name: res/drawable/keyguard_expand_challenge_handle.xml
+SHA1-Digest-Manifest: hstOu4SdA8dIM9wXQC83Qb8IyxM=
+
+Name: res/drawable-xhdpi/scrubber_control_pressed_holo.png
+SHA1-Digest-Manifest: Y82lTVJrASbC0h9Wl6Z5+MXgmLg=
+
+Name: res/layout/keyguard_selector_view.xml
+SHA1-Digest-Manifest: 4Ibig04kIb72ohrG2SAogGRtB+s=
+
+Name: res/drawable-hdpi/ic_lockscreen_camera_normal.png
+SHA1-Digest-Manifest: z5gOmeVZuahnaG39y0wOvaiEEmM=
+
+Name: res/layout-port/keyguard_host_view.xml
+SHA1-Digest-Manifest: bUw4m2TqrPtWnROZM7xMt7qfCV4=
+
+Name: res/layout/keyguard_message_area_large.xml
+SHA1-Digest-Manifest: 9D7BincJep7vgKuavBrHH3HZJ70=
+
+Name: res/drawable-hdpi/ic_lockscreen_soundon_focused.png
+SHA1-Digest-Manifest: eatQU+hwq0UsJ1zhKzM+BdZ7fxI=
+
+Name: res/layout/keyguard_widget_remove_drop_target.xml
+SHA1-Digest-Manifest: h4Od7b27BjS1QwEmHTDf3w3RwvE=
+
+Name: res/layout/keyguard_multi_user_selector.xml
+SHA1-Digest-Manifest: 3buMGwUMJn4eZ2CZ1/7EN30P8Ak=
+
+Name: res/drawable-hdpi/ic_input_delete.png
+SHA1-Digest-Manifest: zvt+9JqpoWEbjRQ2Vkd1tT4+wg0=
+
+Name: res/drawable-hdpi/ic_media_previous.png
+SHA1-Digest-Manifest: Knn/mh/Rk90l5IUrQ+GmbQP6WSM=
+
+Name: res/drawable-sw600dp-hdpi/ic_lockscreen_handle_pressed.png
+SHA1-Digest-Manifest: PFjLL12+2qS2qBVP+iEaBLXMcdk=
+
+Name: res/drawable-hdpi/ic_lockscreen_google_activated.png
+SHA1-Digest-Manifest: SZbc7J/M/X3DcW6fLX2HVDIRLWY=
+
+Name: res/drawable-xhdpi/kg_security_lock_focused.png
+SHA1-Digest-Manifest: cEo1nCw79HnH1OoeaPGAu/3f49g=
+
+Name: res/layout-port/keyguard_widget_pager.xml
+SHA1-Digest-Manifest: Fc5Btl7XULTDOHGNUM6mfRvUGNA=
+
+Name: res/drawable-hdpi/progress_secondary_holo_light.9.png
+SHA1-Digest-Manifest: 9RLlDTBk/VTszhDvkO/mldbXpRI=
+
+Name: res/drawable-xhdpi/ic_lockscreen_lock_normal.png
+SHA1-Digest-Manifest: yskxof906z1Czy2CJIcGh6VHgag=
+
+Name: res/drawable-hdpi/kg_security_grip.9.png
+SHA1-Digest-Manifest: aajkLVURoGZ8o28BQ1FGx68yww8=
+
+Name: res/anim/lock_screen_exit.xml
+SHA1-Digest-Manifest: zKQNXCBUXgbDyNXGwWGF/+66FTk=
+
+Name: res/drawable/scrubber_control_selector_holo.xml
+SHA1-Digest-Manifest: TFb9k/JM5xRIllSe/V1YDcIMMd8=
+
+Name: res/drawable-xhdpi/ic_lockscreen_google_focused.png
+SHA1-Digest-Manifest: fxavPk0GBRqFrYh/rCwuJyuP/Ro=
+
+Name: res/drawable-xhdpi/ic_lockscreen_google_normal.png
+SHA1-Digest-Manifest: aZyBKljpTUFRbjqMrhxQF32UqQY=
+
+Name: res/drawable-sw600dp-xhdpi/ic_lockscreen_handle_normal.png
+SHA1-Digest-Manifest: n44nKjhAkZqN6HQyKl5/wIThzuM=
+
+Name: res/drawable-xhdpi/ic_action_assist_generic_activated.png
+SHA1-Digest-Manifest: IVJ3AyJmSXa9gK4nw7ogyIz89D4=
+
+Name: res/drawable-xhdpi/progress_secondary_holo_light.9.png
+SHA1-Digest-Manifest: XyfJUMfTcd3L2s4pK0dRCp2vAHU=
+
+Name: res/drawable-hdpi/ic_lockscreen_handle_normal.png
+SHA1-Digest-Manifest: y099rJovOP2ePyCEpUkj7C5EcYc=
+
+Name: res/drawable-xhdpi/kg_add_widget_pressed.png
+SHA1-Digest-Manifest: uq7p6pJd77k8opdPypHF4Iv2gyE=
+
+Name: res/drawable-hdpi/ic_lockscreen_ime.png
+SHA1-Digest-Manifest: ZHNBAS8odVLS3AqVV9YG16ptcGo=
+
+Name: res/layout-sw600dp-port/keyguard_host_view.xml
+SHA1-Digest-Manifest: w775L5NiC0gei/dbIiJ6z5Xf75o=
+
+Name: res/drawable-sw600dp-xhdpi/ic_alarm_small.png
+SHA1-Digest-Manifest: HwQ5mN/kOKbx81/eeOxdb4svJgM=
+
+Name: res/drawable-hdpi/ic_lockscreen_silent_normal.png
+SHA1-Digest-Manifest: j8YY3hjZUr5S8y+IanUqvA9hJaU=
+
+Name: res/drawable-hdpi/scrubber_track_holo_light.9.png
+SHA1-Digest-Manifest: AUXBJOXIGJxjD73ZJFuZ2WP294g=
+
+Name: res/layout/keyguard_emergency_carrier_area_empty.xml
+SHA1-Digest-Manifest: KaFUW4GhZDWOZLn6u4/f0nPWHMs=
+
+Name: res/layout/keyguard_presentation.xml
+SHA1-Digest-Manifest: PGaNlEWyRlzRmKmdzJHMb41b3ls=
+
+Name: res/drawable-hdpi/ic_lockscreen_handle_pressed.png
+SHA1-Digest-Manifest: Taraitceo24RUsqE8zW/Sprz8Ao=
+
+Name: res/drawable-xhdpi/progress_primary_holo_light.9.png
+SHA1-Digest-Manifest: k+1HRLNMF65+llZ/Kb4zwiXoq0Y=
+
+Name: res/drawable-xhdpi/ic_lockscreen_unlock_activated.png
+SHA1-Digest-Manifest: 7kyF7nU1TYzlK86EokvJJZlHPgM=
+
+Name: res/drawable-hdpi/intro_bg.png
+SHA1-Digest-Manifest: qziFNRixGNBTYC7qbf4mLyLXiTE=
+
+Name: res/layout/keyguard_pattern_view.xml
+SHA1-Digest-Manifest: peWOx5jMxHfQ6ybY8071DJwy/V0=
+
+Name: res/drawable-xhdpi/ic_lockscreen_soundon_normal.png
+SHA1-Digest-Manifest: GyD8mBjVbJCA+GpF/nxn1zdZ5AU=
+
+Name: res/layout-land/keyguard_host_view.xml
+SHA1-Digest-Manifest: wwxQ3FVAju87tq70UHCw/cWoIjk=
+
+Name: res/drawable-xhdpi/ic_lockscreen_emergencycall_normal.png
+SHA1-Digest-Manifest: Oo2r6Fvaj7Fu3EPiCy9e1iOL4Ng=
+
+Name: res/drawable-xhdpi/kg_add_widget.png
+SHA1-Digest-Manifest: GY0rb94/ENtvnVEjt9bNYw4y7PM=
+
+Name: res/layout/keyguard_transport_control_view.xml
+SHA1-Digest-Manifest: c9wZnENlRhjNAl7g1qWGNx9SV14=
+
+Name: res/layout/keyguard_glow_pad_container.xml
+SHA1-Digest-Manifest: EObqQ7is4Dsprh4PQWwZtNDZPsM=
+
+Name: res/drawable-hdpi/scrubber_secondary_holo.9.png
+SHA1-Digest-Manifest: 9VX31Sh9yQMosdqAcphvUvf9KtQ=
+
+Name: res/drawable-hdpi/kg_security_lock.png
+SHA1-Digest-Manifest: jmypT4LQpXRo3DOvvuggqT3FGRQ=
+
+Name: res/drawable-xhdpi/ic_lockscreen_camera_normal.png
+SHA1-Digest-Manifest: tzbsRFu4VLLgVJ/CrDxKGJG1RLY=
+
+Name: res/drawable-hdpi/progress_bg_holo_light.9.png
+SHA1-Digest-Manifest: oE4hAd4LipQQwhSbgJegJ6elYd0=
+
+Name: res/drawable-xhdpi/scrubber_control_disabled_holo.png
+SHA1-Digest-Manifest: 9iYDWoAFV5PUVXp7xsPCpd8am98=
+
+Name: res/drawable-xhdpi/ic_lockscreen_google_activated.png
+SHA1-Digest-Manifest: 8GJM6qCVBc1QHWFG0QOCXQzulmQ=
+
+Name: res/drawable-xhdpi/kg_widget_bg_padded.9.png
+SHA1-Digest-Manifest: j5aUkccUvH8NL58DpSsPtijeAdA=
+
+Name: res/drawable-xhdpi/ic_action_assist_generic_normal.png
+SHA1-Digest-Manifest: FbyN+WuxXci/MPTU1TX/ZDxih/8=
+
+Name: res/drawable-hdpi/ic_lockscreen_soundon_activated.png
+SHA1-Digest-Manifest: 6ur6WOd5HVpafHXpGebBb0oNd48=
+
+Name: res/drawable-hdpi/ic_lockscreen_unlock_activated.png
+SHA1-Digest-Manifest: dBYs3kO3/3FKbZh/N91bkSF6lco=
+
+Name: res/drawable-hdpi/ic_lockscreen_lock_normal.png
+SHA1-Digest-Manifest: nGhdyVBc6LCbI48YUP39PnG4n1g=
+
+Name: res/drawable-hdpi/progress_primary_holo_light.9.png
+SHA1-Digest-Manifest: PjUW7TUwp+Kox/TipheAfdg1Aog=
+
+Name: res/layout/keyguard_status_view.xml
+SHA1-Digest-Manifest: QQKdNJ14K+MjZ7J6K0E/H61EjIE=
+
+Name: res/layout/keyguard_sim_pin_view.xml
+SHA1-Digest-Manifest: Mx6yM3LJNWjpmJGTh1MeWdwREMs=
+
+Name: res/drawable/ic_action_assist_generic.xml
+SHA1-Digest-Manifest: KlMsQwm+PHHeqRSvklc7thkS3UI=
+
+Name: res/drawable-hdpi/kg_security_lock_normal.png
+SHA1-Digest-Manifest: 3toSz7fSS6vZraEF6zIdJ2CtaQY=
+
+Name: res/drawable/keyguard_add_widget_button.xml
+SHA1-Digest-Manifest: LrsvxFbcv4xfPVgrinWG3l7soUc=
+
+Name: res/layout/keyguard_face_unlock_view.xml
+SHA1-Digest-Manifest: DV+YVCEW7Re9zQbQqPIjvx40Jas=
+
+Name: res/layout/keyguard_sim_puk_view.xml
+SHA1-Digest-Manifest: z5MXo1edx89gBAI3z3FMOCrQ1C8=
+
+Name: res/layout-sw600dp/keyguard_glow_pad_container.xml
+SHA1-Digest-Manifest: RviBuA4S0r7vMqAFGBai1JOJ6sA=
+
+Name: res/drawable-hdpi/ic_lockscreen_camera_activated.png
+SHA1-Digest-Manifest: ia+a7ChNcRONezkllmjumwJd7WE=
+
+Name: res/drawable-hdpi/ic_lockscreen_google_normal.png
+SHA1-Digest-Manifest: DEWuXR71nZ09Tex42Ox/FrsYypk=
+
+Name: res/drawable-hdpi/kg_security_lock_focused.png
+SHA1-Digest-Manifest: nmeFIHekqmmcRz4z4Iurb94Vj+g=
+
+Name: res/drawable-hdpi/ic_lockscreen_search_normal.png
+SHA1-Digest-Manifest: Czr2VnU9ZCwavMt3GSrWT4sCjlw=
+
+Name: res/drawable-xhdpi/ic_lockscreen_camera_activated.png
+SHA1-Digest-Manifest: ub0LieEAI8vNnQiugREvwUnpeNw=
+
+Name: res/drawable-hdpi/ic_alarm_small.png
+SHA1-Digest-Manifest: wlWRawiDpZS+E4ULYR1hbmCR9F0=
+
+Name: res/drawable-hdpi/ic_lockscreen_unlock_normal.png
+SHA1-Digest-Manifest: XOU9DhvsExiW19U9qy9wEC3sD9M=
+
+Name: res/drawable-xhdpi/ic_media_previous.png
+SHA1-Digest-Manifest: tkYSv8v15m/eX9/nMoaiagn/R18=
+
+Name: res/drawable-hdpi/ic_lockscreen_sim.png
+SHA1-Digest-Manifest: GkUkdBnNXPE7t0rHAZOCaMmsZOQ=
+
+Name: res/drawable-xhdpi/ic_lockscreen_emergencycall_pressed.png
+SHA1-Digest-Manifest: OvYkCsnpTPiY5OH8UBIqpQnOCBQ=
+
+Name: res/drawable-hdpi/ic_facial_backup.png
+SHA1-Digest-Manifest: 2d6BM6/Do2zr28CtP9uAW0blVzQ=
+
+Name: res/drawable-xhdpi/kg_security_lock.png
+SHA1-Digest-Manifest: eYxwVn4IMIEzZzJT8TaG2QgGMjU=
+
+Name: res/drawable-xhdpi/ic_lockscreen_lock_pressed.png
+SHA1-Digest-Manifest: xx/NOfMjBCiC5lXpv2SpCi8ozis=
+
+Name: res/drawable-hdpi/ic_lockscreen_silent_activated.png
+SHA1-Digest-Manifest: PZhMWSbh5yfuIsQEFfEw3Vz2tOk=
+
+Name: res/drawable-xhdpi/scrubber_control_normal_holo.png
+SHA1-Digest-Manifest: xNcqygE0bqf3IZQsFb1iF1rHT9o=
+
+Name: res/drawable-hdpi/kg_add_widget_disabled.png
+SHA1-Digest-Manifest: G7p86gk7VfOiUSLdolGK6pYzaUM=
+
+Name: res/drawable-xhdpi/ic_lockscreen_soundon_activated.png
+SHA1-Digest-Manifest: QMPyC39zO4n8ASaQgmLM+4K7gAw=
+
+Name: res/drawable-hdpi/ic_action_assist_generic_normal.png
+SHA1-Digest-Manifest: pvKCBh3c2hG71l6aLGf4rL6gcio=
+
+Name: res/drawable/ic_lockscreen_unlock_phantom.xml
+SHA1-Digest-Manifest: /6fEYEFcpwdzHNe/32KuYqeZht4=
+
+Name: res/drawable-xhdpi/ic_lockscreen_silent_activated.png
+SHA1-Digest-Manifest: Tc7dGOeEn9Jr44dPqCZSnvcEb3I=
+
+Name: res/anim/keyguard_action_assist_enter.xml
+SHA1-Digest-Manifest: UyZJ4g8DAfqmpBg50/RfdcqoteI=
+
+Name: res/drawable/ic_lockscreen_silent.xml
+SHA1-Digest-Manifest: C8kQC/GjS5Yq5+mHdrMZLk+n1A0=
+
+Name: res/drawable-hdpi/kg_bouncer_bg_white.9.png
+SHA1-Digest-Manifest: 7EYPjZCZEPjDDeTw8jTfVLbuqEc=
+
+Name: res/drawable-xhdpi/kg_add_widget_disabled.png
+SHA1-Digest-Manifest: mm6tw5+00DTRRlwQQCy75fBYwm0=
+
+Name: res/drawable-hdpi/scrubber_primary_holo.9.png
+SHA1-Digest-Manifest: ibAoKbUcUFYr+qCynkgBKFhDy64=
+
+Name: res/drawable-hdpi/scrubber_control_disabled_holo.png
+SHA1-Digest-Manifest: JXxPtEvszyPqxr1eFmxbUVYNWnU=
+
+Name: res/drawable-xhdpi/ic_input_delete.png
+SHA1-Digest-Manifest: KZfkezhrnqW1y7cTlsqh9wPm2i8=
+
+Name: res/drawable-hdpi/scrubber_control_normal_holo.png
+SHA1-Digest-Manifest: d/XWKef7BsHaqCcqhb03G6Wb4VU=
+
+Name: res/drawable-xhdpi/kg_security_grip.9.png
+SHA1-Digest-Manifest: +UTmxU3TTw0ZFsfBwpCWVs5j6/8=
+

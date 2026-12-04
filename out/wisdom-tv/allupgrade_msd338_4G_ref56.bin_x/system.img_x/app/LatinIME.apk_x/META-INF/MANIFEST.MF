@@ -1,0 +1,2422 @@
+Manifest-Version: 1.0
+Created-By: 1.6.0_45 (Sun Microsystems Inc.)
+
+Name: res/layout/suggestion_info.xml
+SHA1-Digest: dNY7CB3UbS9+MQ3gLoE8ESjAKTg=
+
+Name: res/drawable-mdpi/btn_keyboard_key_light_normal.9.png
+SHA1-Digest: PEmAALGzgVApqmPxptdMUBYfHT0=
+
+Name: res/drawable-mdpi/tab_unselected.9.png
+SHA1-Digest: Hvgg5eNIUr2W/Sn/Jo7Rl6DW8hI=
+
+Name: res/drawable-hdpi/sym_keyboard_zwnj_holo_dark.png
+SHA1-Digest: AwzX1pdrBVwhGlyqCkfuS8pdWuE=
+
+Name: res/xml-sw600dp/rows_dvorak.xml
+SHA1-Digest: ModxmaOBxkv/vXfqVIfKqIsKMGI=
+
+Name: res/xml-sw600dp/rows_georgian.xml
+SHA1-Digest: pyK6YZ/ilj8xeYY94vsHRMLpu6M=
+
+Name: res/xml/key_styles_number.xml
+SHA1-Digest: /bTD+m5G/dTq8yhGoUZVhRUGMJg=
+
+Name: res/drawable-xxhdpi/sym_keyboard_voice_holo_dark.png
+SHA1-Digest: plD3JEJGeTum6BlMhyLcs4Gj26Y=
+
+Name: res/drawable-mdpi/sym_keyboard_shift_holo_dark.png
+SHA1-Digest: /jpNxUIkZWB2zS0fyw01/zRFXVc=
+
+Name: res/drawable-xxhdpi/tab_unselected.9.png
+SHA1-Digest: Dhwrf7jQJTR7xK7HWz9gEAlJZiE=
+
+Name: res/layout/more_keys_keyboard.xml
+SHA1-Digest: dpHKOcX2O/MO1VI3Kq6qI2x2sQE=
+
+Name: res/xml-v16/keystyle_devanagari_vowel_sign_i.xml
+SHA1-Digest: 2Xqqrq0LEThYJJ7dYaGM3U4ILjM=
+
+Name: res/drawable-mdpi/btn_keyboard_key_normal_on.9.png
+SHA1-Digest: B2afO0Na8fxJtx+JwG3y+giB2Ms=
+
+Name: res/drawable-xxhdpi/btn_keyboard_key_light_normal_holo.9.png
+SHA1-Digest: 73zj2IOqQ+Jh2p2B6J2KFNWWM1A=
+
+Name: res/drawable-hdpi/btn_keyboard_key_pressed_off.9.png
+SHA1-Digest: Ls53Mj2yNwoFhdixjust0IYSi0c=
+
+Name: res/drawable-hdpi/sym_keyboard_shift_holo_dark.png
+SHA1-Digest: htwAA1oT1rcWngXIuna/jQSw6M0=
+
+Name: res/xml-sw600dp/rows_khmer.xml
+SHA1-Digest: UAc4j3rCpJETQmWRdlUlZ2hHk3M=
+
+Name: res/xml/key_styles_currency_dollar.xml
+SHA1-Digest: h77/WahjbPVShH+AtndgQ/Yur+8=
+
+Name: res/drawable-mdpi/btn_keyboard_key_light_pressed_ics.9.png
+SHA1-Digest: wWNedxMaquWsJCGf0UFv9XDAogY=
+
+Name: res/xml-sw600dp/rows_number_password.xml
+SHA1-Digest: n+XoJf/RxdvLVYI1HzMiqINk1Zg=
+
+Name: res/drawable-hdpi/keyboard_key_feedback_more_background.9.png
+SHA1-Digest: RfcuJqCOX+2E1iC/NF6UuaxI5gI=
+
+Name: res/xml/method.xml
+SHA1-Digest: igNeXYKgNUklninzijr7K4el3I4=
+
+Name: res/xml/key_devanagari_vowel_sign_vocalic_r.xml
+SHA1-Digest: juFR29wvxhar5X6V3Yg/ewZ+Xm0=
+
+Name: res/xml/kbd_dvorak.xml
+SHA1-Digest: 4R4WzsUKuge8DRiq89cf1ePEHmg=
+
+Name: res/drawable-xxhdpi/sym_keyboard_delete_holo_dark.png
+SHA1-Digest: 5aI9CtfDfbXYhhZhIQ1Q++c76r0=
+
+Name: res/xml/rowkeys_hindi1.xml
+SHA1-Digest: dD6jY4mCrY62mcmAClj+APj4At4=
+
+Name: res/xml/rows_colemak.xml
+SHA1-Digest: a9qyAU1W7C8TfPyBaDGW/p3ynT8=
+
+Name: res/drawable-xhdpi/sym_keyboard_smiley_holo_dark.png
+SHA1-Digest: VQbBEd/6bikprPyshsV4oneVz+Q=
+
+Name: res/drawable/btn_suggestion_gb.xml
+SHA1-Digest: lJRriryou4uEdxUHPjzUtqPfS1g=
+
+Name: res/drawable-hdpi/ic_emoji_places_light_normal.png
+SHA1-Digest: DugPgr8uA4wXbLiLOQuJNWx4fok=
+
+Name: res/xml/keys_curly_brackets.xml
+SHA1-Digest: bTvWxtfuPsUUT76bx61g6fe8mcg=
+
+Name: res/color/emoji_tab_label_color_holo.xml
+SHA1-Digest: ib8WeHUEUp4+H5HuTLE91cbTquM=
+
+Name: res/drawable-mdpi/keyboard_key_feedback_background.9.png
+SHA1-Digest: liqosJikA/u5NSGEthJkvEBrq1U=
+
+Name: res/drawable/ic_emoji_places_light.xml
+SHA1-Digest: IBbvp1o9EEiMwdpGoFfxxKjRHDw=
+
+Name: res/xml/keyboard_layout_set_bulgarian_bds.xml
+SHA1-Digest: d3JMA6N4qMB3LP6HkNNWyyKnhvc=
+
+Name: res/drawable-xxhdpi/keyboard_key_feedback_left_more_background_i
+ cs.9.png
+SHA1-Digest: i1jh5bjfI2O85kdK1yZIqEW9fRs=
+
+Name: res/drawable-xhdpi/ic_notify_dictionary.png
+SHA1-Digest: 2nlxnJqoKMsd1s+pef+w2B1Mvbg=
+
+Name: res/drawable-hdpi/btn_keyboard_key_light_normal_holo.9.png
+SHA1-Digest: RqNQMoerXwlzMIgwzVTqyHeStTA=
+
+Name: res/xml/rowkeys_armenian_phonetic4.xml
+SHA1-Digest: L5YVBiHmSc/zKkCOG0yXoTdpRQ8=
+
+Name: res/xml/keys_pcqwerty3_right2.xml
+SHA1-Digest: zO9PWzpNg98e5dTL4nZlBIFPDvE=
+
+Name: res/xml/rowkeys_arabic2.xml
+SHA1-Digest: eJ1TF/YzCCUqiT23df/CmHjiGF4=
+
+Name: res/xml/rowkeys_mongolian3.xml
+SHA1-Digest: /iV8RQAId5p47oAqmfdWsc8WyzE=
+
+Name: res/xml/kbd_khmer.xml
+SHA1-Digest: 8IrWBeIMorrPNgIE2aSIyNGF36M=
+
+Name: res/drawable-xhdpi/sym_keyboard_delete_holo_dark.png
+SHA1-Digest: 2wFE0qz4FEx6Q+QoBxw5Y0G/Hvs=
+
+Name: res/drawable-mdpi/btn_keyboard_key_dark_pressed_on_klp.9.png
+SHA1-Digest: 8/ySkwKKpKS1aCTwBOIWtGJ/yf4=
+
+Name: res/drawable-hdpi/ic_emoji_objects_light_normal.png
+SHA1-Digest: ZwybUr8R12E9m7lR44u94icBUBI=
+
+Name: res/xml/rowkeys_nordic2.xml
+SHA1-Digest: eTIJVXB+zzaSjjd9xQM59Y8ZNWY=
+
+Name: res/drawable-xhdpi/btn_keyboard_key_dark_pressed.9.png
+SHA1-Digest: pIRV8bZi+A/jzRUIWtkQ3UnN/DI=
+
+Name: res/color/setup_step_action_color.xml
+SHA1-Digest: XbV4O3gQF9tDH2HQOk7PGZEHNWw=
+
+Name: res/drawable-hdpi/keyboard_key_feedback_more_background_klp.9.pn
+ g
+SHA1-Digest: mnTne5FCAq2ydsWuAlvR7B7FvyI=
+
+Name: res/layout/emoji_keyboard_tab_label.xml
+SHA1-Digest: 1DEHy1ltQjzQzrd7hnNPCvG2wpQ=
+
+Name: res/drawable-mdpi/keyboard_suggest_strip_gb.9.png
+SHA1-Digest: HyqVl5RBEbZ2782bmBT1MIzWwRk=
+
+Name: res/xml-sw600dp/rowkeys_pcqwerty1.xml
+SHA1-Digest: 0hawgahl76CekjShMNeDmIUJjuY=
+
+Name: res/drawable-xhdpi/btn_keyboard_key_dark_normal_off_holo.9.png
+SHA1-Digest: eO5s1ycqCm5zsXD6hCVwTnCV8A8=
+
+Name: res/xml-land/kbd_number.xml
+SHA1-Digest: oZ++BcaFZvTwc1YxD4hlEQ4M00E=
+
+Name: res/drawable-xhdpi/btn_keyboard_key_pressed_off.9.png
+SHA1-Digest: xccu2oUILRUGtRP7T+RRiyOIsAs=
+
+Name: res/drawable-mdpi/keyboard_popup_panel_background_ics.9.png
+SHA1-Digest: PsnJckBFNfuxdpJtNwyRcszQtiQ=
+
+Name: res/drawable-mdpi/btn_keyboard_key_dark_pressed_off_klp.9.png
+SHA1-Digest: 7G2KsjvELq5M5jeFK3G7XeiEWA0=
+
+Name: res/drawable-xhdpi/ic_emoji_recent_light_activated.png
+SHA1-Digest: LKVqjxotPOpl354UJ8wQmzFV4Ls=
+
+Name: res/xml/rowkeys_qwertz1.xml
+SHA1-Digest: fSyWzLdM/HToP5bfC5+HxtRKZVA=
+
+Name: res/drawable-mdpi/btn_keyboard_key_light_popup_selected.9.png
+SHA1-Digest: iOzkFmtu2cJpbkHZtM4OkCoh2EA=
+
+Name: res/drawable-hdpi/btn_keyboard_key_dark_pressed_off.9.png
+SHA1-Digest: enzQ9qm2Rv+Th5ew5vfnj4DA1YQ=
+
+Name: res/xml/rowkeys_georgian2.xml
+SHA1-Digest: qu6cUdH2DsGaGTDQua3lmdDdlXY=
+
+Name: res/anim/more_keys_keyboard_fadeout.xml
+SHA1-Digest: PFYBOs12YX848hZ5QhPGw120+vU=
+
+Name: res/drawable-mdpi/suggestions_strip_divider.png
+SHA1-Digest: f2/VDG1XUsCT9m9Wdm/ttR8CASc=
+
+Name: res/drawable-mdpi/unbundled_key_02.png
+SHA1-Digest: NuByLYmyMrNV8bUkFygoqy6MqZE=
+
+Name: res/drawable-xhdpi/keyboard_key_feedback_more_background_ics.9.p
+ ng
+SHA1-Digest: t+vE4A73Nbb6QR+nQowZ8JGz+58=
+
+Name: res/xml/rowkeys_qwerty2.xml
+SHA1-Digest: /3jmyhZycKlmf+P4aKVShjpSwr8=
+
+Name: res/drawable-hdpi/unbundled_earth_02.png
+SHA1-Digest: cW88UeerUQLpm+jart/YVgSuVc8=
+
+Name: res/xml/kbd_suggestions_pane_template_cvte.xml
+SHA1-Digest: 3IixwLoJnO++47ityjnKNsfkBdk=
+
+Name: res/drawable-mdpi/keyboard_key_feedback_background_klp.9.png
+SHA1-Digest: ikSnIAqDdREpJuCIxvAsm/KauRk=
+
+Name: res/xml-sw600dp/rows_bulgarian.xml
+SHA1-Digest: utsnBcOUkCRdKuAVSczjWIaxTvc=
+
+Name: res/xml/keyboard_layout_set_armenian_phonetic.xml
+SHA1-Digest: sysAmp14fMcBB9R3+s0YBsAVChg=
+
+Name: res/xml/keyboard_layout_set_emoji.xml
+SHA1-Digest: upljzTn6NHcPjHEc7KjQdC8Chss=
+
+Name: res/drawable-xxhdpi/sym_keyboard_shift_locked_holo_dark.png
+SHA1-Digest: E5f4mvrBKiVaXFklG1YsCJHafrs=
+
+Name: res/drawable/btn_keyboard_key_functional_ics.xml
+SHA1-Digest: v6h1+LrFvgZE1ozKsSRzbfh/gaM=
+
+Name: res/xml/keyboard_layout_set_khmer.xml
+SHA1-Digest: dAU0Nj5TY13Pax1UFt6KCqI0E2o=
+
+Name: res/drawable-xxhdpi/btn_keyboard_key_dark_pressed_ics.9.png
+SHA1-Digest: AgrZ9KkLn93HehRTVck0oGB6bRc=
+
+Name: res/xml/rowkeys_dvorak3.xml
+SHA1-Digest: MsqFU4uBkwKuvlWeO2r+b7lCnao=
+
+Name: res/drawable-hdpi/btn_keyboard_key_dark_pressed_off_ics.9.png
+SHA1-Digest: Jc/u4lhXIk0+fkO24NeF0+LPuhg=
+
+Name: res/drawable-xxhdpi/keyboard_background_holo.9.png
+SHA1-Digest: 2yoar5Zc1jRmDgQKIAsGZEFr4Ns=
+
+Name: res/color/emoji_tab_label_color_gb.xml
+SHA1-Digest: wHAkLsks8bo3d6Zy+y20jCcXdXQ=
+
+Name: res/xml/rowkeys_pcqwerty4.xml
+SHA1-Digest: W9uMCZ26Tr4S6Pe6xkaxVuDAzJs=
+
+Name: res/drawable-xhdpi/btn_keyboard_key_light_pressed.9.png
+SHA1-Digest: NiyHXLnYDSLir9wWB3NThsCPopc=
+
+Name: res/drawable-mdpi/keyboard_key_feedback_left_background_ics.9.pn
+ g
+SHA1-Digest: +DuOSqBW1XB84uvScqNvWYmpLQg=
+
+Name: res/drawable-mdpi/sym_keyboard_feedback_tab.png
+SHA1-Digest: V36TXiQo1MA7eZeNhfDVueoPMeg=
+
+Name: res/drawable-xxhdpi/sym_keyboard_shift_holo_dark.png
+SHA1-Digest: C7v9iUEUlNO8iV1N8kAHRAoT7kA=
+
+Name: res/drawable-xhdpi/btn_keyboard_key_normal_on.9.png
+SHA1-Digest: a3Ol6VP5CQqVfcBSdo2NDw+zQ5s=
+
+Name: res/xml/keys_pcqwerty2_right3.xml
+SHA1-Digest: r0DufJrU6Y5IN5N4hh7SGztjSOk=
+
+Name: res/xml-v16/key_devanagari_sign_candrabindu.xml
+SHA1-Digest: x37iw6JCjoKdgVQaU6KWp7+4t8k=
+
+Name: res/xml/rows_phone_symbols.xml
+SHA1-Digest: 7jcwwn0RLGo+HcmfqykUA2qZLKU=
+
+Name: res/layout/user_dictionary_item.xml
+SHA1-Digest: XUP/BpALPjJgdscAKqjCOb3YnPE=
+
+Name: res/drawable-mdpi/keyboard_key_feedback_left_background_klp.9.pn
+ g
+SHA1-Digest: TcIaeoHPiYjfjSE6LrzNZ0nr6RE=
+
+Name: res/drawable-hdpi/btn_keyboard_key_dark_normal_holo.9.png
+SHA1-Digest: XGijEtHRRJwQUI8rZ3Locitax+8=
+
+Name: res/xml-sw600dp/kbd_more_keys_keyboard_template.xml
+SHA1-Digest: 5naxFfCMwjgDysAmQQES3tedjSw=
+
+Name: res/color/key_text_color_holo.xml
+SHA1-Digest: /mQvJGuDo/stGjI+mH/6z8gmvJs=
+
+Name: res/drawable-mdpi/btn_keyboard_key_popup_selected_ics.9.png
+SHA1-Digest: fSI1J2OrQvgNFpe/RsSGy6eGGJw=
+
+Name: res/drawable/btn_keyboard_key_popup_gb.xml
+SHA1-Digest: R0MqvjJEujmV4z2fr8Zn7knKJ3M=
+
+Name: res/xml/rowkeys_lao2.xml
+SHA1-Digest: n8HC5pHy20jLGyRgOvbMCudD6Uo=
+
+Name: res/drawable-xxhdpi/keyboard_suggest_strip_holo.9.png
+SHA1-Digest: RqEAB9Y//u/SeTxxWh0/hOI5RYo=
+
+Name: res/drawable-hdpi/sym_keyboard_space_holo_dark.png
+SHA1-Digest: TaE0jWk6uaoGrDIUaMcw8gpTUNY=
+
+Name: res/drawable-hdpi/sym_keyboard_tab_holo_dark.png
+SHA1-Digest: CcrZVVwYsB11Eewhl1C3RuJv4Sk=
+
+Name: res/xml/keyboard_layout_set_nepali_romanized.xml
+SHA1-Digest: q6p5iG7bwXWU3G+VeXzpUV7Ln6I=
+
+Name: res/xml/keyboard_layout_set_mongolian.xml
+SHA1-Digest: RnbWntdXJ+JbBkyN0kSUU7FjDkU=
+
+Name: res/drawable-hdpi/btn_keyboard_key_dark_pressed_ics.9.png
+SHA1-Digest: FdOr+bObaN6CZQN5kf5QXgX0Hwk=
+
+Name: res/layout/setup_step.xml
+SHA1-Digest: tg0NRLJYJWRTETo9bc0BnTKTHk8=
+
+Name: res/drawable-xxhdpi/btn_keyboard_key_dark_pressed_klp.9.png
+SHA1-Digest: KljT9UP+O2hMQnY/MShwKl28948=
+
+Name: res/drawable-hdpi/tab_selected.9.png
+SHA1-Digest: P3hNE8MuDDwG6P+iL2ZZX28cTT8=
+
+Name: res/drawable-hdpi/keyboard_key_feedback_left_more_background_ics
+ .9.png
+SHA1-Digest: MrViaT6h911zkNZZb/g7H9fqGr0=
+
+Name: res/drawable/btn_keyboard_key_gb.xml
+SHA1-Digest: Nyr4GW8nJhOUbYY0CPfntGTBr24=
+
+Name: res/drawable-mdpi/sym_keyboard_settings_holo_dark.png
+SHA1-Digest: 5EY+/u+vFGCg/otoc9IGsLrcXUA=
+
+Name: res/layout/setup_wizard.xml
+SHA1-Digest: P80OfKkCXHutl/Hk+ZRY5uvMCi4=
+
+Name: res/xml-sw600dp/key_styles_enter.xml
+SHA1-Digest: qdthOvmfGT/WumhbsXAxs7IbCA4=
+
+Name: res/drawable-hdpi/sym_keyboard_space_led_gb.9.png
+SHA1-Digest: RR6r8AIjwrJkdF6B0ZlGW1t2IZY=
+
+Name: res/drawable-xhdpi/sym_keyboard_space.png
+SHA1-Digest: 1rjc1JbuT4351TQ60rsGRpBdnNg=
+
+Name: res/drawable-xhdpi/sym_keyboard_search_holo_dark.png
+SHA1-Digest: YNDTz8Emswja//86I8rwp7biF1w=
+
+Name: res/drawable-mdpi/ic_emoji_people_light_activated.png
+SHA1-Digest: 2WXgcROpiBlq2wd4x2rHJccmk1A=
+
+Name: res/drawable-mdpi/btn_keyboard_key_dark_active_klp.9.png
+SHA1-Digest: 6bjt72lOaI7ZmTHiK4xiIsxsKM4=
+
+Name: res/xml-sw600dp/rows_thai.xml
+SHA1-Digest: UJdgz7pLmsnYPFHvidUBu8ud5HA=
+
+Name: res/drawable-xhdpi/btn_keyboard_key_dark_pressed_klp.9.png
+SHA1-Digest: IG1kDUKBVFVhOKdtf/LpnkoqNTI=
+
+Name: res/drawable-mdpi/ic_emoji_objects_light_normal.png
+SHA1-Digest: kwcyxMWoM6qT6a3QdjM2q+bnOL8=
+
+Name: res/drawable-mdpi/keyboard_popup_panel_background_gb.9.png
+SHA1-Digest: 7MGB2tY0cPkTMUyMEV8diNJXUZc=
+
+Name: res/drawable-hdpi/btn_keyboard_key_dark_normal_on_ics.9.png
+SHA1-Digest: B7wuvk8n0kBTUch4vXidr46FB/I=
+
+Name: res/xml/keystyle_devanagari_vowel_sign_au.xml
+SHA1-Digest: xzyllEhfXf1fS3gt12Ma6hCeQ2w=
+
+Name: res/drawable/ic_emoji_nature_light.xml
+SHA1-Digest: EQPsXwEoIXsmj+76PNdx5ZLVPuA=
+
+Name: res/xml/rowkeys_bulgarian_bds1.xml
+SHA1-Digest: nmuru/VwbtfZPucvtDevqOn3zDI=
+
+Name: res/drawable-mdpi/keyboard_key_feedback_left_more_background_ics
+ .9.png
+SHA1-Digest: S09QQpv907tqFXHZpXFrLzrQmR0=
+
+Name: res/layout/key_preview_ics.xml
+SHA1-Digest: NuXSazIeFXnzpIdUAJP5WbP7HkY=
+
+Name: res/layout/suggestions_strip.xml
+SHA1-Digest: UMSi43GBlmWGOccCeJHOgN0Euoc=
+
+Name: res/xml/spell_checker_settings.xml
+SHA1-Digest: OsfYofFcq/rNnTiWidvGU8dJGyM=
+
+Name: res/drawable-mdpi/ic_emoji_symbols_light_activated.png
+SHA1-Digest: uLxNDA0u5xysPK0DZzJHzTbpkWQ=
+
+Name: res/drawable-xxhdpi/ic_emoji_people_light_activated.png
+SHA1-Digest: RtEBvJLLcVdUZ1HIzVSLtG5Kr98=
+
+Name: res/raw/empty.dict
+SHA1-Digest: jbFNiXAH7TLsCaN65l/9YoRjRE0=
+
+Name: res/drawable-xhdpi/keyboard_key_feedback_right_more_background_i
+ cs.9.png
+SHA1-Digest: vC8yoff046LuvfqsY/d/iM5MCiA=
+
+Name: res/drawable-hdpi/btn_keyboard_key_dark_active_ics.9.png
+SHA1-Digest: U6GjQbqck/cnIdSBPkKu+LIH1qc=
+
+Name: res/xml/kbd_mongolian.xml
+SHA1-Digest: +/PU1YVugky5edmFQJjDNc4+u1g=
+
+Name: res/xml/rowkeys_pcqwerty1.xml
+SHA1-Digest: n9lDrYJ60w2xbn9X2/St9gjAaj4=
+
+Name: res/drawable-xhdpi/btn_keyboard_key_dark_normal.9.png
+SHA1-Digest: DHb5xXQ2e3yrYFJOh2GRNkRymQo=
+
+Name: res/xml/row_pcqwerty5.xml
+SHA1-Digest: WobKqsmRlMCE7KAzMYnm9zFZNuM=
+
+Name: res/drawable/btn_keyboard_key_klp.xml
+SHA1-Digest: sHMzr5NtWaGYuCWoirL4Rr2KbwM=
+
+Name: res/drawable-mdpi/sym_keyboard_language_switch_dark.png
+SHA1-Digest: +bHrJ+UsA0NT2QkPTLAbCgiTtkM=
+
+Name: res/xml/rowkeys_nepali_traditional3_right5.xml
+SHA1-Digest: 0YcFeP0AxvpAB6rpRFxkYwSzHw4=
+
+Name: res/xml/rows_phone.xml
+SHA1-Digest: Gndt3gLImv5tQMzRL/SFwN01p34=
+
+Name: res/drawable-hdpi/btn_keyboard_key_dark_normal_on.9.png
+SHA1-Digest: CEel/SojY2vTDVJRil6sCkg0HyA=
+
+Name: res/xml/key_styles_currency_euro.xml
+SHA1-Digest: 4SBnv5hHMZE/XX2RdhzYpSyNEtE=
+
+Name: res/drawable-mdpi/keyboard_key_feedback_more_background.9.png
+SHA1-Digest: LedBGAX9BkgSLj50lIie8/auMCM=
+
+Name: res/layout/additional_subtype_dialog.xml
+SHA1-Digest: 62fdtK6WgIgadRe470IuSF6oF/g=
+
+Name: res/drawable-xxhdpi/keyboard_key_feedback_left_background_klp.9.
+ png
+SHA1-Digest: /9xGyMzRVPbpDS8oWIbC9G9ulxs=
+
+Name: res/drawable-xxhdpi/sym_keyboard_language_switch_dark.png
+SHA1-Digest: L0yhGH5Y50Q4HaWNYosgutAhzLU=
+
+Name: res/drawable-xhdpi/ic_menu_add.png
+SHA1-Digest: Eeulxpa/ScM85V601Gx3fur4JK8=
+
+Name: res/drawable-xxhdpi/sym_keyboard_settings_holo_dark.png
+SHA1-Digest: BxOfebAS67FHUtoTo7N/5SCDwnI=
+
+Name: res/drawable-mdpi/sym_keyboard_voice_off_holo_dark.png
+SHA1-Digest: gNp3LoGe6l6ZDGEWEygMqltc+eU=
+
+Name: res/drawable-xxhdpi/keyboard_key_feedback_left_more_background_k
+ lp.9.png
+SHA1-Digest: 6EgHE1dayYCLh4V46LrTSfxbXnw=
+
+Name: res/raw/setup_welcome_image.png
+SHA1-Digest: s4VJx22MRkF9m9oJZvE658cQfYM=
+
+Name: res/drawable-xhdpi/btn_keyboard_key_pressed_on.9.png
+SHA1-Digest: vgh0V34Sism6+WFoJkgA2PT4Ysg=
+
+Name: res/drawable-hdpi/unbundled_earth_01.png
+SHA1-Digest: CK1bVMql+njxr5TY8Kk8rTfhiXc=
+
+Name: res/drawable-xhdpi/btn_keyboard_key_popup_selected_ics.9.png
+SHA1-Digest: ZQUdVw4xJmseFJuZ2egZkhBgw8s=
+
+Name: res/drawable-xhdpi/btn_keyboard_key_dark_pressed_on_ics.9.png
+SHA1-Digest: LGrwpnw4K9Eho9+uMQRO3TvFGic=
+
+Name: res/drawable-hdpi/sym_keyboard_shift_locked_holo_dark.png
+SHA1-Digest: VeWLYpdofyq2KyI0L0zTaI48AbI=
+
+Name: res/drawable-mdpi/btn_keyboard_key_popup_selected_klp.9.png
+SHA1-Digest: re74ad1ZyvxiMuyG18UyxruGdqA=
+
+Name: res/xml/rowkeys_nepali_traditional3_left6.xml
+SHA1-Digest: WkKSfrGsiYIo4Yva8cuD+y/0Y2E=
+
+Name: res/xml-v16/keystyle_devanagari_vowel_sign_ii.xml
+SHA1-Digest: DQ+T9ygyiqBM79gpxFabmgY/8FQ=
+
+Name: res/drawable-mdpi/btn_keyboard_key_dark_pressed_off.9.png
+SHA1-Digest: R1u3JLiKTAps+s+8ux3khGfAGi0=
+
+Name: res/drawable-mdpi/unbundled_check_02.png
+SHA1-Digest: quHrV0ygXPuChvp5lnpOahy36yk=
+
+Name: res/drawable-xxhdpi/keyboard_key_feedback_right_more_background_
+ klp.9.png
+SHA1-Digest: W8k6iulCOUz7AEu9o8Yus2Hkeow=
+
+Name: res/drawable-xhdpi/unbundled_select_02.png
+SHA1-Digest: ME/or8T4efRtXpwNN0o9D31ayE8=
+
+Name: res/drawable-hdpi/keyboard_suggest_strip_holo.9.png
+SHA1-Digest: v4HhGM83Fil46qch3fDak7hs4Yw=
+
+Name: res/xml-sw600dp/keys_pcqwerty3_right2.xml
+SHA1-Digest: EyzQ0MlHs5I04RVfYBgrK75sGZw=
+
+Name: res/drawable-xhdpi/btn_keyboard_key_light_pressed_ics.9.png
+SHA1-Digest: MQkZ84dwjWOSEHB/bheMXdExQKI=
+
+Name: res/xml-sw600dp/rows_phone.xml
+SHA1-Digest: dWeKvu8Hi3AQ1BRyoSzbAWPKBfk=
+
+Name: res/drawable-xxhdpi/ic_emoji_recent_light_normal.png
+SHA1-Digest: fcV03/aGDPMdVlVsfS8S3DJhyYM=
+
+Name: res/xml-sw600dp/keys_farsi3_right.xml
+SHA1-Digest: TueffzYrzriMqUAj9y2B8Pw2s1E=
+
+Name: res/drawable-hdpi/sym_keyboard_voice_off_holo_dark.png
+SHA1-Digest: dIbXBrRS0nd07gGaW9GhZHtszrs=
+
+Name: res/xml-sw600dp/rows_hindi.xml
+SHA1-Digest: YrLtM9nSuQbBBKo+Qlg3ju3Tbjc=
+
+Name: res/drawable-mdpi/ic_emoji_nature_light_normal.png
+SHA1-Digest: hkXROZgbn76OEPFzFnPSijEAm1A=
+
+Name: res/drawable-mdpi/ic_emoji_objects_light_activated.png
+SHA1-Digest: IIKGFB4eOMjkm63nT0BL0NV6Dyo=
+
+Name: res/xml/key_styles_enter.xml
+SHA1-Digest: lNdyMgLu15qYvmBw0uA8bXkmvk4=
+
+Name: res/drawable-mdpi/ic_menu_add.png
+SHA1-Digest: 1zBSH4OrGG4V62gMvZMILU85o/4=
+
+Name: res/drawable-xxhdpi/tab_selected.9.png
+SHA1-Digest: oqqnVIrgkfhhFDD5/aFAwSNmPyg=
+
+Name: res/drawable-hdpi/sym_keyboard_zwj_holo_dark.png
+SHA1-Digest: N06/Awo3B/Uq9qmx5JkU4YQIl7Y=
+
+Name: res/drawable-mdpi/keyboard_background_gb.9.png
+SHA1-Digest: aMjcIrPl8vMbgqkPAU4hKEOo1a0=
+
+Name: res/xml/rowkeys_georgian1.xml
+SHA1-Digest: WU9UEq5Q/O1lbpk8JHY0hO/3C2Y=
+
+Name: res/drawable/btn_keyboard_key_functional_klp.xml
+SHA1-Digest: oqKQ9bnCOBL80pS/XxkWaSo+F+w=
+
+Name: res/drawable-hdpi/sym_keyboard_voice_holo_dark.png
+SHA1-Digest: JBx0HW9DmoM7VxC340ub5KRUf44=
+
+Name: res/xml/rowkeys_azerty2.xml
+SHA1-Digest: o6kPOFlgzOu1GBlANv+li62IOGM=
+
+Name: res/anim/alt_code_key_while_typing_fadein.xml
+SHA1-Digest: l8F5RTSmiMVYt/jQuu1xwKY/iWs=
+
+Name: res/xml/rowkeys_bulgarian1.xml
+SHA1-Digest: +qiiWRI1pibney+hfKtLuMxtoRk=
+
+Name: res/xml/keyboard_layout_set_dvorak.xml
+SHA1-Digest: 1fh00qVDJezhL7OdbAHjvjNSYE8=
+
+Name: res/xml-sw600dp/key_shortcut.xml
+SHA1-Digest: JI8lIILVKeoFAX7sKWg1ZUyTW1Y=
+
+Name: res/xml/kbd_south_slavic.xml
+SHA1-Digest: D76PxhByXF6isokDoz0FCZ2arWk=
+
+Name: res/xml-sw600dp/rows_hebrew.xml
+SHA1-Digest: pLK/Z6etG7rZOnOdRE/s8XksQ2k=
+
+Name: res/drawable-mdpi/sym_keyboard_mic_holo_light.png
+SHA1-Digest: j+VTVEhnwdwYfVFOChVCmt0LKi4=
+
+Name: res/xml-sw600dp/rows_farsi.xml
+SHA1-Digest: mItkBkO+CCqM9XckqYPWEHbhP30=
+
+Name: res/drawable-mdpi/sym_keyboard_search_holo_dark.png
+SHA1-Digest: gAQIkEBDY/Dwc2U+4EUlV6+sAW0=
+
+Name: res/drawable-xhdpi/ic_emoji_objects_light_activated.png
+SHA1-Digest: XVrL37nWLcN28uwotPACVQyTG54=
+
+Name: res/xml-v16/keystyle_devanagari_vowel_sign_aa.xml
+SHA1-Digest: fMXAlvyZ+R+qfqVFJlDpQe/VxXg=
+
+Name: res/layout/setup_welcome_title.xml
+SHA1-Digest: LfzHgJ4ixVUcg5sw6eARrxAWl60=
+
+Name: res/layout/emoji_palettes_view.xml
+SHA1-Digest: p+VA9X9Va0HBDoOfiB/I612vdBc=
+
+Name: res/xml/rowkeys_south_slavic2.xml
+SHA1-Digest: bgzYIUDPiV5eqal89VI9FD5cgOA=
+
+Name: res/drawable-hdpi/btn_keyboard_key_light_normal.9.png
+SHA1-Digest: U7j6ZA8CZStGQNh6v3dL1xrjCl4=
+
+Name: res/drawable-mdpi/keyboard_suggest_strip_holo.9.png
+SHA1-Digest: gckynGvjVd/ocDiqfnGlC6ftA7s=
+
+Name: res/drawable-xhdpi/ic_emoji_people_light_normal.png
+SHA1-Digest: CyIYgn51DUw2VNkhxqElh+/0X74=
+
+Name: res/xml/key_styles_f1.xml
+SHA1-Digest: +I3OieWaVlti1ne0hSHwO9H1CEE=
+
+Name: res/drawable-mdpi/btn_keyboard_key_dark_pressed_on_ics.9.png
+SHA1-Digest: vQPGnuLDCDHdT0klW5BehYEtk6s=
+
+Name: res/xml/rowkeys_south_slavic1.xml
+SHA1-Digest: bcvuBQnJfC2wvdaZgxJeVyw1uLo=
+
+Name: res/layout/user_dictionary_add_word.xml
+SHA1-Digest: TC5dp4mJ2mFJ8gahNGeZ8bAKB+o=
+
+Name: res/xml/kbd_emoji_category4.xml
+SHA1-Digest: JV0ZcymZ+/DnaqA3mQz6kNWmL88=
+
+Name: res/drawable-mdpi/sym_keyboard_zwnj_holo_dark.png
+SHA1-Digest: 1IKG7E5v01Q1SsKsiIv7lq7zM5g=
+
+Name: res/drawable-xhdpi/btn_keyboard_key_popup_selected_klp.9.png
+SHA1-Digest: FLrY8x1h43/Q/F64QgbJuM+3vGw=
+
+Name: res/drawable-xhdpi/btn_keyboard_key_normal.9.png
+SHA1-Digest: Ua0hZLkdE6uH1cR3UhYMLvfCoXo=
+
+Name: res/drawable-xxhdpi/keyboard_key_feedback_right_more_background_
+ ics.9.png
+SHA1-Digest: F91BfkZb+xmd+VYt8Nw5ouFH00Y=
+
+Name: res/drawable-hdpi/unbundled_check_01.png
+SHA1-Digest: TMxxC4xo+VhKQy9a3j/KNwJKgjs=
+
+Name: res/xml/keyboard_layout_set_colemak.xml
+SHA1-Digest: uHk1qbOKMKQSfANvJdUUU+agPfI=
+
+Name: res/xml-sw600dp/kbd_phone.xml
+SHA1-Digest: +zr8yBgDDwsq23EgLXNW4gSRHeo=
+
+Name: res/drawable-mdpi/unbundled_select_02.png
+SHA1-Digest: ALEhz/RzroRgzC8GxxmLqcLfFAk=
+
+Name: res/drawable-xhdpi/ic_emoji_nature_light_activated.png
+SHA1-Digest: Yut1UjwgVvOQKHpRkByguhJR9OU=
+
+Name: res/drawable-xxhdpi/btn_keyboard_key_dark_pressed_on_klp.9.png
+SHA1-Digest: Y+rQoGQibaFqfaiUirag4kB/la0=
+
+Name: res/drawable-xhdpi/sym_keyboard_shift_locked_holo_dark.png
+SHA1-Digest: a6Dqnj612s8wHTXInxQBX1lWWq0=
+
+Name: res/layout/seek_bar_dialog.xml
+SHA1-Digest: rlwVZ0zq0DeB01/FtCoI4pXJqC8=
+
+Name: res/drawable-xhdpi/btn_keyboard_key_light_pressed_klp.9.png
+SHA1-Digest: rSSjMcNUCQ3ApTgswuKFPEvIUPk=
+
+Name: res/layout/input_view_cvte.xml
+SHA1-Digest: HYfJHnkSg1bUPpmvUqbmftTSVO8=
+
+Name: res/xml/rows_bulgarian.xml
+SHA1-Digest: 63k8zRHkeHzWiH14NEa9DREtTBk=
+
+Name: res/drawable-hdpi/ic_emoji_nature_light_normal.png
+SHA1-Digest: 4bAVGjVTe4hsR3fB/8gBjQHwJDc=
+
+Name: res/xml/keystyle_devanagari_vowel_sign_uu.xml
+SHA1-Digest: BAGR5rLrqjYU4XBHjOWvw7pCijQ=
+
+Name: res/xml/kbd_bulgarian.xml
+SHA1-Digest: CnBIhOAS23X0t9SYLs8BCmk8CNM=
+
+Name: res/drawable-hdpi/ic_emoji_people_light_activated.png
+SHA1-Digest: wFu8qwfwVMQHzfL3m1Lma0Vknpo=
+
+Name: res/drawable-mdpi/sym_keyboard_space_led_holo.9.png
+SHA1-Digest: PX3A3K6PYacGoZ6WsVWwRNl822I=
+
+Name: res/drawable-xxhdpi/sym_keyboard_smiley_holo_dark.png
+SHA1-Digest: VQbBEd/6bikprPyshsV4oneVz+Q=
+
+Name: res/xml/rows_arabic.xml
+SHA1-Digest: 4/pJimjdKZ94We0+V+jQk6jKiGg=
+
+Name: res/drawable-mdpi/btn_keyboard_key_pressed.9.png
+SHA1-Digest: elqIDIBgevNhsROYAPQDh1POBaM=
+
+Name: res/layout/download_over_metered.xml
+SHA1-Digest: EQGdHysGdkPIPyYp60CLilxcIps=
+
+Name: res/drawable-mdpi/ic_ime_switcher_dark.png
+SHA1-Digest: VxyKyTl7RkxX2PAGQVXS7IuLoEY=
+
+Name: res/layout/input_view.xml
+SHA1-Digest: wBXVYirTBNrinLcwFPq7/00lpt4=
+
+Name: res/xml/rowkeys_symbols1.xml
+SHA1-Digest: OmrVpHrs/sgmZQCgP7p2I6M3TE8=
+
+Name: res/xml/rowkeys_farsi3.xml
+SHA1-Digest: Im7HU0DlQc0QZ/mm+i2GE8e3P6Q=
+
+Name: res/drawable-xxhdpi/sym_keyboard_space_holo_dark.png
+SHA1-Digest: sM/dUJXdGDvYsWipNbOIoIVB8Ww=
+
+Name: res/xml/rowkeys_symbols3.xml
+SHA1-Digest: Ni6xo4HSN5OKLnPa0aUpw1qPU4M=
+
+Name: res/drawable-hdpi/keyboard_key_feedback_background.9.png
+SHA1-Digest: AUyQa/MaC3lgSZudnpYhb/zyJfY=
+
+Name: res/anim/more_keys_keyboard_fadein.xml
+SHA1-Digest: eWg3NgLsm941WjphIS9o/4eUGAo=
+
+Name: res/drawable-xhdpi/btn_keyboard_key_light_popup_selected.9.png
+SHA1-Digest: +qXaATxu56vhqV5REMWiReGlgFI=
+
+Name: res/xml/rowkeys_bulgarian3.xml
+SHA1-Digest: +gpt9IEoXIr+S9mA9q5a2YguQcI=
+
+Name: res/xml-sw600dp/rows_qwerty.xml
+SHA1-Digest: kfma2LUKO69Ni2ew+v+/D8snXzU=
+
+Name: res/xml/keyboard_layout_set_farsi.xml
+SHA1-Digest: eFkH3SVbAtmu6cHlKD4QEsO44LI=
+
+Name: res/xml/keyboard_layout_set_azerty.xml
+SHA1-Digest: QqvZv7a/at/+4QeEqjQdpapQkf4=
+
+Name: res/xml/rowkeys_qwerty3.xml
+SHA1-Digest: ODDD7b8sJuRlxYuDd1Lg0LNB8F8=
+
+Name: res/xml/rowkeys_bulgarian_bds3.xml
+SHA1-Digest: K5Z02bjlK3WBtfQKhW7zR5hIIuw=
+
+Name: res/xml-sw600dp-land/kbd_more_keys_keyboard_template.xml
+SHA1-Digest: 1FiIdp2HmqklCnrC5eUNWhsvtus=
+
+Name: res/drawable/btn_suggestion_klp.xml
+SHA1-Digest: rv8SceQJD06u2ZfuPRKhzbTx/Hg=
+
+Name: res/xml-sw600dp/keys_comma_period.xml
+SHA1-Digest: bdo+ztDhcvPcj0ahAO8f4uIpO1g=
+
+Name: res/xml/rows_spanish.xml
+SHA1-Digest: fUA30ohm2KDwpNvDJKvYYK7HJns=
+
+Name: res/drawable-mdpi/btn_keyboard_key_dark_normal_off.9.png
+SHA1-Digest: SL811yIztcygTBjSUmO5E+pAr5c=
+
+Name: res/xml/rows_georgian.xml
+SHA1-Digest: 7VF/cJ3HeRhd+ux2Uhc3A9+Cv7c=
+
+Name: res/xml/keystyle_devanagari_vowel_sign_aa.xml
+SHA1-Digest: kG+E+GRrRLT4nh/APGY3E4izGgc=
+
+Name: res/drawable-hdpi/ic_emoji_symbols_light_normal.png
+SHA1-Digest: eHa59igwDODZEb9XlG33lDiTDOA=
+
+Name: res/xml-sw600dp/key_f1.xml
+SHA1-Digest: taDNOLrQKyyqs4BAgFYtLSgpXHc=
+
+Name: res/xml-v16/keystyle_devanagari_vowel_sign_ai.xml
+SHA1-Digest: QBWhmO9LEXIipEoGHoOJK3b28UU=
+
+Name: res/drawable-xxhdpi/keyboard_key_feedback_more_background_klp.9.
+ png
+SHA1-Digest: a2YV2BI9cJswOfnaPvjMQZIG43w=
+
+Name: res/raw/main_de.dict
+SHA1-Digest: Z/xZ4NQlgan+4TuT0d9pqAV7CuU=
+
+Name: res/drawable-mdpi/unbundled_earth_01.png
+SHA1-Digest: B9W8H4ztIJo6PGT992nR9QJMzMQ=
+
+Name: res/xml/rows_dvorak.xml
+SHA1-Digest: U2ZJxjjUEukodaYP4KQOrVtvRbc=
+
+Name: res/xml/keys_arabic3_left.xml
+SHA1-Digest: bR6lSB/TY2z6CgtJnuBN6c3ncd4=
+
+Name: res/xml-land/kbd_phone.xml
+SHA1-Digest: yI/ublXjsMbP7uK8uQDebGKyZ+k=
+
+Name: res/drawable-xhdpi/btn_keyboard_key_dark_active_ics.9.png
+SHA1-Digest: MjjmeLSmPMRxdoTPgESi+3FnT7M=
+
+Name: res/drawable-xhdpi/btn_keyboard_key_pressed.9.png
+SHA1-Digest: e2npqWKvL2SsClntqHc8HhVqfLc=
+
+Name: res/drawable-mdpi/ic_emoji_symbols_light_normal.png
+SHA1-Digest: JbFQZ+0P/gp0Hxuy42sLEhxgaws=
+
+Name: res/drawable-hdpi/btn_keyboard_key_normal_on.9.png
+SHA1-Digest: gwX0NksWd8hVmux/a6eRrzpZEH4=
+
+Name: res/drawable-mdpi/sym_keyboard_smiley_holo_dark.png
+SHA1-Digest: VQbBEd/6bikprPyshsV4oneVz+Q=
+
+Name: res/xml/keyboard_layout_set_east_slavic.xml
+SHA1-Digest: HMFSrEr6K/ElzrKUwTwxjcO050A=
+
+Name: res/xml/kbd_qwertz.xml
+SHA1-Digest: 5chlOrJTigC5p78ODNoXzbhL6sU=
+
+Name: res/drawable-xxhdpi/ic_notify_dictionary.png
+SHA1-Digest: UFyMbLbz5398ezkVOkKrxl91Pr0=
+
+Name: res/raw/setup_welcome_video.mp4
+SHA1-Digest: aLMarHWhAyzN+N39ShetR2YgBwk=
+
+Name: res/xml-sw600dp/rows_arabic.xml
+SHA1-Digest: sWNJT7QBPy0/YhAQUMJVtAU/Q18=
+
+Name: res/xml/keys_comma_period.xml
+SHA1-Digest: t0oIvJHNqvJxQ91jzwe6gTnbnW4=
+
+Name: res/xml-sw600dp/keys_pcqwerty2_right3.xml
+SHA1-Digest: e1l9nB6piH5J24tXn+rnBwB8PRE=
+
+Name: res/drawable-hdpi/sym_keyboard_return_holo_dark.png
+SHA1-Digest: +I2Y0fffOIaXtPYVMAP+HeOySGc=
+
+Name: res/xml/key_devanagari_sign_anusvara.xml
+SHA1-Digest: USfe8R/BwTpzqwYdDN/F7sC5nX0=
+
+Name: res/xml/rowkeys_dvorak1.xml
+SHA1-Digest: LBktPssmus3Qq8goB+4rPs67bZ4=
+
+Name: res/drawable-xhdpi/sym_keyboard_feedback_tab.png
+SHA1-Digest: GatOVG5y14C8T732wTw7YLEv2R8=
+
+Name: res/drawable-hdpi/sym_keyboard_delete_holo_dark.png
+SHA1-Digest: 1k0Bb98SuziPtRlE1wCoxVMcNHc=
+
+Name: res/drawable-mdpi/btn_keyboard_key_dark_normal_off_holo.9.png
+SHA1-Digest: 6ukq9Hd26byrBe+QmRyMDOKKFs4=
+
+Name: res/xml/rowkeys_dvorak2.xml
+SHA1-Digest: bvAOqquTFF9SR6MSdePyOSf7olE=
+
+Name: res/xml-sw600dp/key_greek_semicolon.xml
+SHA1-Digest: +IcqkIvkPoOcL8kojlD3JIjOI9s=
+
+Name: res/xml/keystyle_devanagari_vowel_sign_e.xml
+SHA1-Digest: XfU80nFD5EDequqr78k9MmZNceE=
+
+Name: res/xml/keystyle_devanagari_sign_visarga.xml
+SHA1-Digest: watjFugvFmD8nowkPr/tPojrjFA=
+
+Name: res/xml-sw600dp/rows_nordic.xml
+SHA1-Digest: v4saX7Eoo4l0WS2XJydlgg2dzis=
+
+Name: res/drawable/ic_setup_step2.xml
+SHA1-Digest: zDFIvPLFzeS1P0vOEl5Vi1rh5p8=
+
+Name: res/drawable-hdpi/btn_keyboard_key_light_pressed_klp.9.png
+SHA1-Digest: 0Rfi+nQG0sqyCg7rKQmTaQKCRlI=
+
+Name: res/xml/kbd_phone.xml
+SHA1-Digest: 4b3yge1D6V4vYOI/Yjhb+S5dIAk=
+
+Name: res/xml/key_greek_semicolon.xml
+SHA1-Digest: BlCXJ/eqXAF/abp2XkFvG1DL8sQ=
+
+Name: res/drawable-hdpi/btn_keyboard_key_light_pressed_ics.9.png
+SHA1-Digest: 7Eoq/XtgD2uoGB3s7JB51gzNu0U=
+
+Name: res/xml/rows_south_slavic.xml
+SHA1-Digest: Los92w6uzFUKqUNVByZGGg90nA0=
+
+Name: res/xml/rowkeys_farsi2.xml
+SHA1-Digest: Xmpq30SFZSDBmPq+vTS/lS9qufs=
+
+Name: res/drawable-hdpi/sym_keyboard_space.png
+SHA1-Digest: 0VjKkeLPJtmeg8OoDp6kRxibBbs=
+
+Name: res/xml-land/kbd_phone_symbols.xml
+SHA1-Digest: KtpsvYKxRHnlKtw9FvuAdiURcbQ=
+
+Name: res/drawable-hdpi/unbundled_select_01.png
+SHA1-Digest: k17937aM1cWoBQZt8gkSFiYu2V0=
+
+Name: res/xml/rowkeys_azerty1.xml
+SHA1-Digest: 74dEiEqFozbjb/LbC0iXkjyclx8=
+
+Name: res/xml/kbd_colemak.xml
+SHA1-Digest: sFo2Qluu07fl0d9CS/Z25adI8Zs=
+
+Name: res/xml/key_devanagari_vowel_sign_candra_o.xml
+SHA1-Digest: ngukKmnoMRQPNHLNm40UFm7Q5kI=
+
+Name: res/xml-sw600dp/kbd_phone_symbols.xml
+SHA1-Digest: znikgyY91867HyR3ddDXCmuU8dM=
+
+Name: res/drawable-xhdpi/unbundled_check_01.png
+SHA1-Digest: jzwLJVoYkieijApHm/EUg9IqRHs=
+
+Name: res/drawable-xhdpi/btn_keyboard_key_dark_normal_on_ics.9.png
+SHA1-Digest: skEAD/9yz45SuUtg+f7vO1VBsg8=
+
+Name: res/xml/kbd_pcqwerty.xml
+SHA1-Digest: /pRXcLTvjVKNLSAzVcyhAFWUgdw=
+
+Name: res/xml/rowkeys_hebrew1.xml
+SHA1-Digest: q3jNKe24RWPY9UpzE+b7t8z1RJY=
+
+Name: res/drawable-hdpi/btn_keyboard_key_dark_pressed_on.9.png
+SHA1-Digest: 6svp9A9mdiCtptAEEgUcJHJYdLY=
+
+Name: res/drawable-xxhdpi/keyboard_key_feedback_background_klp.9.png
+SHA1-Digest: TlazrNGECvK42CFXRoXXEeLVUCM=
+
+Name: res/drawable-hdpi/sym_keyboard_smiley_holo_dark.png
+SHA1-Digest: VQbBEd/6bikprPyshsV4oneVz+Q=
+
+Name: res/xml/rows_lao.xml
+SHA1-Digest: InCH+xROAc9YlD9egqhDKZj7gSY=
+
+Name: res/drawable-xhdpi/suggestions_strip_divider.png
+SHA1-Digest: Dyvn+2HKHPdfe88O3W9+hcWyhgo=
+
+Name: res/xml/rowkeys_lao3.xml
+SHA1-Digest: ZMome8b0o7oqijtk1mRRsQsRCJE=
+
+Name: res/drawable-xhdpi/btn_keyboard_key_dark_normal_off.9.png
+SHA1-Digest: j0T5HwtuX9e9FS8Qw5xCUsLX2NE=
+
+Name: res/drawable-mdpi/sym_keyboard_return_holo_dark.png
+SHA1-Digest: XL8PelFuvS9xvhaxy0kd0+PYJTA=
+
+Name: res/drawable-mdpi/ic_emoji_places_light_normal.png
+SHA1-Digest: 1Zrimf7FZ671tKSbp+B2yMXAKtA=
+
+Name: res/drawable-xxhdpi/btn_keyboard_key_popup_selected_ics.9.png
+SHA1-Digest: B34zNbViFTkYKTmGPrtlKXu8rzo=
+
+Name: res/drawable-mdpi/keyboard_key_feedback_right_more_background_ic
+ s.9.png
+SHA1-Digest: XHds+N88IzWtI+MMz5FE7sb0Q/s=
+
+Name: res/mipmap-hdpi/ic_launcher_keyboard.png
+SHA1-Digest: rgF7Rxll40APxG02jKUyAFP1Igc=
+
+Name: res/xml-sw600dp/rows_lao.xml
+SHA1-Digest: 8JbhIvXozWavx2P81nNAau1o73k=
+
+Name: res/xml/rows_east_slavic.xml
+SHA1-Digest: szVxX/X9t56H6uXvUpk7IuRi5ZA=
+
+Name: res/xml-sw600dp/rows_nepali_traditional.xml
+SHA1-Digest: FG4OkaSIrqvkwB838JsbIKt3NPU=
+
+Name: res/xml/kbd_emoji_recents.xml
+SHA1-Digest: lJSyZvGtBRwTXtVY0aC9wp23HsU=
+
+Name: res/xml/rowkeys_pcqwerty3.xml
+SHA1-Digest: skEGhtre1+GRnfQ5LOqn9VbehMU=
+
+Name: res/layout/key_preview_gb.xml
+SHA1-Digest: QVnkWalRBk1Qj+ttgaWcfJDfp5w=
+
+Name: res/drawable-hdpi/more_suggestions_divider.png
+SHA1-Digest: 0P2XFlMXLSMi+0PBtR1K20bePc0=
+
+Name: res/xml-v16/keystyle_devanagari_sign_virama.xml
+SHA1-Digest: UHX9s9kEfV7UOTRQk581lZ/rktw=
+
+Name: res/drawable-xxhdpi/ic_emoji_places_light_activated.png
+SHA1-Digest: m2hzK7Ekq4RknYHyze+5j1dBZE0=
+
+Name: res/drawable-hdpi/keyboard_key_feedback_left_background_klp.9.pn
+ g
+SHA1-Digest: n7zdUTtojSy+n/Ss0E9OP+RoAec=
+
+Name: res/drawable-mdpi/ic_emoji_recent_light_normal.png
+SHA1-Digest: W2O9pGRmo77k1CJGDjHA04s9/eU=
+
+Name: res/drawable/btn_suggestion_ics.xml
+SHA1-Digest: g+3UjBkxfnfJpLlU0IKwCzTZFZg=
+
+Name: res/drawable-hdpi/ic_emoji_recent_light_activated.png
+SHA1-Digest: CAGJPjEqySSSBAESD6OAG+SDuXs=
+
+Name: res/xml/rowkeys_thai3.xml
+SHA1-Digest: FLPMlca0NUp8gfe4z30I/1BaXSM=
+
+Name: res/xml-sw600dp/rows_bulgarian_bds.xml
+SHA1-Digest: aJ6+1M4wiSa4txcaDl1vLOj9brg=
+
+Name: res/xml/prefs_for_debug.xml
+SHA1-Digest: vdvH2Yob+OCR0+ZGh+Y++kcLGDI=
+
+Name: res/drawable-mdpi/keyboard_key_feedback_background_ics.9.png
+SHA1-Digest: E8t5bqEG5uDwtOyvyTTwq9YcMmM=
+
+Name: res/drawable-xxhdpi/sym_keyboard_voice_off_holo_dark.png
+SHA1-Digest: AN2nKOgqDr+p7yX24lKXuvuMoX4=
+
+Name: res/drawable-hdpi/keyboard_background_gb.9.png
+SHA1-Digest: lr0nHAysmGWnJJfW4+T0pO1BPQM=
+
+Name: res/drawable/btn_keyboard_key_popup_klp.xml
+SHA1-Digest: k8ahtlOuS6ac1JoXwvQwZ25yB5A=
+
+Name: res/drawable-xhdpi/btn_suggestion_pressed.9.png
+SHA1-Digest: Y7QMbIYvOMuKkcETr5cOxoparwU=
+
+Name: res/drawable-xxhdpi/keyboard_key_feedback_right_background_klp.9
+ .png
+SHA1-Digest: ifQaSVSkEeA+FZo7PUhzwr18LI8=
+
+Name: res/xml/rowkeys_qwertz3.xml
+SHA1-Digest: BJEsywODi8LpaTWklvqtGxUzLtM=
+
+Name: res/drawable-xhdpi/keyboard_popup_panel_background_gb.9.png
+SHA1-Digest: fUJi3I8GIGXHMVJ2Aym0dRp63wc=
+
+Name: res/drawable-xhdpi/btn_keyboard_key_dark_normal_on.9.png
+SHA1-Digest: WmUReBbFhzctTyXeUpcyaAqM3FA=
+
+Name: res/drawable-hdpi/btn_keyboard_key_pressed.9.png
+SHA1-Digest: v0K7nFzDCDfa2PKfrftHVsuP+5s=
+
+Name: res/drawable-xhdpi/sym_keyboard_zwnj_holo_dark.png
+SHA1-Digest: cEPkyY7a4py6m7ZEwbBIS2wZ0J0=
+
+Name: res/xml-sw600dp/key_azerty3_right.xml
+SHA1-Digest: 0+UArWgBYWELW7lNDIvMiUJDZnA=
+
+Name: res/drawable/ic_setup_step3.xml
+SHA1-Digest: 4ahapfeQyIe/W5ZEG2iYS+shp2E=
+
+Name: res/drawable-xhdpi/sym_keyboard_mic_holo_dark.png
+SHA1-Digest: joA3b18jPD5SFB9cL1IpX/2W2rU=
+
+Name: res/xml-sw600dp/rows_spanish.xml
+SHA1-Digest: BaVkgtBI1ySs1R0RpS1esTOy+V8=
+
+Name: res/drawable-xxhdpi/btn_keyboard_key_dark_pressed_off_klp.9.png
+SHA1-Digest: GcuD/A9LzYRUzR1jtzrp3Cni6Sc=
+
+Name: res/layout/setup_steps_title.xml
+SHA1-Digest: saCV+/kMBGqV5b2J+flIooEBpsQ=
+
+Name: res/drawable-hdpi/btn_keyboard_key_light_popup_selected.9.png
+SHA1-Digest: 9vkbcWkUBio2fRJuGMbtBPe9zVs=
+
+Name: res/xml/rows_nepali_traditional.xml
+SHA1-Digest: PBJD605tzrFJP/X5Qp784KU/rjU=
+
+Name: res/layout/user_dictionary_add_word_fullscreen.xml
+SHA1-Digest: Ty/UDY6U6qVlUzNHxDJ5sj8/qAs=
+
+Name: res/xml/key_devanagari_sign_nukta.xml
+SHA1-Digest: hDqtEvSM+RJfXmjxc2paUfzxjfE=
+
+Name: res/layout/more_suggestions_cvte.xml
+SHA1-Digest: S284ZKnoIZ3CfHeqPm7GlZ3LpUg=
+
+Name: res/xml/rowkeys_nordic1.xml
+SHA1-Digest: A2jZuE+5mtec2jmeMpLk38voOHg=
+
+Name: res/drawable/ic_emoji_people_light.xml
+SHA1-Digest: oPtRFi2kQ9uKeAFiUQkQGtodNfA=
+
+Name: res/xml/rowkeys_nepali_romanized3.xml
+SHA1-Digest: y/YMYVtOZ8nVrWCAm2CdfbyLp9U=
+
+Name: res/xml/rowkeys_mongolian1.xml
+SHA1-Digest: YT/P1vfxV5h8an8Wczn6TuU7enA=
+
+Name: res/drawable-mdpi/sym_keyboard_voice_holo_dark.png
+SHA1-Digest: 8FjCoGLESXE5OQRXnwt6vlj8TZY=
+
+Name: res/drawable-xhdpi/btn_keyboard_key_dark_pressed_ics.9.png
+SHA1-Digest: EXKZgPEQB1MOVjDAgdAwZzR6eWI=
+
+Name: res/drawable/btn_keyboard_key_popup_ics.xml
+SHA1-Digest: lph1lRbkLo+Ee6xH1G70I0VSpL0=
+
+Name: res/xml/key_space_5kw.xml
+SHA1-Digest: 97dNmfl8ze8+zns3unS1FB/FJcM=
+
+Name: res/xml/rows_hebrew.xml
+SHA1-Digest: b2jF1yk1qZF0ukVAn8t/863sYLE=
+
+Name: res/drawable-xhdpi/keyboard_key_feedback_left_more_background_kl
+ p.9.png
+SHA1-Digest: e29UdVF/Mjg3rcj/E5KS2hzvaBM=
+
+Name: res/drawable-xhdpi/keyboard_key_feedback_more_background.9.png
+SHA1-Digest: p+wFHI6b7GX4NmRxB6NnrRSTeAY=
+
+Name: res/xml/additional_subtype_settings.xml
+SHA1-Digest: Cxn9ofU4TmB2Rx4iYfOeEUbKpkg=
+
+Name: res/drawable-xxhdpi/ic_emoji_nature_light_activated.png
+SHA1-Digest: JVetCESitNLGkbmQZe3Bc6WYwKY=
+
+Name: res/drawable-xxhdpi/ic_emoji_symbols_light_normal.png
+SHA1-Digest: 6S6jb8Sc+7qwpsXeQsj9EnbZXJg=
+
+Name: res/drawable-mdpi/sym_keyboard_label_mic_holo_dark.png
+SHA1-Digest: j7oIMgAFlgQlcXd4sxSu1bIiLEs=
+
+Name: res/drawable-mdpi/ic_emoji_recent_light_activated.png
+SHA1-Digest: H9fLnTHlfPn08CRjZBr2H6+Scuk=
+
+Name: res/xml/rowkeys_greek1.xml
+SHA1-Digest: yZHErflVbJMOlchpxQsPvq8HEXg=
+
+Name: res/xml/rowkeys_khmer2.xml
+SHA1-Digest: JdLBjIJaayhKlncgI6TThH/yBqo=
+
+Name: res/drawable-hdpi/btn_keyboard_key_dark_pressed_on_klp.9.png
+SHA1-Digest: FgYVLy0pUFqejCG+XJXsZFUb9no=
+
+Name: res/drawable-xxhdpi/ic_emoji_objects_light_normal.png
+SHA1-Digest: htsfPMvmr2LAXS8QzzXupSW1yJY=
+
+Name: res/drawable-hdpi/ic_emoji_people_light_normal.png
+SHA1-Digest: 15n5qTZ222AEJXnMcQEafFr+lNo=
+
+Name: res/xml/kbd_symbols.xml
+SHA1-Digest: dai5CgSIlbIzOFprqfeaxjqiKBQ=
+
+Name: res/xml/dictionary_settings.xml
+SHA1-Digest: DQ7IzgHJoNZv/nYYd5H6BC2O+OA=
+
+Name: res/xml/kbd_number.xml
+SHA1-Digest: cKVc4uwDI1BwfoiuTeZ9Vl8By6c=
+
+Name: res/drawable-mdpi/btn_keyboard_key_dark_normal_on_klp.9.png
+SHA1-Digest: W7/YjVJM3wsHfzyuGZ4Keb5gkvw=
+
+Name: res/drawable/ic_emoji_objects_light.xml
+SHA1-Digest: m10Xu5t5d7Xlyph4gtHJjlt+1Mc=
+
+Name: res/layout-land/setup_welcome_screen.xml
+SHA1-Digest: PMZIfdJ2tVwGQM76/sAzChWkny8=
+
+Name: res/xml/kbd_arabic.xml
+SHA1-Digest: xXkQ8pGAKPdMzabZfIx5iUcY5jg=
+
+Name: res/xml/rowkeys_georgian3.xml
+SHA1-Digest: RJAQCtq3gTA2MVmGtIZf0HEVEOU=
+
+Name: res/xml/rowkeys_khmer4.xml
+SHA1-Digest: 66u3yP9qdMVm0XjSF/unFYLNeLY=
+
+Name: res/layout/emoji_keyboard_page.xml
+SHA1-Digest: daZJNWulciClBl6PGTJzgPy3/UQ=
+
+Name: res/drawable-xhdpi/unbundled_earth_01.png
+SHA1-Digest: wtSC+dRo4bDDlsoG8BJOGPBIMLY=
+
+Name: res/xml/kbd_emoji_category6.xml
+SHA1-Digest: hZoX2Vh5nkRJXt4dOGyGpB3rXfg=
+
+Name: res/xml/keyboard_layout_set_nepali_traditional.xml
+SHA1-Digest: xR4OMSRZjvOGfL4Mt9G6LDE9mf8=
+
+Name: res/xml/rowkeys_symbols_shift3.xml
+SHA1-Digest: KeYMCwf8kxaYpGhhIos9ISAxZQE=
+
+Name: res/drawable-xhdpi/unbundled_key_01.png
+SHA1-Digest: /YDOogVdaergs7eovJlJ8ZGeknA=
+
+Name: res/xml/kbd_armenian_phonetic.xml
+SHA1-Digest: gdqwBtQ+s29kmJC7Ke4qhJHz/lE=
+
+Name: res/drawable-hdpi/more_keys_divider.png
+SHA1-Digest: 0P2XFlMXLSMi+0PBtR1K20bePc0=
+
+Name: res/xml/rowkeys_east_slavic3.xml
+SHA1-Digest: v8GM6yJHG+9eNp3s0IgKbjTlWPI=
+
+Name: res/xml/rows_qwertz.xml
+SHA1-Digest: pmgH23RxdIEjZESsGUog3EqmHbw=
+
+Name: res/drawable-hdpi/btn_keyboard_key_popup_selected_klp.9.png
+SHA1-Digest: D/qaGqpWo9mAPC5/e1sRNlX2Slw=
+
+Name: res/drawable-hdpi/sym_keyboard_settings_holo_dark.png
+SHA1-Digest: uXY1K40Gx2Juq4T9FQksYNAEzBI=
+
+Name: res/xml/rowkeys_colemak3.xml
+SHA1-Digest: LG6WOnHsugnGwlr0DA3os7TRZLI=
+
+Name: res/drawable-mdpi/btn_keyboard_key_dark_normal_on_ics.9.png
+SHA1-Digest: SqC5GSogUFoSOxx7vsM7YzKmg7Y=
+
+Name: res/xml/kbd_phone_symbols.xml
+SHA1-Digest: u0Cb/4BI3xuMamJ8QGCtNKjqxJ8=
+
+Name: res/xml-sw600dp-land/kbd_phone_symbols.xml
+SHA1-Digest: gg+QhIuo3reoGjYRw7dMJkRYbJ4=
+
+Name: res/drawable-mdpi/btn_keyboard_key_pressed_on.9.png
+SHA1-Digest: Oq7lkdXCF7Yd62ZQRT/4HR9l6sM=
+
+Name: res/xml/kbd_suggestions_pane_template.xml
+SHA1-Digest: PytvN6H9YRHvUUk6rQr4pjgr1/g=
+
+Name: res/drawable-xhdpi/keyboard_key_feedback_left_background_ics.9.p
+ ng
+SHA1-Digest: O4jPA37mS1otZH6FAC6LiU1gix8=
+
+Name: res/xml/key_azerty3_right.xml
+SHA1-Digest: 98ByYLciSPb0WzKn6TpXxenXvj4=
+
+Name: res/xml/keyboard_layout_set_thai.xml
+SHA1-Digest: MBELfkVHVurKZMhThC+VWyPNZhc=
+
+Name: res/xml/rowkeys_pcqwerty1_shift.xml
+SHA1-Digest: UDqOPyOHZUxyINLd0pKQekdnKF8=
+
+Name: lib/armeabi-v7a/libjni_latinime.so
+SHA1-Digest: eKiGndMrOudAZBCapHpoYegSeAY=
+
+Name: res/xml-sw600dp-land/kbd_number.xml
+SHA1-Digest: frhWYBvPphqJJJSGQalQFi9ts5E=
+
+Name: res/xml-v16/key_devanagari_sign_anusvara.xml
+SHA1-Digest: CXNZEnPLGYe/bT1AZTxTyYs5ChY=
+
+Name: res/layout/user_dictionary_preference_list_fragment.xml
+SHA1-Digest: +am2NR5M2adVYWiZKI4b8GV0LgY=
+
+Name: res/layout/dictionary_line.xml
+SHA1-Digest: EW8aWXGI/CDh8qEq0jMH1slebvs=
+
+Name: res/layout/setup_start_indicator_label.xml
+SHA1-Digest: myTikKX/z2D2v2Ak3pCSnptI2Vo=
+
+Name: res/xml/rowkeys_armenian_phonetic2.xml
+SHA1-Digest: dHrFBfnx7QjI4f0tpcx2C0nuCm4=
+
+Name: res/drawable-xxhdpi/btn_keyboard_key_dark_normal_on_klp.9.png
+SHA1-Digest: ha30t+1KGCJh1/Ih+MGDS/frv2E=
+
+Name: res/xml/rowkeys_mongolian2.xml
+SHA1-Digest: K06SdEk7lTH7kGhr+gp0i1O7UWA=
+
+Name: res/xml/keys_less_greater.xml
+SHA1-Digest: wijHUVQBGugddsgz8NyFoWQs2OA=
+
+Name: res/xml/key_nepali_traditional_period.xml
+SHA1-Digest: tgx0man9Y6MAwb3ycoGe47N00mY=
+
+Name: res/xml-v16/keystyle_devanagari_vowel_sign_e.xml
+SHA1-Digest: EUIwU/jVWUHQgLrENLyhRk7WhmY=
+
+Name: res/xml/rowkeys_south_slavic3.xml
+SHA1-Digest: tV8RAgrF2dCGF5eYQYlIqtOkWE4=
+
+Name: res/drawable-hdpi/ic_emoji_recent_light_normal.png
+SHA1-Digest: NKHTP+Frc/IO1arml1eG9bzt8Ss=
+
+Name: res/raw/main_en.dict
+SHA1-Digest: cpDpGIYjEKOgMd2Jw0RvI9yjUkw=
+
+Name: res/drawable/btn_keyboard_key_functional_gb.xml
+SHA1-Digest: B8tf5z1Yrl01oowxMDe8k0dW/mQ=
+
+Name: res/xml/keyboard_layout_set_georgian.xml
+SHA1-Digest: ON1uLD37Ft5yKFRPa3A3OnJaJ08=
+
+Name: res/xml/keyboard_layout_set_hindi.xml
+SHA1-Digest: 22iKCZ8QTSy1LlmMQgr3/R+cELo=
+
+Name: res/anim/alt_code_key_while_typing_fadeout.xml
+SHA1-Digest: oGz0SXMsZKJjsQtavI7MriwLGpY=
+
+Name: res/drawable-mdpi/sym_keyboard_tab_holo_dark.png
+SHA1-Digest: dj6zW7PmR/kgR4G0++0SRL0Ccx4=
+
+Name: res/drawable-hdpi/btn_keyboard_key_dark_active_klp.9.png
+SHA1-Digest: XGijEtHRRJwQUI8rZ3Locitax+8=
+
+Name: res/xml/keyboard_layout_set_lao.xml
+SHA1-Digest: JMij0uJdAeP+b9+KHPkwnPRoovw=
+
+Name: res/xml/rowkeys_khmer3.xml
+SHA1-Digest: Mo4slonjzFFDqGQWMWY5mATYaSA=
+
+Name: res/xml/keys_square_brackets.xml
+SHA1-Digest: XUg34yWgUl1nU4DpMLKfXUhBhJ0=
+
+Name: res/xml/rows_symbols_shift.xml
+SHA1-Digest: oK/8f6ez/Nt9vKXngWXlgIjn2do=
+
+Name: res/raw/main.dict
+SHA1-Digest: cx7vFdJM6As4oAQdl7Zrb/8j6uk=
+
+Name: res/layout/key_preview_klp.xml
+SHA1-Digest: AMynET7+0mFZvzrYH2mCoB/XLEc=
+
+Name: res/drawable-xhdpi/ic_subtype_mic_dark.png
+SHA1-Digest: TJNRSeOsmLPsIPYi60WuibZHYH4=
+
+Name: res/xml/rowkeys_bulgarian_bds2.xml
+SHA1-Digest: m3W1oPI2iF/FawrQp1csT+i7q+o=
+
+Name: res/drawable-hdpi/ic_subtype_mic_dark.png
+SHA1-Digest: sGNBDqnArzK4H463QS7sH+xRPNQ=
+
+Name: res/drawable-hdpi/keyboard_key_feedback_background_ics.9.png
+SHA1-Digest: XXUWjZF0AcZmfuYp+3SuVqTqehw=
+
+Name: res/drawable-hdpi/keyboard_suggest_strip_gb.9.png
+SHA1-Digest: WYaxaZGJ/RiOziK5JEzU7yw0hfI=
+
+Name: res/drawable-hdpi/keyboard_key_feedback_right_background_ics.9.p
+ ng
+SHA1-Digest: BBECXvqpyIloahLfGgke8K7o7+s=
+
+Name: res/drawable-xhdpi/btn_keyboard_key_normal_off.9.png
+SHA1-Digest: thlVNyHBU6YYaggFHMrHY/xVG1A=
+
+Name: res/drawable-mdpi/sym_keyboard_space_holo_dark.png
+SHA1-Digest: HsGfp+S8MLZzVNh1ByOCiK80QZU=
+
+Name: res/xml-v16/keystyle_devanagari_vowel_sign_uu.xml
+SHA1-Digest: uJ5PiH3Yz+XQycywSgVgzEUkWQ8=
+
+Name: res/drawable-xhdpi/tab_unselected.9.png
+SHA1-Digest: 9M/oWKIgnM+pOoVVZEm2jiLrIdE=
+
+Name: res/xml-sw600dp/rows_qwertz.xml
+SHA1-Digest: FPy80hmXORaMlNBe6i/NZ1F0l48=
+
+Name: res/drawable-hdpi/keyboard_popup_panel_background_ics.9.png
+SHA1-Digest: 6rffL30MOnQoBDUN9lCQOj/jlmU=
+
+Name: res/drawable-hdpi/btn_keyboard_key_normal.9.png
+SHA1-Digest: jbAV9tyd00w87eji7cLq0PXnNsQ=
+
+Name: res/xml-sw600dp/rows_east_slavic.xml
+SHA1-Digest: +lx+UpknsrwBWJetzgfiv78Xh+I=
+
+Name: res/xml/key_f1.xml
+SHA1-Digest: 4ISYE4qscMkdUMT9UKwQgRkT8S0=
+
+Name: res/drawable-xhdpi/btn_keyboard_key_dark_active_klp.9.png
+SHA1-Digest: Vvd3N78aUX7xWLbdPd7lWzIFfT8=
+
+Name: res/xml/rows_pcqwerty.xml
+SHA1-Digest: V14gL0WbPuV+HeLclX+YrSvS9gE=
+
+Name: res/xml-sw600dp/rows_pcqwerty.xml
+SHA1-Digest: QPWfQjsA/uFSdmaOFCkWotLWGi0=
+
+Name: res/drawable-hdpi/sym_keyboard_search_holo_dark.png
+SHA1-Digest: opL3rz0GJYQLdgGfQN3hdCtDM10=
+
+Name: res/drawable-hdpi/keyboard_key_feedback_left_background_ics.9.pn
+ g
+SHA1-Digest: hFJtlLK8NrsyK1/DpYviCt4Z+zg=
+
+Name: res/xml-sw600dp/rows_armenian_phonetic.xml
+SHA1-Digest: xgu+dSBmCzpgv5SLzghwAWNCpuA=
+
+Name: res/xml/keystyle_devanagari_sign_virama.xml
+SHA1-Digest: tkI/MEgHSU5VfWvWnnAki34qnyc=
+
+Name: res/xml/keyboard_layout_set_pcqwerty.xml
+SHA1-Digest: 4lhCsWJb/MOGDK2BzR19FNHOMq4=
+
+Name: res/drawable-mdpi/btn_keyboard_key_pressed_off.9.png
+SHA1-Digest: c7hk2CPsCj/L8ju2IXINi0zSbZQ=
+
+Name: res/drawable-hdpi/unbundled_key_01.png
+SHA1-Digest: t1WnAkdqUh8Kw2E0/qZSFLGZ1zk=
+
+Name: res/drawable-hdpi/btn_keyboard_key_dark_pressed_klp.9.png
+SHA1-Digest: KEXM/SrX+iqAXq9nxtrZEx9L/NM=
+
+Name: res/xml/rows_mongolian.xml
+SHA1-Digest: NVdMyZX6YdisAdhu5ai8U8WITbw=
+
+Name: res/drawable-xhdpi/sym_keyboard_tab_holo_dark.png
+SHA1-Digest: iElMkf8Ha2k4y5+Ftli6Tsm0K9I=
+
+Name: res/drawable-xhdpi/btn_keyboard_key_light_normal.9.png
+SHA1-Digest: 8qH1WLO9Y3wK9swlClC9LArzMoc=
+
+Name: res/drawable-mdpi/keyboard_key_feedback_left_more_background_klp
+ .9.png
+SHA1-Digest: 0jmlSf8GO48zAJi4CAUW6GkNFH8=
+
+Name: res/drawable-xhdpi/keyboard_key_feedback_background_klp.9.png
+SHA1-Digest: gJXly+Bye82TZLA0PIaa38mdfpo=
+
+Name: res/layout/hint_add_to_dictionary_cvte.xml
+SHA1-Digest: 4t2sObIuId7HDagMe8zoFdZtbOA=
+
+Name: res/drawable/ic_emoji_recent_light.xml
+SHA1-Digest: WrvWojlNxkn8zWA0j5hZDSulzQo=
+
+Name: res/layout/setup_welcome_video.xml
+SHA1-Digest: VWCGon9MoxzYPeacIBXVEYD74sA=
+
+Name: res/xml/kbd_bulgarian_bds.xml
+SHA1-Digest: kLRZ0489WIpQfzNAVvfCkJp8SUY=
+
+Name: res/drawable-xxhdpi/keyboard_key_feedback_more_background_ics.9.
+ png
+SHA1-Digest: YaAH7p8kXXh1i68bIJNzp7tX+VQ=
+
+Name: res/drawable-hdpi/btn_keyboard_key_light_pressed.9.png
+SHA1-Digest: HowJJzdawCek7fNKjoD6nJw7R88=
+
+Name: res/drawable-mdpi/keyboard_key_feedback_right_more_background_kl
+ p.9.png
+SHA1-Digest: q4dVOZgJiioJrOwHU/MhvDGtH08=
+
+Name: res/drawable-mdpi/unbundled_select_01.png
+SHA1-Digest: TVsVrMvwERpG9/q+Qy+4GLbh3nI=
+
+Name: res/drawable/ic_setup_finish.xml
+SHA1-Digest: 0Y3JKKWD+9UceOzBGyoKI51+swE=
+
+Name: res/drawable-hdpi/keyboard_key_feedback_right_more_background_kl
+ p.9.png
+SHA1-Digest: Ef7aE7QiW6Qe+TYhUe0Av+9lktk=
+
+Name: res/xml/spellchecker.xml
+SHA1-Digest: UPPDBidEeY93eIZclAc/HzzTln0=
+
+Name: res/xml/keyboard_layout_set_qwertz.xml
+SHA1-Digest: 8kdQdVQo1vitsj6ogxKPmTdaaDE=
+
+Name: res/xml/rowkeys_arabic1.xml
+SHA1-Digest: bJ8BQEn0EFo6Xs4zj5mb+PgkBWI=
+
+Name: res/xml/keyboard_layout_set_spanish.xml
+SHA1-Digest: NheaH0hgjvDNoulHNoFfw9CodSw=
+
+Name: res/drawable-xxhdpi/btn_keyboard_key_dark_normal_on_ics.9.png
+SHA1-Digest: gxYcLDT0UYlc+LO+uTKFQ7ldCuQ=
+
+Name: res/drawable-xxhdpi/btn_keyboard_key_light_pressed_klp.9.png
+SHA1-Digest: qeY4jtAJXWtQuv0+plpxHXT6k7U=
+
+Name: res/raw/main_it.dict
+SHA1-Digest: jPMMSqJ2sBmdYt6qrmFO0NM9314=
+
+Name: res/xml-v16/key_devanagari_vowel_sign_vocalic_r.xml
+SHA1-Digest: SzPjb1JdWVDM+BjH17tH2xBZm58=
+
+Name: res/layout-land/setup_steps_screen.xml
+SHA1-Digest: ZDklT62KN5dOhuyjG6z6uMcVvnI=
+
+Name: res/drawable/keyboard_key_feedback_gb.xml
+SHA1-Digest: zaJwMCI9ja8w9GUbhmFcPMn2JoA=
+
+Name: res/xml/rowkeys_lao4.xml
+SHA1-Digest: Vtiu1Yym/kNDQWTkoQDo3gyDzZ8=
+
+Name: res/xml-v16/keystyle_devanagari_vowel_sign_u.xml
+SHA1-Digest: bWq/p19tPeICMnCclxQhts+B4Fw=
+
+Name: res/xml/kbd_greek.xml
+SHA1-Digest: 0FccU7CQtKiTB+N8GdG5Nt7rGC8=
+
+Name: res/xml/rows_thai.xml
+SHA1-Digest: uIBm3UcaAAJQ0Oe2aUdQ6lyIFz4=
+
+Name: res/xml/rowkeys_bulgarian2.xml
+SHA1-Digest: yFKv4L/i8dYq3JAMviBlWUgfJ4Y=
+
+Name: res/drawable-xhdpi/btn_keyboard_key_dark_pressed_on.9.png
+SHA1-Digest: sopNzfUpmVs6G4Y+fWobhnA2xaE=
+
+Name: res/xml/rowkeys_symbols_shift2.xml
+SHA1-Digest: axQ2yeZ3FrH3QLre0pLQ4nnnUSw=
+
+Name: res/drawable-xhdpi/keyboard_key_feedback_background_ics.9.png
+SHA1-Digest: 4i+4LspVglf9fGSJi6F4hgSWOBA=
+
+Name: res/xml/keyboard_layout_set_south_slavic.xml
+SHA1-Digest: ci0i/YRxGK6f3BGcHJZ1BOocA58=
+
+Name: res/drawable-mdpi/keyboard_popup_panel_background_klp.9.png
+SHA1-Digest: Xuz7H9UD6s+mggaQ5kVDtYSuDvk=
+
+Name: res/xml/rowkeys_farsi1.xml
+SHA1-Digest: e8G33VCh9rDLqbSTlfKLR/TDZ64=
+
+Name: res/xml/rowkeys_colemak1.xml
+SHA1-Digest: bcULlqzTUSOon0HsLL0qEP1PBg8=
+
+Name: res/drawable-hdpi/ic_emoji_nature_light_activated.png
+SHA1-Digest: M0FEraHjqFvEi0/ORv2zFlBTpsY=
+
+Name: res/xml/keyboard_layout_set_nordic.xml
+SHA1-Digest: TGoQp1tYzNPjh15gUg/tqcyx4k8=
+
+Name: res/drawable/btn_keyboard_key_ics.xml
+SHA1-Digest: 01bHIp3dJYG/fTiyKTxEd9nM9uQ=
+
+Name: res/drawable-mdpi/more_keys_divider.png
+SHA1-Digest: f+br7441OZS2y1v75tknlB9jH7U=
+
+Name: res/drawable-hdpi/ic_emoji_objects_light_activated.png
+SHA1-Digest: c8KQRaCxHYVpGKdWDQ4df0k0ESo=
+
+Name: res/drawable-xhdpi/keyboard_key_feedback_right_more_background_k
+ lp.9.png
+SHA1-Digest: 0lik9g7bEkqRTOQXyZeCiYk8RlA=
+
+Name: res/drawable-xhdpi/sym_keyboard_language_switch_dark.png
+SHA1-Digest: B3IHtkfyhQyRGhC2un/0X97AdwA=
+
+Name: res/drawable-xhdpi/keyboard_key_feedback_left_more_background_ic
+ s.9.png
+SHA1-Digest: AN2BCgIO0l65bYTYJeOs8zk/BzI=
+
+Name: res/drawable-xhdpi/keyboard_background_holo.9.png
+SHA1-Digest: 7hQSTz5eqV8j7a4yCq7REI0Hj9A=
+
+Name: res/xml/rows_farsi.xml
+SHA1-Digest: bQ0RYKIksNf197zgD+Y3kriVOgw=
+
+Name: res/drawable-xhdpi/more_keys_divider.png
+SHA1-Digest: 0FrWjMbhsAtrNwmH5h7/J+AGilI=
+
+Name: res/xml/rowkeys_qwerty1.xml
+SHA1-Digest: oqM7SPDy46uSZtd01N86a+36ctU=
+
+Name: res/drawable-mdpi/ic_emoji_people_light_normal.png
+SHA1-Digest: 58n2UR1QogiDJNrvmhn6PFdOk8Q=
+
+Name: res/xml/rowkeys_thai1.xml
+SHA1-Digest: AW6A38VPuJ9rf2J/50Te0MOv2Hk=
+
+Name: res/xml/rowkeys_nepali_romanized2.xml
+SHA1-Digest: 7n00MJMi/ukqtSeI+07VqpCN904=
+
+Name: res/layout/suggestion_word_cvte.xml
+SHA1-Digest: ea9o1Kt0/waUm9jkDK/L74ZDCj4=
+
+Name: res/drawable-xhdpi/sym_keyboard_space_led_gb.9.png
+SHA1-Digest: m6Hwpg0J6jmbmBwGeYsE/TfPynM=
+
+Name: res/drawable-xhdpi/sym_keyboard_shift_holo_dark.png
+SHA1-Digest: 5LUHxlQJFZmUD47aUuOhPoEN6o4=
+
+Name: res/drawable-hdpi/keyboard_key_feedback_left_more_background_klp
+ .9.png
+SHA1-Digest: 1DQDsFURFTt+WISYbUwFJVfoKw4=
+
+Name: res/xml/kbd_emoji_category2.xml
+SHA1-Digest: Q289lKcPJkwCR6XdzJ5Ipqw1JvY=
+
+Name: res/xml/rows_number_normal.xml
+SHA1-Digest: wxi+BgmxD8RBeEeK4f2eYGeXbE4=
+
+Name: res/layout/more_suggestions.xml
+SHA1-Digest: RSGHWJrJ1qOOpdHYi4bN6go6mXY=
+
+Name: res/xml-sw600dp/rows_symbols.xml
+SHA1-Digest: UrAMhKU+g0BqpzcoqWfGRRwAiig=
+
+Name: res/drawable-xhdpi/sym_keyboard_voice_holo_dark.png
+SHA1-Digest: yoPVkgtw8h+gYeN7aMJjIYxvgXY=
+
+Name: res/xml/key_armenian_xeh.xml
+SHA1-Digest: wPtK0LgUuqs3HGqfgzt7CclrfI8=
+
+Name: res/color/setup_step_action_background.xml
+SHA1-Digest: B63ZIxiZFdmP4Dr1Ykilf7q4gqI=
+
+Name: res/drawable-hdpi/sym_keyboard_space_led_holo.9.png
+SHA1-Digest: KDH9CmLZUqSlS/Jz9iufpKNfKLY=
+
+Name: res/drawable-hdpi/keyboard_key_feedback_background_klp.9.png
+SHA1-Digest: ysk8NCPXbecG5+uM4T0OD4uHJPY=
+
+Name: AndroidManifest.xml
+SHA1-Digest: l6+GWom1GTpDxN6DUaqSc1HDrFM=
+
+Name: res/drawable-xxhdpi/btn_keyboard_key_dark_pressed_on_ics.9.png
+SHA1-Digest: n0kY4EQ4wBe96CUZs8ZhM7t77d0=
+
+Name: res/drawable-xxhdpi/sym_keyboard_zwj_holo_dark.png
+SHA1-Digest: pnHWC+VEDzOThWBSvTMQIO3+L2E=
+
+Name: res/drawable-xhdpi/sym_keyboard_return_holo_dark.png
+SHA1-Digest: EBnWDj/XD3uEREaG0QlcQuPEgtk=
+
+Name: res/drawable-hdpi/keyboard_popup_panel_background_klp.9.png
+SHA1-Digest: E7kBuUAbxCyOXggd3rX9uGH8y78=
+
+Name: res/xml-sw600dp/rows_greek.xml
+SHA1-Digest: DtSTitHppwUf9QXzLKjupLELn3o=
+
+Name: res/xml-sw600dp/key_colemak_colon.xml
+SHA1-Digest: 0+UArWgBYWELW7lNDIvMiUJDZnA=
+
+Name: res/drawable-mdpi/more_suggestions_divider.png
+SHA1-Digest: f+br7441OZS2y1v75tknlB9jH7U=
+
+Name: res/xml/rows_symbols.xml
+SHA1-Digest: 0EAMrAEn8iRt7NNfcvuo+1cxmx0=
+
+Name: res/xml/rows_azerty.xml
+SHA1-Digest: 2XEW/uk/Sf6g4MoXM10wPZHWZA0=
+
+Name: res/layout/hint_add_to_dictionary.xml
+SHA1-Digest: mutTLAsW3vOMHdFI0NvHCOEkb20=
+
+Name: classes.dex
+SHA1-Digest: GO35vSJdD1UowsykUiQp9vKEBjc=
+
+Name: res/drawable-xxhdpi/sym_keyboard_search_holo_dark.png
+SHA1-Digest: byBokVEpLQ/nL2xfFxRHYhQDXKs=
+
+Name: res/xml/keyboard_layout_set_hebrew.xml
+SHA1-Digest: X0B/RapV3+YWrMrQJZc9xM5GU1w=
+
+Name: res/drawable-xhdpi/ic_emoji_nature_light_normal.png
+SHA1-Digest: 5T30pVVAMQdchROcdPFxdyfaxzU=
+
+Name: res/drawable-mdpi/tab_selected.9.png
+SHA1-Digest: KkheDuNGDpkpfWF0w7iiTh78Wk8=
+
+Name: res/xml/rows_number_password.xml
+SHA1-Digest: dGHw/VgOw+O6a6eMpTGLrZkA8S8=
+
+Name: res/layout/emoji_keyboard_tab_icon.xml
+SHA1-Digest: amUa+TDdv8TE9pf/FIcR542lsag=
+
+Name: res/xml/keystyle_devanagari_vowel_sign_ai.xml
+SHA1-Digest: jIaOT1bONUK7l3jfoEQ7O6OMzYM=
+
+Name: res/drawable-xhdpi/keyboard_key_feedback_right_background_klp.9.
+ png
+SHA1-Digest: TyI40FGMsPNfvq3wPKbbAj9Vi20=
+
+Name: res/drawable/ic_emoji_symbols_light.xml
+SHA1-Digest: Y0GzEJsf53zhHVPjyLS/hsLObu0=
+
+Name: res/xml-sw600dp/rows_nepali_romanized.xml
+SHA1-Digest: nUW9Yd+fiWNWQ0GrlOLGADFRHQo=
+
+Name: res/xml-v16/keystyle_devanagari_sign_visarga.xml
+SHA1-Digest: w3TuebKT+nhd8/uKo8+wXgm+Cl4=
+
+Name: res/xml-v16/key_devanagari_sign_nukta.xml
+SHA1-Digest: Mv82A7GtZj1QX7t1+tNzIW2LZIo=
+
+Name: res/drawable-xhdpi/keyboard_popup_panel_background_ics.9.png
+SHA1-Digest: kcSfsV2Fz947FwY12g5KmRYaw84=
+
+Name: res/xml/row_dvorak4.xml
+SHA1-Digest: G9Dff9pmOFfLJFp/8N0NwjhYuL4=
+
+Name: res/xml/kbd_nepali_romanized.xml
+SHA1-Digest: fwKES4VXTHYCMeKvo+7yNpnFJtQ=
+
+Name: res/drawable-hdpi/keyboard_key_feedback_more_background_ics.9.pn
+ g
+SHA1-Digest: cqouWNV1p30x78RKMSMhdZp0hvU=
+
+Name: res/drawable-hdpi/keyboard_key_feedback_right_more_background_ic
+ s.9.png
+SHA1-Digest: H0dQ3gB1pbNtq6duGRf+TfqGGM0=
+
+Name: res/xml-sw600dp/row_dvorak4.xml
+SHA1-Digest: sIwjt9QsLUqbsVLu6qmgCn4n0wI=
+
+Name: res/xml/kbd_east_slavic.xml
+SHA1-Digest: KXMhRsboUCdV3mYposTUIBktbsU=
+
+Name: res/xml/rowkeys_armenian_phonetic3.xml
+SHA1-Digest: 1SwbdWUV76nzSGAqyWaLfkWn5As=
+
+Name: res/drawable-hdpi/ic_emoji_places_light_activated.png
+SHA1-Digest: XUQE+e89mL07Sj7o1b0EKSdUCtM=
+
+Name: res/drawable/keyboard_key_feedback_ics.xml
+SHA1-Digest: 98DhtC0Y0QM2awHPk5YPn85aR8o=
+
+Name: res/raw/main_fr.dict
+SHA1-Digest: zHZ5/sjv0N+t2DhHoJg0lDc5MmM=
+
+Name: res/xml/rowkeys_thai4.xml
+SHA1-Digest: x9hLTxfiIcrAOh1DH1lF6Atpphs=
+
+Name: res/xml/rows_nepali_romanized.xml
+SHA1-Digest: WPdaXY3GwyN8/ockygpvc+hIPLs=
+
+Name: res/drawable-xhdpi/sym_keyboard_voice_off_holo_dark.png
+SHA1-Digest: prrqSs3Y/nRu5n6KDu7DpbCObHk=
+
+Name: res/xml-sw600dp/kbd_number.xml
+SHA1-Digest: bGehDJdg7cBVbVDQYlKKB/6DXmo=
+
+Name: res/xml/keyboard_layout_set_bulgarian.xml
+SHA1-Digest: cIF8kHrjJAGDSEPx508L+GsCXt4=
+
+Name: res/drawable-xhdpi/keyboard_suggest_strip_gb.9.png
+SHA1-Digest: HLh3DTUG5FAZivrPtACHHn2HnsM=
+
+Name: res/drawable-xhdpi/keyboard_key_feedback_more_background_klp.9.p
+ ng
+SHA1-Digest: WWAjORDlkM+yx/C+Zjg+dyyKfI4=
+
+Name: res/drawable-xhdpi/keyboard_key_feedback_left_background_klp.9.p
+ ng
+SHA1-Digest: y2rQMY99K9jrA0Q0Vsytg2I/Yp0=
+
+Name: res/xml-sw600dp/rowkeys_dvorak3.xml
+SHA1-Digest: 0rXgKP5bLOQGVdXwRX+TZVDlEAk=
+
+Name: res/drawable-hdpi/keyboard_popup_panel_background_gb.9.png
+SHA1-Digest: eQt1L8VgTfVgBoWYtpGllDkplqw=
+
+Name: res/drawable-xhdpi/ic_emoji_symbols_light_normal.png
+SHA1-Digest: MM3Nbw8j/ZW/BWQPw5eiNPXsHvE=
+
+Name: res/drawable-mdpi/unbundled_check_01.png
+SHA1-Digest: R+D24wqSqIwc44WtcMuWnxZOyu0=
+
+Name: res/drawable-mdpi/btn_keyboard_key_dark_pressed_on.9.png
+SHA1-Digest: Yit9CTDdJTcZiLLXH76E8L77FXk=
+
+Name: res/drawable-xhdpi/sym_keyboard_settings_holo_dark.png
+SHA1-Digest: qQxJe0BU6nhkq7WwQiK6YuCNnqc=
+
+Name: res/drawable-xxhdpi/keyboard_popup_panel_background_ics.9.png
+SHA1-Digest: rWgWfFBOOJ4jBICS8IxNxICOpQM=
+
+Name: res/xml-v16/keystyle_devanagari_vowel_sign_au.xml
+SHA1-Digest: WbLQrtuXl5dpk1QkikFWLvRu1VU=
+
+Name: res/xml-sw600dp/key_question_exclamation.xml
+SHA1-Digest: YThG+PlWlUKkMoYjQ1tv6Unek8w=
+
+Name: res/xml-sw600dp/rows_colemak.xml
+SHA1-Digest: IyAHLGUEdViZPOIu69LzAIA9EKU=
+
+Name: res/drawable-hdpi/sym_keyboard_language_switch_dark.png
+SHA1-Digest: qOUOPjLQf8BJ3JHJjwFv60EE26Q=
+
+Name: res/layout/research_feedback_fragment_layout.xml
+SHA1-Digest: IzOFB84l1F0sQIozPvic3AC0V7Y=
+
+Name: res/drawable-mdpi/keyboard_key_feedback_more_background_klp.9.pn
+ g
+SHA1-Digest: 4dB1R6LQ9tddu4dEMWyunnZ550c=
+
+Name: res/drawable/setup_step_action_background.xml
+SHA1-Digest: U1Zd1LDkA5XUPOGyhjZTylOVNOc=
+
+Name: res/drawable-xxhdpi/btn_keyboard_key_dark_normal_off_holo.9.png
+SHA1-Digest: byVJWDvtHPk6jF/4m6GvUtGNAJM=
+
+Name: res/xml-sw600dp/rows_symbols_shift.xml
+SHA1-Digest: t4LiX+AB5S0wUGZuREYElWLrui4=
+
+Name: res/drawable-mdpi/btn_keyboard_key_dark_pressed.9.png
+SHA1-Digest: UbOW8AqWqYrujPTgueuyMBlQMvI=
+
+Name: res/drawable-hdpi/keyboard_background_holo.9.png
+SHA1-Digest: Iw6uK/txPy5mk9N+kDXM90GqU0A=
+
+Name: res/xml/keys_parentheses.xml
+SHA1-Digest: 4hh63eP41Cw6WEThhzZmA63zrGs=
+
+Name: res/xml/key_styles_common.xml
+SHA1-Digest: Y54A2gOrnrP0BzsIehfg/DPHShE=
+
+Name: res/raw/main_ru.dict
+SHA1-Digest: AlWFli+nMbxgGfnaMjSUYXzPO3I=
+
+Name: res/xml/key_styles_currency.xml
+SHA1-Digest: jcK0phq910TTqIreavLL3gr4Hmw=
+
+Name: res/xml/key_armenian_sha.xml
+SHA1-Digest: Vpam1urtzNJeA2L4jzBpiHBFfkA=
+
+Name: res/drawable-xhdpi/ic_emoji_recent_light_normal.png
+SHA1-Digest: nJ5J2/yCTSKOCfcl2khxjxMQZC0=
+
+Name: res/drawable-mdpi/btn_keyboard_key_light_pressed.9.png
+SHA1-Digest: PlEuzzRjo6KF1yIp9SQkqIizDn0=
+
+Name: res/drawable-xxhdpi/ic_emoji_people_light_normal.png
+SHA1-Digest: JdD83sIpOIiAZSZnMx2WP0GAF0Y=
+
+Name: res/drawable-xhdpi/btn_keyboard_key_dark_pressed_off_ics.9.png
+SHA1-Digest: PQCsmaM3XQbYA4u3Mv3yonxYPXs=
+
+Name: res/layout/setup_steps_screen.xml
+SHA1-Digest: zyI9XARDzAY48SdpLtK/1WOKnxY=
+
+Name: res/xml/kbd_nepali_traditional.xml
+SHA1-Digest: YjizwK6zbkVlp45YTQP4m4CUUPA=
+
+Name: res/xml/keyboard_layout_set_arabic.xml
+SHA1-Digest: pKy5QqM66sxSzey54vu8hKcDc2o=
+
+Name: res/xml/key_space_symbols.xml
+SHA1-Digest: uOQJS7Kit8pY5WpTeZ6+MRc2fNE=
+
+Name: res/drawable-mdpi/btn_keyboard_key_light_normal_holo.9.png
+SHA1-Digest: L4PtWKpR9vFprE8sLta9iP0Besk=
+
+Name: res/drawable-xhdpi/sym_keyboard_space_led_holo.9.png
+SHA1-Digest: BgSmlUtPwUBOaq4ldV8Wtf2oLxM=
+
+Name: res/drawable-xxhdpi/ic_emoji_symbols_light_activated.png
+SHA1-Digest: Sw6AZaI9B+5HIhx/RhMya4+qe7s=
+
+Name: res/drawable-hdpi/ic_menu_add.png
+SHA1-Digest: RWl9f9MSjaSk4Hg3MN1WM9tKdMI=
+
+Name: res/layout/setup_welcome_screen.xml
+SHA1-Digest: 6YLBJ8o6ow6lGrg45nIGQrPFzpA=
+
+Name: res/drawable-xxhdpi/keyboard_key_feedback_right_background_ics.9
+ .png
+SHA1-Digest: 7cNvPY1yNqDLX4FdTHPoUbCk2zs=
+
+Name: res/drawable-xhdpi/ic_emoji_places_light_activated.png
+SHA1-Digest: lCQlEhEPy1+3Ma3j7Xg3dwtf0nc=
+
+Name: res/drawable-xhdpi/more_suggestions_divider.png
+SHA1-Digest: 0FrWjMbhsAtrNwmH5h7/J+AGilI=
+
+Name: res/drawable-mdpi/keyboard_key_feedback_right_background_ics.9.p
+ ng
+SHA1-Digest: 4i/V80cDmDLcId0VXmiLJeEiLYM=
+
+Name: res/drawable-xxhdpi/sym_keyboard_zwnj_holo_dark.png
+SHA1-Digest: Q+Oq/dBLKR+RLtf90hGfqVddOVw=
+
+Name: res/xml/kbd_georgian.xml
+SHA1-Digest: P3aTTqs2lpB3Pqs0b4jF3wDSQms=
+
+Name: res/drawable-hdpi/btn_keyboard_key_popup_selected_ics.9.png
+SHA1-Digest: vKrIHdsoiJTFVItsaDEnC82DbtY=
+
+Name: res/xml/kbd_farsi.xml
+SHA1-Digest: XbUBFRPEDTh64VcIYezRvm5ytsY=
+
+Name: res/xml/rowkeys_symbols2.xml
+SHA1-Digest: lvKbHHQ5ZOczbfhcwERom0Y8IZQ=
+
+Name: res/xml/key_f2.xml
+SHA1-Digest: RtNYtfy9Dt0skIs48v/6J7TEpwI=
+
+Name: res/drawable-mdpi/btn_keyboard_key_dark_pressed_off_ics.9.png
+SHA1-Digest: nT11aSn1BtkxOA5KGmDuajhTXp4=
+
+Name: res/layout/suggestion_word.xml
+SHA1-Digest: TWPSbt3GGAc4Yi/Y8qdH+aiMIrQ=
+
+Name: res/drawable-hdpi/ic_ime_switcher_dark.png
+SHA1-Digest: zYiUOz+0Ogjn8YF7tIZ/KVPdBso=
+
+Name: res/xml-v16/key_devanagari_vowel_sign_candra_o.xml
+SHA1-Digest: YEaHcFfKg4enNJo+Fe4pdpXxnAY=
+
+Name: res/xml/kbd_spanish.xml
+SHA1-Digest: dxY8UQbtcoqfrQweVwHoor7UmoU=
+
+Name: res/xml/rowkeys_nepali_traditional3_right3.xml
+SHA1-Digest: YlHiAx1stBvytumTVo5Jl0JYuL8=
+
+Name: res/drawable/keyboard_key_feedback_klp.xml
+SHA1-Digest: N5gLv7+UiHQSgSHecLUbwV/5xgA=
+
+Name: res/xml/rows_bulgarian_bds.xml
+SHA1-Digest: cmmzTKq2FAUuUqVcTnrnyTPSa2M=
+
+Name: res/drawable-xxhdpi/sym_keyboard_mic_holo_dark.png
+SHA1-Digest: 2cjgiOZZRczGNi75zyUpoTgDhYk=
+
+Name: res/xml/rowkeys_hindi2.xml
+SHA1-Digest: Tz5XrR9oemcTOyE3TvqDho0sfAc=
+
+Name: res/xml/kbd_emoji_category1.xml
+SHA1-Digest: uzQz5kaaONi2W5frbEj8Aawt5gY=
+
+Name: res/drawable-mdpi/keyboard_key_feedback_more_background_ics.9.pn
+ g
+SHA1-Digest: ci3IAwEiNhGSlMqLlYDH0Plfd5Q=
+
+Name: res/drawable-xxhdpi/sym_keyboard_tab_holo_dark.png
+SHA1-Digest: TDJ2Xgowo5AmTjbF1EhyLRcJ0/E=
+
+Name: res/xml/rowkeys_nepali_traditional2.xml
+SHA1-Digest: gJXynzBZ9CMMmG3WJr2iFHQslMw=
+
+Name: res/xml/row_symbols4.xml
+SHA1-Digest: opJX3+z2aFxuisy+quhmiPPixjQ=
+
+Name: res/xml-v16/keystyle_devanagari_vowel_sign_o.xml
+SHA1-Digest: hRXYnjsmT/pCTXNtNPAlvTkkBEY=
+
+Name: res/xml/rowkeys_east_slavic2.xml
+SHA1-Digest: yqPX/o49XFQXME8T1Rh+63fpdJI=
+
+Name: res/drawable-xxhdpi/keyboard_popup_panel_background_klp.9.png
+SHA1-Digest: F3/waHn+BpoZlCIbLHDUYGQZyg0=
+
+Name: res/xml/rowkeys_pcqwerty2.xml
+SHA1-Digest: c+kdkIhRLnlRJl4ZM1ARqvYz1W4=
+
+Name: res/xml/rowkeys_greek2.xml
+SHA1-Digest: DqGqiikp+w7kN04TFg170jc7i8w=
+
+Name: res/drawable-mdpi/btn_suggestion_pressed.9.png
+SHA1-Digest: 1k2MXbEsM7O3+el0vl9R66KLNNE=
+
+Name: res/drawable-xxhdpi/sym_keyboard_return_holo_dark.png
+SHA1-Digest: BRSvklf2aE5XVsgSGG+rplwOBWc=
+
+Name: res/raw/main_es.dict
+SHA1-Digest: wifPV9mM6CcyttohD6b0K2zPiKU=
+
+Name: res/xml/rows_number.xml
+SHA1-Digest: bzMzVDzrbnuTg1snyKnD8nqW7YI=
+
+Name: res/drawable-hdpi/ic_notify_dictionary.png
+SHA1-Digest: DmxHQffBrrYViz+cJRC7GDBvCT4=
+
+Name: res/drawable-xhdpi/sym_keyboard_space_holo_dark.png
+SHA1-Digest: 5oSKzEFP6gW5pZ3ZM0S5fL6xPjw=
+
+Name: res/xml/rowkeys_east_slavic1.xml
+SHA1-Digest: fwTrh4OPXGynWbHYRK/Xby38reg=
+
+Name: res/drawable-hdpi/btn_keyboard_key_dark_normal_on_klp.9.png
+SHA1-Digest: 8LTYjAwHlRubumJkykIiWx1x/Ks=
+
+Name: res/drawable-xhdpi/tab_selected.9.png
+SHA1-Digest: AfTDXOiyjefvmY43rAuDVwndtBw=
+
+Name: res/xml/rowkeys_lao1.xml
+SHA1-Digest: 5cNrqZ4qCoiVWAWGBhE9aG+uMh0=
+
+Name: res/xml/keystyle_devanagari_vowel_sign_ii.xml
+SHA1-Digest: RtWTZRMV39VkM9BfYV4Js5HTr4A=
+
+Name: res/drawable-xhdpi/btn_keyboard_key_dark_normal_holo.9.png
+SHA1-Digest: Vvd3N78aUX7xWLbdPd7lWzIFfT8=
+
+Name: res/drawable-mdpi/btn_keyboard_key_dark_active_ics.9.png
+SHA1-Digest: cEQ0OSwHuby6K3qdRkMM44TZ1O8=
+
+Name: res/xml/kbd_symbols_shift.xml
+SHA1-Digest: 7SOm3lWguO/DJlVRfF6+39YwYJI=
+
+Name: res/xml/prefs.xml
+SHA1-Digest: Ask7uEhIgnNeSklV6CMsCVoChlw=
+
+Name: res/xml/keys_dvorak_123.xml
+SHA1-Digest: C/CWpKXjSlxIfI5P0+X2m8aVfkg=
+
+Name: res/xml/keystyle_devanagari_vowel_sign_u.xml
+SHA1-Digest: D3fRUGA/kpAmAtkEyrHSZZNxY9U=
+
+Name: res/xml/rowkeys_thai2.xml
+SHA1-Digest: yqvskZ0keCMqPEOshqAobHC2GUs=
+
+Name: res/drawable-mdpi/ic_notify_dictionary.png
+SHA1-Digest: SRa9G5QI22gMPZ0ttkemK1xIoug=
+
+Name: res/drawable-hdpi/btn_keyboard_key_dark_normal_off.9.png
+SHA1-Digest: bzQpp4xWkfpO10I7TJyp9BAEXPE=
+
+Name: res/drawable-mdpi/btn_keyboard_key_dark_pressed_klp.9.png
+SHA1-Digest: jjLvKSTH3aQWkjnTjrsrIe4fcRE=
+
+Name: res/drawable-hdpi/unbundled_select_02.png
+SHA1-Digest: SS7o9jDgV5VUJXeV8lokpU06pVU=
+
+Name: res/xml-sw600dp/rows_south_slavic.xml
+SHA1-Digest: 3aKGROIzuuOEDupa/b70W7wUhKA=
+
+Name: res/xml/kbd_emoji_category3.xml
+SHA1-Digest: N+Fj+7CDltNo5tCJMrFy/FuhvL8=
+
+Name: res/drawable-mdpi/sym_keyboard_delete_holo_dark.png
+SHA1-Digest: SsDxcp2IlloEYKGuceGxof6qH4Y=
+
+Name: res/xml/key_colemak_colon.xml
+SHA1-Digest: lZIVw7nEouUTaTpJ4lWMFr4kPlA=
+
+Name: res/drawable-xhdpi/keyboard_background_gb.9.png
+SHA1-Digest: ryn/pODOIZmSLyQ6xspGXv7wJaY=
+
+Name: res/drawable-mdpi/keyboard_key_feedback_right_background_klp.9.p
+ ng
+SHA1-Digest: mdAqVUM02Z0RqgdMeR8gF5grYRk=
+
+Name: res/xml/rows_nordic.xml
+SHA1-Digest: zye3A0RHwXYa3OE+A+G4cFYCwB8=
+
+Name: res/drawable-hdpi/btn_keyboard_key_dark_normal.9.png
+SHA1-Digest: Dl5EzSG245cO1b5UAnrLCcK1BK4=
+
+Name: res/drawable-xxhdpi/ic_emoji_recent_light_activated.png
+SHA1-Digest: QBJBs9x9cS67b99wTRko5E+lf8w=
+
+Name: res/xml/keys_farsi3_right.xml
+SHA1-Digest: MRDQLQQBwpDkKNR9V2aPWGK6/rg=
+
+Name: res/drawable-xxhdpi/ic_emoji_objects_light_activated.png
+SHA1-Digest: cKn0cYti2fIPv8J2GCLXJgldpNo=
+
+Name: res/drawable-hdpi/btn_suggestion_pressed.9.png
+SHA1-Digest: WS3/7zzNZ+jqLOAqVzzVSzaAKOw=
+
+Name: res/xml/key_devanagari_sign_candrabindu.xml
+SHA1-Digest: rkZhkE+IQW/hlNDqSJCIfK7Wmrs=
+
+Name: res/xml-sw600dp/rows_number_normal.xml
+SHA1-Digest: e7sFkzb8K4MzdPC9wX0j2B0x9pg=
+
+Name: res/drawable-xhdpi/btn_keyboard_key_dark_pressed_on_klp.9.png
+SHA1-Digest: EHDOnwznC9ErQPz2nSeo9KbKvhg=
+
+Name: res/drawable-xhdpi/sym_keyboard_zwj_holo_dark.png
+SHA1-Digest: J6ZQVJD2GKTN3rLmcdyytIP6muw=
+
+Name: res/xml/rowkeys_symbols_shift1.xml
+SHA1-Digest: d+CMQr5X4YA8xot2Fm4OLREySS0=
+
+Name: res/drawable/transparent.xml
+SHA1-Digest: nhkCcQTkxBMpFGvvLO0F74xF7Dc=
+
+Name: res/layout/research_feedback_activity.xml
+SHA1-Digest: 9A35eI+0OKUf7sNW/eNkMUO6qus=
+
+Name: res/xml/keys_pcqwerty4_right3.xml
+SHA1-Digest: vWkJq7W/AV81Hgizu+YHVvwkhQk=
+
+Name: res/drawable-mdpi/btn_keyboard_key_dark_normal_on.9.png
+SHA1-Digest: 3KjcZfhbOsUFSfTwK3pHtbvRNck=
+
+Name: res/xml/key_symbols_period.xml
+SHA1-Digest: UUkxxp+afKMtOuVBy8vJRx98NdQ=
+
+Name: res/xml/rowkeys_arabic3.xml
+SHA1-Digest: 0wnq29WR8/yvd2ciLbPhVS/8OMg=
+
+Name: res/xml/rows_khmer.xml
+SHA1-Digest: cnx0yLhHEjXLXw+jOhUO+CnlMgM=
+
+Name: res/mipmap-xhdpi/ic_launcher_keyboard.png
+SHA1-Digest: S036pziAGveJxu2d28yhRzyeYYc=
+
+Name: res/xml-sw600dp/row_qwerty4.xml
+SHA1-Digest: n7j4Fu4BVnjSJNPr6mnkIXAIpFA=
+
+Name: res/drawable-xhdpi/ic_emoji_people_light_activated.png
+SHA1-Digest: 6K3/bd9uIXl4ao2trpbEMNIZ4p4=
+
+Name: res/drawable-hdpi/unbundled_check_02.png
+SHA1-Digest: R81hxAU2s2nSYomCXDFCAyjTkcs=
+
+Name: res/drawable-xhdpi/keyboard_suggest_strip_holo.9.png
+SHA1-Digest: M55732IqddYjdSJHrrE/YXI77Sg=
+
+Name: res/mipmap-mdpi/ic_launcher_keyboard.png
+SHA1-Digest: MpLONIFuIVGwm9QW/T34VKB2sDE=
+
+Name: res/drawable-xhdpi/ic_emoji_symbols_light_activated.png
+SHA1-Digest: ibaRKYpi3M8J/zV7aONGQTYAEr0=
+
+Name: res/drawable-xhdpi/btn_keyboard_key_light_normal_holo.9.png
+SHA1-Digest: 8ZgbrCPb4LCAlPM0HPnZ2V+4oCU=
+
+Name: res/drawable-hdpi/btn_keyboard_key_dark_pressed_off_klp.9.png
+SHA1-Digest: eM0INSld+jLdk/jjp3QOGM4x2JQ=
+
+Name: res/drawable-xxhdpi/btn_keyboard_key_light_pressed_ics.9.png
+SHA1-Digest: Crv7VeGhMN76eduW/LbqzJWCS/A=
+
+Name: res/drawable-xhdpi/btn_keyboard_key_dark_normal_on_klp.9.png
+SHA1-Digest: s23cl8mNFnisWfBm3JtfiAzplKs=
+
+Name: res/xml/kbd_hindi.xml
+SHA1-Digest: YwPUpNVweJYcJpKPvFYMQzdywlc=
+
+Name: res/drawable-hdpi/btn_keyboard_key_dark_pressed_on_ics.9.png
+SHA1-Digest: g/klvzH4vV4HKXx8Es4Mvlaei14=
+
+Name: res/xml/kbd_thai.xml
+SHA1-Digest: 3b5mlX/TVq7BglCn6iwqvbRF4w8=
+
+Name: res/xml-sw600dp/key_space_5kw.xml
+SHA1-Digest: sktMF+DRQQaAnqgbXvhFbzA6rg4=
+
+Name: res/drawable-mdpi/sym_keyboard_zwj_holo_dark.png
+SHA1-Digest: c/mvIX2jyi95kjayHT4PwZZk/oI=
+
+Name: res/mipmap-xxhdpi/ic_launcher_keyboard.png
+SHA1-Digest: UPR/W2ZJls3dFVr5D2monAAenBQ=
+
+Name: res/xml/rowkeys_hebrew3.xml
+SHA1-Digest: YGpxOCJNJUAMdZITFKuGif9UXQE=
+
+Name: res/xml/key_thai_kho_khuat.xml
+SHA1-Digest: n85jQHHwZqNgfrFnIq1WGyE/IHU=
+
+Name: res/drawable-mdpi/keyboard_background_holo.9.png
+SHA1-Digest: r1n4J8qiZp93Xqhhw/Dzsxk4HFM=
+
+Name: res/xml/rowkeys_nepali_romanized1.xml
+SHA1-Digest: gdML1/Xx14YvimYyTTYtmHfTsVE=
+
+Name: res/drawable-xxhdpi/btn_keyboard_key_dark_normal_holo.9.png
+SHA1-Digest: 7iBNiRaC/aJ1BNxfacQcneRJIbQ=
+
+Name: res/drawable-hdpi/suggestions_strip_divider.png
+SHA1-Digest: kio+70NcnaDr/3jAfl6Gg3u4SvU=
+
+Name: res/xml-sw600dp/row_pcqwerty5.xml
+SHA1-Digest: 6pPrbZmBnkeg4DhsaYY1+INS+64=
+
+Name: res/xml/rowkeys_greek3.xml
+SHA1-Digest: 7O3Ihi3HnoSNcWPWb0n0/qFr8G4=
+
+Name: res/drawable-xxhdpi/btn_keyboard_key_popup_selected_klp.9.png
+SHA1-Digest: sJQ2XIN4WuNt5SkmtWQrpr5XOmA=
+
+Name: res/drawable-mdpi/sym_keyboard_space_led_gb.9.png
+SHA1-Digest: Xn8Q0X8dzPDHP9cZuifc1fsj4u0=
+
+Name: res/xml/rowkeys_spanish2.xml
+SHA1-Digest: 6FEj04zmfRvAjYI6Z8QwFrWSkzE=
+
+Name: res/drawable-xhdpi/unbundled_key_02.png
+SHA1-Digest: jr3jIgYg6kldJl0xYhP5d6wdQFw=
+
+Name: res/drawable-xhdpi/ic_ime_switcher_dark.png
+SHA1-Digest: k0voPZTVLioxt2lOxXn/wCHlT1c=
+
+Name: res/drawable-mdpi/btn_keyboard_key_dark_normal_holo.9.png
+SHA1-Digest: 6bjt72lOaI7ZmTHiK4xiIsxsKM4=
+
+Name: res/raw/main_pt_br.dict
+SHA1-Digest: 7EGMfFr/3PpA1uU56Hp97piQY2g=
+
+Name: res/drawable-hdpi/btn_keyboard_key_pressed_on.9.png
+SHA1-Digest: JzoSRQkaRbtXA4ntzDoAdt1iD48=
+
+Name: res/drawable-xhdpi/unbundled_check_02.png
+SHA1-Digest: 5gRXYJfzAcRbtCAp7x+Oyul3Z94=
+
+Name: res/drawable-xhdpi/ic_emoji_objects_light_normal.png
+SHA1-Digest: GuWmMDxZLanTZ0fp7UPpzx9TSc4=
+
+Name: res/drawable-xhdpi/unbundled_earth_02.png
+SHA1-Digest: va1KIjLebiXX3VXkUL6hnh+cfpI=
+
+Name: res/xml-sw600dp/key_styles_common.xml
+SHA1-Digest: Qxqxa+/Whvjjqe1555tH0BI78EM=
+
+Name: res/anim/language_on_spacebar_fadeout.xml
+SHA1-Digest: eFODc9oXuKeLeyGwR1rHdY8Vz80=
+
+Name: res/xml-sw600dp/keys_arabic3_left.xml
+SHA1-Digest: VC6x7i0wHNdIb9UIlqh/kYpEMl0=
+
+Name: res/xml/kbd_nordic.xml
+SHA1-Digest: BQsBMuKex4kxWRav9zQ2xbR/MFM=
+
+Name: res/xml/kbd_emoji_category5.xml
+SHA1-Digest: hEwJTP+f8knjUJFYmDCX/D9n2NI=
+
+Name: res/drawable-hdpi/sym_keyboard_feedback_tab.png
+SHA1-Digest: Rv8gqRtRZSBm+srKqB3gteaz9To=
+
+Name: resources.arsc
+SHA1-Digest: Y5BbQ7Uvk2pACWx2DrFYm7yMFRU=
+
+Name: res/drawable-mdpi/sym_keyboard_mic_holo_dark.png
+SHA1-Digest: 53+xi9620D1GYPX9gPlyWYS+MOg=
+
+Name: res/layout/suggestion_divider.xml
+SHA1-Digest: QboCB0peNPMGJaLr3SxlQIG2Ny4=
+
+Name: res/xml/row_qwerty4.xml
+SHA1-Digest: GdOJbIxtixTqKjYQMcizwJbcIOE=
+
+Name: res/drawable-xxhdpi/btn_keyboard_key_dark_pressed_off_ics.9.png
+SHA1-Digest: 6bJMQhBcJOwAqzZbBPR3EIHU/sE=
+
+Name: res/drawable-xhdpi/ic_emoji_places_light_normal.png
+SHA1-Digest: BLbl2zxobQ+9J4+qDB8PCcQNzzQ=
+
+Name: res/layout/loading_page.xml
+SHA1-Digest: t+nu9Pukh42/ll+9XeRv+4harD0=
+
+Name: res/drawable-mdpi/ic_emoji_nature_light_activated.png
+SHA1-Digest: ma8OG1n+kAKVtPuNdZdCFRoSdac=
+
+Name: res/drawable-hdpi/ic_emoji_symbols_light_activated.png
+SHA1-Digest: k8qE+kfdDDKMcTmnWeS5/RY1htU=
+
+Name: res/drawable-hdpi/btn_keyboard_key_normal_off.9.png
+SHA1-Digest: 0GP0Zv+w5vN7q9nf2ORlkZGmUgg=
+
+Name: res/drawable-hdpi/unbundled_key_02.png
+SHA1-Digest: fGblK+VbsKChOVXqtbnbl1Ejowg=
+
+Name: res/xml/kbd_lao.xml
+SHA1-Digest: UWOEBU+CCfBAu4OWSk23HDit6Yk=
+
+Name: res/xml/kbd_qwerty.xml
+SHA1-Digest: eI1ggJyIVwH4FUSE3XfRkwSE4JU=
+
+Name: res/drawable-xhdpi/keyboard_key_feedback_right_background_ics.9.
+ png
+SHA1-Digest: TuYf4vxLtl3mFEZdycBqXe8GyxQ=
+
+Name: res/layout/research_feedback_layout.xml
+SHA1-Digest: UugMjx2yeU0KDu/Xqli+6Lv0BWU=
+
+Name: res/drawable-mdpi/sym_keyboard_space.png
+SHA1-Digest: ZGqHGa2qPCS7cOzrNSIJRPFxCGk=
+
+Name: res/layout/setup_steps_cards.xml
+SHA1-Digest: r2fYeVM7+fAM5LMBE+il2yim7D8=
+
+Name: res/xml/keyboard_layout_set_qwerty.xml
+SHA1-Digest: osU8LbMr1bNDUopJ855qnxcX3TU=
+
+Name: res/xml/keystyle_devanagari_vowel_sign_i.xml
+SHA1-Digest: raKLlwTlErikMn1y7okLwNjxjG4=
+
+Name: res/drawable-hdpi/btn_keyboard_key_dark_normal_off_holo.9.png
+SHA1-Digest: oNtrj7dd+4mpFsbzmm4jdTEwpno=
+
+Name: res/drawable-xxhdpi/btn_keyboard_key_dark_active_klp.9.png
+SHA1-Digest: 7iBNiRaC/aJ1BNxfacQcneRJIbQ=
+
+Name: res/xml-sw600dp/keys_pcqwerty4_right3.xml
+SHA1-Digest: uZvXMCKQpIESBQtSWRWK2cnQ8LU=
+
+Name: res/xml/rowkeys_hebrew2.xml
+SHA1-Digest: wMJcDjAO6cSgWpgv95RvreblndM=
+
+Name: res/xml/rows_greek.xml
+SHA1-Digest: tRDqZ/ENIAoulUY9eGllVyaTdHU=
+
+Name: res/xml/kbd_hebrew.xml
+SHA1-Digest: HZv5qGpuXDjIMdcnDrJxasgg/OI=
+
+Name: res/drawable-mdpi/btn_keyboard_key_normal.9.png
+SHA1-Digest: KklaI9TJiSruNiDMHDy07C4T7r0=
+
+Name: res/xml/rowkeys_armenian_phonetic1.xml
+SHA1-Digest: MsRbzsPA7m/yRRfC61OZz4Fs/qY=
+
+Name: res/drawable-xhdpi/btn_keyboard_key_dark_pressed_off_klp.9.png
+SHA1-Digest: jjxqEX2NjAMDrpfMTGsnOQWVxd8=
+
+Name: res/drawable-hdpi/tab_unselected.9.png
+SHA1-Digest: 3UuMDsqG8GEMmjqo3mV2BALHPiQ=
+
+Name: res/xml/keyboard_layout_set_greek.xml
+SHA1-Digest: l7CLceFEgimMyn+oEbfILdGf7qM=
+
+Name: res/drawable-mdpi/btn_keyboard_key_dark_normal.9.png
+SHA1-Digest: jHJAGq9gSveAAng9BTPfXQ3QL0U=
+
+Name: res/xml/row_symbols_shift4.xml
+SHA1-Digest: j0nNGDk6mJh4saCK+jJcie9C/no=
+
+Name: res/xml/kbd_azerty.xml
+SHA1-Digest: nQCH5H3CR0yC8PDACJE0ZKJOUvw=
+
+Name: res/drawable-xxhdpi/suggestions_strip_divider.png
+SHA1-Digest: Si/out/dLLrGp4hPszk7Bq1cplI=
+
+Name: res/xml/rowkeys_azerty3.xml
+SHA1-Digest: h4UrCz1mCdLUnTFQdaSJnhVttbM=
+
+Name: res/drawable-xxhdpi/ic_ime_switcher_dark.png
+SHA1-Digest: IjEoVRnolzgs7W6Wu+qTWok3k9I=
+
+Name: res/drawable-mdpi/btn_keyboard_key_normal_off.9.png
+SHA1-Digest: Kbt8KzrJ2qKWQbyobrfZTTGGgDU=
+
+Name: res/drawable-mdpi/unbundled_earth_02.png
+SHA1-Digest: Bz1hOOPoz1VrZoFKw3uwUOB00SI=
+
+Name: res/xml/rows_qwerty.xml
+SHA1-Digest: oZ7tCYrb1+sWmh+8wajWuKbEtJU=
+
+Name: res/drawable-mdpi/unbundled_key_01.png
+SHA1-Digest: sK9TrtZ3xr9dhNpxIhSDDUi8GU8=
+
+Name: res/drawable-mdpi/btn_keyboard_key_dark_pressed_ics.9.png
+SHA1-Digest: scPR1fVPPv1M62HLs7s3rKWmGXI=
+
+Name: res/xml/kbd_more_keys_keyboard_template.xml
+SHA1-Digest: 0EVrqTHFFG9wbf80ZRh0fwfiyt4=
+
+Name: res/xml/keystyle_devanagari_vowel_sign_o.xml
+SHA1-Digest: X0zYhRdNUFoaUH1e/SyNfaFxWR8=
+
+Name: res/xml/rows_hindi.xml
+SHA1-Digest: F1+hOB2ncDYnpkUL6ISpF2MqDL4=
+
+Name: res/xml-sw600dp/keys_exclamation_question.xml
+SHA1-Digest: shPTdkXP81YkYGi1qgBK92YWXC4=
+
+Name: res/drawable-xxhdpi/keyboard_key_feedback_left_background_ics.9.
+ png
+SHA1-Digest: aQM/9IvXvn9k2KW/U5ccr7GbDNI=
+
+Name: res/xml-sw600dp/rows_azerty.xml
+SHA1-Digest: wMtOyu8aePgmNTTkDIU8uuqkNfY=
+
+Name: res/drawable-xhdpi/btn_keyboard_key_dark_pressed_off.9.png
+SHA1-Digest: oiG1O5gZtylkCBRgktw70gWx9uk=
+
+Name: res/xml-sw600dp/key_space_symbols.xml
+SHA1-Digest: iAZx/ot+T8iCugYAYBwPUoibQEk=
+
+Name: res/drawable-xhdpi/keyboard_popup_panel_background_klp.9.png
+SHA1-Digest: V9apwnDxJ5qU/HfUqmwVdJuhzWg=
+
+Name: res/xml-sw600dp/rows_mongolian.xml
+SHA1-Digest: Jn2spuOohm0fEVCbmCVmSd2TcK4=
+
+Name: res/drawable-xhdpi/keyboard_key_feedback_background.9.png
+SHA1-Digest: AnOWa+Why4+JpztRKUdOJHLD9ts=
+
+Name: res/xml/rowkeys_khmer1.xml
+SHA1-Digest: I2xeEQA/oaSUKFEyK/CmxWP/47I=
+
+Name: res/drawable/ic_setup_step1.xml
+SHA1-Digest: y7HHxCSxwaAmbIHNfRIqHim66NM=
+
+Name: res/xml/rowkeys_colemak2.xml
+SHA1-Digest: U2sTiDDPHeY+wA2+hVqPL9WxAQs=
+
+Name: res/drawable-mdpi/ic_emoji_places_light_activated.png
+SHA1-Digest: 9iSlbW+NiXP7gey70O84/jKFGeM=
+
+Name: res/xml/key_space_3kw.xml
+SHA1-Digest: 25ftheRlq/hhwHubzcSfLdniAPs=
+
+Name: res/drawable-mdpi/btn_keyboard_key_light_pressed_klp.9.png
+SHA1-Digest: vSi+nKrK4tacJcsrybveRMsFHog=
+
+Name: res/drawable-hdpi/btn_keyboard_key_dark_pressed.9.png
+SHA1-Digest: a91nckb+xvk79yaRwHnYGku6mmk=
+
+Name: res/xml-sw600dp-land/kbd_phone.xml
+SHA1-Digest: ddLO+y8GJ//SFcBx+xmpY1ZcOEc=
+
+Name: res/xml/rowkeys_nepali_traditional1.xml
+SHA1-Digest: PlEAv8dIR+fTxn4YYD2EP+QGiSw=
+
+Name: res/drawable-xhdpi/unbundled_select_01.png
+SHA1-Digest: fNQ89WKqjqmIBbRvVkajcxOUKxE=
+
+Name: res/xml/rows_armenian_phonetic.xml
+SHA1-Digest: b5FTeS1lgWuWvH0PdDf9H4RIv9Y=
+
+Name: res/drawable-xxhdpi/ic_emoji_nature_light_normal.png
+SHA1-Digest: IK0s5KydotQA3N3HVlDjKY5adWc=
+
+Name: res/drawable-xxhdpi/ic_subtype_mic_dark.png
+SHA1-Digest: sil6vyoycFn/e+SjcdpyceS1vRo=
+
+Name: res/drawable-hdpi/sym_keyboard_mic_holo_dark.png
+SHA1-Digest: H98MKEPnpOY/T+SbRDPPsruvFnE=
+
+Name: res/drawable-xxhdpi/btn_keyboard_key_dark_active_ics.9.png
+SHA1-Digest: OIVNfUmzsLFsJh8uboncA/K0e2w=
+
+Name: res/drawable-xxhdpi/ic_emoji_places_light_normal.png
+SHA1-Digest: kndC1mtqagSkxTHIyBE25FKTv/I=
+
+Name: res/drawable-hdpi/keyboard_key_feedback_right_background_klp.9.p
+ ng
+SHA1-Digest: Ms1d8k1hG6t4W1NjnH1+/MMVeH4=
+
+Name: res/drawable-xxhdpi/keyboard_key_feedback_background_ics.9.png
+SHA1-Digest: xNz4HeYJDg0hwHW1HyCdCshSEu0=
+
+Name: res/drawable-mdpi/sym_keyboard_shift_locked_holo_dark.png
+SHA1-Digest: 4ULyar3TE5v7OQGTWVckoKNtook=
+
+Name: res/xml-sw600dp/keys_dvorak_123.xml
+SHA1-Digest: BjYnLKuINVJOs1V5nztSERKG9fg=
+
+Name: res/xml/rowkeys_hindi3.xml
+SHA1-Digest: AHZkLHUISl+y76TG7/dXQroAWIc=
+

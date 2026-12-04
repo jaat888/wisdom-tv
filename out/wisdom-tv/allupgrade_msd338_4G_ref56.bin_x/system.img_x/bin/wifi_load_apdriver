@@ -1,0 +1,63 @@
+#!/system/bin/busybox sh
+echo "wifi_load_apdriver $1"
+case $1 in
+RAL5370)
+insmod /system/lib/modules/cfg80211.ko
+insmod /system/lib/modules/rt5572sta.ko
+sleep 1
+;;
+MT7603STA)
+insmod /system/lib/modules/cfg80211.ko
+insmod /system/lib/modules/mt7603u_sta.ko
+sleep 1
+;;
+RTL8192CU)
+insmod /system/lib/modules/cfg80211.ko
+insmod /system/lib/modules/8192cu.ko ifname=wlan0 if2name=p2p0
+sleep 1
+;;
+RTL8192DU)
+insmod /system/lib/modules/cfg80211.ko
+insmod /system/lib/modules/8192du.ko ifname=wlan0 if2name=p2p0
+sleep 1
+;;
+RTL8192EU)
+insmod /system/lib/modules/cfg80211.ko
+insmod /system/lib/modules/8192eu.ko ifname=wlan0 if2name=p2p0
+sleep 1
+;;
+RTL8812AUS)
+insmod /system/lib/modules/cfg80211.ko
+insmod /system/lib/modules/8812au.ko ifname=wlan0 if2name=p2p0
+sleep 1
+;;
+RTL8188ETV)
+insmod /system/lib/modules/cfg80211.ko
+insmod /system/lib/modules/8188eu.ko ifname=wlan0 if2name=p2p0
+sleep 1
+;;
+RTL8188FTV)
+insmod /system/lib/modules/cfg80211.ko
+insmod /system/lib/modules/8188fu.ko ifname=wlan0 if2name=p2p0
+sleep 1
+;;
+MT7662STA)
+insmod /system/lib/modules/cfg80211.ko
+insmod /system/lib/modules/mt7662u_sta.ko
+sleep 1
+;;
+MT7601STA)
+insmod /system/lib/modules/cfg80211.ko
+insmod /system/lib/modules/mt7601Usta.ko
+sleep 1
+;;
+BCM43438)
+insmod /system/lib/modules/cfg80211.ko
+insmod /system/lib/modules/bcmdhd.ko "firmware_path=/system/etc/wifi/fw_bcm43438a0.bin nvram_path=/system/etc/wifi/nvram_ap6212.txt"
+sleep 1
+;;
+*)
+echo "no driver!!!"
+;;
+esac
+

@@ -1,0 +1,40 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android SignApk)
+SHA1-Digest-Manifest: OoC+RJsstBePTQ8PJ1TAe6ISBJ8=
+
+Name: AndroidManifest.xml
+SHA1-Digest-Manifest: TO+e5KNKk6l49GwIPthWc0RFCyA=
+
+Name: res/drawable-hdpi/recording_led.png
+SHA1-Digest-Manifest: HznvveGjUiIQlGBCLrfG7Wy3o+c=
+
+Name: res/drawable-hdpi/gradient_bg.png
+SHA1-Digest-Manifest: 8LP33zyhJWhYlSwLKwbzQg+C9mw=
+
+Name: res/layout-port/main.xml
+SHA1-Digest-Manifest: Hj0N5i9xjM+kZqyQvICFIC8W99c=
+
+Name: res/drawable-hdpi/record.png
+SHA1-Digest-Manifest: /A/LLmJ9mRN8xygxj4K41L9OM8k=
+
+Name: res/drawable-hdpi/vumeter.png
+SHA1-Digest-Manifest: 2hB3iFR/DkLCSpalqfVQvlSl4kE=
+
+Name: res/layout-land/main.xml
+SHA1-Digest-Manifest: pwF8S6Pv9Dk3GgHOKcUwz4UsgdU=
+
+Name: resources.arsc
+SHA1-Digest-Manifest: DR/KJnnV3Ud9XzKjJCj91MCqPcY=
+
+Name: classes.dex
+SHA1-Digest-Manifest: kac7QTnKARaHq4QuSJzLBCXpZYo=
+
+Name: res/drawable-hdpi/ic_launcher_soundrecorder.png
+SHA1-Digest-Manifest: 3zW7oRg14/QqXUHSddaJFlY3NH8=
+
+Name: res/drawable-hdpi/play.png
+SHA1-Digest-Manifest: cgWXkAZ5wlEzE6mwgqg4J5CGEBA=
+
+Name: res/drawable-hdpi/stop.png
+SHA1-Digest-Manifest: 7NNB/sZkuxN5wnil8GTgGUHq3WE=
+

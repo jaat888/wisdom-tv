@@ -1,0 +1,30 @@
+Manifest-Version: 1.0
+Created-By: 1.6.0_45 (Sun Microsystems Inc.)
+
+Name: AndroidManifest.xml
+SHA1-Digest: soL6JuD3of3E1ihTiOg1DDuBXPI=
+
+Name: res/mipmap-hdpi/ic_launcher_gallery.png
+SHA1-Digest: ERoXCfjryCtXNOhzWgK58RqnsiE=
+
+Name: res/mipmap-xhdpi/ic_launcher_gallery.png
+SHA1-Digest: EE06tu514ZjLAceHMzqTn9dyNpA=
+
+Name: res/mipmap-mdpi/ic_launcher_gallery.png
+SHA1-Digest: W15ZLMSRFD9rmfYvfsS7/YG8b3U=
+
+Name: res/drawable-hdpi/ic_search_category_music_album.png
+SHA1-Digest: ut2RGDGufwISyuVLR+KnPuWkBlU=
+
+Name: resources.arsc
+SHA1-Digest: zv15Np+KXoy9BOWwUaOFuEoqTHk=
+
+Name: classes.dex
+SHA1-Digest: 7Tjt/5oUH2sFX2zLgeU6WPQ6GjM=
+
+Name: res/drawable-hdpi/ic_search_category_music_artist.png
+SHA1-Digest: HwDnoSWh+6w8hFGJEqTWyS+wYF8=
+
+Name: res/drawable-hdpi/ic_search_category_music_song.png
+SHA1-Digest: 5HQXCMKtJc6Mnc9C593LRGxwJFc=
+

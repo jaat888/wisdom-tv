@@ -1,0 +1,52 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android SignApk)
+SHA1-Digest-Manifest: So8GqWUbNX2J+/DFSiS6ULInPCo=
+
+Name: res/layout/label.xml
+SHA1-Digest-Manifest: jFmYrzWbWSYj+bJquDVDgRvbjbE=
+
+Name: res/drawable/ic_result_status.xml
+SHA1-Digest-Manifest: C1pj6NZpGIDoczI+2cm5YTFiFVU=
+
+Name: resources.arsc
+SHA1-Digest-Manifest: tWoVa2UOClhUEtDdjS0nYv+sh3Y=
+
+Name: classes.dex
+SHA1-Digest-Manifest: aBJHbMPqANHcdU7SnbHQ/xtM6b4=
+
+Name: res/layout/uninstall_progress.xml
+SHA1-Digest-Manifest: bzeFnoFWFIrQDSOoFPaokDEWmbQ=
+
+Name: res/drawable-hdpi/ic_fail.png
+SHA1-Digest-Manifest: rJpl0o+0FzQ2roSxHCWIzQzjtBU=
+
+Name: res/drawable-xhdpi/ic_success.png
+SHA1-Digest-Manifest: EHe8tBkI9LRns7bOwAr0QQilryg=
+
+Name: res/layout/app_details.xml
+SHA1-Digest-Manifest: 3YO/PrQdl+qhnLCtAuOAhzo+RjU=
+
+Name: AndroidManifest.xml
+SHA1-Digest-Manifest: USHHMoLFgU1H6J4cYawlOZ4lqEY=
+
+Name: res/layout/install_confirm.xml
+SHA1-Digest-Manifest: n74MUdwTIhPoWtVLDf2IsyrTArc=
+
+Name: res/layout/uninstall_confirm.xml
+SHA1-Digest-Manifest: mOBtg2shN25F8eyUBuqBwkO9gdM=
+
+Name: res/layout/op_progress.xml
+SHA1-Digest-Manifest: 8TyCQ/ZRYYFTjZ2QiIB28ilBNsw=
+
+Name: res/layout/install_start.xml
+SHA1-Digest-Manifest: Ewbdy4YuDZ9bU+4TY3D/i/M30YI=
+
+Name: res/layout/permissions_list.xml
+SHA1-Digest-Manifest: OnBwpcm0jNLgdRp/KdOWp/HfX2s=
+
+Name: res/drawable-xhdpi/ic_fail.png
+SHA1-Digest-Manifest: aAla4ZF09FeLe9upqhyp0UUEbr4=
+
+Name: res/drawable-hdpi/ic_success.png
+SHA1-Digest-Manifest: YnSuPbClApXMDF4i/9nlq/q6DNM=
+

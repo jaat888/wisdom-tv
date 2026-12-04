@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Aframe>
+    <!-- 机型名称 -->
+    <SettingItem class="SystemDeviceNameSettingItemImpl">
+        <value>CVTM338_512</value>
+    </SettingItem>
+
+    <!-- 中央处理器CPU -->
+    <SettingItem class="SystemDeviceCpuSettingItemImpl">
+        <value>Cortex-A7双核</value>
+    </SettingItem>
+
+    <!-- 品类 -->
+    <!--
+    <SettingItem class="SystemDeviceCategorySettingItemImpl">
+        <value>智能超级电视</value>
+    </SettingItem>
+    -->
+
+    <!-- 引擎Engine -->
+    <!--
+    <SettingItem class="SystemDeviceEngSettingItemImpl">
+        <value>超级十核</value>
+    </SettingItem>
+    -->
+
+    <!-- 图形处理器GPU -->
+    <SettingItem class="SystemDeviceGpuSettingItemImpl">
+        <value>Mali双核</value>
+    </SettingItem>
+
+    <!-- 内存/扩展存储 -->
+    <SettingItem class="SystemDeviceMemSettingItemImpl">
+        <value>512MB/4GB</value>
+    </SettingItem>
+
+    <!-- 液晶屏 -->
+    <!--
+    <SettingItem class="SystemDeviceScreenSettingItemImpl">
+        <value>4K面板,3180X2160</value>
+    </SettingItem>
+    -->
+
+    <!-- 能效等级 -->
+    <!--
+    <SettingItem class="SystemDeviceEnergySettingItemImpl">
+       <value>三级能效</value>
+    </SettingItem>
+    -->
+</Aframe>

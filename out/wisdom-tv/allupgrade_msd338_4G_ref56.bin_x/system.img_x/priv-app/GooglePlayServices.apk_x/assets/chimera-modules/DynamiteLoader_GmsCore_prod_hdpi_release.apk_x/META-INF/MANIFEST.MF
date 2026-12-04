@@ -1,0 +1,18 @@
+Manifest-Version: 1.0
+
+Name: AndroidManifest.xml
+SHA1-Digest: 16grO7Ml2FLsMkmbyt0uBK71wb0=
+
+Name: META-INF/services/com.google.protobuf.GeneratedExtensionRegistry
+ Loader
+SHA1-Digest: MF+gZqCWYybSGSIHDqM8G0kY84o=
+
+Name: assets/ChimeraManifest.pb
+SHA1-Digest: f48KSV6P1yt9dzFNweo0qs0FEyw=
+
+Name: classes.dex
+SHA1-Digest: 12Czo6UWJLSNuK9vWZvQOLYW0EU=
+
+Name: resources.arsc
+SHA1-Digest: fEh6uFAt6eEfL4XqaMzaObj7lQk=
+

@@ -1,0 +1,24 @@
+Manifest-Version: 1.0
+Created-By: 1.6.0_45 (Sun Microsystems Inc.)
+
+Name: AndroidManifest.xml
+SHA1-Digest: lBTa5gHQwIjkF0a/ZBn4y4bWa04=
+
+Name: res/layout/cert_chooser.xml
+SHA1-Digest: DjBVmnYNuhk28wamuXCfY03hP7I=
+
+Name: res/layout/cert_chooser_header.xml
+SHA1-Digest: VkBqb9E9nDRjEoHligATTpEChSA=
+
+Name: resources.arsc
+SHA1-Digest: mNKHGhg2sGc7N20EI2wSqO333vw=
+
+Name: classes.dex
+SHA1-Digest: U9b/u80bgzNwYD775pS6BkV84Rs=
+
+Name: res/layout/cert_item.xml
+SHA1-Digest: nvILyifKW2Fask0jVHlf1PHRqF8=
+
+Name: res/layout/cert_chooser_footer.xml
+SHA1-Digest: xZOieS9dlMdftexFNX7bI088XPE=
+

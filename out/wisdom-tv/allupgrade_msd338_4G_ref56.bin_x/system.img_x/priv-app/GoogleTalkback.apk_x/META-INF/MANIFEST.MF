@@ -1,0 +1,1166 @@
+Manifest-Version: 1.0
+Built-By: 1.5.0
+Created-By: Android Gradle 1.5.0
+
+Name: res/layout/label_addedit_dialog.xml
+SHA1-Digest: 2OAhzzkowqvmtPEm/SzBDPS/VwA=
+
+Name: res/drawable-hdpi-v4/common_plus_signin_btn_icon_light_disabled.
+ 9.png
+SHA1-Digest: z93nQbTcdJzSklS7iGUuhDeIHOo=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_icon_dark_normal.9
+ .png
+SHA1-Digest: Yaaajh0AXbmjLJOiDxeNBheKc8U=
+
+Name: res/drawable-xhdpi-v4/common_plus_signin_btn_text_dark_normal.9.
+ png
+SHA1-Digest: KmRgCE2pkarLqkOjyq52yd0eAQg=
+
+Name: res/drawable-xxhdpi-v4/common_plus_signin_btn_text_dark_pressed.
+ 9.png
+SHA1-Digest: Db3E0/I85K9Aik2yJ4X1dDP3Wq0=
+
+Name: res/layout-v19/keyboard_shortcut_dialog.xml
+SHA1-Digest: B00RuFLzhPsUPucRfXF9owgGUKw=
+
+Name: res/layout-v21/suspend_talkback_dialog.xml
+SHA1-Digest: Fbn4nWd/NnNc1nTTPxiHrTW+sAM=
+
+Name: res/drawable-hdpi-v9/ic_stat_info.png
+SHA1-Digest: l6LUUzLvkCzbpF544SWUczD9S+Q=
+
+Name: res/layout/scroll_two_buttons.xml
+SHA1-Digest: VKikmrj+l1fvKtr1nL5KiBreGiM=
+
+Name: res/raw/tutorial_trigger.mid
+SHA1-Digest: E4EdSJIlQ5Aku3bTJ9V+eFD2oSk=
+
+Name: res/layout-v16/label_manager_labels.xml
+SHA1-Digest: Fg+AC2FeCU0yO6FwsO+4xrC/Brw=
+
+Name: res/layout-v16/label_manager_packages.xml
+SHA1-Digest: wtaL7oOZ1ph0FGEph+F3t+gYYd8=
+
+Name: res/layout/switch_access_overlay_layout.xml
+SHA1-Digest: ks/oYYXxmAWOb5r0jrUotrvfyg8=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_icon_dark_focuse
+ d.9.png
+SHA1-Digest: 272Bs6T6cNuq4xDbojpMhaYwwGE=
+
+Name: res/layout/nested_views.xml
+SHA1-Digest: Vg8IJ8obXPBVb4+Dw2wCObqHJ14=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_text_light_focused
+ .9.png
+SHA1-Digest: 8AUNGkBdnfoZvbdD1zzIQr+rGYM=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_icon_dark_pressed.
+ 9.png
+SHA1-Digest: 2phsQPMXg+pfp1ogpbFp5OMTCSM=
+
+Name: res/drawable-tvdpi-v4/common_google_signin_btn_text_dark_normal.
+ 9.png
+SHA1-Digest: 3nHHOx4Vw4u+yiVOznvG9WTYtN4=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_text_dark_normal.9
+ .png
+SHA1-Digest: XwI93Zyt8z66HPZuqkd2z20Acik=
+
+Name: res/layout-v17/keyboard_shortcut_dialog.xml
+SHA1-Digest: kUStfPuW0R8tbA4v111/NJWmTd4=
+
+Name: res/raw/radial_menu_7.mid
+SHA1-Digest: VtkUPPZ8uC/g9CeJE1yeC+z+fu4=
+
+Name: res/drawable-tvdpi-v4/common_plus_signin_btn_text_light_focused.
+ 9.png
+SHA1-Digest: PD6LFbYDHkwrXUCeFX8KBjf6IpI=
+
+Name: res/drawable-xhdpi-v11/ic_stat_info.png
+SHA1-Digest: R6vc3vki4N9c4jhYYn3YizP8gaY=
+
+Name: res/layout/tutorial_header_and_content.xml
+SHA1-Digest: 1OerYyLhqDtHwBZ5vfrvqrupPIs=
+
+Name: res/raw/speechstrategy_kitkat.xml
+SHA1-Digest: dV9oLj2iUXvU2FpIwFJG4gtG6N4=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_text_light_normal.
+ 9.png
+SHA1-Digest: 62jHkBhV7jXriKj/W/yJiLfJyV8=
+
+Name: res/drawable-tvdpi-v4/common_plus_signin_btn_icon_light_focused.
+ 9.png
+SHA1-Digest: I1IRlGjEcgjhZKkU5Vn67PUH7Cw=
+
+Name: res/xml-v21/preferences.xml
+SHA1-Digest: sSL9NDhAX7+cGto3YIMVzYaBrCk=
+
+Name: res/layout/seek_bar_test.xml
+SHA1-Digest: nbn46ZYbP0u9xw+XKejJTbxUpE8=
+
+Name: res/raw/volume_beep.ogg
+SHA1-Digest: x4OXJeqaHWs8OSNBWbrXF+mllhU=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_text_light_focuse
+ d.9.png
+SHA1-Digest: gIVYcK1h4R9UGRuC63MEPzO3nII=
+
+Name: res/raw/italic.mid
+SHA1-Digest: jGKaM8nUFoC/LUuDktyDWUaP1bA=
+
+Name: res/drawable-xxxhdpi-v4/icon.png
+SHA1-Digest: 3VElGoxUjrmuFoyFO9XWXGvru6Y=
+
+Name: res/drawable-mdpi-v4/common_full_open_on_phone.png
+SHA1-Digest: 0tNMOXXmuQbid1TzI7vwe4GNLsE=
+
+Name: res/layout/role_test.xml
+SHA1-Digest: V4l3bpvD/jctvYmRFvmfHYqvx+w=
+
+Name: res/drawable-tvdpi-v4/common_google_signin_btn_icon_dark_normal.
+ 9.png
+SHA1-Digest: rdSTXcu0SNlAtlAKOrusHNhOWcY=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_icon_light_norma
+ l.9.png
+SHA1-Digest: GFBU1MtrxnqiFzu1VUviSJcYiI0=
+
+Name: res/layout-v21/tutorial_main_lesson_item.xml
+SHA1-Digest: 2yoT6jTtSWOIF5sKVYAJqTj+VS0=
+
+Name: resources.arsc
+SHA1-Digest: Lq7kJg15A06XCUGCzSy+hnHuECo=
+
+Name: res/drawable-tvdpi-v4/common_google_signin_btn_text_light_normal
+ .9.png
+SHA1-Digest: k7C84umF+x66K16LsV/cXJzekzY=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_icon_light_normal
+ .9.png
+SHA1-Digest: HihHAcXSJV42NtJ0bX0aNnjGTg0=
+
+Name: res/drawable-xxhdpi-v4/common_plus_signin_btn_text_light_disable
+ d.9.png
+SHA1-Digest: vNxXOzwznLbYLSfXG3WlM/0KYJA=
+
+Name: AndroidManifest.xml
+SHA1-Digest: uFHwDcKM4jt7BPhdLGYH2ztQnCg=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_text_dark_normal.
+ 9.png
+SHA1-Digest: avqP5Jr+JRygbHxllR1AQbtpb+g=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_text_dark_focused.
+ 9.png
+SHA1-Digest: bsuJ3x0h9Vy2WYkakqFGmv2azPE=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_text_light_pressed
+ .9.png
+SHA1-Digest: StQSehtOA5sc/D7y/PEZK/Wt+Q8=
+
+Name: res/drawable-xhdpi-v4/common_plus_signin_btn_text_dark_focused.9
+ .png
+SHA1-Digest: 6Zbj/q38zK2z57i4NSx7oRdxSTg=
+
+Name: res/layout/tutorial_footer.xml
+SHA1-Digest: LU+YAZy3N4fGaAaZIjrITZV7GeU=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_text_light_press
+ ed.9.png
+SHA1-Digest: MTe7g8pRIuxRlzCJPLaJYqof918=
+
+Name: res/layout-v17/suspend_talkback_dialog.xml
+SHA1-Digest: pgAY6RsnZQrxwmpO62e5acBaPH4=
+
+Name: res/drawable/common_plus_signin_btn_text_dark.xml
+SHA1-Digest: PvkWGyV5QPtGE5JV3IAxU5VotJ8=
+
+Name: res/drawable-hdpi-v4/ic_chevron_right_black.png
+SHA1-Digest: exY+x06Sov/RyYLP3ax+uc6vUZE=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_icon_light_disable
+ d.9.png
+SHA1-Digest: /9TedBWY3hVupugid7vn6Iby41w=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_icon_light_disabl
+ ed.9.png
+SHA1-Digest: V3e9Fl537skkuNM50YXSITM9hP4=
+
+Name: res/drawable-xhdpi-v9/ic_stat_info.png
+SHA1-Digest: A07JhLS0JsTGPSxCVq7cwv2XbnM=
+
+Name: res/layout/suspend_talkback_dialog.xml
+SHA1-Digest: 2mn8hBs4zfLwRk1by1IWMYaI3/w=
+
+Name: res/xml/switch_access_tracker_config.xml
+SHA1-Digest: RrBSFC0uwoBRKCzSEhlGwpflq18=
+
+Name: res/drawable-tvdpi-v4/common_google_signin_btn_text_dark_focused
+ .9.png
+SHA1-Digest: CV8Ik+WFQXcc1niyHIXxYl8tisY=
+
+Name: res/drawable-ldpi-v11/ic_stat_info.png
+SHA1-Digest: 1OBBRfdzg0LmVrHXc+jrqi1Npf8=
+
+Name: res/drawable-xxhdpi-v4/common_plus_signin_btn_text_light_pressed
+ .9.png
+SHA1-Digest: V+V8E37HNDjRmskOAKfkKn8Lk9E=
+
+Name: res/raw/radial_menu_3.mid
+SHA1-Digest: 0PYiSbID18htlNek4DToRvRkHUU=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_icon_dark_focused
+ .9.png
+SHA1-Digest: ggtpJ4txi8yVBKDxGTMYVFNMRFw=
+
+Name: res/drawable-hdpi-v4/ic_stat_info.png
+SHA1-Digest: vs3Py6RDF6PBC8kO25Wj6TaaucM=
+
+Name: res/drawable-xhdpi-v4/ic_chevron_left_black.png
+SHA1-Digest: QYaq/jM3ue08LbTjwGA9/v0OpHY=
+
+Name: res/drawable-xhdpi-v4/common_plus_signin_btn_icon_dark_normal.9.
+ png
+SHA1-Digest: l5UsEBUhulJfrH0u/jDnuRagz8Y=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_icon_light_focused
+ .9.png
+SHA1-Digest: Noiywwn1pSf8ayhUks4dryxUEdM=
+
+Name: res/drawable-tvdpi-v4/common_full_open_on_phone.png
+SHA1-Digest: ay7u9Xb5KPaybKcPoRzUvbBA+ac=
+
+Name: res/drawable-xhdpi-v4/common_plus_signin_btn_text_light_normal.9
+ .png
+SHA1-Digest: yuZeAfGsUi4cP2+smTcmgw37FsQ=
+
+Name: res/drawable-mdpi-v4/common_plus_signin_btn_text_dark_pressed.9.
+ png
+SHA1-Digest: xtR3NHWSNkEMMafGNqcNPAcHmyQ=
+
+Name: res/xml/accessibilityservice.xml
+SHA1-Digest: uraIbmeQtV23fWjgtPIKboLddaA=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_icon_dark_disabled
+ .9.png
+SHA1-Digest: KFMFQ3Xyx9ZfPf2w1XN1esJ6xBo=
+
+Name: res/drawable-mdpi-v4/common_plus_signin_btn_icon_dark_pressed.9.
+ png
+SHA1-Digest: lZmFfj1bZJ1EjqTkz+72Qp41lbY=
+
+Name: res/drawable-hdpi-v4/common_plus_signin_btn_text_light_pressed.9
+ .png
+SHA1-Digest: l7PopPLLNxyFbMitYJ9mVYDpNSY=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_text_dark_focused
+ .9.png
+SHA1-Digest: 0BLlijvOklNxnLvVl0x/CYcxIK4=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_icon_dark_disabl
+ ed.9.png
+SHA1-Digest: aXB1WZ3yQ8Bcndz7Mq9HySre+70=
+
+Name: res/drawable-mdpi-v4/common_plus_signin_btn_text_light_focused.9
+ .png
+SHA1-Digest: bcEBIbjyJupOxsg94AVIsTCCniA=
+
+Name: res/drawable-hdpi-v4/down_right_arrow.png
+SHA1-Digest: sYb1zCI7w4OIhlWvqDlREVMK6Qo=
+
+Name: res/drawable-tvdpi-v4/common_google_signin_btn_text_dark_disable
+ d.9.png
+SHA1-Digest: g7vlOkIy7bifcSi/ufPpklDNnnI=
+
+Name: res/raw/window_state.mid
+SHA1-Digest: SYyUdk3N+hhUmvKVharqVvC9Nws=
+
+Name: res/drawable-xxhdpi-v4/common_plus_signin_btn_icon_dark_pressed.
+ 9.png
+SHA1-Digest: wS37sQ1iqwlX3I1H0gfiVZZzEFE=
+
+Name: res/layout/view_pager.xml
+SHA1-Digest: GBuhXmcyxwIEbIwrEw30jghyBgQ=
+
+Name: res/raw/gesture_begin.mid
+SHA1-Digest: Ae6TO8b7PRy/DXqyF0DmO97FjdE=
+
+Name: res/drawable-xhdpi-v4/common_plus_signin_btn_icon_light_focused.
+ 9.png
+SHA1-Digest: gDfO2BJhINbCrtqH7ecNWVqSB5Y=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_text_dark_normal.9
+ .png
+SHA1-Digest: BtBZbFT3VPvi+qaEJu0REVsW9GQ=
+
+Name: res/raw/speechstrategy.xml
+SHA1-Digest: df2p/ZtfhYXoWydoydYswWNh/GA=
+
+Name: res/drawable-tvdpi-v4/common_google_signin_btn_icon_light_normal
+ .9.png
+SHA1-Digest: PrN/RTLjxu2oUW6Yn99pAiEPBxQ=
+
+Name: res/drawable-hdpi-v4/icon.png
+SHA1-Digest: 0rEDYfqOOn56QMobWeYmAlYqElw=
+
+Name: res/raw/radial_menu_8.mid
+SHA1-Digest: Xmj5SDXRZ9bPDPwVx0CdPesRU6M=
+
+Name: res/layout/tutorial_activity.xml
+SHA1-Digest: RaM7dTEaVn/IT3e5AQESd8n7ahc=
+
+Name: res/drawable-mdpi-v4/abc_ic_ab_back_mtrl_am_alpha.png
+SHA1-Digest: n4jwcaXknjoRCAtaJ1oSyKotNaw=
+
+Name: res/drawable-hdpi-v4/common_plus_signin_btn_icon_dark_disabled.9
+ .png
+SHA1-Digest: nyApScQS8pTVj6pveaNl6tdTXNY=
+
+Name: res/drawable-hdpi-v4/common_plus_signin_btn_text_light_focused.9
+ .png
+SHA1-Digest: PV/xEP2jsnjPYAHcwAgaODmqtpI=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_text_light_normal
+ .9.png
+SHA1-Digest: M9Wh+ra0liqJvKmo4aS1r5iTurE=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_icon_light_normal.
+ 9.png
+SHA1-Digest: pcfLWB2i3LHPCG6bzpaMRe4X7YE=
+
+Name: res/layout/checkable_complex.xml
+SHA1-Digest: IvZeBHisN8sX3R7btVXTLcx6KXc=
+
+Name: res/xml-v18/accessibilityservice.xml
+SHA1-Digest: ahxWConpbiIeZ4GUSMxIW2ij0so=
+
+Name: res/drawable-mdpi-v4/common_plus_signin_btn_text_light_normal.9.
+ png
+SHA1-Digest: 0XGvp5l2+zBNBYcTregeDkW5n6M=
+
+Name: res/layout-v17/tutorial_main_lesson_item.xml
+SHA1-Digest: RtevMfclZsBhc7mYP6Ymol7icH0=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_text_light_norma
+ l.9.png
+SHA1-Digest: 9ErjVJ3tFSuieqHPojxTfrN1icY=
+
+Name: res/drawable/common_google_signin_btn_icon_light.xml
+SHA1-Digest: BakO3BQ5r2EdhReEveEKWc3YUUc=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_text_dark_normal
+ .9.png
+SHA1-Digest: QLaJ/RR4JVfoHBH6pJAPN0/FEdE=
+
+Name: res/drawable-hdpi-v4/common_plus_signin_btn_text_dark_disabled.9
+ .png
+SHA1-Digest: IBv9V0zAVm/zCmY4uH0ewXdE7Wg=
+
+Name: res/drawable-tvdpi-v4/common_google_signin_btn_icon_dark_focused
+ .9.png
+SHA1-Digest: 1vsVO9hkbjOQfejVIJJ/B16cb7c=
+
+Name: res/xml-v18/switch_access_accessibilityservice.xml
+SHA1-Digest: 1BkiNK5yxsEvbV64vAEoI8nJMKA=
+
+Name: res/drawable-tvdpi-v4/common_google_signin_btn_text_light_focuse
+ d.9.png
+SHA1-Digest: Mov7e4t+igz68pMs9Fp8jW0ElF4=
+
+Name: res/color/common_plus_signin_btn_text_dark.xml
+SHA1-Digest: Sp/WZvVt2IXbQ3L18PqSnTCFIQQ=
+
+Name: res/drawable-xxhdpi-v4/common_plus_signin_btn_icon_dark_disabled
+ .9.png
+SHA1-Digest: fXt8H+5IDSXHVBgahCLOjtKPYVM=
+
+Name: res/xml/tracker_config.xml
+SHA1-Digest: EWsiPR/sDv/DEAXsGLpMvwMHfM8=
+
+Name: res/drawable-ldpi-v9/ic_stat_info.png
+SHA1-Digest: 68lGjuuV4WOGwmNLMj3ytEPllXQ=
+
+Name: res/drawable-xhdpi-v4/icon.png
+SHA1-Digest: g5nABDwcykhguQmGUvx42EvNFT8=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_text_dark_presse
+ d.9.png
+SHA1-Digest: eKq/DqDx4HHKIqyqalzgBgMY2ww=
+
+Name: res/drawable-hdpi-v4/common_plus_signin_btn_icon_light_focused.9
+ .png
+SHA1-Digest: 4nKDKRBgH+e1A8REAXCDk2dwGN4=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_icon_dark_focused.
+ 9.png
+SHA1-Digest: qA/4ONLw1TOTY4TCDzak63ZZC8I=
+
+Name: res/raw/ready.ogg
+SHA1-Digest: ZsTmLoq9z5GTqWRM1YDt0iu7GtE=
+
+Name: res/xml/file_paths.xml
+SHA1-Digest: HjtrC3wRqbPjeX7H+YED+AyV9nQ=
+
+Name: res/drawable-xhdpi-v4/up_right_arrow.png
+SHA1-Digest: whV/XPdRCCsrw6L3DgC77P7Qe4o=
+
+Name: res/raw/long_clicked.mid
+SHA1-Digest: zKstvmthcC4wDAe8bWVy/mo4U44=
+
+Name: res/drawable-xxhdpi-v4/common_plus_signin_btn_text_dark_disabled
+ .9.png
+SHA1-Digest: TtmWXD986AoFdKhBNk0FmSmNm/M=
+
+Name: res/drawable-xhdpi-v4/common_plus_signin_btn_icon_dark_pressed.9
+ .png
+SHA1-Digest: hjwIOG0wAgs/EyaKLEk3IEfQjNw=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_text_light_disab
+ led.9.png
+SHA1-Digest: MgWZDNe7Li5Ae6XULZm4fW9SlGo=
+
+Name: res/drawable-mdpi-v4/common_plus_signin_btn_text_dark_focused.9.
+ png
+SHA1-Digest: gUARhQPoNmY5cTFr4KaKKpjxH+Q=
+
+Name: res/drawable-xhdpi-v4/common_plus_signin_btn_icon_light_normal.9
+ .png
+SHA1-Digest: 8ms2/Gwd1Au7bTnSJKr/88YbDFs=
+
+Name: res/layout-v17/seekbar_level_dialog.xml
+SHA1-Digest: jNB8DSpgMSSnc4jRd8h0owERbcg=
+
+Name: res/layout/tutorial_content_image.xml
+SHA1-Digest: Qc/7qvoq5ec/Mktw5vBdbRtIOyI=
+
+Name: res/drawable-hdpi-v4/abc_ic_ab_back_mtrl_am_alpha.png
+SHA1-Digest: fOJdCAF6RpPXxj8bxhTT6gfjGvk=
+
+Name: res/drawable-mdpi-v4/ic_stat_info.png
+SHA1-Digest: XChx5XXqHWkU99YoyvCIxsjSHCg=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_icon_light_pressed
+ .9.png
+SHA1-Digest: fPmD5X73y/qXCvJ2Cqvt4E3OU6w=
+
+Name: res/raw/radial_menu_4.mid
+SHA1-Digest: P61litqfKEmiWnB90JbDdb0Eavs=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_icon_light_press
+ ed.9.png
+SHA1-Digest: fcRHSznS0klBue7f/7VPl7CCnTM=
+
+Name: res/drawable-xxhdpi-v4/icon.png
+SHA1-Digest: jTj1d2me3YnpLMbSOVEDDgAmePs=
+
+Name: res/drawable-hdpi-v4/common_plus_signin_btn_text_dark_pressed.9.
+ png
+SHA1-Digest: DuaqFAiz1kirAaves6m3QbjZxnU=
+
+Name: res/drawable-xhdpi-v4/ic_chevron_right_black.png
+SHA1-Digest: Ca5BCSmA5BeaO04EEXhhJe292WM=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_icon_light_disable
+ d.9.png
+SHA1-Digest: e5sAcvCut6H6EMW0EnTfHFeDLt4=
+
+Name: res/drawable-mdpi-v4/ic_chevron_right_black.png
+SHA1-Digest: uyRhZdjNtwdAbu0BE33R7WO4/lg=
+
+Name: res/drawable/common_google_signin_btn_icon_dark.xml
+SHA1-Digest: EU/RcaMP9W0z9V0jVsNwXkBi4Cs=
+
+Name: res/layout/view_pager_fragment.xml
+SHA1-Digest: ymRSYOD4oGFVtis4Rc/KRGSVrNo=
+
+Name: res/drawable-xhdpi-v4/common_plus_signin_btn_text_dark_disabled.
+ 9.png
+SHA1-Digest: pH7l/Ar84MmQB+PJJ0dCud81jHY=
+
+Name: res/layout-v17/tutorial_main_fragment.xml
+SHA1-Digest: ZQ1I1hQ0d6LVuTs8P2zzNNfpH2g=
+
+Name: res/drawable-tvdpi-v4/common_plus_signin_btn_icon_dark_normal.9.
+ png
+SHA1-Digest: hC9eYfkTxFG5E7FNn9FYJyIbjtY=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_text_light_presse
+ d.9.png
+SHA1-Digest: Fj65pApS3DHAIYkMNsn4lY2X67A=
+
+Name: res/raw/chime_down.mid
+SHA1-Digest: M6k6etK6ctLfcjsZ/UpBX68YKwQ=
+
+Name: res/drawable-xxhdpi-v4/common_plus_signin_btn_icon_light_pressed
+ .9.png
+SHA1-Digest: ZMtmrzjlmaCBpNosky35qEt53Qg=
+
+Name: res/drawable-xhdpi-v4/common_plus_signin_btn_icon_light_disabled
+ .9.png
+SHA1-Digest: 5nCYJ/E6AQWtveuxD/i0s7coNM8=
+
+Name: res/layout/toggle_button.xml
+SHA1-Digest: RePvD52FBjb2Af8207KUdhJR4RI=
+
+Name: res/drawable-tvdpi-v4/common_plus_signin_btn_icon_dark_pressed.9
+ .png
+SHA1-Digest: kdj/oCkmhiJpcMKJir06MRZjXKo=
+
+Name: res/menu/local_context_menu.xml
+SHA1-Digest: 9gVLQ+TWN5yA+Rq4i5kjSVBTNOs=
+
+Name: res/drawable-tvdpi-v4/common_plus_signin_btn_icon_light_pressed.
+ 9.png
+SHA1-Digest: HYSFO/45bXSikIT8hJhcrpz8rpg=
+
+Name: res/drawable-xxhdpi-v4/common_plus_signin_btn_icon_light_focused
+ .9.png
+SHA1-Digest: jnZIdcnxgCJJF3Tx6HwINRnvzE4=
+
+Name: res/drawable-hdpi-v4/common_plus_signin_btn_text_dark_focused.9.
+ png
+SHA1-Digest: RVa9IkEjxUeHHKOcVDTkEjM/VYY=
+
+Name: res/menu/dump_a11y_event_menu.xml
+SHA1-Digest: dyfMbwU91Zr4umq8Y3Ywa2OlLyY=
+
+Name: res/layout/switch_access_key_list_layout.xml
+SHA1-Digest: nda5dgVwiCgb6O5JVdWYio/nURY=
+
+Name: res/raw/speechstrategy_apps.xml
+SHA1-Digest: 60ZVxMMAU684U/m+dMi14z8GDH0=
+
+Name: res/drawable-xhdpi-v4/down_right_arrow.png
+SHA1-Digest: 3Ul4B1hpKeAsxLK2for9P+SNwsU=
+
+Name: res/layout/tutorial_content_list.xml
+SHA1-Digest: pXdwN70KAXJaMjJGcsE7A+pKdgI=
+
+Name: res/drawable-tvdpi-v4/common_google_signin_btn_text_light_presse
+ d.9.png
+SHA1-Digest: iKeRseeuZ8eGfMtiOdsYH60Ndr0=
+
+Name: res/layout/tutorial_main_lesson_item.xml
+SHA1-Digest: jsBgXVnyv6VYOlUZPvODPzkZWTE=
+
+Name: res/drawable-tvdpi-v4/common_google_signin_btn_icon_dark_pressed
+ .9.png
+SHA1-Digest: rPoNTKtGAWrgl3m/Kj+2adm8lRE=
+
+Name: res/layout/dim_screen_confirmation_dialog.xml
+SHA1-Digest: V1XlUocG+A57v/8V6rDAGVttXbg=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_text_dark_disabl
+ ed.9.png
+SHA1-Digest: H/FphPQvP7MRDwA9c33JDKyJVtY=
+
+Name: res/color/common_google_signin_btn_text_light.xml
+SHA1-Digest: sM5FvtqWXaBFutQYDN24oemFeN4=
+
+Name: res/drawable/common_plus_signin_btn_text_light.xml
+SHA1-Digest: ij21nHTY1W0LoVw20L0zWAVBpOg=
+
+Name: res/layout/seekbar_level_dialog.xml
+SHA1-Digest: LS9999p+6r4DtUmBq22N4gtNa3U=
+
+Name: res/layout/cursor_test.xml
+SHA1-Digest: GO7aDuEm1bq59pUsH2cdZUyzacA=
+
+Name: res/layout/switch_access_context_menu_button.xml
+SHA1-Digest: 56dhuAM8k+a4peiBPGUr+VUD7Ys=
+
+Name: res/drawable-xhdpi-v4/common_plus_signin_btn_text_light_focused.
+ 9.png
+SHA1-Digest: bdc6AfF9Y6gjaLQ44Qo9/ckSFTg=
+
+Name: res/drawable-xhdpi-v4/ic_stat_info.png
+SHA1-Digest: bwJcP40N4pAvBxliTLRGKktWUzY=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_icon_dark_pressed.
+ 9.png
+SHA1-Digest: qRnIWPOu/MJDV1VVJTM7qf+WQdo=
+
+Name: res/drawable-tvdpi-v4/common_plus_signin_btn_text_dark_disabled.
+ 9.png
+SHA1-Digest: Na25VCdVW0mBCJFiK9l0T8K9Kok=
+
+Name: res/drawable-hdpi-v4/common_plus_signin_btn_text_light_normal.9.
+ png
+SHA1-Digest: h63kL/ee7jcnYESbCTus9XXRx1Q=
+
+Name: res/color/common_plus_signin_btn_text_light.xml
+SHA1-Digest: PYkQ+5j7T9Q49Anz7wScsgvtgrY=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_text_dark_focuse
+ d.9.png
+SHA1-Digest: klIKALmQTzU4iSSKWqfLvTcByXA=
+
+Name: res/drawable-hdpi-v4/common_plus_signin_btn_icon_light_pressed.9
+ .png
+SHA1-Digest: MSekFwfAH+Ru7Vag7PTkEKJxXag=
+
+Name: res/drawable-mdpi-v4/up_right_arrow.png
+SHA1-Digest: JwOXgbJsf0bPoXGQ2rvlsMMjv5k=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_text_dark_disabled
+ .9.png
+SHA1-Digest: Db9O/OPoWTXYL7sBk/ND4aU7ECs=
+
+Name: res/layout/tutorial_main_fragment.xml
+SHA1-Digest: jZSXDjt/1Hah0ZLKYxtZdjwWXsk=
+
+Name: res/menu/web_local_context_menu.xml
+SHA1-Digest: 2LOyjmncG+/fMwQI8jie+frV1TI=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_text_dark_disabled
+ .9.png
+SHA1-Digest: lbX57R0TzlcHAkHT3GttS2+bT5w=
+
+Name: res/drawable-xxhdpi-v4/common_plus_signin_btn_text_dark_normal.9
+ .png
+SHA1-Digest: 14wVmY91B9E8I9zTfuLye4BPBoQ=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_icon_dark_focused.
+ 9.png
+SHA1-Digest: T9DtQx4gw7FhUbS8BqoxFj/Zj+M=
+
+Name: res/raw/gtm_analytics
+SHA1-Digest: z4lph6xlv9ztpVWW3QM9h7QjqS0=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_icon_dark_presse
+ d.9.png
+SHA1-Digest: KGZqA8v1blu83UKCPQIpVppD77g=
+
+Name: res/raw/focus_actionable.mid
+SHA1-Digest: BnoYfawDz+JDg1QPm+lW12uJ3JQ=
+
+Name: res/color/common_google_signin_btn_text_dark.xml
+SHA1-Digest: 5vcDkCZZP3ax3pAo05YVvugJ730=
+
+Name: res/raw/speechstrategy_googletv.xml
+SHA1-Digest: YIgMg2b9vK+i/AwNa+J9cSkh4zA=
+
+Name: res/layout/tutorial_content_text.xml
+SHA1-Digest: wddH0fKladLrr2CJrsdB+vw5uDo=
+
+Name: res/raw/scroll_more.mid
+SHA1-Digest: cQolA6xu4MmsH8ji6JPXUpJ3AME=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_icon_dark_disabled
+ .9.png
+SHA1-Digest: XDsh/LanVTEuOq61G/pr8afDNcQ=
+
+Name: res/drawable-xxhdpi-v4/common_plus_signin_btn_text_dark_focused.
+ 9.png
+SHA1-Digest: 628GS5HVvwduvmssmZehy2yxrVY=
+
+Name: res/drawable-xxhdpi-v4/common_plus_signin_btn_icon_dark_normal.9
+ .png
+SHA1-Digest: JDzNmSQOxAZBWcmjJOsDVymadjg=
+
+Name: res/drawable-tvdpi-v4/common_plus_signin_btn_icon_light_normal.9
+ .png
+SHA1-Digest: JufUEiVSWvBstaJD1wOyOhFO3H4=
+
+Name: res/menu/global_context_menu.xml
+SHA1-Digest: GJDYumYODM0NVx7ltR1j5HmVH6Q=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_icon_dark_pressed
+ .9.png
+SHA1-Digest: yL3BEjoZFVrHSDq3W5KlS0UBvSI=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_icon_light_pressed
+ .9.png
+SHA1-Digest: tcKpnutDtq0cLY89MOMNYq63koY=
+
+Name: res/drawable-mdpi-v4/common_plus_signin_btn_text_light_disabled.
+ 9.png
+SHA1-Digest: WGcnpc6vFQVhtpH6x9CkYH9aOkk=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_icon_light_normal.
+ 9.png
+SHA1-Digest: W68ThGWwLWd1YHH+LNQcVzBLES0=
+
+Name: res/drawable/tutorial_grid_item_background.xml
+SHA1-Digest: TY/5VoylZcFAyFwX6yKTbhqL+qQ=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_text_light_pressed
+ .9.png
+SHA1-Digest: l4hOf2PQjAma4dDfgcEDCthD1Ng=
+
+Name: res/drawable-xhdpi-v4/common_plus_signin_btn_icon_light_pressed.
+ 9.png
+SHA1-Digest: Zyi6To6kJnH3exYAOLpKlL+cGHo=
+
+Name: res/raw/tutorial.json
+SHA1-Digest: buBXmSGateiIPTnY6H7rMoPTGlk=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_text_light_disable
+ d.9.png
+SHA1-Digest: OA0Fce69H4xvHHf2U1Bxe3VntiA=
+
+Name: res/drawable-mdpi-v4/common_plus_signin_btn_text_dark_disabled.9
+ .png
+SHA1-Digest: zApEdBv8BYnpOXP+zFBDGdRu+/4=
+
+Name: res/drawable-tvdpi-v4/common_google_signin_btn_text_dark_pressed
+ .9.png
+SHA1-Digest: /rLvGJWRMzs/wIv5GeH9XfiN9xI=
+
+Name: res/drawable-hdpi-v4/common_plus_signin_btn_text_light_disabled.
+ 9.png
+SHA1-Digest: /mcQ+wxoSg/zcV54gyn3BpoXrzo=
+
+Name: res/drawable-xhdpi-v4/common_plus_signin_btn_text_light_pressed.
+ 9.png
+SHA1-Digest: diQbfYJVTQiDXKYZp5gbrMVuavg=
+
+Name: res/drawable/common_plus_signin_btn_icon_light.xml
+SHA1-Digest: p07NG7UqwjsSnztYZg2T12CYvio=
+
+Name: res/layout/tutorial_action_bar.xml
+SHA1-Digest: jpslNBg6CvHpZ2+pBXHRXWVJcsE=
+
+Name: res/raw/focus.mid
+SHA1-Digest: 01xQUS5vUZrOr3b8TU1VfTiRtNg=
+
+Name: res/raw/radial_menu_5.mid
+SHA1-Digest: 6tSvVjxX3PZLvnUKmwSaBocnGss=
+
+Name: res/drawable-xxhdpi-v4/common_plus_signin_btn_text_light_normal.
+ 9.png
+SHA1-Digest: Ra4eTkxw6C0Ko+LOGB0p3ZqoN6U=
+
+Name: res/drawable-xhdpi-v4/common_plus_signin_btn_icon_dark_disabled.
+ 9.png
+SHA1-Digest: 5ULio28PxdZWy3qe1zggId/KHoU=
+
+Name: res/drawable/common_plus_signin_btn_icon_dark.xml
+SHA1-Digest: SzxOfYuf1Pek5lJEJpqhvkP2bFo=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_text_light_focused
+ .9.png
+SHA1-Digest: Fmdv64WR0w5E3YOtYN8+JWDueMM=
+
+Name: res/drawable-tvdpi-v4/common_plus_signin_btn_icon_dark_focused.9
+ .png
+SHA1-Digest: n/OhqNOwPpNBz+kml3paiDzbQN4=
+
+Name: res/drawable/common_google_signin_btn_text_light.xml
+SHA1-Digest: NlpWhKq4H+8o8Cgku30USN0sKaU=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_icon_light_focused
+ .9.png
+SHA1-Digest: cv9bJFQpCgaU++Q3+0Wh+QsBEMc=
+
+Name: res/layout/live_region.xml
+SHA1-Digest: s8M1hnjx8iUl1Nt9mWhrk2mrYlY=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_icon_light_focus
+ ed.9.png
+SHA1-Digest: 5B+Nn5gt0tRZ9rQvfzCq5yVfRmI=
+
+Name: res/drawable-mdpi-v4/down_right_arrow.png
+SHA1-Digest: rAr/nnO6YyxnMPFCN0mbHhkhWts=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_text_light_focus
+ ed.9.png
+SHA1-Digest: GHyUF9U2rYBFMoMGJKC8JfRBk88=
+
+Name: res/drawable-xxhdpi-v4/common_plus_signin_btn_icon_light_normal.
+ 9.png
+SHA1-Digest: 6Pq7qZSGdt9stwD1tInhj7/fbaw=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_icon_light_presse
+ d.9.png
+SHA1-Digest: xZRteKqA5SUTkatnOvxZNLFrzEc=
+
+Name: res/xml/switch_access_preferences.xml
+SHA1-Digest: D3/4ZQt38nBjE5+H7cj7YBNd9Nc=
+
+Name: res/layout/cursor_web_test.xml
+SHA1-Digest: UJ81Q1vCGoMd6/EhFPtICeUdjX0=
+
+Name: res/layout/switch_access_key_combo_preference_layout.xml
+SHA1-Digest: fnT63Ip+0ej931iQuD/I9l6LWbw=
+
+Name: res/drawable-mdpi-v4/common_plus_signin_btn_text_light_pressed.9
+ .png
+SHA1-Digest: S7BGmC/x4n0JqE/psPHV9r6tWaU=
+
+Name: res/drawable-xhdpi-v4/ic_clear.png
+SHA1-Digest: hQ/jYESVfCbd2zXap3yrvZC+H6c=
+
+Name: res/layout/tutorial_lesson_fragment_scrollable.xml
+SHA1-Digest: 7Xice25xmQu9oTRY7b3+z2LiAXg=
+
+Name: res/xml/preferences.xml
+SHA1-Digest: qmHm+XYyNxfJhryIaNeDZWmgKJs=
+
+Name: res/drawable-tvdpi-v4/common_plus_signin_btn_text_light_disabled
+ .9.png
+SHA1-Digest: vVY149DSe1nA95vNidcXSqAmfQk=
+
+Name: res/layout/dimming_overlay_exit_instruction.xml
+SHA1-Digest: 7ml6wJIh4HSoFBum1+WF+wz8GS4=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_text_dark_pressed
+ .9.png
+SHA1-Digest: Z47Ytqk1ljeVWpMZQ9eu2WmC2h4=
+
+Name: res/drawable/tutorial_main_menu_item_background.xml
+SHA1-Digest: QLuxOMrAjRIf66zYE+t5UgUPzd8=
+
+Name: res/drawable-tvdpi-v4/common_plus_signin_btn_text_dark_focused.9
+ .png
+SHA1-Digest: wmYpNZ7LcNPy1wGwewdBupID2eg=
+
+Name: res/layout/view_selected_events.xml
+SHA1-Digest: iXo0YxXt44gSJzS1t706YWZuTtc=
+
+Name: res/drawable-mdpi-v4/common_plus_signin_btn_icon_dark_disabled.9
+ .png
+SHA1-Digest: 8V1R7TgGYVuEAY/mXhp/b1ASyQw=
+
+Name: res/drawable-xhdpi-v4/common_plus_signin_btn_text_dark_pressed.9
+ .png
+SHA1-Digest: bPIR+bzHSEQjXYgmHAGRZl9NdA8=
+
+Name: res/drawable-xhdpi-v4/common_plus_signin_btn_icon_dark_focused.9
+ .png
+SHA1-Digest: g9Bbv40uPuSTZer4YyaZ+oFfe7I=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_text_light_disabl
+ ed.9.png
+SHA1-Digest: 57iMngghSSeK35fXJXF7KvHkbIg=
+
+Name: res/drawable-mdpi-v4/common_plus_signin_btn_text_dark_normal.9.p
+ ng
+SHA1-Digest: b/MBtkVraSlGuf6/a1BEQPcASVc=
+
+Name: res/drawable-xxhdpi-v4/ic_clear.png
+SHA1-Digest: HLFbJZ8AizhSqAbfTEaVidK12Vg=
+
+Name: res/drawable-tvdpi-v4/common_plus_signin_btn_text_light_pressed.
+ 9.png
+SHA1-Digest: VxbqcCy4zOZOm9wmjU1xl2m8VSs=
+
+Name: res/raw/radial_menu_1.mid
+SHA1-Digest: Pzfi6vUTvoe0CbGeW8qODyrexUQ=
+
+Name: res/drawable-mdpi-v4/common_plus_signin_btn_icon_dark_focused.9.
+ png
+SHA1-Digest: gouuiXIHTtS+PfIvYfOcWh+8urU=
+
+Name: res/drawable-tvdpi-v4/common_google_signin_btn_icon_light_disabl
+ ed.9.png
+SHA1-Digest: oBlp8PMfj0zb1FgTgNVF1aqOIsk=
+
+Name: res/drawable-xxhdpi-v4/common_plus_signin_btn_text_light_focused
+ .9.png
+SHA1-Digest: McAG+fXzx98US1ehEBVWZHn2S58=
+
+Name: res/drawable-tvdpi-v4/common_plus_signin_btn_icon_dark_disabled.
+ 9.png
+SHA1-Digest: SxzbrhMDgVzskbp28auW5k28VgE=
+
+Name: res/xml/key_combo_preferences.xml
+SHA1-Digest: fsD4u/A3/yWd0nIZAYTkz7PHeBw=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_text_dark_disable
+ d.9.png
+SHA1-Digest: lWGz9pmUk6lcLBiS+tgQY4zTp6M=
+
+Name: res/layout/web_activity.xml
+SHA1-Digest: rbbOl+T5ATof/k0wugZeXa1GjSc=
+
+Name: res/layout-v16/label_manager_package_row.xml
+SHA1-Digest: v4hm5avnM+zPOinIxwOhrBUCHXc=
+
+Name: res/drawable-xxhdpi-v4/common_plus_signin_btn_icon_light_disable
+ d.9.png
+SHA1-Digest: 8u0bUjTRiItNNOSuXFHtlEn/gS0=
+
+Name: res/layout/text_activity.xml
+SHA1-Digest: OxRB5gSst/twuPJg7YFMtDzc0Tw=
+
+Name: res/drawable-mdpi-v4/icon.png
+SHA1-Digest: GZ1+7Nw68QeEwx+2nVTbXiYGXCw=
+
+Name: res/raw/view_entered.mid
+SHA1-Digest: 9I6j0Ajr2f44lZlIx+0ZOX5qyuo=
+
+Name: res/drawable-mdpi-v4/common_plus_signin_btn_icon_light_normal.9.
+ png
+SHA1-Digest: cUP3wfTBOm2iRPm68ZpVEWwViyM=
+
+Name: res/drawable-hdpi-v4/common_full_open_on_phone.png
+SHA1-Digest: ay7u9Xb5KPaybKcPoRzUvbBA+ac=
+
+Name: res/layout-v17/scroll_seek_bar_with_volume_key_test.xml
+SHA1-Digest: N6WD3jhx0J2UsnJpQIBo2quuis4=
+
+Name: res/drawable-hdpi-v4/ic_chevron_left_black.png
+SHA1-Digest: e8ZOmpFpLwfcHrIDczorHg8pDOg=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_icon_dark_normal
+ .9.png
+SHA1-Digest: /qyna22b0UfuR1r/ko6aN1OcROY=
+
+Name: res/drawable-hdpi-v4/common_plus_signin_btn_text_dark_normal.9.p
+ ng
+SHA1-Digest: efcXn+MWJD2u0Q3uHaRU9RMPN6I=
+
+Name: res/drawable-xhdpi-v4/abc_ic_ab_back_mtrl_am_alpha.png
+SHA1-Digest: vWn1eL032ov2gYVJC9c6/1+8p3s=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_text_dark_focused.
+ 9.png
+SHA1-Digest: XwOTmsZb60c94bqfKQQU9nykmZY=
+
+Name: res/drawable-mdpi-v11/ic_stat_info.png
+SHA1-Digest: Rx90+Nt8xCyv68gxLhGRbnjL1gg=
+
+Name: res/drawable-hdpi-v4/common_plus_signin_btn_icon_light_normal.9.
+ png
+SHA1-Digest: KbDsyz4UoY+5XwKMkvp4WzJXLvs=
+
+Name: res/layout-v17/directional_traversal.xml
+SHA1-Digest: v62lXwwTbJCssu1gvau0Exo15kM=
+
+Name: res/raw/complete.mid
+SHA1-Digest: AhOl3MN1EcCLkApndIYaMy1kz/c=
+
+Name: res/drawable-hdpi-v4/ic_clear.png
+SHA1-Digest: Eh/H3idmtbhb/z+tZbpIJ0N81MQ=
+
+Name: res/drawable-hdpi-v4/common_plus_signin_btn_icon_dark_normal.9.p
+ ng
+SHA1-Digest: 7RjDA/sMM7gEvXA3odKiR3cNzC4=
+
+Name: res/drawable-hdpi-v11/ic_stat_info.png
+SHA1-Digest: g8X/f5cKgfAs5IhFf+OWXutZ+dA=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_icon_dark_normal.9
+ .png
+SHA1-Digest: b9G5LhyMfLbYSUqr6XnKfPsGw70=
+
+Name: res/raw/chime_up.mid
+SHA1-Digest: nuF4RXnP6VV3jKLKwSyUJszfaTg=
+
+Name: res/layout/tutorial_content_grid_item.xml
+SHA1-Digest: EkEd5k/5MwbicsePdn4tCuVv2ns=
+
+Name: res/raw/radial_menu_6.mid
+SHA1-Digest: 1Z0Bzq18X5ly3pKgNXh3UGEWMII=
+
+Name: res/layout/tutorial_content_edit_text.xml
+SHA1-Digest: MMr33NXJJ2pBw4+5xRpd3k5MbfY=
+
+Name: res/drawable-tvdpi-v4/common_google_signin_btn_icon_light_presse
+ d.9.png
+SHA1-Digest: t1GO7BQ2t2TM/8HpppXRZkTS6Nk=
+
+Name: res/drawable-tvdpi-v4/common_plus_signin_btn_text_light_normal.9
+ .png
+SHA1-Digest: sZqby4MusXZehKQm40YSWVA9Q64=
+
+Name: res/drawable-xhdpi-v4/common_plus_signin_btn_text_light_disabled
+ .9.png
+SHA1-Digest: 8wNKLbzUS7lbl9b2IuvrE4Jx9g0=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_text_light_normal.
+ 9.png
+SHA1-Digest: vKOIeJu8N7w/3us3rCupC1YrXlY=
+
+Name: res/drawable-tvdpi-v4/common_google_signin_btn_icon_light_focuse
+ d.9.png
+SHA1-Digest: mv8tFWFlPbEvYNQAUNQUjt/TtC8=
+
+Name: res/drawable-xxhdpi-v4/common_plus_signin_btn_icon_dark_focused.
+ 9.png
+SHA1-Digest: j7yZZ/F8sa0O1mSNZOn3/+sY6/w=
+
+Name: res/xml/default_key_combo_preferences.xml
+SHA1-Digest: Su70wseFDutubaKDsjfYtAAa8xA=
+
+Name: res/layout/ordered_traversal.xml
+SHA1-Digest: AE5L9ntd5A5zTOP7ttl+yPsr4Cg=
+
+Name: res/drawable-mdpi-v4/ic_chevron_left_black.png
+SHA1-Digest: j70mf+w9snkGUbKNTIHhS9XdpsA=
+
+Name: res/drawable-hdpi-v4/common_plus_signin_btn_icon_dark_pressed.9.
+ png
+SHA1-Digest: i0LeSbdyYp1ZulCXHCRYoaLdlos=
+
+Name: res/drawable-tvdpi-v4/common_plus_signin_btn_text_dark_pressed.9
+ .png
+SHA1-Digest: gAl9VS7mTjmwrIPqeGGik64tgiU=
+
+Name: res/drawable/common_google_signin_btn_text_dark.xml
+SHA1-Digest: 4SR3RQMRYMryxlZjvrpCYoMZpg0=
+
+Name: res/drawable-hdpi-v4/common_ic_googleplayservices.png
+SHA1-Digest: VI4dX5B2Y48SEkB7kbHeKlBvZ4s=
+
+Name: res/raw/paused_feedback.mid
+SHA1-Digest: tOmPQm7li+ZzXOmMHrVqqK11dWo=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_text_dark_pressed.
+ 9.png
+SHA1-Digest: 1UB6PKVRdqcEFc5qAOfH4P8Ubq8=
+
+Name: res/drawable-xxhdpi-v4/common_full_open_on_phone.png
+SHA1-Digest: ay7u9Xb5KPaybKcPoRzUvbBA+ac=
+
+Name: res/raw/simple_page_webview.html
+SHA1-Digest: elQpHHaVs6H3HsZSBt0G0+W0PcE=
+
+Name: res/drawable-mdpi-v4/ic_clear.png
+SHA1-Digest: FsWy4QBH48AxKCT+/RBdncXJKS0=
+
+Name: res/layout/hit_edge_web_test.xml
+SHA1-Digest: H8X36i9YkpPWnkDFTJA9QbBCsdk=
+
+Name: res/drawable-tvdpi-v4/common_plus_signin_btn_text_dark_normal.9.
+ png
+SHA1-Digest: 57JFccC+FllUUf6hz2a6VQ67KKU=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_text_dark_pressed.
+ 9.png
+SHA1-Digest: q0cFR5EsIwskfG/BKnFT3jGVHFk=
+
+Name: res/layout/keyboard_shortcut_dialog.xml
+SHA1-Digest: 6PqyGGBuWX/eNiJVkJ/wJZTX3b4=
+
+Name: res/layout/switch_access_global_menu_button.xml
+SHA1-Digest: TFA1fmDAgy+JmqmfigkWjc7F+Ok=
+
+Name: res/raw/phonetic_letters.json
+SHA1-Digest: KMbDziSJKACN0zzTf9Wll7bjz5s=
+
+Name: res/drawable-mdpi-v9/ic_stat_info.png
+SHA1-Digest: JJH/uO/8KPuH+54HYNkVWwXTSaE=
+
+Name: res/layout/tutorial_lesson_fragment.xml
+SHA1-Digest: tNvr1bVXQGBw0j+SdhJlQAIkKyU=
+
+Name: res/drawable-mdpi-v4/common_plus_signin_btn_icon_dark_normal.9.p
+ ng
+SHA1-Digest: uJLxwYql9Vov6GZ6GNnwf/ktTzU=
+
+Name: res/drawable-mdpi-v4/common_plus_signin_btn_icon_light_pressed.9
+ .png
+SHA1-Digest: XrmBoIp+l4DXPZ0gqTFJsM4lY+Y=
+
+Name: res/layout/tutorial_content_list_item.xml
+SHA1-Digest: 7Tz9XlQic6bzII0UfjnDZ5vHnWU=
+
+Name: res/raw/gesture_end.mid
+SHA1-Digest: SgJ/7ZlRO8idoB52LpI0EDLsS8c=
+
+Name: res/drawable-tvdpi-v4/common_google_signin_btn_text_light_disabl
+ ed.9.png
+SHA1-Digest: FcDGU/nNS6XDsXmwlksqjH9Av/A=
+
+Name: res/layout-v17/label_addedit_dialog.xml
+SHA1-Digest: SWLJJUplOQMWE9ybSwzlqrNrZZ4=
+
+Name: res/raw/hyperlink.mid
+SHA1-Digest: PdEyRtjQjD1bHh+1kZnOaFPosjM=
+
+Name: res/drawable-tvdpi-v4/common_google_signin_btn_icon_dark_disable
+ d.9.png
+SHA1-Digest: FCJwIKpdmnC2D0QlHLYZp0ia32s=
+
+Name: res/layout/switch_access_context_menu_layout.xml
+SHA1-Digest: 4AOmgbCLZIn9ANnqmWqOxojoRb0=
+
+Name: res/drawable-mdpi-v4/common_plus_signin_btn_icon_light_focused.9
+ .png
+SHA1-Digest: q6+o48jhXC+TMKcqk5W7+OtvtIw=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_icon_light_focuse
+ d.9.png
+SHA1-Digest: esQdl1oW/Fy7ryVas2lRnuq7vHY=
+
+Name: res/drawable-mdpi-v4/common_plus_signin_btn_icon_light_disabled.
+ 9.png
+SHA1-Digest: 3naMCHOP+RpRdxe44anyWz+40jg=
+
+Name: res/raw/tick.ogg
+SHA1-Digest: nTtojyv9SGgSDAiYrWWDdDaW8p4=
+
+Name: res/drawable-hdpi-v4/up_right_arrow.png
+SHA1-Digest: ppzFjOwwcxLah7LNfP6lmGo0XLY=
+
+Name: res/raw/scroll_tone.mid
+SHA1-Digest: eB4RhJGRtJEqWbyEc+6hpMUwQOY=
+
+Name: res/xml/switch_access_accessibilityservice.xml
+SHA1-Digest: o5A2pbO0B0ghSUwEaUUkTl0p4Ew=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_icon_dark_disable
+ d.9.png
+SHA1-Digest: 8RhCMjluPXRIovky5gX1EUZxhuk=
+
+Name: res/drawable-ldpi-v4/ic_stat_info.png
+SHA1-Digest: 5lF3QPKHQwy4K2dn0CXPX07/pCI=
+
+Name: res/layout/cursor_horizontal_test.xml
+SHA1-Digest: UfQgRWbYZN9O8qNm8pPYj9a1/78=
+
+Name: res/layout/directional_traversal.xml
+SHA1-Digest: McVwGYZv2KAvqiXAUaIj9Dqf/j4=
+
+Name: res/raw/bold.mid
+SHA1-Digest: K8AoHODyW+xsBzW6R8B+3PnDTS8=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_text_light_disable
+ d.9.png
+SHA1-Digest: MELhZ5xGLo3hOMEE/RoSVTp7GOM=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_icon_dark_normal.
+ 9.png
+SHA1-Digest: Hb6MgqhWpoOmdUTygaGRcKTLi3c=
+
+Name: res/drawable-tvdpi-v4/common_plus_signin_btn_icon_light_disabled
+ .9.png
+SHA1-Digest: 4d4nhetJRBlL/dbIf16J2bmAKXQ=
+
+Name: res/raw/radial_menu_2.mid
+SHA1-Digest: PCzoGxQc+j+wDQ5x33qJhp1BazM=
+
+Name: res/layout/compound_button.xml
+SHA1-Digest: WWujtHFAwzygefs6OXvECyQnPlI=
+
+Name: res/xml/gesture_preferences.xml
+SHA1-Digest: CVG5uq68bG3cpmS/hQnDXssC48k=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_icon_light_disab
+ led.9.png
+SHA1-Digest: 58Og/fmpU60HQnWtVOw7395bTkw=
+
+Name: res/drawable-hdpi-v4/common_plus_signin_btn_icon_dark_focused.9.
+ png
+SHA1-Digest: UJ2iPflY9t0Dr4AJ0/OjxaKTDUI=
+
+Name: res/drawable-xhdpi-v4/common_full_open_on_phone.png
+SHA1-Digest: ay7u9Xb5KPaybKcPoRzUvbBA+ac=
+
+Name: res/layout/scroll_seek_bar_with_volume_key_test.xml
+SHA1-Digest: WTRdZ5VdDU9Tut0+DWW7MFtPtZk=
+
+Name: res/xml/dump_events_preferences.xml
+SHA1-Digest: 3lyqmb7EfUloC5IBGFpj44LWfLQ=
+
+Name: classes.dex
+SHA1-Digest: CCmJm7LMusOlB5E5FDO+NxCgDCc=
+
+Name: res/layout-v16/label_manager_label_row.xml
+SHA1-Digest: HRx/0sIsOAqEXbPMUs7+JuBtaHc=
+

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+see: b/21407182
+http://tools.android.com/tech-docs/new-build-system/resource-shrinking
+
+For information about whitelisted resources, see b/23420454
+
+*** Generated file from resource_whitelist.bzl ***
+-->
+<resources xmlns:tools="http://schemas.android.com/tools"
+           tools:keep="@xml/reminders_syncadapter"
+           tools:shrinkMode="strict" />

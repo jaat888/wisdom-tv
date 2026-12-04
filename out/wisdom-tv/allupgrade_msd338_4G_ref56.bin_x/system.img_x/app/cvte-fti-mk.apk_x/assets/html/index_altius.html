@@ -1,0 +1,50 @@
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+</head>
+<link rel="stylesheet" href="css/simplepictureslider.css">
+<script type="text/javascript" src="js/jquery-1.8.2.min.js"></script>
+<script type="text/javascript" src="js/jquery.i18n.properties-1.0.9.js"></script>
+<script type="text/javascript" src="js/loadlang.js"></script>
+<script type="text/javascript" src="js/simplepictureslider.js"></script>
+
+<script type="text/javascript">
+var picsliderfocuslist;
+$(document).ready(function() {
+	loadProperties();
+	picsliderfocuslist = new $.SimplePictureSlider($(".pic_slider"));
+	setTimeout('startFlip()',15000);
+});
+function startFlip(){ 
+	setTimeout('startFlip()',15000);
+	picsliderfocuslist.doNext();
+} 
+</script>
+<body>
+	<div class="pic_slider" >
+            <div class="pic_lists">
+                <ul>
+					<li>
+						<img class='bk' src="img_altius/slide1.jpg"/>
+					</li>
+                    <li>
+						<img class='bk' src="img_altius/slide2.jpg"/>
+                    </li>
+                    <li>
+						<img class='bk' src="img_altius/slide3.jpg"/>
+                    </li>
+					<li>
+						<img class='bk' src="img_altius/slide4.jpg"/>
+					</li>
+					<li>
+						<img class='bk' src="img_altius/slide5.jpg"/>
+					</li>
+					<li>
+						<img class='bk' src="img_altius/slide6.jpg"/>
+					</li>
+					<li>
+						<img class='bk' src="img_altius/slide7.jpg"/>
+					</li>
+                </ul>
+            </div>
+    </div>
+</body>

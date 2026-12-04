@@ -1,0 +1,78 @@
+{
+  "Debug": false,
+  "RFType": "america",
+  "HotKey": {
+    "InputEnable": true
+  },
+  "AppCovers": [
+    {
+      "name": "media",
+      "package": "com.rtk.mediabrowser"
+    },
+    {
+      "name": "source",
+      "package": "com.cvt.source"
+    },
+    {
+      "name": "browser",
+      "package": "com.android.browser"
+    },
+    {
+      "name": "app_store",
+      "package": "com.qihoo.tvstore"
+    },
+    {
+      "name": "app_management",
+      "package": "com.cvte.tv.appmanager"
+    },
+    {
+      "name": "app_list",
+      "package": ""
+    },
+    {
+      "name": "games",
+      "package": "com.egame.tv"
+    },
+    {
+      "name": "vod",
+      "package": "com.starcor.hunan"
+    }
+  ],
+  "AppIcons": [
+    {
+      "name": "settings",
+      "package": "com.cvte.tv.androidsetting",
+      "icon": ""
+    },
+    {
+      "name": "youku",
+      "package": "com.youku.tv",
+      "icon": ""
+    },
+    {
+      "name": "browser",
+      "package": "com.android.browser",
+      "icon": ""
+    },
+    {
+      "name": "filebrowser",
+      "package": "com.fb.FileBrower",
+      "icon": ""
+    },
+    {
+      "name": "apps",
+      "package": "apps",
+      "icon": ""
+    }
+  ],
+  "WeatherKit": {
+    "onlyCN": false,
+    "url": "http://icanhazip.com/",
+    "ip2citydb": "GeoLite2-City.mmdb",
+    "def_city": "Guangzhou,China"
+  },
+  "ApplistFilter": [
+    "com.android.settings",
+    "com.cvte.tv.androidsetting"
+  ]
+}

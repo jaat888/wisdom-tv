@@ -1,0 +1,51 @@
+Manifest-Version: 1.0
+Created-By: 1.6.0_45 (Sun Microsystems Inc.)
+
+Name: res/layout/label.xml
+SHA1-Digest: we0AYaNB6101QSdjf2J5pUQsVmM=
+
+Name: res/drawable/ic_result_status.xml
+SHA1-Digest: /+RuG9hbuu5mlP1AiFBBhXuhaw0=
+
+Name: resources.arsc
+SHA1-Digest: 0gsN2+3lhQbarox9PKFLyLwk6SI=
+
+Name: classes.dex
+SHA1-Digest: wuMduqetYVxukfDCZiAE249Ro7A=
+
+Name: res/layout/uninstall_progress.xml
+SHA1-Digest: pVKTqZt3tiHOikwvoiUh0AKMAXU=
+
+Name: res/drawable-hdpi/ic_fail.png
+SHA1-Digest: Nr1r1aHpkGrW42RfF7D6uYSPKeA=
+
+Name: res/drawable-xhdpi/ic_success.png
+SHA1-Digest: oeCqnqiRCHQ1Qk4ArHgFxn0dRAY=
+
+Name: res/layout/app_details.xml
+SHA1-Digest: trSFauwnjDefHyagUYq7QlWk+C8=
+
+Name: AndroidManifest.xml
+SHA1-Digest: uoQqaTnippAsfcXDcrI5xhYk8CI=
+
+Name: res/layout/install_confirm.xml
+SHA1-Digest: oDDMt4QwTJomVoGRySk+We00sWk=
+
+Name: res/layout/uninstall_confirm.xml
+SHA1-Digest: fT+mktWhZgdysERh+hfU36ji/24=
+
+Name: res/layout/op_progress.xml
+SHA1-Digest: V4IWlphR6jPU27GooMadyPIskJ0=
+
+Name: res/layout/install_start.xml
+SHA1-Digest: iDWqUAmyk+RTLCX9XShdRXeYUTM=
+
+Name: res/drawable-hdpi/ic_success.png
+SHA1-Digest: KHPY2R+bzsVhEyaRpbz6mVo9xrk=
+
+Name: res/drawable-xhdpi/ic_fail.png
+SHA1-Digest: IbNDLtFrlobFvSqlK1dXiKChOoY=
+
+Name: res/layout/permissions_list.xml
+SHA1-Digest: y33Bfv3HdIApnIW3SB1sEPfj8N8=
+

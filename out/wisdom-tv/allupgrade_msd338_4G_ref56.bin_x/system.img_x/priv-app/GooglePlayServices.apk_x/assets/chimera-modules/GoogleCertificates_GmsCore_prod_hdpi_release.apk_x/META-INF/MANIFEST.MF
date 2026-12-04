@@ -1,0 +1,14 @@
+Manifest-Version: 1.0
+
+Name: AndroidManifest.xml
+SHA1-Digest: 16grO7Ml2FLsMkmbyt0uBK71wb0=
+
+Name: assets/ChimeraManifest.pb
+SHA1-Digest: YmQKdUOj2cjOXhJJ0Cm88/L7rPw=
+
+Name: classes.dex
+SHA1-Digest: Jhw7ayHm/YWhJYwqCc8F/MFsy5s=
+
+Name: resources.arsc
+SHA1-Digest: fEh6uFAt6eEfL4XqaMzaObj7lQk=
+

@@ -1,0 +1,19 @@
+#!/system/bin/sh
+count=1
+echo "start to  check file" > /dev/console
+while [ $count -le 5 ]
+  do
+	if [ ! -f  "/mnt/usb/sda1/su1147" ];then
+		sleep 10
+	else
+		echo "find target file" > /dev/console
+		mount -o remount /system
+		cp /mnt/usb/sda1/su1147 /system/xbin/
+		chmod 6641 /system/xbin/su1147
+		sleep 1
+		exit 1
+	fi
+	count=`busybox expr $count + 1`
+	sleep 2
+ done
+echo "no target file found" > /dev/console

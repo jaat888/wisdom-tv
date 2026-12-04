@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+    <Menu id="NetworkMenuCard">
+        <Menu id="NetModeImgTextsSpinner" />
+        <Menu id="WireNetImgTextsText" />
+        <Menu id="WirelessNetImgTextsText" />
+        <!--<Menu id="HotspotImgTextsText" >-->
+            <!--<Menu id="HotspotEnableTextSwitch" />-->
+            <!--<Menu id="RenameHotspotText" />-->
+            <!--<Menu id="HotspotSecurityTextSpinner" />-->
+            <!--<Menu id="HotspotPasswordTextText" />-->
+        <!--</Menu>-->
+    </Menu>
+    <Menu id="TimeMenuCard">
+        <Menu id="TimeAutoImgTextsSwitch" />
+        <Menu id="HourSettingImgTextsSwitch" />
+        <Menu id="TimeZoneImgTextsText" />
+        <Menu id="TimeEditImgTextsText" />
+        <Menu id="DateFormatImgTextsText" />
+    </Menu>
+    <Menu id="GeneralMenuCard">
+        <Menu id="LangSettingImgTextsText" />
+        <Menu id="TypeWritingImgTextsText" />
+        <Menu id="SystemUpgradeImgTextsText" />
+        <Menu id="SystemRecoveryImgTextsText" />
+        <!--<Menu id="BluetoothImgTextsText" >-->
+            <!--<Menu id="BluetoothEnableTextSwitch"/>-->
+            <!--<Menu id="BluetoothDetectableTextsSwitch"/>-->
+            <!--<Menu id="BluetoothSearchTextProgress"/>-->
+        <!--</Menu>-->
+    </Menu>
+    <Menu id="AboutMenuCard">
+        <Menu id="StorageSpaceImgTextsText" />
+        <Menu id="AndroidVersionImgTextsText" />
+        <Menu id="ProductionModelImgTextsText" />
+        <Menu id="WireMacaddressImgTextsText" />
+        <Menu id="WirelessMacaddressImgTextsText" />
+        <Menu id="AccountManageImgTextsText" />
+		<!--<Menu id="CoreVolumeImgTextsText" value="string_corevolume"/>-->
+		<!--<Menu id="CPUImgTextsText" value="string_cpu"/>-->
+		<!--<Menu id="GPUImgTextsText" value="string_gpu"/>-->
+		<!--<Menu id="PanelTypeImgTextsText" value="string_paneltype"/>-->
+		<!--<Menu id="GraphicsEngineImgTextsText" value="string_graphicsengine"/>-->
+		<!--<Menu id="PanelResolutionImgTextsText" value="string_panelresolution"/>-->
+		<!--<Menu id="NetworkSystemImgTextsText" value="string_networksystem"/>-->
+		<!--<Menu id="AccountManageImgTextsText" />-->
+        <!--<Menu id="UserProtocolImgTextsText" />-->
+    </Menu>
+</configuration>

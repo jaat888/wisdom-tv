@@ -1,0 +1,184 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android SignApk)
+SHA1-Digest-Manifest: 0VrD54XgI0ZXErbePRupxx0Cd+o=
+
+Name: res/raw/tui_progress_curve_file_q_l
+SHA1-Digest-Manifest: 3CKKxpdHf6WmVQNketY8sBqR+cw=
+
+Name: res/layout/tui_alert_dialog_setnetwork.xml
+SHA1-Digest-Manifest: pmV8ckLM1Fb0vULu9cVTk37brVc=
+
+Name: res/drawable-hdpi/tui_progressbar_bg.9.png
+SHA1-Digest-Manifest: 5vpJxXUDNN8naOmRSxYiHiLUxn0=
+
+Name: res/drawable/tui_icon_normal_trans.xml
+SHA1-Digest-Manifest: wSMkVlTCOhbrMBUc7JJnlZe2izM=
+
+Name: res/anim/tui_dialog_exit_anim.xml
+SHA1-Digest-Manifest: udVqZ9oUzybhqivPYHr/Tj4CvR4=
+
+Name: res/drawable-hdpi/tui_alert_listview_bg.9.png
+SHA1-Digest-Manifest: cZO25bpzNTbkoqlWJLw/fZoAF3Y=
+
+Name: res/layout/tui_alert_dialog_progress.xml
+SHA1-Digest-Manifest: 8RLEUOz4QWRT2qKSBciLK+G98S4=
+
+Name: res/drawable/tui_progressbar.xml
+SHA1-Digest-Manifest: Ux2doeYg9Ih0PjDAoV9FbcE2l+o=
+
+Name: res/drawable-hdpi/tui_btn_bg_normal.9.png
+SHA1-Digest-Manifest: A9B5mxZaUhkuWCOOcPwq0wpwhS8=
+
+Name: res/layout/tui_alert_notification_list_item.xml
+SHA1-Digest-Manifest: J5ok0YiFabLzzzAgjIWx0zBV7KI=
+
+Name: res/drawable-hdpi/tui_ic_progressbarindicator_big.png
+SHA1-Digest-Manifest: 2gETnEPyyEU5Ewq+tH5WzkJS6Gs=
+
+Name: res/drawable-hdpi/tui_ic_bg_big.png
+SHA1-Digest-Manifest: 49eZXQ5T2bih+eeoo9jeFR6L/CQ=
+
+Name: res/layout/tui_resolve_list_item.xml
+SHA1-Digest-Manifest: amLjjq/OE3TGDBnEqXc81jkQg4A=
+
+Name: res/drawable/tui_progress_large_white.xml
+SHA1-Digest-Manifest: sd+0X5yTcDMSSoPBak9hqseiO/0=
+
+Name: res/layout/tui_alert_dialog.xml
+SHA1-Digest-Manifest: D1v54IDWLVI4M0C4kxBaXc6Xyvg=
+
+Name: res/drawable/tui_progress_horizontal.xml
+SHA1-Digest-Manifest: dVefQ7zK1Z38RAa5ty8PWaL2490=
+
+Name: res/drawable-hdpi/tui_progressbar_loaded.9.png
+SHA1-Digest-Manifest: B/MNWOvPBHwdxbWQ0GSPaR3hluw=
+
+Name: res/drawable-hdpi/tui_alert_listview_bg_red.9.png
+SHA1-Digest-Manifest: lR458KzVLrSbxwx3kAMSis1OSiI=
+
+Name: res/layout/tui_alert_dialog_warning.xml
+SHA1-Digest-Manifest: 36z/8diR24MXtjGCpOqsIDNax9Q=
+
+Name: res/raw/tui_progress_curve_file_m_l
+SHA1-Digest-Manifest: JSZi2f2++uba1hQzCwXozYbLO5w=
+
+Name: res/drawable/tui_progress_small_white.xml
+SHA1-Digest-Manifest: dlYskQSydhWQ+A5iE0gqRQyg4PI=
+
+Name: res/drawable-hdpi/tui_edittext_normal.9.png
+SHA1-Digest-Manifest: xoJ8t3tNIlxJAY/rx7ggjKUP5sg=
+
+Name: res/drawable/tui_ratingbar_full.xml
+SHA1-Digest-Manifest: GFbVXxarQZ79g0BQ9UjqSD1w7j0=
+
+Name: res/layout/tui_alert_dialog_backhint.xml
+SHA1-Digest-Manifest: 85ElslvuDBdqrqhT+GGvuAW+T1A=
+
+Name: res/drawable-hdpi/tui_toast_icon.png
+SHA1-Digest-Manifest: 9F0l7Id2WCebXG9+5hexfH2sT6A=
+
+Name: res/drawable-hdpi/tui_window_master_bg.jpg
+SHA1-Digest-Manifest: 4omsXg8g8nMfUv//xM+nCX4m1tY=
+
+Name: res/drawable/tui_ratingbar_small.xml
+SHA1-Digest-Manifest: DbnfttnbO1BnCLZilCMY3JCZiyU=
+
+Name: res/drawable/tui_item_background.xml
+SHA1-Digest-Manifest: pgmYdxZBY+ae28+NfoHg3VMPyz0=
+
+Name: res/drawable-hdpi/tui_ic_ratingstar_small_normal.png
+SHA1-Digest-Manifest: ShJRb+gI9DDJJY9OX1k8xguN5jE=
+
+Name: res/drawable/tui_alert_dialog_selector.xml
+SHA1-Digest-Manifest: OTqW5rPKQzr0Gz/MxhqJuMkJwmI=
+
+Name: res/drawable-hdpi/tui_ic_app_focus_big.9.png
+SHA1-Digest-Manifest: 2hbe7VJwBlAsmagRsIvdwRS4lew=
+
+Name: res/drawable/tui_text_normal_trans.xml
+SHA1-Digest-Manifest: avS9orInFvo+VWGhq5HJf1EWA4I=
+
+Name: res/drawable-hdpi/tui_alert_backhint_icon.png
+SHA1-Digest-Manifest: C+ErkZMj5+iZ4FOgH1UcA3qjiHo=
+
+Name: res/drawable-hdpi/tui_alert_listview_bg_blue.9.png
+SHA1-Digest-Manifest: 9bRVgvHx8wvTBQl4IAhhmyxhWs0=
+
+Name: res/drawable-hdpi/tu_ic_sysbar_quicksettings.png
+SHA1-Digest-Manifest: rZKk66Glrwdtn+wSHm0nUuiDdbM=
+
+Name: res/drawable/tui_list_selector_background.xml
+SHA1-Digest-Manifest: tZZRBqzHftaf8uGkC15hMntLkU8=
+
+Name: resources.arsc
+SHA1-Digest-Manifest: Yz1XuL8BSaVObJUz2yLY3QIlFOk=
+
+Name: res/drawable/tui_btn_normal_trans.xml
+SHA1-Digest-Manifest: 5+sDKILlDwROHTfWyQGpIy6ObyM=
+
+Name: res/drawable-hdpi/tui_alert_list_selector.png
+SHA1-Digest-Manifest: t+z5xQlUjdVX0lTIMv10JAt5aO8=
+
+Name: res/drawable-hdpi/tui_btn_trans_bg_focus.9.png
+SHA1-Digest-Manifest: aENq+/P3MfVfV596u9NWkl+9ri4=
+
+Name: AndroidManifest.xml
+SHA1-Digest-Manifest: 8rXnoCI1O0DIA4g1qBDnwdq0G5w=
+
+Name: res/drawable-hdpi/tui_edittext_focus.9.png
+SHA1-Digest-Manifest: EurSjOUXsZ1Am2+A/hrmULdvkvQ=
+
+Name: res/drawable-hdpi/tui_bg_focus.9.png
+SHA1-Digest-Manifest: 5lwGZpMraFuwJRFNHsRxJ/fxB74=
+
+Name: res/drawable/tui_progress_medium_white.xml
+SHA1-Digest-Manifest: eiz+1eUnEtWQ/udFMkXqOWO5HrA=
+
+Name: res/drawable-hdpi/tui_ic_progressbarindicator_small.png
+SHA1-Digest-Manifest: C11AxWdE2iiIGpr3ocWAfk663HQ=
+
+Name: res/drawable-hdpi/tui_ic_ratingstar_small_focus.png
+SHA1-Digest-Manifest: m/c9RbBKOLjLc8xOz+yu7sNUC+I=
+
+Name: res/drawable-hdpi/tui_btn_trans_bg_normal.9.png
+SHA1-Digest-Manifest: XzQiIJWexKBWIRm3gjlKMPWPhPs=
+
+Name: res/layout/tui_select_dialog.xml
+SHA1-Digest-Manifest: +Nui1Zs9TaWVe3LXGFTis3d9kpg=
+
+Name: res/anim/tui_dialog_enter_anim.xml
+SHA1-Digest-Manifest: UfcUqLaJLnOZuOyoVbGtSPJyGiI=
+
+Name: res/drawable-hdpi/tui_ic_ratingstar_big_focus.png
+SHA1-Digest-Manifest: /J6MviDbQsvAuJN3jufjOJe4jHo=
+
+Name: res/raw/tui_progress_curve_file_fq_l
+SHA1-Digest-Manifest: CsRumj0bEZ4gB7UgkZfrY6eLnuE=
+
+Name: res/drawable/tui_btn_normal.xml
+SHA1-Digest-Manifest: TX5oa7FWoN9jBIjzEnpwuV9BDeY=
+
+Name: res/drawable-hdpi/tui_ic_ratingstar_big_normal.png
+SHA1-Digest-Manifest: Etk1xYBPHriM77Tt8vFToB5YxHU=
+
+Name: res/drawable-hdpi/tui_ic_progressbarindicator_middle.png
+SHA1-Digest-Manifest: dmOLd58zMqUlYZvfUOBln+3hiYQ=
+
+Name: res/layout/tui_progress_dialog.xml
+SHA1-Digest-Manifest: K/mJHI/HbcCmz3nS87qTb/Dkm2Q=
+
+Name: res/drawable-hdpi/tui_btn_bg_focus.9.png
+SHA1-Digest-Manifest: ShrbgcmY1b9g7IHkCUQDOyrKX8w=
+
+Name: res/drawable-hdpi/tui_ic_mediacontroller_indicator_focus.png
+SHA1-Digest-Manifest: o+w/Fc5MW3MnTvFFjpfiKMDMTQE=
+
+Name: res/raw/tui_progress_curve_file_h_l
+SHA1-Digest-Manifest: yyMoa93HHPWsBQRisMMmo4RtI0A=
+
+Name: res/drawable/tui_edit_text.xml
+SHA1-Digest-Manifest: GYcZfTSMKIcEqddE1e1T8bE23tg=
+
+Name: res/drawable-hdpi/tui_progressbar_normal.9.png
+SHA1-Digest-Manifest: uUFL1ul0VcbTBPOcCbnB+ZpsAVo=
+

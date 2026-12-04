@@ -1,0 +1,21 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android SignApk)
+SHA1-Digest-Manifest: YuKfwbk2RKWZr0QCCbEhn73YjjA=
+X-Android-APK-Signed: 2
+
+Name: AndroidManifest.xml
+SHA1-Digest: 1KPX7avmjCWVh/yeVeyAliFl/yY=
+
+Name: META-INF/services/com.google.protobuf.GeneratedExtensionRegistry
+ Loader
+SHA1-Digest: rsREP724XoXamnh+XjJkZ6NhBKg=
+
+Name: assets/ChimeraManifest.pb
+SHA1-Digest: QT6supvRsZLVzOgflk8+cTF1JLc=
+
+Name: classes.dex
+SHA1-Digest: PtJF/HwmEgxrK8jutm3OUVnXOvE=
+
+Name: resources.arsc
+SHA1-Digest: JCvpY6CRTIo8D5xWWM1jS8n9VCI=
+

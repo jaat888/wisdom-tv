@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Aframe>	
+			
+		<SettingItem class="NotificationSoundItem">
+				<disable>false</disable>
+		</SettingItem>	
+		
+		<SettingItem class="ImageSoundAutoDormancyItem">
+				<disable>true</disable>
+		</SettingItem>
+		
+		<SettingItem class="BluetoothItem">
+				<disable>true</disable>
+		</SettingItem>
+		
+		<SettingItem class="HdmiPassthroughItem">
+				<disable>true</disable>
+		</SettingItem>
+		
+                <SettingItem class="KeyPressSoundItem">
+                                <disable>true</disable>
+                </SettingItem>		
+</Aframe>

@@ -1,0 +1,388 @@
+#!/system/bin/sh
+
+VERSION_NAME=2.0.8
+VERSION_CODE=9
+
+funcion_version()
+{
+    echo "versionName=$VERSION_NAME"
+    echo "versionCode=$VERSION_CODE"
+}
+
+function_compare()
+{
+    if [ $1 == $2 ]; then
+        echo "0"
+    else
+        echo "1"
+    fi
+}
+
+function_md5()
+{
+    if [ -f /system/bin/md5 ]; then
+        fileMd5=$(md5 $1 | busybox cut -d ' ' -f1)
+    elif [ -f /system/bin/md5sum ]; then
+        fileMd5=$(md5sum $1 | busybox cut -d ' ' -f1)
+    fi
+    echo ${fileMd5}
+}
+
+function_verify_dir()
+{
+    verify_result=0
+
+    mf=$1/menifest
+    if [ ! -d $1 ] || [ ! -f $mf ]; then
+        verify_result=404
+        echo "Error: $1 or $mf not found"
+    else
+        for element in `ls $1`
+        do
+            file=$1/$element
+            if [ $file != $mf ]; then
+                # android shell
+                ret=$(function_compare `function_md5 $file` `cat $mf | busybox grep $element | busybox cut -d "=" -f2`)
+                if [ $ret != "0" ]; then
+                    verify_result=110
+                    echo "Error: $file verify failed"
+                    break
+                fi
+            fi
+        done
+    fi
+}
+
+function_mount()
+{
+    if [ x$mounted != x"true" ]; then
+        mount -o remount /system
+        mount -o rw,remount /system
+        mounted=true
+    fi
+}
+
+function_unmount()
+{
+    if [ x$mounted == x"true" ]; then
+        mount -o ro,remount /system
+        mounted=false
+    fi
+}
+
+function_save_selinux()
+{
+    if [ -f /system/bin/getenforce ] && [ -f /system/bin/setenforce ]; then
+        selinux=`getenforce`
+        if [ x${selinux} == xEnforcing ]; then
+            setenforce 0
+        fi
+    fi
+}
+
+function_restore_selinux()
+{
+    if [ x${selinux} == xEnforcing ]; then
+        setenforce 1
+    fi
+}
+
+function_status()
+{
+    if [ ! -f $status_file ]; then
+        echo "none"
+    else
+        echo `cat $status_file | busybox grep status | busybox cut -d '=' -f2`
+    fi
+}
+
+function_update_bin()
+{
+    srcVersion=`sh $1 -version`
+    dstVersion=`sh $2 -version`
+    srcVersionCode=$(echo $srcVersion | busybox cut -d ' ' -f2 | busybox cut -d '=' -f2)
+    dstVersionCode=$(echo $dstVersion | busybox cut -d ' ' -f2 | busybox cut -d '=' -f2)
+    if [ $srcVersionCode -gt $dstVersionCode ]; then
+        function_mount
+        cp $1 $2
+        chmod 755 $2
+        echo "0"
+    else
+        echo "1"
+    fi
+}
+
+function_update_jar()
+{
+    if [ ! -f $1 ]; then
+        echo "1"
+    elif [ ! -f $2 ]; then
+        function_mount
+        cp $1 $2
+        chmod 644 $2
+        echo "0"
+    else
+        srcVersion=`function_md5 $1`
+        dstVersion=`function_md5 $2`
+        if [ $srcVersionCode != $dstVersionCode ]; then
+            function_mount
+            cp $1 $2
+            chmod 644 $2
+            echo "0"
+        else
+            echo "1"
+        fi
+    fi
+}
+
+function_exec_rules()
+{
+    if [ ! -f $cmds_file ]; then
+        return 0
+    fi
+    while true
+    do
+        # wait for pm service
+        bootcomplete=`getprop dev.bootcomplete`
+        if [ x$bootcomplete == x1 ]; then
+            break
+        fi
+        sleep 1
+    done
+
+    cat $cmds_file | while read line
+    do
+        cmd=`echo $line | busybox cut -d "=" -f1`
+        content=`echo $line | busybox cut -d "=" -f2`
+        #echo "$cmd $content"
+
+        case $cmd in
+        "-i")
+            chmod 644 $download/$content
+            pm install $download/$content
+            ;;
+        "-ir")
+            chmod 644 $download/$content
+            pm install -r $download/$content
+            ;;
+        "-ird")
+            chmod 644 $download/$content
+            pm install -r -d $download/$content
+            ;;
+        "-ui")
+            pm uninstall $content
+            ;;
+        "-d")
+            function_mount
+            rm -f $content
+            sync
+            ;;
+        "-c")
+            function_mount
+            # "-c=1234567890&/system/app/com.cvte.tv.pictorial"
+            src=`echo $content | busybox cut -d "&" -f1`
+            dst=`echo $content | busybox cut -d "&" -f2`
+
+            echo $dst | grep -q "^/system/app"
+            if [ $? -eq 0 ]; then
+                packageName=`echo $dst | busybox cut -d "/" -f4`
+                soPathLib=`echo $dst | busybox cut -d "/" -f5`
+                soPathArm=`echo $dst | busybox cut -d "/" -f6`
+                if [ x$soPathLib == x ]; then
+                    # 拷贝系统应用.
+                    sdkVersion=`getprop ro.build.version.sdk`
+                    if [ $sdkVersion -gt 20 ]; then
+                        if [ ! -d $dst ]; then
+                            mkdir $dst
+                            chmod 755 $dst
+                            sync
+                        fi
+                        cp $download/$src $dst/$packageName.apk
+                        chmod 644 $dst/$packageName.apk
+                        sync
+                    else
+                        cp $download/$src $dst.apk
+                        chmod 644 $dst.apk
+                        sync
+                    fi
+                else
+                    # 拷贝so 到系统应用目录,如: dst=/system/app/Bluetooth/lib/arm/libbluetooth.so
+                    strSystem=`echo $dst | busybox cut -d "/" -f2`
+                    strApp=`echo $dst | busybox cut -d "/" -f3`
+                    if [ ! -d /$strSystem/$strApp/$packageName/$soPathLib/$soPathArm ]; then
+                        mkdir /$strSystem/$strApp/$packageName/$soPathLib/$soPathArm
+                        sync
+                    fi
+                    chmod -R 755 /$strSystem/$strApp/$packageName/$soPathLib/$soPathArm
+                    cp $download/$src $dst
+                    chmod 644 $dst
+                    sync
+                    chmod 755 /$strSystem/$strApp/$packageName
+                fi
+            else
+                echo $dst | grep -q "^/system/lib"
+                if [ $? -eq 0 ]; then
+                    cp $download/$src $dst
+                    chmod 644 $dst
+                else
+                    echo $dst | grep -q "^/system/lib64"
+                    if [ $? -eq 0 ]; then
+                        cp $download/$src $dst
+                        chmod 644 $dst
+                    fi
+                fi
+            fi
+            ;;
+        "-ch")
+            function_mount
+            chmod 644 $content
+            ;;
+        "-chR")
+            echo "permission content is " $content
+            ;;
+        "-dumpsysCleanPkg")
+            # 删除应用在系统中的文件.
+            function_mount
+            result=$(dumpsys package $content | grep -e 'codePath')
+            for ir in ${result}
+            do
+                echo $ir | grep -q "^/system"
+                if [ $? -eq 0 ]; then
+                    rm -rf $ir
+                    sync
+                fi
+            done
+            # 清除应用在 /data/system/packages.xml 中的残存解析.
+            sed -i "/<package name=\"$content\" /,/<\/package>/d" $packageXmlPath
+            sed -i "/<item name=".*" package=\"$content\" /d" $packageXmlPath
+            # 清除应用在 /data/system/packages.list 中的残存解析.
+            matchContent=$(grep "^${content} " ${packageListPath})
+            if [ "${matchContent}x" != ""x ]; then
+                sed -i "/^${content} /d" ${packageListPath}
+            fi
+            ;;
+        esac
+    done
+    rm -rf $download
+    grep "dumpsysCleanPkg" $cmds_file
+    if [ $? -eq 0 ]; then
+        if [ -f $rebootFlagFile ]; then
+            rm -rf $rebootFlagFile
+        fi
+        touch $rebootFlagFile
+        echo "rebootSystem" > $rebootFlagFile
+    fi
+}
+
+function_before_main()
+{
+    if [ ! -f $status_file ]; then
+        return 0
+    fi
+    status=$(function_status)
+    case $status in
+        "upgrade_rules")
+            function_exec_rules
+            ;;
+    esac
+    rm -f $status_file
+    # 判断如果$rebootFlagFile中存在rebootSystem,则需要reboot;
+    if [ -f $rebootFlagFile ]; then
+        needReboot=-1
+        grep "rebootSystem" $rebootFlagFile
+        if [ $? -eq 0 ]; then
+            needReboot=0
+        fi
+        rm -rf $rebootFlagFile
+        if [ $needReboot == 0 ]; then
+            reboot
+        fi
+    fi
+}
+
+function_main()
+{
+    DELAY_TIME=3
+    while true
+    do
+        sleep $DELAY_TIME
+        pid=`ps | busybox grep com.cvte.tvservice | busybox awk '{print $2}'`
+        date=`date | busybox awk '{print $6}'`
+        status=$(function_status)
+        if [ x$pid == x ]; then
+            if [ $date -gt 2017 ]; then
+                case $status in
+                    "done")
+                        return 0
+                    ;;
+                    "register_failure")
+                        return 100
+                    ;;
+                    "upgrade_rules")
+                        return 1
+                    ;;
+                    "upgrade_bin")
+                        function_verify_dir $bin
+                        if [ $verify_result != 110 ]; then
+                            update_bin=$(function_update_bin $bin/tvapiservice.sh /system/bin/tvapiservice)
+                        else
+                            echo "Error: $bin verify failed"
+                        fi
+                        rm -rf $plugin $download
+                        echo "status=bin_upgraded" > $status_file
+                    ;;
+                    "upgrade_jar")
+                        function_verify_dir $jar
+                        if [ $verify_result != 110 ]; then
+                            update_jar=$(function_update_jar $jar/cbd.jar /system/framework/tvservice.jar)
+                        else
+                            echo "Error: $jar verify failed"
+                        fi
+                        rm -rf $plugin $download
+                        echo "status=jar_upgraded" > $status_file
+                    ;;
+                    *)
+                        am startservice -a com.cvte.tvservice
+                    ;;
+                esac
+            fi
+        fi
+    done
+}
+
+if [ "$#" == "1" ]; then
+    if [ $1 == "-version" ]; then
+        funcion_version
+        exit 0
+    fi
+fi
+
+# android shell
+download=/data/data/com.cvte.tvservice/app_download
+cache=/data/data/com.cvte.tvservice/cache
+plugin=/data/data/com.cvte.tvservice/app_plugin
+status_file=$cache/status
+cmds_file=$cache/cmds
+bin=$plugin/bin
+jar=$plugin/jar
+packageXmlPath=/data/system/packages.xml
+packageListPath=/data/system/packages.list
+rebootFlagFile=$cache/rebootFlagFile
+
+if [ "$#" == "1" ]; then
+    if [ $1 == "-version" ]; then
+        funcion_version
+    elif [ $1 == "-start" ]; then
+        firstBoot=`getprop persist.tv.firstboot`
+        if [ x$firstBoot == x ] || [ $firstBoot == 1 ]; then
+            setprop persist.tv.firstboot 0
+            exit 0
+        fi
+        function_save_selinux
+        function_before_main
+        function_unmount
+        function_main
+        function_unmount
+        function_restore_selinux
+    fi
+fi

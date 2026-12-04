@@ -1,0 +1,47 @@
+#!/system/bin/sh 
+
+ function rebootrecovery()
+ {
+    if [ ! -e /cache/recovery];then
+		mkdir /cache/recovery
+	fi
+	busybox touch /cache/recovery/command
+	echo "write recovery cmdline"
+	echo  "--wipe_data" > /cache/recovery/command
+	sync
+	reboot recovery
+ }
+
+function check_partition()
+{
+	a=""
+	a=$(mount | busybox grep $1)
+	if ["$a" = ""];then
+		echo "can't find $1 partion,nend rebootrecovery" > /dev/console
+		rebootrecovery
+	else
+		b=""
+		b=$(echo $a | busybox grep " ro,")
+		#check w	hether userdata partion is readonly,if so do recovery
+		if ["$b" = ""];then
+			echo "$1 partion is ok" > /dev/console
+		else
+			echo "===$1 partion is readonly enter recovery" > /dev/console
+			rebootrecovery
+		fi
+		##	rebootrecovery
+	fi
+	echo $a
+}
+ 
+#su
+count=1
+while [ $count -le 10 ]
+  do
+    sleep 10
+	check_partition userdata
+	check_partition cache
+	check_partition tvdatabase
+	count=`busybox expr $count + 1`
+ done
+

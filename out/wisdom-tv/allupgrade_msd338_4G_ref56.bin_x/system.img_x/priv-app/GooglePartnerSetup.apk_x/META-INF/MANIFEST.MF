@@ -1,0 +1,18 @@
+Manifest-Version: 1.0
+Created-By: 1.6.0_26 (Sun Microsystems Inc.)
+
+Name: res/layout/rlz_debug_view_list_activity.xml
+SHA1-Digest: ql0oFDlVj1whmVEspzCjtlCe3N8=
+
+Name: AndroidManifest.xml
+SHA1-Digest: KMEhGUIrunwAe8Pp9Q9LSiuQTFU=
+
+Name: res/layout/rlz_debug_activity.xml
+SHA1-Digest: 36HAP8k8V+x9Q+3ljp3/tPefXos=
+
+Name: resources.arsc
+SHA1-Digest: lPuAz8ZvbJYQPX7S6rv3BGn5SrA=
+
+Name: classes.dex
+SHA1-Digest: IafvrPNmgrRFNjzWbMDOMRkjbas=
+

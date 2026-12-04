@@ -1,0 +1,805 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android SignApk)
+SHA1-Digest-Manifest: uG7JBmkEz1WqbKs3Lrsg7yD2AhQ=
+
+Name: res/drawable-1920x1080/netmode.png
+SHA1-Digest-Manifest: Pk8cRXDsAwupvPID4JNoqSHuXpI=
+
+Name: res/drawable-1920x1080/ic_wifi_signal_1_dark.png
+SHA1-Digest-Manifest: itD8nCLjgE1JUYaDnl0wD3ieaBs=
+
+Name: res/drawable-1280x720/runningmemory.png
+SHA1-Digest-Manifest: OZtOXJkENnF8kyhLYkDkNRk96v0=
+
+Name: res/drawable-nodpi/i2_bg_v2_f.9.png
+SHA1-Digest-Manifest: zGI9m8kVdQtAS7v30n4AZz7DNDE=
+
+Name: res/anim/activity_open_enter.xml
+SHA1-Digest-Manifest: STXU87T2YOx2IdXCER8zWwqADNQ=
+
+Name: res/drawable-1280x720/app_management.png
+SHA1-Digest-Manifest: px+UlWWSyaR7TWwgMO+nhk/q8Ic=
+
+Name: res/drawable-1920x1080/source.png
+SHA1-Digest-Manifest: QIcyaF8IFr0jzP2NHg3dYQPd2EQ=
+
+Name: res/drawable-1280x720/soundsystem.png
+SHA1-Digest-Manifest: 1w1pspyx4995oN3njaXeO8wZsPU=
+
+Name: res/drawable-1280x720/bluetooth.png
+SHA1-Digest-Manifest: +F1Rv9XurZ2RUqETMzC63dsYahc=
+
+Name: res/layout/fragment_time_setting.xml
+SHA1-Digest-Manifest: smEus2UwLSYOTp9txTpuHjAR358=
+
+Name: res/drawable-1280x720/networksystem.png
+SHA1-Digest-Manifest: lU1t8qGPBmzMoocUq17eUTvGmeg=
+
+Name: res/drawable-1280x720/wifi_4.png
+SHA1-Digest-Manifest: 7uDSZycfooP/BAESvr32nk/Eu9s=
+
+Name: res/drawable-1280x720/netwiremenu.png
+SHA1-Digest-Manifest: Q6uY0I4yIaouk8tiZwuyNNjMnL4=
+
+Name: res/drawable/dialog_btn_selector.xml
+SHA1-Digest-Manifest: KuyOKfTtvssB1iQfCZAfGpx3bOc=
+
+Name: res/layout/fragment_typewriting.xml
+SHA1-Digest-Manifest: a54ZvKeyJrbVYnuZi7UDPDW1Q0k=
+
+Name: res/drawable-1280x720/real_vga.png
+SHA1-Digest-Manifest: imAxjjfwwqT03hNtfDMoUz0iww0=
+
+Name: res/drawable-1920x1080/ic_wifi_lock_signal_2_dark.png
+SHA1-Digest-Manifest: sUwPtkdFNxNFm+BoP3yS3wRyvTU=
+
+Name: res/drawable-1920x1080/timeedit.png
+SHA1-Digest-Manifest: vGgL6pL1ywkr2sy6XembfmxupBg=
+
+Name: res/drawable-1280x720/graphicsengine.png
+SHA1-Digest-Manifest: GlBJxFDjiNNuayzHYwp7Y6AUdYc=
+
+Name: res/drawable-1280x720/media.png
+SHA1-Digest-Manifest: 1YG8+imQPmK0/GtB+c4K+anxkDE=
+
+Name: res/drawable-1920x1080/ic_wifi_lock_signal_3_dark.png
+SHA1-Digest-Manifest: NyJiGiUbGZ8nSfvah75gxnSwChg=
+
+Name: res/layout/fragment_language_setting.xml
+SHA1-Digest-Manifest: jK17YwSUZWhHhipnEvFz0mFMuwE=
+
+Name: res/layout/fragment_about.xml
+SHA1-Digest-Manifest: Y31e9mHBpyxgAdZ7X+KR7vzGy6k=
+
+Name: res/drawable-1280x720/wifi_1.png
+SHA1-Digest-Manifest: pAkn2CVDm5o016H2YqMoLnvoh0c=
+
+Name: res/layout/fragment_network_setting.xml
+SHA1-Digest-Manifest: HsbpYd8bwx64Thgf/Sn6cZbui1U=
+
+Name: res/drawable-1920x1080/wifi_1.png
+SHA1-Digest-Manifest: rFyjkKPfsZdwazMsfysrAgzxon8=
+
+Name: res/drawable-1920x1080/ic_wifi_lock_signal_4_dark.png
+SHA1-Digest-Manifest: UDBeH3hzoLEmJNW6lQ2cnY5LN24=
+
+Name: res/drawable-1920x1080/ic_launcher_settings.png
+SHA1-Digest-Manifest: S2rF17tlykDBIGsngm/kPGc5Vok=
+
+Name: res/drawable-1920x1080/networksystem.png
+SHA1-Digest-Manifest: YpJtUy+Ae7kg6V0hZ0PP2sfztQk=
+
+Name: res/drawable-1280x720/apps.png
+SHA1-Digest-Manifest: cEojjP807SEb1eCZYO4TFbPN+X4=
+
+Name: res/drawable-1280x720/real_hdmi.png
+SHA1-Digest-Manifest: qXYLTGkvKk0h2xxSZEzAYqDwxX4=
+
+Name: res/drawable-1920x1080/wirenetmac.png
+SHA1-Digest-Manifest: 8+0Mfj0aKRtv158Fh9rEwLySICg=
+
+Name: res/drawable-1920x1080/writemethod.png
+SHA1-Digest-Manifest: n4bOgUjKDq9YAGyJxV20Ljcsccc=
+
+Name: res/drawable-1920x1080/connect.png
+SHA1-Digest-Manifest: REiMUgKBIIXPw5cDvEpUG5C9/ps=
+
+Name: res/drawable-1280x720/general.png
+SHA1-Digest-Manifest: ku8agZE24j94quU8b0i+76JZiuw=
+
+Name: res/drawable-1280x720/corevolume.png
+SHA1-Digest-Manifest: N+UKfVX77pRTR9Rv6Asws+g5HC4=
+
+Name: res/drawable-1280x720/source_ypbpr.png
+SHA1-Digest-Manifest: kmfFdxby6iYDDWgtMDPcH22dSoM=
+
+Name: res/drawable-1280x720/joystick.png
+SHA1-Digest-Manifest: eKGICjtir0DK+Imc/QP3LTfqV8Y=
+
+Name: res/drawable-1920x1080/general.png
+SHA1-Digest-Manifest: 3gvW0aUGClZNeXT3xYRtUBfCAoI=
+
+Name: res/drawable-nodpi/background.jpg
+SHA1-Digest-Manifest: gjfL2CPAo6aMDBsxIPMsEnZ1nDI=
+
+Name: res/drawable-1920x1080/wirelessmac.png
+SHA1-Digest-Manifest: fWSINjkHiN5gVscTC2ME3UWMIS4=
+
+Name: res/drawable-1280x720/earphone.png
+SHA1-Digest-Manifest: Phi9NSm1r30XakSL2d8xcKjicjA=
+
+Name: res/drawable-1920x1080/langsetting.png.png
+SHA1-Digest-Manifest: lI+HDxdKWdooWema2cnxOe0rN7s=
+
+Name: res/drawable-1280x720/networkjudge.png
+SHA1-Digest-Manifest: TG2Bu+ur7WyGYo5iIHZiCq9X+t0=
+
+Name: res/drawable-1280x720/langsetting.png
+SHA1-Digest-Manifest: xd2CCSirsW6ODj6cJ+4lrQs3cVs=
+
+Name: res/drawable-1280x720/accountmanage.png
+SHA1-Digest-Manifest: scq7Crs5BEUlj67XpARiLOe+DVs=
+
+Name: res/drawable-1280x720/time.png
+SHA1-Digest-Manifest: fJNKwrEQZCqBPUMYseKc8qBARUc=
+
+Name: res/drawable-1280x720/ramspace.png
+SHA1-Digest-Manifest: AgmgXjENXabDtjj9h08tLO+78nY=
+
+Name: res/drawable-1280x720/lockbright.png
+SHA1-Digest-Manifest: G5JzO5eGLUJmcS4jbwhjWl12O4A=
+
+Name: res/drawable-1920x1080/accountmanage.png
+SHA1-Digest-Manifest: rx/PVTHExIc1LU9GEc/2GXMYaoc=
+
+Name: res/drawable-1920x1080/source_av.png
+SHA1-Digest-Manifest: wh6VlQMS2Fd7dd9Ci4ZS4Jv6Lx4=
+
+Name: res/drawable-1920x1080/real_vga.png
+SHA1-Digest-Manifest: n+GMPPqP8R7WGvd2Ey1H/lgYaGg=
+
+Name: res/drawable-1920x1080/source_vga.png
+SHA1-Digest-Manifest: V7Mstw8hZCQw/4pdCWVZpXNAbg4=
+
+Name: res/drawable/nav_title_line.xml
+SHA1-Digest-Manifest: 9MANVbzwDXGjHaShSSVL5x7j9yk=
+
+Name: res/drawable/i2_selector_bg_button.xml
+SHA1-Digest-Manifest: EIxz/YWNpUzRBb5nfSkwgzTdGII=
+
+Name: res/drawable-1280x720/hdmiversion.png
+SHA1-Digest-Manifest: LMG7dFWQt9IDoPDRDIUue0TEPgg=
+
+Name: res/drawable-1280x720/wirelessnet.png
+SHA1-Digest-Manifest: te+iYofWdX6rmc7GMwK5AdCQJBQ=
+
+Name: res/drawable-1920x1080/source_sv.png
+SHA1-Digest-Manifest: PqK2okVnitFtNrMYFcizJ8nNk/U=
+
+Name: res/drawable-1920x1080/corevolume.png
+SHA1-Digest-Manifest: TPqPuzkuRdVCUEShtp7NrDrqd3g=
+
+Name: res/drawable-1280x720/cpu.png
+SHA1-Digest-Manifest: GcAkgZAGVYSFZavkS0cL6ml3CKE=
+
+Name: res/drawable-1280x720/ic_wifi_lock_signal_4_dark.png
+SHA1-Digest-Manifest: ZgeeJJYhxHqujw0Zdln+64aLJ7k=
+
+Name: res/layout/dialog_layout_waiting.xml
+SHA1-Digest-Manifest: lm+Eh2kduyG3rTSarRTs9q2Kwe0=
+
+Name: res/drawable/line_vertical.xml
+SHA1-Digest-Manifest: ubBBUKeAbDm2Wq8QeBv/j3HT2K4=
+
+Name: res/drawable-1280x720/source_av.png
+SHA1-Digest-Manifest: TlRjGawh7KDIfUBabtIT093EG2Q=
+
+Name: res/drawable-1280x720/ic_wifi_lock_signal_3_dark.png
+SHA1-Digest-Manifest: CvdqCrch4AuKclt5ytT74LlWPAg=
+
+Name: res/drawable-1920x1080/time.png
+SHA1-Digest-Manifest: wEN7SybyhwtAnlx26E6uiyXAiGU=
+
+Name: res/layout/layout_empty_view.xml
+SHA1-Digest-Manifest: ID02ofYF2T4fsg+asehxa98I0/s=
+
+Name: res/drawable-1920x1080/ic_wifi_signal_4_dark.png
+SHA1-Digest-Manifest: G3VXrinmIwl1yWqgoUpF6VdDCpY=
+
+Name: res/drawable-1920x1080/graphicsengine.png
+SHA1-Digest-Manifest: fQigW+GQmpAs5v4huixNL3zU/To=
+
+Name: res/layout/layout_list_item_img_text_text.xml
+SHA1-Digest-Manifest: Qjf0LB8P5Jov+N12VXqMcstzIiY=
+
+Name: res/drawable-1280x720/real_ypbpr.png
+SHA1-Digest-Manifest: ctLdgSG3uhB1SbqeWq7T5o+3mJA=
+
+Name: res/drawable-1280x720/systemrecovery.png
+SHA1-Digest-Manifest: ua4Fyjj1s7aAd+eyxAbEtod3fCU=
+
+Name: res/layout/layout_list_item_text_progress.xml
+SHA1-Digest-Manifest: nUw/9uMYM/VriCTE4rbPTlpG1FA=
+
+Name: res/drawable-1920x1080/paneltype.png
+SHA1-Digest-Manifest: UxneKARavavkA8OEOksXWQK0Z0Q=
+
+Name: res/drawable-1280x720/app_store.png
+SHA1-Digest-Manifest: 7iCWKS8AUVOgAnUrT4CSHYKArkM=
+
+Name: res/drawable-nodpi/i2_bg_v2.9.png
+SHA1-Digest-Manifest: LBgGaa6HF3nZbmp0icOIYs+CxKk=
+
+Name: res/drawable-1280x720/telecontroller.png
+SHA1-Digest-Manifest: ELTRtvb6RGFxH+obPNFd8pfJkgY=
+
+Name: res/drawable-1920x1080/real_dvbc.png
+SHA1-Digest-Manifest: QzOBRS7+Yg8cVMgORT/DGE744CI=
+
+Name: res/layout/dialog_ipaddress_setting_new.xml
+SHA1-Digest-Manifest: jpEUo2XIWbhSkXs4lFzOBrfI5Uo=
+
+Name: res/layout/fragment_wifi.xml
+SHA1-Digest-Manifest: 9DUH8vxJ90OYLzU/tTT3nNEiNYw=
+
+Name: res/drawable-1280x720/ic_wifi_signal_2_dark.png
+SHA1-Digest-Manifest: DozKmdXutJXBeICimRPoodmOM8E=
+
+Name: res/drawable-1280x720/arrow_up.png
+SHA1-Digest-Manifest: 2/7E8CgqUr16Mz7EYOlJna75qVc=
+
+Name: res/layout/fragment_general_setting.xml
+SHA1-Digest-Manifest: n48TOTf56XKH5b3kb/CpwU5pTbo=
+
+Name: res/drawable-1920x1080/wifi_4.png
+SHA1-Digest-Manifest: 2pJBD66xH39Dh7wAgK0JjOTOdFw=
+
+Name: res/layout/fragment_legalinformation.xml
+SHA1-Digest-Manifest: lWprvMBkLOAx65SfLk2Cz7ZYvJM=
+
+Name: res/drawable-1280x720/unlock.png
+SHA1-Digest-Manifest: G3nXwo6KwEbMVPg+oGh/Ur1AZsw=
+
+Name: res/layout/layout_list_item_img_texts_switch.xml
+SHA1-Digest-Manifest: l8rPdNKEjqxw3OCexLxP0UQmfDY=
+
+Name: res/drawable-1920x1080/normal_apahle.9.png
+SHA1-Digest-Manifest: tM/38uhenbx3tKB4vgmqRD5991o=
+
+Name: res/drawable-1920x1080/lockbright.png
+SHA1-Digest-Manifest: V2peaj0FLVbX0yJ03BVnLcjHBMA=
+
+Name: res/drawable-1280x720/paneltype.png
+SHA1-Digest-Manifest: jSXayVbJM4HHLUtGqejW+EcaRCc=
+
+Name: res/drawable-1280x720/ipaddress_inc_vertical.png
+SHA1-Digest-Manifest: TkQFw0EE0jJduRrURL8guz91d0k=
+
+Name: res/layout/layout_list_item_img_texts_spinner.xml
+SHA1-Digest-Manifest: ueql4ei5+3UVyR3SeEv6AMd/8jo=
+
+Name: res/drawable-1280x720/productionmodel.png
+SHA1-Digest-Manifest: UKf1kC/HePewph/VnFkHKQrrpec=
+
+Name: res/drawable-1920x1080/panelresolution.png
+SHA1-Digest-Manifest: yLFacLSjopWCmJPYMTikkU/5rMU=
+
+Name: res/drawable-1920x1080/bluetooth.png
+SHA1-Digest-Manifest: 1zb4rOfq7iFklvR3x7i3vM3cAT8=
+
+Name: res/drawable-1920x1080/source_atv.png
+SHA1-Digest-Manifest: QKAPBGdU5xdf4BYCQ8Ye94Yh6gs=
+
+Name: res/drawable-1920x1080/userprotocol.png
+SHA1-Digest-Manifest: MEjQOoK8XrpSEXqo5JqonVP6r5c=
+
+Name: res/drawable-1280x720/source_sv.png
+SHA1-Digest-Manifest: HzqHRiIxrpKIYqja1TT0xN6sYIQ=
+
+Name: res/drawable-1280x720/mobilephone.png
+SHA1-Digest-Manifest: P8bA1O4Y/dfw/UE+lpcBDHcZqr0=
+
+Name: res/drawable-1280x720/ic_wifi_signal_4_dark.png
+SHA1-Digest-Manifest: 1TC2cs2q+tgY7NcS9+BHFF83L3M=
+
+Name: res/drawable-1920x1080/about.png
+SHA1-Digest-Manifest: 0oTV9YCiWGJF+VY5Q6CVy6EUmio=
+
+Name: res/drawable-1920x1080/wifi_2.png
+SHA1-Digest-Manifest: RN9YO703Ttf3uRfmHldn/75HhAU=
+
+Name: res/layout/fragment_userprotocol.xml
+SHA1-Digest-Manifest: jpMEfYshW3hQjWqAvmdQPHBnAKQ=
+
+Name: res/drawable-1280x720/real_dvbc.png
+SHA1-Digest-Manifest: OMlXBUnL5/9lv+UWSRHMAGa7LN0=
+
+Name: res/drawable-1920x1080/hotspot.png
+SHA1-Digest-Manifest: Xlw8XZ9r4+q1mwyX3DEOxv2D/lk=
+
+Name: res/drawable-1920x1080/ic_wifi_lock_signal_1_dark.png
+SHA1-Digest-Manifest: b+RtPPr3l3uqzr8afs/SQtmnrTI=
+
+Name: res/drawable-1280x720/wifi_3.png
+SHA1-Digest-Manifest: CK9J6OvDRhPHsqOPyGjm8jfyxeU=
+
+Name: res/drawable-1920x1080/netwiremenu.png
+SHA1-Digest-Manifest: vittSOWe9EaxwT7QnsYt00vYuHg=
+
+Name: res/layout/layout_list_item_texts_switch.xml
+SHA1-Digest-Manifest: jAkKws9w2uP1QdI/M0gKvnFZ1NM=
+
+Name: res/layout/dialog_ipaddress_setting.xml
+SHA1-Digest-Manifest: q78saHdsTEEhF+a5zm43KVEX3gU=
+
+Name: res/anim/push_bottom_in.xml
+SHA1-Digest-Manifest: x0ZdiXBLwyAqzuWdIwKAavquQxY=
+
+Name: res/drawable-1280x720/wirenetmac.png
+SHA1-Digest-Manifest: tNyiYhJAjvPKq9GH1ma8F9CFtXA=
+
+Name: res/drawable-nodpi/dlg_bg.9.png
+SHA1-Digest-Manifest: Y8/N7FX7FKN3h2HZXYNFGyFYgX0=
+
+Name: res/drawable-nodpi/dialog_button_focus.9.png
+SHA1-Digest-Manifest: xMnIi4aXZPNIBGDz4/906pVkjMs=
+
+Name: res/drawable-1280x720/source_dtv.png
+SHA1-Digest-Manifest: XKSwSUgSTcXzYWt5GqQLebr6RYM=
+
+Name: res/drawable-1280x720/timezone.png
+SHA1-Digest-Manifest: AffiwkrJxAygmmCQd/THEQEIkXM=
+
+Name: res/layout/layout_list_item_texts_img.xml
+SHA1-Digest-Manifest: 4wh0bU8Seir2nPdcslM4hVT9OCI=
+
+Name: res/drawable-1920x1080/app_store.png
+SHA1-Digest-Manifest: Jip0t+dZQK6ZNVOjEqEYpbm2RrY=
+
+Name: res/drawable-1920x1080/dateformat.png
+SHA1-Digest-Manifest: 9TeydGsoTKIQKNyY7v8MCOK8cVk=
+
+Name: res/layout/layout_hmetrolist_widget.xml
+SHA1-Digest-Manifest: zEF098OQi7A1Qz7O5AquQqYPcHY=
+
+Name: res/drawable-1920x1080/systemrecovery.png
+SHA1-Digest-Manifest: 59HZz6WJOrIJspIzIeb09oUMrjk=
+
+Name: res/drawable/i2_selector_bg_number.xml
+SHA1-Digest-Manifest: U/YB3x5Q2KiYvzsUDBGAsdcNga4=
+
+Name: res/layout/dialog_password_new.xml
+SHA1-Digest-Manifest: 1X4d5LbvJ4spacHeE318p1/gsfg=
+
+Name: assets/NOTICE.html
+SHA1-Digest-Manifest: a1tYp/lDWfMrcmWep0vJ+AwD0CY=
+
+Name: res/drawable-1280x720/normal_apahle.9.png
+SHA1-Digest-Manifest: anMgwrWyqlZKqscGTSqjkSclwTI=
+
+Name: res/drawable-1280x720/systemupgrade.png
+SHA1-Digest-Manifest: ak6bAn1fVem0gtZHO4kqoRi2+aw=
+
+Name: res/layout/fragment_dateformat.xml
+SHA1-Digest-Manifest: STvBRUPne4O67P1eo+cCmjmdv+g=
+
+Name: res/drawable-1920x1080/wirenet.png
+SHA1-Digest-Manifest: heB6UzQ1aoeYmyhRqdovjrgIycg=
+
+Name: res/drawable-nodpi/dialog_button_normal.9.png
+SHA1-Digest-Manifest: d5CwiRtCub5RmGM6OWxt79GMcUk=
+
+Name: res/layout/fragment_account.xml
+SHA1-Digest-Manifest: WzxeP6YEEqfClvJYXBXRyzcNv9c=
+
+Name: res/drawable-1920x1080/app_management.png
+SHA1-Digest-Manifest: F8LFnDO7RXI5bWLmzLrVA76f62Q=
+
+Name: res/drawable-1280x720/source_atv.png
+SHA1-Digest-Manifest: hIN8ymw6PgLAvdVQcDU2rNKFsYw=
+
+Name: res/drawable-1280x720/about.png
+SHA1-Digest-Manifest: otXNmMFA/E8YM8NKsH5VWK6SIpA=
+
+Name: res/drawable-1920x1080/androidversion.png
+SHA1-Digest-Manifest: DF8UvY3ihGV0g0kU1M1PLlhXFGY=
+
+Name: res/drawable-1920x1080/productionmodel.png
+SHA1-Digest-Manifest: AGyDAWjS0Jcm0tkJfQpY2yBW56Y=
+
+Name: res/drawable-1280x720/dateformat.png
+SHA1-Digest-Manifest: WJqEYyE+ixokOspgkppNeI3PYAo=
+
+Name: res/layout/activity_tvsetting_main.xml
+SHA1-Digest-Manifest: ElzHmeqzWvQ2XzqHJWGZoM5tzk8=
+
+Name: assets/userprotocol_zh.txt
+SHA1-Digest-Manifest: jZ7s3yN2ePpDt/7ZkTiw15D/yes=
+
+Name: res/drawable-1280x720/writemethod.png
+SHA1-Digest-Manifest: k87PwQ0n5llHiHt53ea0xbPT8dw=
+
+Name: res/drawable-1280x720/androidversion.png
+SHA1-Digest-Manifest: yYAlS3oqP08d7iqqbxpMoihzzbQ=
+
+Name: res/drawable-nodpi/dialog_button_disable.9.png
+SHA1-Digest-Manifest: 5y/SKMtKvvhjcfnknpY64+QMZAk=
+
+Name: res/drawable-1280x720/real_antenna.png
+SHA1-Digest-Manifest: JVmRLEFJH1sMnzYPQBlo7F49UD8=
+
+Name: res/drawable-1280x720/ipaddress_dec_vertical.png
+SHA1-Digest-Manifest: q/pIziJIrcCCkNplpUWnnbqDbGE=
+
+Name: res/drawable-1280x720/noaccount.png
+SHA1-Digest-Manifest: K6mzaU/IZv9Lgpi3VecDYsvmleo=
+
+Name: res/drawable-1280x720/wirenet.png
+SHA1-Digest-Manifest: 2gUMPa6ccdzJYvByDlsvQeGtiW0=
+
+Name: res/drawable-1920x1080/settings.png
+SHA1-Digest-Manifest: FaoSRq5AeMKBi2QRZJ/pd1PQ8k4=
+
+Name: res/drawable-1280x720/real_svideo.png
+SHA1-Digest-Manifest: 2TSVKyhE6Ew9wdBHj51sNVYVgJk=
+
+Name: res/layout/dialog_edit_time_new.xml
+SHA1-Digest-Manifest: JeuCMLdz7RwSy/P0GuU1dIrxw+g=
+
+Name: res/layout/custome_dialog.xml
+SHA1-Digest-Manifest: Twk0BI0cvQ+w491BAG0GIpimns0=
+
+Name: res/drawable-1280x720/boardversion.png
+SHA1-Digest-Manifest: uX06sDiiOXqE0eI/n8+vOvMfLHQ=
+
+Name: res/drawable-1920x1080/wifi_0.png
+SHA1-Digest-Manifest: BIradnC4grM2Vw3plZkl9ExraG0=
+
+Name: res/drawable-1280x720/wirelessmac.png
+SHA1-Digest-Manifest: Mmw8Q+oMnfnXk6PTkTRZs20LYCU=
+
+Name: res/layout/fragment_ethernet.xml
+SHA1-Digest-Manifest: QMQyKCXy/OpXxm5ti4wjAW/DjVk=
+
+Name: res/drawable/i2_selector_bg_wifi_passworld.xml
+SHA1-Digest-Manifest: tJbVHsILv5FhnRr+5yiiLmAfUgw=
+
+Name: res/drawable-1920x1080/soundsystem.png
+SHA1-Digest-Manifest: Go0XgSi+R3/cipjxfnXq4PVNYU8=
+
+Name: res/drawable-nodpi/focus_border.9.png
+SHA1-Digest-Manifest: MRheUvJjeeKd4ZTiJwGJZSmkkdM=
+
+Name: res/drawable-hdpi/ic_launcher.png
+SHA1-Digest-Manifest: 0oRDYl4wUOm0bMq8eVLJG09zkTg=
+
+Name: res/drawable-1280x720/real_dvbs.png
+SHA1-Digest-Manifest: qbYhFES1YknM7oUrJrXup9oSwGA=
+
+Name: res/drawable-1920x1080/source_tv.png
+SHA1-Digest-Manifest: YIu73/QCcE6Te5oR/LZ/NHcZshA=
+
+Name: res/drawable-1280x720/source.png
+SHA1-Digest-Manifest: f1p2aY3kDwFgAFPSPubDgmX6oVA=
+
+Name: res/drawable-1920x1080/ic_wifi_signal_2_dark.png
+SHA1-Digest-Manifest: QQO/QRayTtMG/dl1FZ656sxJA9Y=
+
+Name: res/xml/country.xml
+SHA1-Digest-Manifest: +8nn0UvAQwozCbFxpjGAQbV+QPA=
+
+Name: res/layout/fragment_bluetooth_setting.xml
+SHA1-Digest-Manifest: LA3h7CStgSQN6+WRPiaiU4CSlw0=
+
+Name: resources.arsc
+SHA1-Digest-Manifest: 7+NDruqTawJ0pfItMRHKsRayEh0=
+
+Name: res/drawable-1280x720/real_av.png
+SHA1-Digest-Manifest: Uwfr5Fvp8p0XZ0uqv5+OsHoiY+k=
+
+Name: res/layout/fragment_wifi_hidden.xml
+SHA1-Digest-Manifest: HIkFjwzGl1/catonJIo+BpMBekU=
+
+Name: res/drawable-1920x1080/unlock.png
+SHA1-Digest-Manifest: lzeT/PJSobvoLf6XIkal0535VlA=
+
+Name: res/anim/activity_close_exit.xml
+SHA1-Digest-Manifest: Tm+aML0RL6KdASX98NflFeKHG+w=
+
+Name: res/drawable-1920x1080/earphone.png
+SHA1-Digest-Manifest: EJahO94CBmNsnd8GQ2MFgc/vIhI=
+
+Name: AndroidManifest.xml
+SHA1-Digest-Manifest: jBZDf4qXzJOQaJDfN4f4aUM2s54=
+
+Name: res/layout/fragment_setting_main.xml
+SHA1-Digest-Manifest: 8LtmI4IYgPCAHVIXaQNpysD4FGY=
+
+Name: res/drawable-1280x720/storagespace.png
+SHA1-Digest-Manifest: ZblsJ0o9SR/wL2wwNNNzy7F7h4c=
+
+Name: res/drawable-1920x1080/boardversion.png
+SHA1-Digest-Manifest: +xQTb/DFgsO30ONtAgtL/3m43sQ=
+
+Name: res/drawable-1920x1080/noaccount.png
+SHA1-Digest-Manifest: bb7NvmIaQB90crYDXoMlER8o43c=
+
+Name: res/drawable-1280x720/empty.png
+SHA1-Digest-Manifest: wNafkKCgNEUPAGPtWdnqWbtXfJM=
+
+Name: res/drawable-1280x720/source_vga.png
+SHA1-Digest-Manifest: 29uMb7kR4M3ITvE0D/qszwzn29U=
+
+Name: res/drawable-1280x720/timeedit.png
+SHA1-Digest-Manifest: e0fY2gxNK3QtYi7NV1f12tVr5QM=
+
+Name: res/anim/push_top_out.xml
+SHA1-Digest-Manifest: UYQktPGbjTm/YjuTDJyypepE6eQ=
+
+Name: res/layout/layout_vmetrolist_widget.xml
+SHA1-Digest-Manifest: sRsmKrGa2n3PXMqM2SUqrnG+teQ=
+
+Name: res/drawable-1920x1080/computer.png
+SHA1-Digest-Manifest: oume26S7g8u7/G7wZs6yEOZP2J8=
+
+Name: res/drawable-1920x1080/gpu.png
+SHA1-Digest-Manifest: VDGMkWSgGH9t6I9vlHvI0BjZ7Jg=
+
+Name: res/drawable-1280x720/browser.png
+SHA1-Digest-Manifest: ADtw9HVNdB3ukoRbm2Qmp0kAEOY=
+
+Name: res/layout/bluetooth_pin_entry.xml
+SHA1-Digest-Manifest: 0KnpCTsy4MA91Vm6Rbgf7wK83Cw=
+
+Name: res/drawable/level_net_status.xml
+SHA1-Digest-Manifest: clGdGPtMdFgOzEKzO0P8U1lCbiY=
+
+Name: res/layout/layout_list_item_text_spinner.xml
+SHA1-Digest-Manifest: hMQCV6RM8PPhTRkua49SKmeSLzk=
+
+Name: res/drawable-1920x1080/joystick.png
+SHA1-Digest-Manifest: nyUxNoburVwxhpz0EtqJ2WpAXP0=
+
+Name: classes.dex
+SHA1-Digest-Manifest: aJ7z+m1ugRUxkCfxH3p+lN9sI3E=
+
+Name: res/drawable-1920x1080/runningmemory.png
+SHA1-Digest-Manifest: JMEvP2z+JrPuipf3rAviRtI/Pa0=
+
+Name: res/layout/fragment_wifisetting.xml
+SHA1-Digest-Manifest: ykVgr4vbRHvDyJM1GQuhZD3aKw8=
+
+Name: res/drawable-1280x720/gpu.png
+SHA1-Digest-Manifest: 2kWnQrKQcUlbTPJ0HzwWspUdkCA=
+
+Name: res/drawable-nodpi/normal_border.9.png
+SHA1-Digest-Manifest: 9eiS0qntCG/8jh6eIhqlB/4z1Xg=
+
+Name: res/drawable-1920x1080/timezone.png
+SHA1-Digest-Manifest: S/y+RIlpi5f3LOTOHnqqX9L5B+c=
+
+Name: res/xml/add_account_settings.xml
+SHA1-Digest-Manifest: wG4Y5TafD65mq5kt+YeUkv45tf4=
+
+Name: res/layout/dialog_password.xml
+SHA1-Digest-Manifest: EuVj5zn++gxAE6lsD8Sb1pagImM=
+
+Name: res/drawable-1920x1080/apps.png
+SHA1-Digest-Manifest: 3A9BCO5lqwJ3nXSR0eG22MmepMQ=
+
+Name: res/drawable/i2_selector_bg_bright.xml
+SHA1-Digest-Manifest: k12qM40vSPk95O0c9o7dXqA5oF8=
+
+Name: res/drawable-xhdpi/ic_launcher.png
+SHA1-Digest-Manifest: HJWVdRCXqdgpLGGDT6Uzb5hkqQE=
+
+Name: res/anim/activity_open_exit.xml
+SHA1-Digest-Manifest: VLZvVi8KC1gQTI3ydbvadhvL/t0=
+
+Name: res/drawable-1280x720/panelresolution.png
+SHA1-Digest-Manifest: NH50lpqZu6W05FwQcL8/jE4KrQI=
+
+Name: res/drawable-1280x720/computer.png
+SHA1-Digest-Manifest: DHDgpbk1jV+KqL2b7Shxd10pkNE=
+
+Name: res/layout/fragment_timezone.xml
+SHA1-Digest-Manifest: jL/85Z0vXw0y8UyyCOsVGw042So=
+
+Name: res/layout/bluetooth_pin_confirm.xml
+SHA1-Digest-Manifest: Zai08exGLJKba6FlgIj4566SOM4=
+
+Name: res/drawable-1280x720/ic_wifi_lock_signal_2_dark.png
+SHA1-Digest-Manifest: AIpG5ADCPf47jWfkdXDD+Ywn4iE=
+
+Name: assets/android_setting_menu_tree.xml
+SHA1-Digest-Manifest: V7fzl9aX6hlWULUk9Rn0MbDCy0M=
+
+Name: res/layout/layout_list_item_text_switch.xml
+SHA1-Digest-Manifest: nywU2QYrYXcoHm7iiAsnpRJ6il8=
+
+Name: res/drawable-1920x1080/source_hdmi.png
+SHA1-Digest-Manifest: 9QUIYKxTyBdHMgTMJ5l7ttaFSKM=
+
+Name: res/drawable-1280x720/netmode.png
+SHA1-Digest-Manifest: oLNYPmPseXQM/uHsInT/iaMasrQ=
+
+Name: res/drawable-1920x1080/systemupgrade.png
+SHA1-Digest-Manifest: H8XUO+7TH4iZj5DXw5S77Jop10M=
+
+Name: assets/userprotocol.txt
+SHA1-Digest-Manifest: GbRepYHSD9O/jxwzf9v2gpbq9Kw=
+
+Name: res/layout/dialog_bluetooth_connect.xml
+SHA1-Digest-Manifest: p2iAro7ZvGFew0WopPG60g48FE0=
+
+Name: res/drawable-1920x1080/source_ypbpr.png
+SHA1-Digest-Manifest: adFt2SUcTXxZ3Gj8sR10uBa7OX0=
+
+Name: res/drawable-1280x720/arrow_down.png
+SHA1-Digest-Manifest: xK+wFYU4OsxLXNdNrD3C/TPAj/w=
+
+Name: res/drawable-1920x1080/hoursetting.png
+SHA1-Digest-Manifest: 6xQMteyIBiVsHp5XvXVyJnHJi3I=
+
+Name: res/drawable-1280x720/ic_wifi_signal_1_dark.png
+SHA1-Digest-Manifest: 4ujXc8k21SJ3Rpv2ooj3bnGHjGA=
+
+Name: res/drawable-1280x720/settings.png
+SHA1-Digest-Manifest: 25xPpB1gj0352vJi6H6zYTOF6Z4=
+
+Name: res/drawable-1280x720/userprotocol.png
+SHA1-Digest-Manifest: 2Xf+IOx7cYcLFWrkEU/h6CPNkSk=
+
+Name: res/drawable-1920x1080/telecontroller.png
+SHA1-Digest-Manifest: kpkhA3aCH0DMx9BFQUaBwRqRO/o=
+
+Name: res/drawable-1280x720/wifi_2.png
+SHA1-Digest-Manifest: BSmecRypJvRlajRnbX2ieFHGq80=
+
+Name: res/drawable-1920x1080/wirelessnet.png
+SHA1-Digest-Manifest: T+jlhbTxOfFstwCf7LB4reohuE0=
+
+Name: res/layout/layout_list_item_text.xml
+SHA1-Digest-Manifest: /RWUkmCExK3QlRiKGO/TcfNTr8s=
+
+Name: res/drawable-1920x1080/source_dtv.png
+SHA1-Digest-Manifest: v3jwxkMBUEzMmhb5AY5PJx123X4=
+
+Name: res/layout/layout_list_item_img_texts_text.xml
+SHA1-Digest-Manifest: kn4D3bnkNI18P27waaAaGtzboD0=
+
+Name: res/layout/dialog_edit_time.xml
+SHA1-Digest-Manifest: r51fDPbFPc8T3kBvCsnp0ndROOc=
+
+Name: res/drawable-1280x720/wifi_0.png
+SHA1-Digest-Manifest: lxYQICHN0obzBAkbu0NwQ8fOn9w=
+
+Name: res/drawable-1280x720/ic_wifi_lock_signal_1_dark.png
+SHA1-Digest-Manifest: cUZf8mswIezYzbEHDrTTrPv9tco=
+
+Name: res/drawable-1920x1080/browser.png
+SHA1-Digest-Manifest: Ee8g3KNpW0GIavVXKRABzq9QbUA=
+
+Name: res/drawable-1920x1080/real_dvbs.png
+SHA1-Digest-Manifest: 7uc2d4M4kRguR+e0R2acbRU0PXg=
+
+Name: res/layout/dialog_upgrade.xml
+SHA1-Digest-Manifest: OkLMHxjRD8oCoWaX5/S+y6QHbHQ=
+
+Name: res/drawable-1280x720/connect.png
+SHA1-Digest-Manifest: EitSoFWDhbxrs/BmFBRJdC3UahI=
+
+Name: res/layout/layout_list_item_text_text.xml
+SHA1-Digest-Manifest: Yf2ngaI7QI9ZY80qUhFRmKpR7ts=
+
+Name: res/drawable-1920x1080/storagespace.png
+SHA1-Digest-Manifest: qNpsHFrSBO967SYdTvYBo+/Piw4=
+
+Name: res/anim/activity_close_enter.xml
+SHA1-Digest-Manifest: AAotJDZP7qMYJaQnjmvyKFByKeA=
+
+Name: res/drawable-1920x1080/real_av.png
+SHA1-Digest-Manifest: kQh516qtAYXMiDr+sANJvobTzCE=
+
+Name: res/drawable-1920x1080/real_svideo.png
+SHA1-Digest-Manifest: 2dEtFUAQvnhHAF/+pigLLXO44gY=
+
+Name: res/layout/fragment_systemcountry.xml
+SHA1-Digest-Manifest: B1Ep6qlR4o/2zHn4ozSAfaL4Rl4=
+
+Name: res/layout/layout_list_item_text_edit_text.xml
+SHA1-Digest-Manifest: 0ECn1n5DuemWvBO6MwQuD7bCTmw=
+
+Name: res/drawable-1280x720/source_hdmi.png
+SHA1-Digest-Manifest: 0ovUOhxPAvXo1EcL+JDxSnriGqI=
+
+Name: res/drawable-1920x1080/media.png
+SHA1-Digest-Manifest: vsXUfpnLRm+oDCC9bym1JrUzMqk=
+
+Name: res/layout/layout_list_item_text_edittext_text.xml
+SHA1-Digest-Manifest: irg4Mav6AbzZavN86NTy3T2TZsc=
+
+Name: res/drawable-1920x1080/real_ypbpr.png
+SHA1-Digest-Manifest: OKhmpERpgsmaejYGA7GvY3G0Lk8=
+
+Name: res/drawable-1920x1080/ic_wifi_signal_3_dark.png
+SHA1-Digest-Manifest: xDbXkYd6ecW6NZzdk5EJF3nmJjI=
+
+Name: res/layout/layout_list_item_img_text_text_img.xml
+SHA1-Digest-Manifest: z0n/eQcr8KknzIGY4VHpltV50NM=
+
+Name: res/drawable-1280x720/netwifimenu.png
+SHA1-Digest-Manifest: 1/vSqQrRc1OitJa14grMSzymHhg=
+
+Name: res/drawable-1280x720/source_tv.png
+SHA1-Digest-Manifest: Jv4ii97QEmg6Rys+yzhRKlsHv/k=
+
+Name: res/anim/push_bottom_out.xml
+SHA1-Digest-Manifest: OZcGj/QObjvuxEWXut97PHmrGho=
+
+Name: res/drawable-1280x720/ic_wifi_signal_3_dark.png
+SHA1-Digest-Manifest: 1RdkfPEOUlqzTZG3PPSnYgPx9/Q=
+
+Name: res/drawable-1920x1080/wifi_3.png
+SHA1-Digest-Manifest: B9NJ6zKZslTAmRrNikS6/+Y4Z5M=
+
+Name: res/layout/add_account_screen.xml
+SHA1-Digest-Manifest: Wo6CYIkqhKH7KPwrnSBdPg3SkQA=
+
+Name: res/drawable-1920x1080/networkjudge.png
+SHA1-Digest-Manifest: f1Gst5I3hX0HLlypmO9rh26TgRk=
+
+Name: res/drawable-1920x1080/empty.png
+SHA1-Digest-Manifest: iMQQpGD7t3HGLf5f23B2Jw9WH5c=
+
+Name: res/drawable-1920x1080/real_antenna.png
+SHA1-Digest-Manifest: B6FiKIdpkvo522jnqD+TrH9AbME=
+
+Name: res/layout/wheel_text_ip_setting.xml
+SHA1-Digest-Manifest: Qk12OjCfyTCL/L2UDv4/UGogwcw=
+
+Name: res/drawable-1920x1080/hdmiversion.png
+SHA1-Digest-Manifest: e/U7WCxzhwfg2CCWuiFB/ptUceQ=
+
+Name: res/layout/fragment_hotspot_setting.xml
+SHA1-Digest-Manifest: zm9105epHFdZRGJiaSZPfVeC8HI=
+
+Name: res/drawable-1920x1080/mobilephone.png
+SHA1-Digest-Manifest: yEebKWcCskShHi0yXOp1ZLRlX8U=
+
+Name: res/drawable-1920x1080/timeauto.png
+SHA1-Digest-Manifest: BM5hjJYkZOeBZ4ncVw0cCNdlTOI=
+
+Name: res/xml/timezones.xml
+SHA1-Digest-Manifest: L6TdH+3ybQJ6+uNl+RaCMnJE1M0=
+
+Name: res/drawable-1280x720/hoursetting.png
+SHA1-Digest-Manifest: lNuZVRz6kEj0MqHqnLkgflDykUs=
+
+Name: res/drawable-1920x1080/real_hdmi.png
+SHA1-Digest-Manifest: Mc7v83QMQ1LcpVjLHmHnt/yiNL0=
+
+Name: res/drawable-1920x1080/netwifimenu.png
+SHA1-Digest-Manifest: gol8tmLLbKImNuJpSFeO6i4WJk8=
+
+Name: res/drawable-1280x720/ic_launcher_settings.png
+SHA1-Digest-Manifest: 6PXYRuV4Tlu+v88QrorPdd4JYqc=
+
+Name: res/drawable-1920x1080/cpu.png
+SHA1-Digest-Manifest: ISBLvSsZtgKn2eX2PR0sHitoU3Y=
+
+Name: res/drawable-1280x720/timeauto.png
+SHA1-Digest-Manifest: U0mRlD+yL/OaPSMdEt9v9jCY/kc=
+
+Name: res/drawable/line_splitter.xml
+SHA1-Digest-Manifest: NvUnx/mITrS63/1e7OMZJjR1i6w=
+
+Name: res/layout/layout_menu_card.xml
+SHA1-Digest-Manifest: v4EwcaGXOYFaD6BF++z4QyAwLfE=
+
+Name: res/anim/push_top_in.xml
+SHA1-Digest-Manifest: 4M86MS4d43d2wmPdS350k+DUhjc=
+
+Name: res/drawable-1280x720/hotspot.png
+SHA1-Digest-Manifest: +7gcT/SKPx6plrxplS6JoKTf16w=
+

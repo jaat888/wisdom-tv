@@ -1,0 +1,27 @@
+#!/system/bin/sh
+
+while [ ! -d "/mnt/sdcard" ]; do
+    sleep 1
+done
+
+DIR=/mnt/sdcard/admin/`date "+%Y-%m-%d-%H-%M-%S"`
+mkdir -p $DIR
+
+busybox cp -fr /cache/admin $DIR
+busybox cp -fr /data/system/dropbox $DIR
+busybox cp -fr /data/tombstones $DIR
+busybox cp -fr /data/anr $DIR
+
+#save console-ramoops
+busybox cp -fr /proc/last_kmsg $DIR
+
+rm -fr /cache/admin
+rm -fr /data/system/dropbox/*
+rm -fr /data/tombstones/*
+rm -fr /data/anr/*
+
+mkdir -p /cache/admin/apps
+mkdir -p /cache/admin/kernel
+
+start logcat_loose
+start klogd_loose

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Root>
+    <!--是否开启调试打印-->
+    <Debug>false</Debug>
+    <!--实物连接图配置：通道RF类型:america(美规)、asia(亚规)-->
+    <RFType>asia</RFType>
+    <!--是否开启Launcher中Input键快捷显示Launcher通道列表功能-->
+    <HotKey InputEnable="true" />
+    <!--Launcher大卡片列表入口配置-->
+    <!--备注：1、name为固定配置项,无需修改。2、package:可自定义应用包名（app_list包名为空，无需修改，vod为在线点播应用入口）。3、activity:指定启动的activity名称-->
+    <AppCovers>
+        <AppCover name="media" package="com.cvte.tv.media" activity="" />
+        <AppCover name="source" package="com.cvt.source" activity="" />
+        <AppCover name="browser" package="com.android.browser" activity="" />
+        <!--<AppCover name="app_store" package="com.android.vending" activity="" />-->
+        <AppCover name="app_management" package="com.cvte.tv.appmanager" activity="" />
+        <AppCover name="app_list" package="" activity="" />
+      <!--  <AppCover name="games" package="com.egame.tv" activity="" />
+        <AppCover name="vod" package="com.starcor.hunan" activity="" />  -->
+    </AppCovers>
+    <!--Launcher小应用图标入口配置 enableLongPress:是否开启长按用户定制图标入口功能。-->
+    <!--备注：1、系统设置和应用管理为默认推荐的应用配置，其他三项入口可由终端用户自定义2、package:为应用包名。3、icon：预留方案配置应用图标路径。4、最多配置5个应用入口。5、activity:指定启动的activity名称-->
+    <AppIcons enableLongPress="true">
+        <AppIcon name="settings" package="com.cvte.tv.androidsetting" activity="" icon="" />
+	</AppIcons>
+    <!--天气组件配置 enable:天气组件开关-->
+    <WeatherKit enable="false">
+        <!--国外天气服务配置-->
+        <Service url="http://icanhazip.com/" ip2citydb="GeoLite2-City.mmdb"
+            def_city="Guangzhou,China" />
+    </WeatherKit>
+    <!--应用列表过滤项配置-->
+    <ApplistFilter>
+        <Filter package="com.android.settings" />
+        <Filter package="com.cvte.tv.androidsetting" />
+        <Filter package="com.google.android.gms" />
+        <Filter package="com.android.inputmethod.latin" />
+        <Filter package="com.android.browser" />
+        <Filter package="com.cvte.tv.appmanager" />
+        <Filter package="com.cvte.tv.media" />
+    </ApplistFilter>
+</Root>

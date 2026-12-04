@@ -1,0 +1,28 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android SignApk)
+SHA1-Digest-Manifest: bqONDwKC/wUB8pi8xHZyfWrVEdQ=
+
+Name: AndroidManifest.xml
+SHA1-Digest-Manifest: jYg47iN+rYTOz5GpEXxcbrp09Pc=
+
+Name: res/mipmap-mdpi/ic_launcher_download.png
+SHA1-Digest-Manifest: Ndf9CC/JUa1stKoK0+TBh5gv9Z8=
+
+Name: res/mipmap-xxxhdpi/ic_launcher_download.png
+SHA1-Digest-Manifest: 8YsHH+rKKTwPn0ZkEKCyQtQJz3I=
+
+Name: res/mipmap-xxhdpi/ic_launcher_download.png
+SHA1-Digest-Manifest: TsjJF0+DQb8Z0DQSbSQx+QMDTuQ=
+
+Name: res/mipmap-hdpi/ic_launcher_download.png
+SHA1-Digest-Manifest: +B1R99PN4FSahHWY810rT7JftUw=
+
+Name: res/mipmap-xhdpi/ic_launcher_download.png
+SHA1-Digest-Manifest: SlQZj+dkyntFPU7wWeI948PKpNQ=
+
+Name: resources.arsc
+SHA1-Digest-Manifest: p6YvIak+rsm70D8IQcLca3X+j1w=
+
+Name: classes.dex
+SHA1-Digest-Manifest: OmhdynTfJfVu9aBNlo5eRICbrLk=
+

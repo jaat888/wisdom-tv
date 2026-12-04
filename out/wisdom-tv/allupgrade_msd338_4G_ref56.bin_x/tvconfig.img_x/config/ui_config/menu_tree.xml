@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+    <Menu id="SectionTV">
+        <Menu id="GridPC">
+            <Menu id="TextPCAutoAdjust" />
+            <Menu id="SeekBarPCHorizontal" />
+            <Menu id="SeekBarPCVertical" />
+            <Menu id="SeekBarPCPhase" />
+            <Menu id="SeekBarPCSampleClock" />
+        </Menu>
+        <!--
+        <Menu id="GridEpg" />
+        <Menu id="GridInputSource" />
+        -->
+        <Menu id="GridPicture">
+            <Menu id="SpinnerPictureMode" />
+            <Menu id="SeekBarPictureContrast" />
+            <Menu id="SeekBarPictureBrightness" />
+            <Menu id="SeekBarPictureColor" />
+            <Menu id="SeekBarPictureSharpness" />
+            <Menu id="SeekBarPictureHue" />
+             <!--<Menu id="SeekBarPictureBacklight" />-->
+            <Menu id="SpinnerPictureNR" />
+            <Menu id="SpinnerPictureColorTemp" />
+            <Menu id="SpinnerScreenAspectRatio" />
+            <Menu id="SpinnerPictureDLC" />
+             <!--<Menu id="SwitchPictureDBC" />-->
+            <Menu id="TextScreen3DSetting" >
+                <Menu id="SpinnerScreen3DGeneral" />
+                <Menu id="SwitchScreen3DLRExchange" />
+                <Menu id="SwitchScreen2DTo3D" />
+                <Menu id="Spinner2DTo3DDepth" />
+                <Menu id="SwitchScreen3DTo2D" />
+            </Menu>
+            <!--
+<Menu id="TextScreenPC" >
+    <Menu id="TextPCAutoAdjust" />
+    <Menu id="SeekBarPCHorizontal" />
+    <Menu id="SeekBarPCVertical" />
+    <Menu id="SeekBarPCPhase" />
+    <Menu id="SeekBarPCSampleClock" />
+</Menu>
+-->
+        </Menu>
+        <Menu id="GridSound">
+            <Menu id="SpinnerSoundMode" />
+            <Menu id="SeekBarSoundBass" />
+            <Menu id="SeekBarSoundTreble" />
+            <Menu id="TextSoundEQSetting" />
+            <!--<Menu id="GroupSoundEQBand" />-->
+            <Menu id="SeekBarSoundBalance" />
+            <Menu id="SwitchSoundAVL" />
+            <Menu id="SpinnerSoundSPDIF" />
+            <!--
+            <Menu id="SeekBarSoundSPDIFDelay" />
+            -->
+            <Menu id="SwitchSoundSurround" />
+            <Menu id="SwitchSystemAudioOnly" />
+        </Menu>
+        <Menu id="GridChannel">
+            <Menu id="SpinnerChannelAntennaType" />
+            <Menu id="TextSystemAutoTune" />
+            <Menu id="TextSystemAtvManualTuning" />
+            <Menu id="TextSystemDtvManualTuning" />
+            <Menu id="GroupTextManualScan" />
+            <Menu id="TextSystemChannelEdit" />
+            <Menu id="TextDtvPreference">
+                <Menu id="SwitchDTVHearingImpaired" />
+                <Menu id="SwitchSoundADSwitch" />
+                <Menu id="TextDtvAudioPreferenceLanguage">
+                    <Menu id="SpinnerAudioPreferenceLanguage" />
+                    <Menu id="GroupRadioButtonAudioPreferenceLanguage" />
+                </Menu>
+                <Menu id="TextDtvSubtitlePreferenceLanguage">
+                    <Menu id="SpinnerSubtitlePreferenceLanguage" />
+                    <Menu id="GroupRadioButtonSubtitlePreferenceLanguage" />
+                </Menu>
+            </Menu>
+			<!--<Menu id="TextSystemEpg" /> -->
+			<Menu id="TextDtvCiInformation" />
+        </Menu>
+        <Menu id="GridLock">
+            <Menu id="SwitchSystemLock" />
+            <!--<Menu id="SwitchKeypadLock" />-->
+            <!--<Menu id="TextLockInputsource">
+                <Menu id="GroupCheckBoxLockInputSource" />
+            </Menu>-->
+            <Menu id="TextSystemChangePassword" />
+            <Menu id="SpinnerSystemParentGuidance" />
+        </Menu>
+        <Menu id="GridTimer">
+            <!--时间同步方式由ANDROID SYSTEM SETTGINS 里设置-->
+            <!--<Menu id="SpinnerSystemTimeSyncMode" />-->
+            <!--时间由ANDROID SYSTEM SETTGINS 里设置-->
+            <!--<Menu id="TextSystemTimeSetting"/>-->
+            <!-- <Menu id="TextSystemDateTimeSettings"/> -->
+            <Menu id="SpinnerSystemOSDTimer" />
+            <Menu id="SpinnerSystemSleepTimer" />
+            <!-- <Menu id="SpinnerSystemAutoStandbyTimer" /> -->
+            <!-- <Menu id="TextSystemOnTimer">
+                <Menu id="SpinnerOnTimerHourSetting" />
+                <Menu id="SpinnerOnTimerMinuteSetting" />
+                <Menu id="GroupCheckBoxOnTimeWeekDay" />
+            </Menu> -->
+            <!-- <Menu id="TextSystemOffTimer">
+                <Menu id="SpinnerOffTimerHourSetting" />
+                <Menu id="SpinnerOffTimerMinuteSetting" />
+                <Menu id="GroupCheckBoxOffTimeWeekDay" />
+            </Menu> -->
+            <!--时区由ANDROID SYSTEM SETTGINS 里设置-->
+            <!--<Menu id="SpinnerSystemTimeZone" />-->
+        </Menu>
+      <!--  <Menu id="Grid3D">
+            <Menu id="SpinnerScreen3DGeneral" />
+            <Menu id="SwitchScreen3DLRExchange" />
+            <Menu id="SwitchScreen2DTo3D" />
+            <Menu id="Spinner2DTo3DDepth" />
+            <Menu id="SwitchScreen3DTo2D" />
+        </Menu>-->
+        <Menu id="GridSetting">
+            <Menu id="SpinnerSystemOSDLanguage" />
+            <Menu id="SwitchScreenBlueScreen" />
+			<!-- <Menu id="TextPvrSetting">
+                <Menu id="TextPvrUsbSelector" />
+                <Menu id="TextRecordList" />
+                <Menu id="TextPvrRecord" />
+            </Menu>-->
+            <Menu id="SpinnerTeletextCharset" />
+            <!--<Menu id="TextSystemFTI" />
+            <Menu id="TextSystemWifiSettings"/>
+            <Menu id="TextSystemWirelessSettings"/>-->
+            <Menu id="TextScreenCEC">
+                <Menu id="SwitchSystemCEC" />
+                <Menu id="SwitchSystemCECMasterPowerCtr" />
+                <Menu id="SwitchSystemCECSlavePowerCtr" />
+                <Menu id="SwitchSoundARC" />
+                <Menu id="TextSystemCECSlaveDevices">
+                    <Menu id="GroupTextCECSlaveDevices" />
+                </Menu>
+                <Menu id="TextSystemCECDeviceMenu" />
+            </Menu>
+            <!-- <Menu id="TextSystemSoftwareInfo" /> -->
+            <Menu id="SpinnerEnvironmentMode" />
+            <Menu id="TextSystemUserReset" />
+            <!--<Menu id="TextSystemAndroidReset" />-->
+
+            <!-- hotel mode ui need enable CVT_EN_HOTEL_MODE_NEW & use password 4711 to enter -->
+            <Menu id="TextHotelMode">
+                <Menu id="HotelSwitchHotelMode" />
+                <Menu id="HotelSwitchKeypadLock" />
+                <Menu id="HotelSwitchChannelLock" />
+                <Menu id="HotelTextSourceLock" >
+                    <Menu id="HotelGroupRadioSourceLock" />
+                </Menu>
+                <Menu id="HotelSwitchDefaultSource" />
+                <Menu id="HotelModeSpinnerDefaultSource" />
+                <Menu id="HotelTextDefaultChannel">
+                    <Menu id="HotelSwitchDefaultChannel" />
+                    <Menu id="HotelGroupRadioDefaultChannel"/>
+                </Menu>
+                <Menu id="HotelSeekBarMaxVol" />
+                <Menu id="HotelSwitchPowerOnVol" />
+                <Menu id="HotelSeekBarPowerOnVol" />
+                <Menu id="HotelTextExport" />
+                <Menu id="HotelTextImport" />
+                <!-- <Menu id="SpinnerPowerMode" /> -->
+                <Mnue id="HotelTextReset" />
+                <Mnue id="HotelTextChangePassword" />
+            </Menu>
+
+        </Menu>
+    </Menu>
+</configuration>

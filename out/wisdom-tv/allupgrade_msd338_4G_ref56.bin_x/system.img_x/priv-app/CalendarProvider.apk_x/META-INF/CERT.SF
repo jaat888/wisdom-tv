@@ -1,0 +1,25 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android SignApk)
+SHA1-Digest-Manifest: HuO1FUfyV287FtuClkWSKEYUfvU=
+
+Name: res/drawable-hdpi/app_icon.png
+SHA1-Digest-Manifest: mhw4tA7EBojOzSte1tSYddIvHmQ=
+
+Name: AndroidManifest.xml
+SHA1-Digest-Manifest: oUXPVpol527YbnFBIbnSa4cv2Os=
+
+Name: res/layout/dialog_activity.xml
+SHA1-Digest-Manifest: RztU3C1pTySo3e7X3fLzcMCCDfA=
+
+Name: res/drawable-xhdpi/app_icon.png
+SHA1-Digest-Manifest: uZnpQg0lq1DHFywu4C4Ae7kZQrM=
+
+Name: resources.arsc
+SHA1-Digest-Manifest: eCaybOZj/uPLV3tO184f3UoCTao=
+
+Name: classes.dex
+SHA1-Digest-Manifest: c7ZnWL8+kL3pIF3wyDkq7ftxKus=
+
+Name: res/xml/syncadapter.xml
+SHA1-Digest-Manifest: E3Wn4prhMQkoKBubzJ7m7EWgsos=
+

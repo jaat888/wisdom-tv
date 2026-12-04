@@ -1,0 +1,12 @@
+Manifest-Version: 1.0
+Created-By: 1.6.0_45 (Sun Microsystems Inc.)
+
+Name: AndroidManifest.xml
+SHA1-Digest: kM/AChvCI2eqmUyhUtNw7Li/tYg=
+
+Name: resources.arsc
+SHA1-Digest: lboaYyM6EfhjiEAtpYWeyTvhPM8=
+
+Name: classes.dex
+SHA1-Digest: PjIoGcqQzGwmzp713Wle78QGCog=
+

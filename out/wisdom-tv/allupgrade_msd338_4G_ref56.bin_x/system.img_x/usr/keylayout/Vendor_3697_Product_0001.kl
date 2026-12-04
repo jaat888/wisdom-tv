@@ -1,0 +1,112 @@
+# Copyright (C) 2010 The Android Open Source Project
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#      http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
+#
+# MStar Smart TV IR Receiver.
+#
+
+key 116     POWER                   WAKE
+key 11      0
+key 2       1
+key 3       2
+key 4       3
+key 5       4
+key 6       5
+key 7       6
+key 8       7
+key 9       8
+key 10      9
+key 398     PROG_RED
+key 399     PROG_GREEN
+key 400     PROG_YELLOW
+key 401     PROG_BLUE
+key 103     DPAD_UP
+key 108     DPAD_DOWN
+key 105     DPAD_LEFT
+key 106     DPAD_RIGHT
+key 28      DPAD_CENTER
+key 402     CHANNEL_UP              WAKE_DROPPED
+key 403     CHANNEL_DOWN            WAKE_DROPPED
+key 115     VOLUME_UP               WAKE_DROPPED
+key 114     VOLUME_DOWN             WAKE_DROPPED
+key 104     PAGE_UP
+key 109     PAGE_DOWN
+key 102     HOME                    WAKE_DROPPED
+key 139     MENU                    WAKE_DROPPED
+key 158     BACK
+key 113     VOLUME_MUTE
+key 167     DVR
+key 138     GUIDE
+key 358     INFO
+key 82      WINDOW
+key 79      TV_INPUT
+key 164     MEDIA_PLAY_PAUSE
+key 128     MEDIA_STOP
+key 168     MEDIA_REWIND
+key 208     MEDIA_FAST_FORWARD
+key 412     MEDIA_PREVIOUS
+key 407     MEDIA_NEXT
+key 207     MEDIA_PLAY
+key 119     MEDIA_PAUSE
+
+# Common extended
+key 392     SOUND_MODE
+key 212     PICTURE_MODE
+key 372     ASPECT_RATIO
+key 363     CHANNEL_RETURN
+key 142     SLEEP
+key 364     FAVORITE
+key 452     FAVORITE_PLUS
+key 453     FAVORITE_DOWN
+key 365     EPG
+key 395     LIST
+key 370     SUBTITLE
+key 466     MTS
+key 467     FREEZE
+key 469     CC
+key 470     TV_SETTING
+key 471     SCREENSHOT
+key 356     TV_POWER
+key 818     PC_AUTO
+key 375     SCREENSHOT
+
+key 539     TTX
+key 540     TTX_INDEX
+key 542     TTX_HOLD
+key 543     TTX_REVEAL
+key 544     TTX_SUBPAGE
+key 545     TTX_SIZE
+
+key 560     CHANNEL_LIST
+
+key 768     SOURCE_ATV
+key 769     SOURCE_DTV
+key 770     SOURCE_VGA
+key 772     SOURCE_AV
+key 773     SOURCE_YPBPR
+key 774     SOURCE_HDMI
+
+key 820	    MEDIA_AUDIO_TRACK
+key 1052    ESHARE
+
+# Mstar extended
+key 59      MSTAR_BALANCE
+key 60      MSTAR_INDEX
+key 61      MSTAR_HOLD
+key 62      MSTAR_UPDATE
+key 63      MSTAR_REVEAL
+key 64      MSTAR_SUBCODE
+key 65      MSTAR_SIZE
+key 66      MSTAR_CLOCK
+key 553     TTX_EXIT

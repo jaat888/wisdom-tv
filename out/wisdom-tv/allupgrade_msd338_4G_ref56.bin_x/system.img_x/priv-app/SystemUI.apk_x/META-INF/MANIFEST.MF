@@ -1,0 +1,1701 @@
+Manifest-Version: 1.0
+Created-By: 1.6.0_45 (Sun Microsystems Inc.)
+
+Name: res/drawable-hdpi/ic_notify_clear_normal.png
+SHA1-Digest: 4A7SJF+uTB8koyvU3rCQY5KcoEs=
+
+Name: res/drawable-ldrtl-hdpi/stat_sys_signal_3_fully.png
+SHA1-Digest: BcKTowymNp1J+EMEMmjZS7EGMCY=
+
+Name: res/drawable-hdpi/stat_sys_signal_3_fully.png
+SHA1-Digest: ILYjiZCLpyq0EW3iTQg8JzilUUE=
+
+Name: res/drawable-hdpi/pop1_btn_sel.png
+SHA1-Digest: 2hkip3xz8Q3YhNH/8MELqeEN0Ro=
+
+Name: res/drawable-ldrtl-xhdpi/ic_qs_signal_4g.png
+SHA1-Digest: ULio8g5o9bXHnbKoiG2DkGHGm2c=
+
+Name: res/layout/usb_myfun.xml
+SHA1-Digest: X1mGyx9wR1xt1YGGFE7tVNOmSf8=
+
+Name: res/drawable-sw600dp-hdpi/ic_sysbar_lights_out_dot_large.png
+SHA1-Digest: EuzunayIyRs6rTke7eTXXQtoY+U=
+
+Name: res/drawable/system_bar_ticker_background.xml
+SHA1-Digest: NrVxOkKuGhTHbp8KXNFC6+HZjMc=
+
+Name: res/drawable-hdpi/stat_sys_signal_flightmode.png
+SHA1-Digest: gBVT0c/3ghM4YQJ9/ierqScFGpI=
+
+Name: res/drawable-xhdpi/ic_qs_signal_3g.png
+SHA1-Digest: ZROR81V51gui9v9kRuVnDvYRFzM=
+
+Name: res/drawable-xhdpi/stat_sys_data_fully_connected_h.png
+SHA1-Digest: 3IO/PG0UmydPseVKMVwnPkW8I1E=
+
+Name: res/drawable-hdpi/ic_qs_wifi_1.png
+SHA1-Digest: 34l6OghVcQeyq1HHKqF/r/UD6MA=
+
+Name: res/layout/status_bar_recent_item.xml
+SHA1-Digest: NSwWaTGpiXjNI1qkBzDBUhCfsZg=
+
+Name: res/drawable-xhdpi/ic_sysbar_recent.png
+SHA1-Digest: O+SkJwTyIausySGCn86Q3AfdTxM=
+
+Name: res/drawable-ldrtl-hdpi/stat_sys_signal_0.png
+SHA1-Digest: ZhUw45dAeSrj8e2opx7C2ONhHrM=
+
+Name: res/anim/lights_out_in.xml
+SHA1-Digest: kgBYhJnP5HGtC7p3mh0aKD/ThCY=
+
+Name: res/drawable/ic_qs_cast_connecting.xml
+SHA1-Digest: PjFVtnQ6IC6TvoVmz9f79O91AHc=
+
+Name: res/drawable-hdpi/ic_qs_signal_2.png
+SHA1-Digest: NWhiDhat/MW77MuXkCbaqYM92MM=
+
+Name: res/anim/notification_dnd_off.xml
+SHA1-Digest: ABIr1GHPXIfv/agbzbmOjz1nKD8=
+
+Name: res/drawable-hdpi/stat_sys_wifi_signal_0.png
+SHA1-Digest: uRzVoJtkFE0TJud66rLBZmV3zdQ=
+
+Name: res/drawable-hdpi/stat_sys_wifi_signal_3_fully.png
+SHA1-Digest: otsQIKVTRQ7GGAtmoyns0oy6lu0=
+
+Name: res/drawable-hdpi/ic_qs_cast_connecting_1.png
+SHA1-Digest: WLYwL5F0TqtTcc30ypPtR//4t/I=
+
+Name: res/drawable-xhdpi/ic_qs_signal_full_lte.png
+SHA1-Digest: SWJ4n5WKQfGdK+z9oJTDd1tvbVA=
+
+Name: res/drawable-ldrtl-xhdpi/ic_notify_quicksettings_normal.png
+SHA1-Digest: pnUqvnSVBLt5x/lyaBkoewYyW8o=
+
+Name: res/drawable/recents_thumbnail_no_press.xml
+SHA1-Digest: xOLCRcQj6PHT4KjrQwot4S2dPJA=
+
+Name: res/drawable-ldrtl-xhdpi/ic_qs_signal_full_1x.png
+SHA1-Digest: 7+rF9LBFZs9mvHOW72JO+2anhTU=
+
+Name: res/drawable-xhdpi/stat_sys_wifi_signal_4_fully.png
+SHA1-Digest: v48sfz+7jNzCKqX5FhZR3Pds5f4=
+
+Name: res/drawable-xhdpi/notification_panel_bg.9.png
+SHA1-Digest: 3lFjAXNJcFHKCfdu8MwLqeeKqeA=
+
+Name: res/drawable-hdpi/stat_sys_network_off.png
+SHA1-Digest: GL2AtS7f3oKNvVfokhpyGJfrfsw=
+
+Name: res/drawable-xhdpi/ic_qs_usb_device.png
+SHA1-Digest: niWHlcx0pMIDn1IPkXORKdtKgL4=
+
+Name: res/drawable/qs_tile_background.xml
+SHA1-Digest: h08IGuJgAnA9qMEPu+t2cUO7BfI=
+
+Name: res/mipmap-mdpi/ic_launcher_dreams.png
+SHA1-Digest: DEvCNLHdGTcb+5JrjxTldkenZZw=
+
+Name: res/drawable-ldrtl-hdpi/stat_sys_data_fully_connected_roam.png
+SHA1-Digest: c9b5VI0j6yZ030PUFTtPAnlJRZI=
+
+Name: res/layout/system_bar_ticker_panel.xml
+SHA1-Digest: q9RX7uVa5DQTcROusGZ7S7J7ziM=
+
+Name: res/layout/status_bar_search_panel.xml
+SHA1-Digest: dFO848+cUE3K5xvDCONGXrHzKnc=
+
+Name: res/drawable-hdpi/ic_qs_cast_connecting_2.png
+SHA1-Digest: B8UitcvwxPkQnIULWrOiyoExgww=
+
+Name: res/drawable-ldrtl-hdpi/ic_qs_airplane_off.png
+SHA1-Digest: aN3o4wSj+acQj5yHLXa8Uqi6OsY=
+
+Name: res/drawable-xhdpi/ic_sysbar_recent_land.png
+SHA1-Digest: Ep6G4KovKJ1GPYe2l/2Pzl/F/QA=
+
+Name: res/drawable-hdpi/stat_sys_wifi_signal_2_fully.png
+SHA1-Digest: 8qvtVlBxkY3SrA6Tw6WCLy+42tY=
+
+Name: res/drawable-ldrtl-hdpi/ic_qs_signal_lte.png
+SHA1-Digest: WN2xKN/vUxJKFYFSuK/F7EKUMPI=
+
+Name: res/drawable-ldrtl-hdpi/ic_qs_signal_r.png
+SHA1-Digest: JnPfB9LPFpiz6KNS84pU8poZnWE=
+
+Name: res/drawable-ldrtl-xhdpi/ic_notify_open_normal.png
+SHA1-Digest: 2cVrkZ6sndMJpkmz8fOXyaljp8o=
+
+Name: res/drawable-ldrtl-hdpi/stat_sys_ringer_vibrate.png
+SHA1-Digest: q+kgj+t26KSquYYXpC/1ke90T9Q=
+
+Name: res/drawable-ldrtl-xhdpi/ic_qs_signal_full_h.png
+SHA1-Digest: mRuIo5ziT7MWOroSNZQ2uCaZQ2I=
+
+Name: res/drawable-sw600dp-hdpi/ic_sysbar_home_land.png
+SHA1-Digest: 3Gq/3Y9L5UBmrUEhGr9+jkWtMUk=
+
+Name: res/layout-land/status_bar_search_panel.xml
+SHA1-Digest: Z65UF/GXeJKwIeiyqncNQUGqXE0=
+
+Name: res/drawable-hdpi/ic_qs_signal_full_lte.png
+SHA1-Digest: REwHLGURkVDRIbLm8nNNkIkeECo=
+
+Name: res/drawable-hdpi/ic_qs_signal_full_3.png
+SHA1-Digest: +iTCByZMRGHKyWNh39uiAvG7+XA=
+
+Name: res/drawable-ldrtl-hdpi/ic_sysbar_recent.png
+SHA1-Digest: p+6uyLV2KfRPz+SWEnKs6gAFc/0=
+
+Name: res/drawable-xhdpi/stat_sys_data_fully_connected_g.png
+SHA1-Digest: fjcZCY0OhxcgWoCegz2ml9Ov+Vk=
+
+Name: res/drawable-nodpi/dessert_kitkat.png
+SHA1-Digest: HeKGu5N/cmt4D4GAlLS69mhKufA=
+
+Name: res/drawable-xhdpi/ic_qs_location_on.png
+SHA1-Digest: BCTRrd4NwFQZBRrrRA8Ttu38Fi8=
+
+Name: res/drawable-hdpi/icon_usb_pop.png
+SHA1-Digest: GWOkG3ruCjOAwhX863J67qxq3Ak=
+
+Name: res/drawable-ldrtl-xhdpi/ic_qs_signal_full_lte.png
+SHA1-Digest: NFrty6vf/ORiCbfLVbwpeIAcpBw=
+
+Name: res/drawable-hdpi/stat_sys_device_access_location_found.png
+SHA1-Digest: 7gC9P4zovn7w8lXqKhx2TBeCUU0=
+
+Name: res/drawable-ldrtl-hdpi/ic_notify_quicksettings_normal.png
+SHA1-Digest: 6dvPSmpa9e+VDwdTHjnpOf91mcE=
+
+Name: res/drawable-xhdpi/ic_qs_signal_full_4.png
+SHA1-Digest: hzDTPQAcvDbO9CQ877r129evrP8=
+
+Name: res/drawable-xhdpi/ic_qs_signal_full_3g.png
+SHA1-Digest: 7OsOcN2FVfnrJyeqYeygPfKpfdw=
+
+Name: res/drawable-hdpi/ic_qs_signal_1x.png
+SHA1-Digest: w4QZb5lI9LMsJP32pUuVUmjO9Ms=
+
+Name: res/drawable-hdpi/ic_sysbar_camera.png
+SHA1-Digest: jIzX+haY8bvXAHykM55fpgCss5k=
+
+Name: res/drawable-ldrtl-xhdpi/stat_sys_data_fully_connected_4g.png
+SHA1-Digest: gSPMS0pfcYFQALI7RdolrnNwCfQ=
+
+Name: res/layout-land/status_bar_recent_item.xml
+SHA1-Digest: 1JABBYg6xRf8LLTdLGweB8xV0Ko=
+
+Name: res/drawable-hdpi/ic_qs_wifi_out.png
+SHA1-Digest: zE4bkYJUV8+PAtxn/j27/Mejst0=
+
+Name: res/drawable-ldrtl-hdpi/ic_sysbar_back_land.png
+SHA1-Digest: phdQyCL9O5Pd2KiPvWpKGZ49sQA=
+
+Name: res/drawable-ldrtl-xhdpi/ic_qs_signal_in.png
+SHA1-Digest: CYbxg9n00UiGfrpFu6FAfSTZXwU=
+
+Name: res/drawable-ldrtl-hdpi/stat_sys_data_fully_connected_3g.png
+SHA1-Digest: sD6SnuqV7JFJe76Op3CIJtId/10=
+
+Name: res/drawable-sw600dp-hdpi/ic_sysbar_highlight.png
+SHA1-Digest: Rcvq8usrlXB4KIrsLPEc552+YvQ=
+
+Name: res/drawable-xhdpi/stat_sys_signal_4_fully.png
+SHA1-Digest: KS12UWzA/38DDG9b7refIITCScI=
+
+Name: res/anim/system_out.xml
+SHA1-Digest: x60C7ofL7bc4Y7hxb4caKXyM36w=
+
+Name: res/drawable-ldrtl-hdpi/ic_qs_signal_g.png
+SHA1-Digest: Sx2TiJ1ZpmpgB/WN/Z4JG2/HacY=
+
+Name: res/drawable-ldrtl-hdpi/ic_qs_signal_full_0.png
+SHA1-Digest: w4gwnhAPszVDl6M+4hSYE8jttQ8=
+
+Name: res/drawable-hdpi/ic_sysbar_home_land.png
+SHA1-Digest: vAceJfelad79GYm4m8P7gWWvEYM=
+
+Name: res/drawable-hdpi/ic_qs_signal_h.png
+SHA1-Digest: 6+n7eSX+/zzJgyNz0obUadaGdkM=
+
+Name: res/drawable-ldrtl-xhdpi/stat_sys_signal_0.png
+SHA1-Digest: YxjGjwEHlA+o+waJ4r6A2o1pA60=
+
+Name: res/drawable-hdpi/ic_qs_wifi_no_network.png
+SHA1-Digest: 6ZR3IlYlbd1HrUPn9HXA4gRfIyA=
+
+Name: res/drawable-xhdpi/ic_qs_signal_4.png
+SHA1-Digest: bv7NaBD+cpqCWeEJwXN5ZXviSMg=
+
+Name: res/drawable-nodpi/dessert_jandycane.png
+SHA1-Digest: lRQIWU4cHwz3Zc6EYmVRN/NLxFA=
+
+Name: res/drawable-xhdpi/stat_sys_signal_0.png
+SHA1-Digest: T6wlMli5h/zBEG1KXqwgoqoD0IQ=
+
+Name: res/drawable-ldrtl-hdpi/ic_qs_default_user.png
+SHA1-Digest: yWc3iS+A3O6wnlpO2CmUN5sGfX0=
+
+Name: res/drawable-ldrtl-xhdpi/ic_qs_signal_r.png
+SHA1-Digest: tlxa/6D3cKq8ryJs7PKzYP0CKkg=
+
+Name: res/drawable-hdpi/stat_sys_pppoe_on.png
+SHA1-Digest: vJWnN812dI0pNmLWIXcWr1Hhlic=
+
+Name: res/drawable-xhdpi/ic_qs_signal_3.png
+SHA1-Digest: s2HXpOx+uFwrZ5E4qcAT8Qo22cQ=
+
+Name: res/drawable-hdpi/ic_qs_signal_4.png
+SHA1-Digest: i3f0LgfKAlRDPal+gFQVK+93uno=
+
+Name: res/anim/recents_return_to_launcher_exit.xml
+SHA1-Digest: m9JhFkhcddnvSM9QhATpExGMP1E=
+
+Name: res/drawable-ldrtl-xhdpi/ic_sysbar_recent_land.png
+SHA1-Digest: AKA+KRKQUcEt4JvGDniH31jKB98=
+
+Name: res/drawable-xhdpi/stat_sys_wifi_signal_null.png
+SHA1-Digest: v4z+RQzRapV565ARCDwX9a85D5I=
+
+Name: res/anim/notification_icons_in.xml
+SHA1-Digest: ya/8qtd3gO26tg0I1A4r6rEyJr8=
+
+Name: res/drawable-ldrtl-xhdpi/stat_sys_data_fully_connected_e.png
+SHA1-Digest: AszSpUlN9UQTMopa8j8hNOVOjHI=
+
+Name: res/drawable-xhdpi/stat_sys_wifi_signal_3_fully.png
+SHA1-Digest: 1Ka9kr6YY9xFCP/Ud/6Ay7/v9Pw=
+
+Name: res/drawable-ldrtl-xhdpi/ic_sysbar_back.png
+SHA1-Digest: 0ks5Gb4mf2TB0SU0erYE95Ex7cs=
+
+Name: res/drawable-hdpi/ic_sysbar_lights_out_dot_small.png
+SHA1-Digest: goWUwIwKngazCVwrJOsqiocEfmw=
+
+Name: res/drawable-sw600dp-xhdpi/ic_sysbar_recent.png
+SHA1-Digest: o1nqdZJzi4KaLE6HFkYeKnLT0SI=
+
+Name: res/drawable-ldrtl-hdpi/ic_qs_signal_full_2.png
+SHA1-Digest: yNlppt5RGisPJA/fi8ASXVF0pHM=
+
+Name: res/drawable-xhdpi/ic_notify_quicksettings_normal.png
+SHA1-Digest: izwVIXKVInEzYg2kbXDBn1/qBkA=
+
+Name: res/drawable/status_bar_close.xml
+SHA1-Digest: 5+uduK9+cU4nAIKtuL6odNdlkiw=
+
+Name: res/drawable-nodpi/dessert_honeycomb.png
+SHA1-Digest: +IHQX5zVSDhl/3uRxcm8j8M6tgs=
+
+Name: res/drawable-hdpi/ic_qs_signal_no_network.png
+SHA1-Digest: LP7zP7KiH+hkhzxXdB40otx2yyw=
+
+Name: res/anim/system_in.xml
+SHA1-Digest: ya/8qtd3gO26tg0I1A4r6rEyJr8=
+
+Name: res/drawable-hdpi/ic_qs_signal_out.png
+SHA1-Digest: zE4bkYJUV8+PAtxn/j27/Mejst0=
+
+Name: res/drawable-xhdpi/battery_low_battery.png
+SHA1-Digest: Ip73KjNdI2cDbY3KokY6Jrz+4CE=
+
+Name: res/drawable-sw600dp-xhdpi/ic_sysbar_highlight.png
+SHA1-Digest: GpFLgu+NypL4Vp8qYInCyyNa8oE=
+
+Name: res/drawable-xhdpi/ic_qs_location_off.png
+SHA1-Digest: zbI3CYFDY2PfZ+RYu4riD2XmuCw=
+
+Name: res/drawable-hdpi/ic_qs_wifi_full_2.png
+SHA1-Digest: W6FQM0iTrGlss/oAe1mCnCkV3hE=
+
+Name: res/layout/system_bar.xml
+SHA1-Digest: m1zz8vy7UTIZYIvN+vaOcMCwMK0=
+
+Name: res/drawable-xhdpi/screenshot_panel.9.png
+SHA1-Digest: Gl88WDkZx3DkgIc+YW4YEa/AwlM=
+
+Name: res/drawable-hdpi/ic_qs_wifi_full_4.png
+SHA1-Digest: rg116vm1oD8oO/oQzY56bcvNCaI=
+
+Name: res/drawable-hdpi/stat_sys_signal_0.png
+SHA1-Digest: rBsQqAnf4FcCJFrpcRrMPuifDqU=
+
+Name: res/drawable-xhdpi/ic_qs_signal_full_r.png
+SHA1-Digest: kFiHC4ihNUGEslTYbnWICZQIQE0=
+
+Name: res/drawable-ldrtl-xhdpi/stat_sys_signal_2_fully.png
+SHA1-Digest: shcSGMbK/LS/HXt8tPncdHYqPKY=
+
+Name: res/drawable-sw600dp-hdpi/ic_sysbar_highlight_land.png
+SHA1-Digest: IT5fqRlGwjb4c+7pqMH53XxeDsg=
+
+Name: res/drawable-xhdpi/ic_sysbar_camera.png
+SHA1-Digest: NDMskMlE/5FPg1uNKmlikZZovDU=
+
+Name: res/drawable-xhdpi/ic_qs_signal_h.png
+SHA1-Digest: JuvKoaIP/aaChKuvWoj2GC+Teco=
+
+Name: res/anim/recent_appear.xml
+SHA1-Digest: 9991MQ8pzdMeHRXaGnK8ZAvrs3E=
+
+Name: res/drawable-xhdpi/ic_qs_signal_full_4g.png
+SHA1-Digest: 1zrp9dv6f3F1N6xQZO5pEIzyj+g=
+
+Name: res/drawable-xhdpi/ic_menu_share.png
+SHA1-Digest: ikUE0XQE/6FLCPR0g8glwyzJ0WU=
+
+Name: res/drawable-xhdpi/stat_notify_image.png
+SHA1-Digest: 8YBuc+J02ZwRGTRX8ImYIeFDTsU=
+
+Name: res/drawable-hdpi/ic_qs_signal_g.png
+SHA1-Digest: oK7BUZJDEWg8Kjo791vSX5+VIXs=
+
+Name: res/layout/quick_settings_tile.xml
+SHA1-Digest: dFJWxCuLBnYgKWp4+mYyC70NTho=
+
+Name: res/layout/quick_settings_tile_rssi.xml
+SHA1-Digest: YAZA+hw2Rc9JF0BbmssMrZ82CnI=
+
+Name: res/drawable-nodpi/dessert_donutburger.png
+SHA1-Digest: 3YyCbgKkuhjmuGyMo6NHprNDf+k=
+
+Name: res/drawable-xhdpi/stat_sys_signal_2_fully.png
+SHA1-Digest: YCkC4lLvHJyZF2+LXJMt2y+w45Q=
+
+Name: res/drawable-xhdpi/ic_qs_wifi_inout.png
+SHA1-Digest: gps99w7kt/ZvVF3VAB5Q/QiWghI=
+
+Name: res/drawable-xhdpi/ic_qs_signal_no_network.png
+SHA1-Digest: 4QrPB/j0shqUhPIku6FJMzLTADg=
+
+Name: res/drawable-nodpi/dessert_dandroid.png
+SHA1-Digest: ZotvQlgIs5T04/QQuScCSHsPjsc=
+
+Name: res/drawable-hdpi/stat_sys_wifi_signal_1_fully.png
+SHA1-Digest: FgNEhsfKY9S1CqAryB65xi1mr/I=
+
+Name: res/drawable-hdpi/ic_sysbar_back.png
+SHA1-Digest: Om0NY+SN6/MdNcgtEh7HVFO1rC0=
+
+Name: res/drawable-hdpi/ic_qs_signal_full_e.png
+SHA1-Digest: 94Q1EelItQedXkZjo4nvbrGy+is=
+
+Name: res/drawable-sw600dp-hdpi/ic_sysbar_menu.png
+SHA1-Digest: AzQQ6vAwR7SCsDLqKemv9mw73so=
+
+Name: res/drawable-hdpi/ic_qs_bluetooth_not_connected.png
+SHA1-Digest: UW2E1B2NJb01JTU0SKJH6Ubdf68=
+
+Name: res/drawable-hdpi/bottom_divider_glow.png
+SHA1-Digest: TNAvuNl8YX1VCRGIiXvJBxPVDzs=
+
+Name: res/drawable-xhdpi/ic_qs_signal_out.png
+SHA1-Digest: E7PnClVFvu7YIIyviQHHbBJOvPs=
+
+Name: res/drawable-hdpi/stat_sys_signal_0_fully.png
+SHA1-Digest: rBsQqAnf4FcCJFrpcRrMPuifDqU=
+
+Name: res/drawable-xhdpi/stat_sys_signal_null.png
+SHA1-Digest: stfIOJ1AvmfE+/be7ZAcfUB4q3A=
+
+Name: res/drawable-xhdpi/ic_qs_signal_full_g.png
+SHA1-Digest: 3Ltz3v5MTa3lnXmiWEbKg43EhIk=
+
+Name: res/drawable-ldrtl-hdpi/stat_sys_data_fully_connected_4g.png
+SHA1-Digest: 8ZV4GU7i88GHWOGLK0LvYpmMvvo=
+
+Name: res/drawable-ldrtl-sw600dp-xhdpi/ic_sysbar_back.png
+SHA1-Digest: A03Qs1x1xUjaYgFGWNitdHMzdXk=
+
+Name: res/drawable-xhdpi/stat_sys_signal_0_fully.png
+SHA1-Digest: 5fJVPaO7Vzwxx+74z4ga/OW1JTE=
+
+Name: res/drawable-xhdpi/ic_qs_signal_2.png
+SHA1-Digest: YPCIX+0tTTY3d8HztA5VXba1XJY=
+
+Name: res/drawable-xhdpi/search_light_land.png
+SHA1-Digest: jlAI9hqUYBYPYtXGWBfA+Dqw2HA=
+
+Name: res/drawable-nodpi/dessert_android.png
+SHA1-Digest: i3KWKZudlN7NNNctZe2crSjDt5w=
+
+Name: res/layout/super_status_bar.xml
+SHA1-Digest: TO1XNG10Iz8RDRmUPV0xiB0pmmY=
+
+Name: res/drawable-ldrtl-xhdpi/ic_qs_signal_1.png
+SHA1-Digest: A/BYIj4NgsIF0u20WiIYISmPFS4=
+
+Name: res/layout-sw600dp/status_bar_search_panel.xml
+SHA1-Digest: VRm+7Q8qxpb+Xq3ahm26EtbTedI=
+
+Name: res/drawable-xhdpi/ic_qs_bluetooth_not_connected.png
+SHA1-Digest: ulME0bH4k8nebXk0BJNvq9VlS/Q=
+
+Name: res/drawable-ldrtl-xhdpi/ic_qs_signal_lte.png
+SHA1-Digest: nDjXFJ8GRNUSHh3Uh44YjrM/TPM=
+
+Name: res/drawable-ldrtl-xhdpi/ic_qs_signal_0.png
+SHA1-Digest: +zJbI2YMvUkhG3h6bCj3sR+V9UE=
+
+Name: res/layout/quick_settings.xml
+SHA1-Digest: qj1M/8+7E5ljvMMhri+Z7A0dMxs=
+
+Name: res/drawable-hdpi/ic_qs_rotation_locked.png
+SHA1-Digest: vUs5EIhwtWr2lFEC15Y4kO/zmX4=
+
+Name: res/drawable-ldrtl-hdpi/ic_qs_signal_full_4.png
+SHA1-Digest: M3BWFGacCvRSEmOI+UfKc/F/kPg=
+
+Name: res/drawable-xhdpi/stat_sys_device_access_location_found.png
+SHA1-Digest: PDwOI70qym02hw4My9U+rLmP+Yw=
+
+Name: res/mipmap-xhdpi/ic_launcher_dreams.png
+SHA1-Digest: 5opBTJoU1I5Rt0g1HJamq4LW2Lo=
+
+Name: res/layout/battery_low.xml
+SHA1-Digest: d98jRpwihrT0qpxWHwVuhVFdpag=
+
+Name: res/drawable-ldrtl-hdpi/ic_qs_signal_full_3.png
+SHA1-Digest: EWBH/NRC8Ohtqv23zhucz4NsYtk=
+
+Name: res/drawable-ldrtl-xhdpi/ic_qs_signal_full_e.png
+SHA1-Digest: yilNionlBwR80uP7MuCC7FILt3Y=
+
+Name: res/drawable/ic_notify_settings.xml
+SHA1-Digest: +uT3WQEPX/VaArSs8BKbGr0mKvk=
+
+Name: res/drawable-hdpi/stat_sys_data_fully_connected_3g.png
+SHA1-Digest: 1Esow2MC+IZ+lp9A6coNPJUXMFA=
+
+Name: res/drawable/system_bar_notification_header_bg.xml
+SHA1-Digest: 5+S1Ot3k0ioPCiEWnHn9jNGyBWQ=
+
+Name: res/mipmap-xhdpi/ic_daydreams.png
+SHA1-Digest: YXhEj+ACcTGfW/Y4xIAdVW8zh6c=
+
+Name: res/layout/system_bar_ticker_compat.xml
+SHA1-Digest: VW/r9A4Q6SOTe6w2/uYH24WJf7M=
+
+Name: res/layout/storage_myfun.xml
+SHA1-Digest: Amm3hUpcDIKOUGXJnUGi3T/mEL0=
+
+Name: res/drawable-ldrtl-xhdpi/stat_sys_data_fully_connected_roam.png
+SHA1-Digest: wR31AdIKFC1RgQy9MFYredKHi9I=
+
+Name: res/layout/quick_settings_tile_user.xml
+SHA1-Digest: +CkHhZ5gmiijPeLccZoPoKBGnZA=
+
+Name: res/drawable-xhdpi/ic_qs_wifi_in.png
+SHA1-Digest: CYbxg9n00UiGfrpFu6FAfSTZXwU=
+
+Name: res/drawable-xhdpi/ic_sysbar_lights_out_dot_small.png
+SHA1-Digest: HLv6nR9rh0Ap9ysm4IivNXD/I6M=
+
+Name: res/drawable-hdpi/stat_sys_ringer_vibrate.png
+SHA1-Digest: 8B+wP+75NUDH1UQSjpNYxGrCfeE=
+
+Name: res/drawable-xhdpi/stat_sys_roaming_cdma_0.png
+SHA1-Digest: /AqKEzp3nNHqBtACfvHMfxUr6/E=
+
+Name: res/drawable-ldrtl-hdpi/ic_qs_signal_4.png
+SHA1-Digest: XVpOUyBsq28LMcPB9nS0tS7G6X8=
+
+Name: res/anim/notification_icons_out.xml
+SHA1-Digest: x60C7ofL7bc4Y7hxb4caKXyM36w=
+
+Name: res/drawable-xhdpi/ic_qs_bluetooth_off.png
+SHA1-Digest: +oiXmMhlj56ekZxapdRuMUb6YTA=
+
+Name: res/drawable-nodpi/dessert_keylimepie.png
+SHA1-Digest: kb94X8jRUabPpAG/sDC9ls8YmBc=
+
+Name: res/drawable-hdpi/ic_notify_open_normal.png
+SHA1-Digest: rQtOp00xgehClVQHQz/vAjQ6Wgk=
+
+Name: res/mipmap-hdpi/ic_launcher_dreams.png
+SHA1-Digest: Khio/V3sux6nGfbe+6h7WkeUbC4=
+
+Name: res/drawable-hdpi/stat_notify_more.png
+SHA1-Digest: X/b3vkg+7CthPA/LM8m3lnmRDdc=
+
+Name: res/drawable-ldrtl-hdpi/stat_sys_signal_4_fully.png
+SHA1-Digest: 4OWMRyBc5i+Vp6ulEzgepWrCzRg=
+
+Name: res/drawable-ldrtl-sw600dp-hdpi/ic_sysbar_recent_land.png
+SHA1-Digest: fune3hQD27sb89ndwG2iNFGEWZ8=
+
+Name: res/drawable-xhdpi/ic_qs_airplane_on.png
+SHA1-Digest: gkNLritTkfC2ad9vUvzze3mHwdg=
+
+Name: res/drawable-hdpi/ic_sysbar_menu_land.png
+SHA1-Digest: E3KgL0tzDkfR1H0V4gt2wPd9SD4=
+
+Name: res/anim/notification_dnd_on.xml
+SHA1-Digest: 1QG/M3l0keqaODHyQJuB7XMgwtA=
+
+Name: res/drawable-hdpi/stat_sys_no_sim.png
+SHA1-Digest: TL/NunbxUWcNFoall/knyGd/gdk=
+
+Name: res/layout/status_bar_recent_panel.xml
+SHA1-Digest: ngyaTY4SHesDjEzlvCG7k0lF5qM=
+
+Name: res/drawable-ldrtl-sw600dp-xhdpi/ic_sysbar_recent_land.png
+SHA1-Digest: sQ0N49Ay9O69EHg3W5XUjAw6iig=
+
+Name: res/drawable-xhdpi/ic_sysbar_menu_land.png
+SHA1-Digest: R8e/nmcPYr90Fp3aEUwwNLl9Es0=
+
+Name: res/drawable-hdpi/ic_sysbar_recent_land.png
+SHA1-Digest: XUbJTeCRYAD65kNbxCRJckbUg7U=
+
+Name: res/drawable-hdpi/ic_qs_signal_full_0.png
+SHA1-Digest: hfAzkvAyP+nKHRJH74Bg4+NK2zk=
+
+Name: res/drawable-xhdpi/stat_sys_no_sim.png
+SHA1-Digest: eFJ+zoL+EX+hBcM8zUqH368FiP8=
+
+Name: res/drawable-ldrtl-hdpi/ic_qs_signal_h.png
+SHA1-Digest: a/DmAsC3WSmveW3eyDoyUcJ24qc=
+
+Name: res/drawable-xhdpi/ic_sysbar_back_ime.png
+SHA1-Digest: MVsLfpoCoeE6rgaG0pQ6j85KflA=
+
+Name: res/drawable-ldrtl-hdpi/ic_qs_signal_e.png
+SHA1-Digest: Ruim98jSTDM6z2klS9gyQFDY15A=
+
+Name: res/drawable-ldrtl-sw600dp-hdpi/ic_sysbar_back_land.png
+SHA1-Digest: d30i7dCuaWYmqHkW3sCXtAGQhEc=
+
+Name: res/drawable-hdpi/ic_qs_location_off.png
+SHA1-Digest: cvsx/0cN1UPgOg7c6UcCeGibV5I=
+
+Name: res/mipmap-hdpi/ic_daydreams.png
+SHA1-Digest: UuC99FxpSBiL+Dza/f1v6zBWDt0=
+
+Name: res/drawable-xhdpi/ic_qs_signal_e.png
+SHA1-Digest: WaOSks6xOmF1ZFiVvQ0paridtl0=
+
+Name: res/drawable-hdpi/ic_qs_wifi_not_connected.png
+SHA1-Digest: ckf7DqrrYJgHrAagzJnh3XPEWmU=
+
+Name: res/drawable-hdpi/heads_up_window_bg.9.png
+SHA1-Digest: 3rXvb3oLGUI76UgcBVWwW3U39PQ=
+
+Name: res/anim/notification_buttons_in.xml
+SHA1-Digest: ya/8qtd3gO26tg0I1A4r6rEyJr8=
+
+Name: res/drawable-xhdpi/ic_qs_settings.png
+SHA1-Digest: sijtlB+gS6T8wgiKiZrNDrgNoe4=
+
+Name: res/drawable-xhdpi/stat_sys_ringer_vibrate.png
+SHA1-Digest: ADBhx35M+7yvjZ9T9YzpEJJlNmQ=
+
+Name: AndroidManifest.xml
+SHA1-Digest: E68vsXVHBDg5CNvmmdHikkFEc+Q=
+
+Name: res/drawable-ldrtl-hdpi/stat_sys_data_fully_connected_g.png
+SHA1-Digest: 87kbXpWrqdZaSVLFW/q4cEc2+QM=
+
+Name: res/layout/notification_adaptive_wrapper.xml
+SHA1-Digest: kxPSe42UMSXuNzo/HapEFmQWnB0=
+
+Name: res/drawable-hdpi/one_px.png
+SHA1-Digest: kQVQy07gLNDARNPvcITEXfvNYnc=
+
+Name: res/layout/quick_settings_tile_basic.xml
+SHA1-Digest: CCq3geV0OY/TodVsGxd2hb3nhQE=
+
+Name: res/anim/hydraulic_brake_interpolator.xml
+SHA1-Digest: Lpm462Pv02e2v05Qg++89CA/dR4=
+
+Name: res/drawable-ldrtl-hdpi/ic_qs_signal_3g.png
+SHA1-Digest: dFoiQnQSTgcx/nuD3DNdCXAyheE=
+
+Name: res/drawable-ldrtl-sw600dp-xhdpi/ic_sysbar_recent.png
+SHA1-Digest: 4J7KGoTDcNSJwTTQ6LMWSvzoa1s=
+
+Name: res/drawable-ldrtl-xhdpi/ic_qs_signal_full_3g.png
+SHA1-Digest: H4CdP/VyJj/HDOYyjXFkRyt+5vI=
+
+Name: res/layout/quick_settings_tile_ime.xml
+SHA1-Digest: DdIHjRxIxzaemnbHqoGj+e2o1xQ=
+
+Name: res/drawable/status_bar_item_background.xml
+SHA1-Digest: X+iFVwXqjv43RGM8XNAp/b2YhDY=
+
+Name: res/drawable-hdpi/ic_qs_wifi_inout.png
+SHA1-Digest: nBcvEmT/JV8D10eBaJ2IbtmTAUU=
+
+Name: res/drawable-xhdpi/ic_sysbar_menu.png
+SHA1-Digest: Q0lq1LuA8S4M7vOWrmShLxVZ2AI=
+
+Name: res/drawable-hdpi/pop1_btn_nor.png
+SHA1-Digest: IMjhZj42rHaC/FBD5/raKJeKx+I=
+
+Name: res/drawable-land-xhdpi/bg_protect.9.png
+SHA1-Digest: P3mjmotbcO8JpqZFW7NhRtHHQ9k=
+
+Name: res/anim/recents_launch_from_launcher_enter.xml
+SHA1-Digest: G69GG+09p6EScaLb/tBjyv88iJQ=
+
+Name: res/drawable-xhdpi/status_background.9.png
+SHA1-Digest: uUtX4Ud4uLXeM4DYzN7HV03KpHc=
+
+Name: res/drawable-xhdpi/ic_qs_signal_g.png
+SHA1-Digest: oXBFo+xysnq+1FS4z4Foeb4jkOA=
+
+Name: res/drawable-hdpi/ic_sysbar_recent.png
+SHA1-Digest: 3VpQuFQOCqJL9nROATw+DR3Hpy0=
+
+Name: res/drawable-xhdpi/ic_sysbar_home.png
+SHA1-Digest: ZeOjBP9LTgruPs3wAIxeN/SWq9o=
+
+Name: classes.dex
+SHA1-Digest: 3ywhxmYBQg6pAAlUWZ2cXnsxVhA=
+
+Name: res/drawable-xhdpi/recents_thumbnail_bg_normal.9.png
+SHA1-Digest: 63e2MYNXoVut4c2h1MYCk5j7Ea4=
+
+Name: res/drawable-hdpi/ic_qs_signal_inout.png
+SHA1-Digest: nBcvEmT/JV8D10eBaJ2IbtmTAUU=
+
+Name: res/drawable-xhdpi/search_light.png
+SHA1-Digest: 92fJbyOVaiHeR810LewGWGW9DQw=
+
+Name: res/drawable-hdpi/stat_sys_wifi_signal_null.png
+SHA1-Digest: uRzVoJtkFE0TJud66rLBZmV3zdQ=
+
+Name: res/drawable-ldrtl-xhdpi/stat_sys_ringer_vibrate.png
+SHA1-Digest: 6E6ZpyJYRs0jyUmuqY2qom9ehvM=
+
+Name: res/drawable-hdpi/status_bar_close_off.9.png
+SHA1-Digest: wa/yHgfXKW5pMqZC+XWrbWeQh/4=
+
+Name: res/drawable-sw600dp-hdpi/ic_sysbar_menu_land.png
+SHA1-Digest: ndZ4ZYNib71R38LKN/bCvbwv++E=
+
+Name: res/layout-ldrtl/navigation_bar.xml
+SHA1-Digest: i+fwLlCY2vVRLHNOKtL1pngTcng=
+
+Name: res/drawable-ldrtl-xhdpi/ic_qs_signal_h.png
+SHA1-Digest: roFgeizPcZ69fQ6y3lkKAkwIKdk=
+
+Name: res/drawable-sw600dp-xhdpi/ic_sysbar_back.png
+SHA1-Digest: ASzetjz35hYLTSXSGlVjL1TZ5u8=
+
+Name: res/drawable-hdpi/ic_sysbar_home.png
+SHA1-Digest: SyFZR++5rhKEDW/LwBntRb2Kw/c=
+
+Name: res/drawable/status_bar_settings_slider_disabled.xml
+SHA1-Digest: gOQoIGepNg/6SScuGp4TqeSk0Bg=
+
+Name: res/drawable-xhdpi/heads_up_window_bg.9.png
+SHA1-Digest: jQW9h6ngtjjB9ArW1P/d1Y+fJ/0=
+
+Name: res/drawable-nodpi/dessert_zombiegingerbread.png
+SHA1-Digest: jsN0naMDWiGiGEuWl/tENVs7W1w=
+
+Name: res/drawable-ldrtl-hdpi/ic_qs_signal_4g.png
+SHA1-Digest: LboVcLEocuQGOdJIU3IrE83M06w=
+
+Name: res/drawable-ldrtl-hdpi/stat_sys_signal_null.png
+SHA1-Digest: 86B9C8N6TNy7kPfwm9W2VjOduqE=
+
+Name: res/drawable-hdpi/ic_qs_wifi_3.png
+SHA1-Digest: OWyQut8sc51g2Yng7fVbZOYO21M=
+
+Name: res/anim/heads_up_enter.xml
+SHA1-Digest: M75tRRCxMTz/U79r2ZcDIJnPEXo=
+
+Name: res/drawable-xhdpi/stat_sys_wifi_signal_0.png
+SHA1-Digest: hmqBAASFUFV5DwxKKMCB23oc7tc=
+
+Name: res/drawable-hdpi/ic_notify_settings_normal.png
+SHA1-Digest: 0kxoLoYIiD43kJdowVDI/CRg+kg=
+
+Name: res/drawable-hdpi/ic_menu_share.png
+SHA1-Digest: DAdIfsv9HHAU+tlQ34dtecz63oU=
+
+Name: res/drawable-nodpi/bugdroid.png
+SHA1-Digest: X4MioChM6OKFlpkeBfPVPhLKvAs=
+
+Name: res/drawable-xhdpi/ic_qs_signal_full_3.png
+SHA1-Digest: NI/PiUUdholxsDI+WZt3S9Xhah8=
+
+Name: res/drawable-xhdpi/bg_protect.9.png
+SHA1-Digest: zWtZBFwPb4g94GWsZz6tvjIXZwY=
+
+Name: res/drawable-xhdpi/stat_sys_data_fully_connected_1x.png
+SHA1-Digest: HcdHUIZAZKOudxaVQ1DndolfH84=
+
+Name: res/drawable-ldrtl-xhdpi/ic_qs_signal_full_1.png
+SHA1-Digest: i+2MufFbmn5fsY5Q5iNAPtEFLP8=
+
+Name: res/drawable-hdpi/ic_qs_airplane_on.png
+SHA1-Digest: h1es4J/Xzp3KV8A4D/fU6Adjhn4=
+
+Name: res/menu/recent_popup_menu.xml
+SHA1-Digest: gVEPeQkrMVDnFCZkMZm6pM9w/sU=
+
+Name: res/drawable-hdpi/stat_sys_tty_mode.png
+SHA1-Digest: me1OnwNYRCJ0nlSE8H/ZBiqllX8=
+
+Name: res/drawable/ic_notify_quicksettings.xml
+SHA1-Digest: zSBm+XIuQ+arHT5lX2B6mRDXvWU=
+
+Name: res/drawable-xhdpi/ic_qs_wifi_out.png
+SHA1-Digest: E7PnClVFvu7YIIyviQHHbBJOvPs=
+
+Name: res/drawable-sw600dp-xhdpi/ic_sysbar_menu_land.png
+SHA1-Digest: IhKZ0j9RdXTMBj71TMfzUd5sBNY=
+
+Name: res/drawable-nodpi/notify_item_glow_bottom.png
+SHA1-Digest: i80setKJ6AORltNyCT5HmqPlsXU=
+
+Name: res/drawable-ldrtl-hdpi/stat_sys_ringer_silent.png
+SHA1-Digest: WVpy7Q0t27xmKCjeklI55bytzcE=
+
+Name: res/drawable-xhdpi/ic_qs_default_user.png
+SHA1-Digest: B+kB/GPYYF7Uq9kyuWT6HmXK3ME=
+
+Name: res/drawable-xhdpi/ic_sysbar_highlight_land.png
+SHA1-Digest: 55hsdgwpaun4SJUG+XOWgaxh6gM=
+
+Name: res/drawable-xhdpi/ic_qs_certificate_info.png
+SHA1-Digest: 9D/arhxY7GZGfTwo9Hqe7mSDkNA=
+
+Name: res/drawable-xhdpi/ic_qs_wifi_full_2.png
+SHA1-Digest: 6QoANEi/RDPFbCTf3zkz3LECHeA=
+
+Name: res/drawable-xhdpi/stat_sys_signal_1_fully.png
+SHA1-Digest: iEaeOf6W3OZ1PkGlmiVBxOz8EkU=
+
+Name: res/drawable-ldrtl-xhdpi/stat_sys_ringer_silent.png
+SHA1-Digest: 0mw2m9Y7WNX2GOjCTp/4N+nMVZA=
+
+Name: res/drawable-hdpi/pop_bg_usbinsert.png
+SHA1-Digest: eNSEJMSLQnZyehmeEwZlnZ3JHPg=
+
+Name: res/drawable-ldrtl-hdpi/stat_sys_data_fully_connected_lte.png
+SHA1-Digest: LPDGx08jYkWAPrzrDIzuo+8MnA0=
+
+Name: res/drawable-hdpi/stat_sys_usb_on.png
+SHA1-Digest: EAE28hnFhGYzNkPor9/D4zMdi30=
+
+Name: res/drawable-hdpi/ic_qs_signal_in.png
+SHA1-Digest: HgY3mTKLt0eaD/sRI/bqeSzlK3M=
+
+Name: res/drawable-ldrtl-xhdpi/stat_sys_data_fully_connected_1x.png
+SHA1-Digest: xkgnsdys/H9HnuZW+zbAaawYs28=
+
+Name: res/drawable-ldrtl-xhdpi/ic_qs_airplane_off.png
+SHA1-Digest: FB6131IF0bSuxxaNoa1NYIHGMUI=
+
+Name: res/drawable-hdpi/stat_sys_wifi_on.png
+SHA1-Digest: 0P5uLjEm062bnY0TCzT5enL3wxo=
+
+Name: res/drawable-xhdpi/ic_sysbar_highlight.png
+SHA1-Digest: UZ4ugsgAKZNzXTi0V4mv1kfsGs8=
+
+Name: res/drawable-hdpi/ic_qs_signal_3g.png
+SHA1-Digest: AmpZztThLAICbztaK2e2ukOQEyc=
+
+Name: res/drawable/ticker_background.xml
+SHA1-Digest: fhakVGLRzvuQKXfP5AAGWb6zbmA=
+
+Name: res/drawable-hdpi/stat_sys_data_bluetooth_connected.png
+SHA1-Digest: GHo9vjy6pW0xwQnWW8zRtPWITJg=
+
+Name: res/drawable-ldrtl-xhdpi/ic_qs_default_user.png
+SHA1-Digest: B+kB/GPYYF7Uq9kyuWT6HmXK3ME=
+
+Name: res/drawable-hdpi/ic_qs_default_user.png
+SHA1-Digest: yWc3iS+A3O6wnlpO2CmUN5sGfX0=
+
+Name: res/drawable-hdpi/ic_qs_signal_no_signal.png
+SHA1-Digest: aYl3g93HMxMW4Zb6akjuEHemgvk=
+
+Name: res/drawable-ldrtl-xhdpi/stat_sys_signal_3_fully.png
+SHA1-Digest: CWmmJMh7w3cKlooXltT0LhY0+ko=
+
+Name: res/drawable-hdpi/stat_sys_data_bluetooth.png
+SHA1-Digest: 4Du0aVN/rN06+2wWs4PUIb72qEs=
+
+Name: res/drawable-ldrtl-xhdpi/ic_sysbar_back_land.png
+SHA1-Digest: gUqlcrnLAZp6SS1/9dFXMIlv7FE=
+
+Name: res/drawable-xhdpi/ic_qs_cast_connecting_1.png
+SHA1-Digest: /iksvCSe0KWM8Im33rAttTxbyvU=
+
+Name: res/layout/status_bar_expanded.xml
+SHA1-Digest: /Q7fuxRe2yL9oVCQmxVP7QZFHLw=
+
+Name: res/drawable/notification_row_legacy_bg.xml
+SHA1-Digest: g7AxxUOdkt46byY9lYo2be3T7h4=
+
+Name: res/drawable-hdpi/ic_qs_signal_full_r.png
+SHA1-Digest: 5XodXEE3G5el+vCCuj+iru3R0m0=
+
+Name: res/drawable-ldrtl-xhdpi/stat_sys_data_fully_connected_h.png
+SHA1-Digest: B+9i+BEgWfSYXl6sDRDh5w5aRSQ=
+
+Name: res/drawable-hdpi/ic_qs_location_on.png
+SHA1-Digest: 29ueIPNjwvF+KK1z8dh2PLkf1Ns=
+
+Name: res/drawable-ldrtl-hdpi/ic_qs_signal_full_r.png
+SHA1-Digest: YSoSjbI3qy4Ac7m3XEeWDr7ihW8=
+
+Name: res/drawable-xhdpi/stat_sys_data_fully_connected_lte.png
+SHA1-Digest: N1vbgKxyicXORLsQjw+LdUY+O3I=
+
+Name: res/drawable/status_bar_ticker_background.xml
+SHA1-Digest: NrVxOkKuGhTHbp8KXNFC6+HZjMc=
+
+Name: res/drawable-hdpi/ic_qs_airplane_off.png
+SHA1-Digest: tSHBUgZpmdgZik/DH1E8cKW/L9U=
+
+Name: res/drawable-xhdpi/stat_sys_data_fully_connected_roam.png
+SHA1-Digest: CTWWluITIHNRiNLQNzP8zD6c8Gk=
+
+Name: res/drawable-xhdpi/stat_sys_alarm.png
+SHA1-Digest: jBQz+sy4jTnN4uSaCRf0iFTqWuA=
+
+Name: res/drawable-xhdpi/ic_qs_cast_connecting_0.png
+SHA1-Digest: pTjJ8CbXExKcR5FidUNnQBVKdew=
+
+Name: res/drawable-sw600dp-xhdpi/ic_sysbar_back_ime.png
+SHA1-Digest: rHa+dhtXDhy9si1qOWd+dRCO7E4=
+
+Name: res/drawable-xhdpi/stat_sys_data_fully_connected_3g.png
+SHA1-Digest: wN5LrXPwz++nb6jEZTXcvON5IZY=
+
+Name: res/drawable-ldrtl-hdpi/ic_sysbar_back.png
+SHA1-Digest: uw7+uxA1heMs/kTmCSGUSJLR0kc=
+
+Name: res/drawable-sw600dp-hdpi/ic_sysbar_home.png
+SHA1-Digest: ds47HWbmViiNtfKieG/KhQMHHdI=
+
+Name: res/drawable-hdpi/search_light_land.png
+SHA1-Digest: vas+9EBS/db+yL7Ykbd9BL1jI3g=
+
+Name: res/drawable-hdpi/stat_notify_image_error.png
+SHA1-Digest: HAFGBO+ZwbGXrvvQd+Z/cNJObYQ=
+
+Name: res/drawable-hdpi/ic_qs_cast_connecting_0.png
+SHA1-Digest: kOYYhXaE1QESKonryLmTCip+oQQ=
+
+Name: res/anim/lights_out_out.xml
+SHA1-Digest: dYau/i+T88SIamX6gktiVOjblcw=
+
+Name: res/drawable-xhdpi/ic_qs_wifi_1.png
+SHA1-Digest: arzyZlOIavy4rd5BZF0QcJoRsxo=
+
+Name: res/drawable-sw600dp-xhdpi/ic_sysbar_home.png
+SHA1-Digest: eOdh9bkA38pHQTB/6NegiQ9/r/g=
+
+Name: res/drawable-hdpi/ic_qs_signal_4g.png
+SHA1-Digest: uIanfQfCA5/HDApHscf0plnoulU=
+
+Name: res/layout/flip_settings.xml
+SHA1-Digest: J56+OOjLsZSyTkPwcKSlPBAxRJE=
+
+Name: res/drawable-hdpi/ic_qs_wifi_4.png
+SHA1-Digest: ulOicPVkSfHpvPA09yovVAiIKTc=
+
+Name: res/layout/tv_system_bar_notification_panel.xml
+SHA1-Digest: NmWtAkoliAv0kZsjVB2HIw4IMLk=
+
+Name: res/drawable-hdpi/ic_sysbar_highlight_land.png
+SHA1-Digest: SepJiW+8viJyx8oV+F+ahNpb0Vo=
+
+Name: res/drawable-xhdpi/stat_notify_more.png
+SHA1-Digest: o9XrCcqyrFiHiHRqtYfS3SZgbdk=
+
+Name: res/drawable-ldrtl-xhdpi/stat_sys_signal_4_fully.png
+SHA1-Digest: YthsvXDreezJQwoSDUk7Rpir7zw=
+
+Name: res/drawable-sw600dp-xhdpi/ic_sysbar_highlight_land.png
+SHA1-Digest: Ic0PtEyaU5kBFdmLxBBqq8Kml4s=
+
+Name: res/drawable-ldrtl-hdpi/stat_sys_data_fully_connected_e.png
+SHA1-Digest: QFWuImqbp+XnHe8G9vmvIfprXCA=
+
+Name: res/layout-sw600dp/carrier_label.xml
+SHA1-Digest: yjNCqtzbNXhNo7JOpvnyRufpGPw=
+
+Name: res/drawable-xhdpi/nav_background.9.png
+SHA1-Digest: Xi+/xLJ/DrnmjbouhxWbYTsxip4=
+
+Name: res/drawable-ldrtl-hdpi/ic_qs_signal_full_lte.png
+SHA1-Digest: sjzx+5YcnS7VuojfXdM4RYyXQps=
+
+Name: res/layout/navigation_bar.xml
+SHA1-Digest: dlXfRRaEa9z8vbF9jAEG0xzEH7w=
+
+Name: res/drawable-hdpi/stat_sys_data_fully_connected_roam.png
+SHA1-Digest: K8djUTRvBXOdDqUgHqzJq0E9P8I=
+
+Name: res/anim/heads_up_exit.xml
+SHA1-Digest: eud4nW+U9Aufq953uLfPmRto9Jk=
+
+Name: res/drawable-hdpi/battery_low_battery.png
+SHA1-Digest: NBmArX5eUdv5f0rPFPzp0191wT8=
+
+Name: res/layout/quick_settings_tile_alarm.xml
+SHA1-Digest: /y1CI4V/uIT4u+ardBe2O3tsK+A=
+
+Name: res/drawable-hdpi/ic_qs_brightness_auto_on.png
+SHA1-Digest: qA9Nde7kd8zT8duSyuVUcA4+B1Q=
+
+Name: res/drawable-hdpi/ic_qs_signal_full_g.png
+SHA1-Digest: oQbHpn9Xi/2YqxkaQrqMNp4d+6s=
+
+Name: res/drawable-hdpi/ic_sysbar_back_ime.png
+SHA1-Digest: xz/eRMzgS2nkv81GaLYKhLXOAFw=
+
+Name: res/anim/recents_return_to_launcher_enter.xml
+SHA1-Digest: wD1tuCa6I4KdxWPearntP/OVF8E=
+
+Name: res/layout/status_bar.xml
+SHA1-Digest: zCfVRy+QZfohM1Ze9yy4RyhySHQ=
+
+Name: res/drawable-xhdpi/ic_qs_auto_rotate.png
+SHA1-Digest: thqY5N1FtC6VGEx84dUr+Enk514=
+
+Name: res/drawable-xhdpi/ic_notification_overlay.9.png
+SHA1-Digest: 5r8xFl2S9AHLobZCI2AH1buQnHo=
+
+Name: res/drawable-hdpi/ic_qs_signal_full_4.png
+SHA1-Digest: roisSwlqnFheLUYdGq4/uOi19QQ=
+
+Name: res/layout/quick_settings_tile_battery.xml
+SHA1-Digest: SKDvKSW6Ijs997f9B17wAUOUgqQ=
+
+Name: res/drawable-sw600dp-xhdpi/heads_up_window_bg.9.png
+SHA1-Digest: 2GA1UqkdKexvUEsQgdKrEIS10MY=
+
+Name: res/drawable-hdpi/ic_qs_bluetooth_on.png
+SHA1-Digest: APKkb/JGDHp4q9L3AN0Gu6/+adw=
+
+Name: res/drawable-sw600dp-hdpi/ic_sysbar_recent.png
+SHA1-Digest: ID+cWYzaHHTFpt9hfV9cmKUTQbU=
+
+Name: res/layout/heads_up.xml
+SHA1-Digest: YMJ9Ora7UvbS6cyh0I0BCsY0voc=
+
+Name: res/drawable/status_bar_toggle_button.xml
+SHA1-Digest: tir/S42O9t5NtwdCn+fCeGwgyok=
+
+Name: res/layout-sw600dp/navigation_bar.xml
+SHA1-Digest: N2LD22SLeA2Az5EHQqT3eDjPA84=
+
+Name: res/drawable-ldrtl-xhdpi/stat_sys_signal_1_fully.png
+SHA1-Digest: HDMJfk3UVdG1kIPoZ8OMFmYRXzY=
+
+Name: res/drawable-ldrtl-xhdpi/ic_qs_signal_no_signal.png
+SHA1-Digest: FaFbXTmeVMTbKDIr1Bhyk51ey/k=
+
+Name: res/drawable-xhdpi/stat_sys_signal_flightmode.png
+SHA1-Digest: 3piW7xZZfRAToz+T5VdWq2Og0xs=
+
+Name: res/drawable-xhdpi/stat_sys_signal_3_fully.png
+SHA1-Digest: RClF5KAukc6tOlDS8KBFJGLAMgU=
+
+Name: res/drawable-ldrtl-hdpi/ic_qs_signal_no_signal.png
+SHA1-Digest: kkj6zVI8phl2FQV6M2Qxe6R0FS0=
+
+Name: res/drawable-ldrtl-sw600dp-hdpi/ic_sysbar_recent.png
+SHA1-Digest: h+HKThkrsIvT/f22E/F/3UM8kMg=
+
+Name: res/drawable-hdpi/ic_notify_quicksettings_normal.png
+SHA1-Digest: Ip9vh0YKx0vhzwHE2jx0wJMFU1A=
+
+Name: res/drawable-xhdpi/ic_qs_cast_available.png
+SHA1-Digest: 2ZznTnpymehgN3v43nnBmhQ7R38=
+
+Name: res/drawable-ldrtl-hdpi/ic_qs_signal_full_1x.png
+SHA1-Digest: x74FK+sa48sH4gN4haCkFGXapKw=
+
+Name: res/drawable-ldrtl-hdpi/ic_qs_signal_full_e.png
+SHA1-Digest: FSTsTbhMmRONJFV/pG6bgpzfAfA=
+
+Name: res/drawable-hdpi/ic_qs_auto_rotate.png
+SHA1-Digest: uL95D6xJnFIAyzlO9Ba5ezf18FE=
+
+Name: res/drawable-sw600dp-xhdpi/ic_sysbar_lights_out_dot_large.png
+SHA1-Digest: Kx/csoQYcTqcGeoKf2qZv0Jtyo4=
+
+Name: res/layout-sw600dp/super_status_bar.xml
+SHA1-Digest: CxDEH14ZvF+FYCWMxx48W0MiTCg=
+
+Name: res/drawable-land-hdpi/bg_protect.9.png
+SHA1-Digest: zYkJnTX+ijDTzZEVRGlpOruSD3Y=
+
+Name: res/drawable-sw600dp-hdpi/notification_panel_bg.9.png
+SHA1-Digest: 3Pzn5v5OFkZIsnEx9Xnci64tGeQ=
+
+Name: res/drawable-xhdpi/ic_sysbar_back_land.png
+SHA1-Digest: GM/9rJ3eF6ZiETUWnzJX6119Rt0=
+
+Name: res/drawable-hdpi/ic_sysbar_back_land.png
+SHA1-Digest: 9GLQAr9Gyv2bibgIvzwR6g5pdTk=
+
+Name: res/drawable-xhdpi/ic_qs_signal_0.png
+SHA1-Digest: eDh3q8h9/8SOpNVk+S+rXseEAfk=
+
+Name: res/drawable-ldrtl-xhdpi/ic_notify_clear_normal.png
+SHA1-Digest: 09ZLih4iDaFHiKuO+ilbjGVghEk=
+
+Name: res/drawable-hdpi/stat_sys_data_fully_connected_e.png
+SHA1-Digest: PS0x+22ZZchIsXZaN+ZWD7U1k3Q=
+
+Name: res/drawable-ldrtl-hdpi/ic_qs_signal_no_network.png
+SHA1-Digest: cWG04w8ty1hk1AjjO3GxuiSo6DQ=
+
+Name: res/drawable-nodpi/dessert_donut.png
+SHA1-Digest: xzHux+gipGPUphJobvpe0g2bByQ=
+
+Name: res/drawable-ldrtl-hdpi/ic_qs_signal_full_1.png
+SHA1-Digest: BpRqLQszbMqqJJJw+jnQLAExDyk=
+
+Name: res/drawable-hdpi/stat_sys_alarm.png
+SHA1-Digest: cgGELgs1sJ++Arvgx8QIk++pHa4=
+
+Name: res/drawable-xhdpi/ic_qs_wifi_not_connected.png
+SHA1-Digest: 65eOBhv3jo3OEzeQoExlNWvq4ts=
+
+Name: res/drawable-hdpi/recents_thumbnail_bg.9.png
+SHA1-Digest: +sTOZXHGfKB03VNDE2Cdn7Tf3S4=
+
+Name: res/layout/signal_cluster_view.xml
+SHA1-Digest: thDBgiDT2fekONi+NmQ2wVQ6bnY=
+
+Name: res/drawable-ldrtl-hdpi/ic_qs_signal_full_h.png
+SHA1-Digest: +cyXIaTh2Q9En/3vrpRRynT3S18=
+
+Name: res/drawable-xhdpi/bottom_divider_glow.png
+SHA1-Digest: 49n/SZ1tPfgA5MlyNKxnko68zOw=
+
+Name: res/drawable-ldrtl-xhdpi/ic_qs_signal_out.png
+SHA1-Digest: E7PnClVFvu7YIIyviQHHbBJOvPs=
+
+Name: res/drawable-hdpi/ic_sysbar_highlight.png
+SHA1-Digest: l2Yq3vQxBsQUUlTTxMrVEdEoaFI=
+
+Name: res/anim/search_launch_enter.xml
+SHA1-Digest: aqQCDo9W+0yEiUhO6t5UlVFEkyQ=
+
+Name: res/drawable-ldrtl-hdpi/ic_qs_signal_1.png
+SHA1-Digest: qsUioi6Kl/oEIWMpT0MMVduFyJQ=
+
+Name: res/drawable-hdpi/ic_qs_cast_connected.png
+SHA1-Digest: qC/Den8FB36ybYZEuFJkcSK3Blw=
+
+Name: res/layout/quick_settings_tile_media.xml
+SHA1-Digest: UDjznBQqwfKXPvcCgAE3z2r9h0E=
+
+Name: res/drawable-hdpi/stat_sys_wifi_signal_4_fully.png
+SHA1-Digest: l8gBXACEeRNkh8BSEPvmZziJ/9A=
+
+Name: res/drawable-xhdpi/ic_notify_clear_normal.png
+SHA1-Digest: OQoHKPth4mUGAizeZ+tJVSsD/D4=
+
+Name: res/drawable-hdpi/ic_qs_signal_full_1.png
+SHA1-Digest: Jb2VJ1YcJoH3/QfXFo2RK6bQdYg=
+
+Name: res/drawable-hdpi/recents_thumbnail_bg_normal.9.png
+SHA1-Digest: LQVdXfABtJrvyvkuIbRqnfnIb2k=
+
+Name: res/drawable-nodpi/dessert_jellybean.png
+SHA1-Digest: Z8LDHn93lFc03pUwzG2MutGOz60=
+
+Name: res/drawable-ldrtl-hdpi/ic_qs_signal_inout.png
+SHA1-Digest: nBcvEmT/JV8D10eBaJ2IbtmTAUU=
+
+Name: res/drawable-ldrtl-xhdpi/stat_sys_signal_null.png
+SHA1-Digest: R7soVO15zKiarpecliRumw0SCnw=
+
+Name: res/drawable-hdpi/stat_sys_signal_1_fully.png
+SHA1-Digest: 8TnQ/8bXf1eRA04NxMFdSwbHe7w=
+
+Name: res/drawable-hdpi/stat_sys_data_fully_connected_4g.png
+SHA1-Digest: whB4n2r0voWCrgNmzPIlJ35HQio=
+
+Name: res/drawable-ldrtl-xhdpi/ic_qs_signal_full_0.png
+SHA1-Digest: +zJbI2YMvUkhG3h6bCj3sR+V9UE=
+
+Name: res/drawable-xxhdpi/title_bar_shadow.9.png
+SHA1-Digest: YlXfXkaHAATTEQJB10LOZDUR52M=
+
+Name: res/drawable-ldrtl-hdpi/ic_qs_signal_1x.png
+SHA1-Digest: jPzP+MeUUKSjm6tmzkNFF/KESkw=
+
+Name: res/mipmap-mdpi/ic_daydreams.png
+SHA1-Digest: gsNcD5j4oWoG9paBHLJ0H8T5Oho=
+
+Name: res/drawable/ic_notifications.xml
+SHA1-Digest: zlt3Od2Ka5bTL6r53l8l+hDlLtw=
+
+Name: res/drawable-ldrtl-hdpi/stat_sys_signal_1_fully.png
+SHA1-Digest: wAOI0RFJcUbm3EWG4DpaookABkc=
+
+Name: res/drawable-sw600dp-hdpi/ic_sysbar_back.png
+SHA1-Digest: 9IZOzP6oo7G1CiLrUYz6V/Z7dRc=
+
+Name: res/drawable-hdpi/ic_qs_alarm_on.png
+SHA1-Digest: Bphsua/PJd1X1Z0MfQcmZfBP41A=
+
+Name: res/drawable-xhdpi/ic_sysbar_lights_out_dot_large.png
+SHA1-Digest: M+vPOqk21MGEv4aQxZjai+iDKLI=
+
+Name: res/drawable-hdpi/ic_qs_settings.png
+SHA1-Digest: rjREhSx+ShfsHFPKqnrz3K/7LoQ=
+
+Name: res/drawable-hdpi/stat_sys_signal_2_fully.png
+SHA1-Digest: vB/aNkp9Vokw2C+MjxrvbI/8Z4U=
+
+Name: res/drawable-xhdpi/ic_qs_signal_full_1x.png
+SHA1-Digest: u02ZHfXoAZPSCmoT1eFl+fB0LjU=
+
+Name: res/drawable-xhdpi/ic_qs_signal_4g.png
+SHA1-Digest: EFQHYzDt8y5xQW/V6zKhtOwwhBM=
+
+Name: res/drawable-hdpi/ic_qs_cast_available.png
+SHA1-Digest: rmWZDL5Sb410T1jk98qF2oPuawo=
+
+Name: res/drawable-hdpi/stat_sys_signal_4_fully.png
+SHA1-Digest: GmWvECBsnBuphszDctKQTKiRdqo=
+
+Name: res/drawable-ldrtl-hdpi/ic_qs_signal_full_3g.png
+SHA1-Digest: THORVFwXL0uvjJikCRPadP/4ARQ=
+
+Name: res/drawable-sw600dp-hdpi/ic_sysbar_back_land.png
+SHA1-Digest: mHOutmBYO4kv25U8Z4DMRQVE/GU=
+
+Name: res/drawable-ldrtl-xhdpi/ic_qs_signal_e.png
+SHA1-Digest: OA2cFa+2YOF3NFu65ABI9fz4W/w=
+
+Name: res/drawable-nodpi/dessert_eclair.png
+SHA1-Digest: kdU7g3pL/3lwy4n9gSWxytmT454=
+
+Name: res/drawable-xhdpi/ic_notify_open_normal.png
+SHA1-Digest: 5AznuALlYScT9s2qjR+eXznTiyo=
+
+Name: res/drawable-hdpi/ic_qs_wifi_0.png
+SHA1-Digest: ckf7DqrrYJgHrAagzJnh3XPEWmU=
+
+Name: res/drawable-hdpi/stat_sys_roaming_cdma_0.png
+SHA1-Digest: prIWHuSSj7ES7Sc4gwpflUughG0=
+
+Name: res/layout-land/status_bar_recent_panel.xml
+SHA1-Digest: MHovpBUKnl4f52eLV1tDHaG4/FI=
+
+Name: res/drawable-xhdpi/ic_qs_signal_lte.png
+SHA1-Digest: t9YjpUXqwhpQYJ+B3ZbGW5FXCQ8=
+
+Name: res/anim/notification_buttons_out.xml
+SHA1-Digest: x60C7ofL7bc4Y7hxb4caKXyM36w=
+
+Name: res/drawable-ldrtl-xhdpi/ic_qs_signal_full_4g.png
+SHA1-Digest: YPuq563tCCofIAlHhVKXVy8DEfI=
+
+Name: res/drawable-ldrtl-hdpi/ic_qs_signal_in.png
+SHA1-Digest: HgY3mTKLt0eaD/sRI/bqeSzlK3M=
+
+Name: res/drawable-xhdpi/ic_sysbar_home_land.png
+SHA1-Digest: cXJbnOVJTeBLmSeeUqxduWe1ZHw=
+
+Name: res/drawable-ldrtl-xhdpi/ic_qs_signal_full_2.png
+SHA1-Digest: UgXPeFrKoBZCCdAOHeCbpaKYNtk=
+
+Name: res/drawable-hdpi/search_light.png
+SHA1-Digest: pumhnj1Nobwachx+GfuRyKQD5QE=
+
+Name: res/drawable-xhdpi/ic_qs_bluetooth_on.png
+SHA1-Digest: vZFzdnXu/gYMIQIwSnTEOTMcsk4=
+
+Name: res/drawable-xhdpi/ic_qs_wifi_full_3.png
+SHA1-Digest: 72doUOLMXS9b+1c0ptdVvi0K308=
+
+Name: res/drawable-hdpi/ic_qs_brightness_auto_off.png
+SHA1-Digest: nk3Z0sWzRCsrcNUF5znQ4BgodSE=
+
+Name: res/drawable-hdpi/ic_qs_signal_0.png
+SHA1-Digest: hfAzkvAyP+nKHRJH74Bg4+NK2zk=
+
+Name: res/drawable-nodpi/dessert_gingerbread.png
+SHA1-Digest: EZfflS4xFa8V2N/MESyKoGhzU+w=
+
+Name: res/drawable/notification_list_shadow.xml
+SHA1-Digest: aQ0NloJ5xoa5llzH+3UzS3HSGvM=
+
+Name: res/drawable-ldrtl-hdpi/ic_qs_airplane_on.png
+SHA1-Digest: L/kS1Q//mBqe0YuDadco3WKA/jo=
+
+Name: res/drawable-xhdpi/ic_qs_signal_1.png
+SHA1-Digest: BR/j2RgmWBWpBt0OJjgM+nElLf0=
+
+Name: res/drawable-xhdpi/stat_sys_wifi_signal_1_fully.png
+SHA1-Digest: +m7uAT3++tfrlNRXPuDQzyyVphc=
+
+Name: res/drawable-xhdpi/ic_qs_brightness_auto_off.png
+SHA1-Digest: 2Xz899fuwRmIN0Aqjc9XBVbSvUQ=
+
+Name: res/drawable/ic_notify_button_bg.xml
+SHA1-Digest: 5+S1Ot3k0ioPCiEWnHn9jNGyBWQ=
+
+Name: res/drawable-hdpi/stat_notify_image.png
+SHA1-Digest: sgKMvoUMayHXgaNa1Mb9+rKJy7M=
+
+Name: res/drawable-xhdpi/status_bar_close_on.9.png
+SHA1-Digest: rCdyyViAJJRzHSHTDSa+GQ1H4Zo=
+
+Name: res/drawable-sw600dp-hdpi/ic_sysbar_recent_land.png
+SHA1-Digest: /zMo0xa4naQ3kqYqI1rC8hXK3rM=
+
+Name: res/drawable-xhdpi/stat_sys_sync.png
+SHA1-Digest: J7i5su5oh3luzzaARZAl9yXBnXs=
+
+Name: res/anim/recents_launch_from_launcher_exit.xml
+SHA1-Digest: gZRO0+wVYY2Xl7Zh1TIWYrKkLc4=
+
+Name: res/drawable-ldrtl-hdpi/stat_sys_signal_flightmode.png
+SHA1-Digest: wU7+5rGUjy7WLzLn34XRJIaC/9g=
+
+Name: res/drawable-hdpi/stat_sys_data_fully_connected_g.png
+SHA1-Digest: 4E5wkV1khhQlMCMsTJm510sDHA4=
+
+Name: res/drawable-xhdpi/ic_qs_signal_inout.png
+SHA1-Digest: gps99w7kt/ZvVF3VAB5Q/QiWghI=
+
+Name: res/drawable-ldrtl-xhdpi/ic_qs_signal_full_4.png
+SHA1-Digest: occm1oRVOO9//qXKYlz++7PSBsY=
+
+Name: res/anim/usb_in_out.xml
+SHA1-Digest: WdjqsezoOPopzTpGoczUKacOJyE=
+
+Name: res/drawable-xhdpi/ic_qs_cast_connecting_2.png
+SHA1-Digest: r2hEJ88GITqe1WInohPZ+DRspP4=
+
+Name: res/drawable-ldrtl-xhdpi/ic_qs_signal_full_3.png
+SHA1-Digest: CpvR/sOACCEiS5sDsSWbKh6QZhU=
+
+Name: res/drawable-xhdpi/stat_sys_wifi_signal_2_fully.png
+SHA1-Digest: 4SaslrW5Z2Y7nKySi9uux4w8F1c=
+
+Name: res/layout/tv_system_bar_notification_panel_title.xml
+SHA1-Digest: s8GWXR15wkod66LiaaAS1vOvjrg=
+
+Name: res/drawable/ic_notify_clear.xml
+SHA1-Digest: uGLhEL0Cy8y6bReGFWJHVzH42ng=
+
+Name: res/drawable-sw600dp-xhdpi/ic_sysbar_back_land.png
+SHA1-Digest: m8231q0g/Yy+ch6u8RAwbd4dRD0=
+
+Name: res/drawable-xhdpi/stat_sys_tty_mode.png
+SHA1-Digest: WI5ELGddreWnq2B2kf5YtHQAWB0=
+
+Name: res/drawable-sw600dp-xhdpi/ic_sysbar_home_land.png
+SHA1-Digest: WKjwISqqZYhQB06dGz3dCmwX7X8=
+
+Name: res/anim/search_launch_exit.xml
+SHA1-Digest: /eDty1Vttwt3lRMqwyfYk/WxMMA=
+
+Name: res/drawable-xhdpi/stat_sys_data_fully_connected_4g.png
+SHA1-Digest: zp2gm6ejfEJBvhLes+U4//ldpZs=
+
+Name: res/drawable-xhdpi/ic_qs_signal_1x.png
+SHA1-Digest: SK64NWM77gMqe5o5vbtkzO6evvM=
+
+Name: res/drawable-sw600dp-xhdpi/notification_panel_bg.9.png
+SHA1-Digest: TfQQsrTNPgYKFvIyIgu0oCRNWvw=
+
+Name: res/layout/status_bar_expanded_header.xml
+SHA1-Digest: bu9MPnul/WbGI9YfDBHbQKWxyhI=
+
+Name: res/drawable-hdpi/bg_protect.9.png
+SHA1-Digest: yqPe5uzTtcQLN/5dl+HQ1bhbdk4=
+
+Name: res/anim/wallpaper_recents_launch_from_launcher_enter.xml
+SHA1-Digest: +pRVRVDlJk9K7OdV8+JnukGLKRs=
+
+Name: res/drawable-hdpi/ic_qs_usb_device.png
+SHA1-Digest: uHlpyU8hoc/N1BGKLLOflqm7iUc=
+
+Name: res/drawable-xhdpi/ic_qs_wifi_no_network.png
+SHA1-Digest: 8j966YwqoAaEm9pZXBSi8XfkXx4=
+
+Name: res/drawable-ldrtl-xhdpi/ic_qs_signal_g.png
+SHA1-Digest: LvXqTyuP6VAXScFbw7Oead7xfWQ=
+
+Name: res/layout/quick_settings_tile_monitoring.xml
+SHA1-Digest: M/piycVo9FEzOMdHYnEx0foyuA8=
+
+Name: res/drawable-sw600dp-xhdpi/ic_sysbar_menu.png
+SHA1-Digest: ZQrSUiEKX/FivY0nt/foLK321aQ=
+
+Name: res/drawable-xhdpi/ic_qs_wifi_4.png
+SHA1-Digest: zdJmCkWNMghEPSh4hZ/2cKMjOMk=
+
+Name: res/drawable-sw600dp-hdpi/ic_sysbar_back_ime.png
+SHA1-Digest: EHn/D4gAYLaz9lbvLHbKE/dYMoM=
+
+Name: res/drawable-xhdpi/ic_qs_signal_no_signal.png
+SHA1-Digest: uTl2XXre+21+VXsNmXsnQ2xPA44=
+
+Name: res/drawable-ldrtl-hdpi/stat_sys_signal_0_fully.png
+SHA1-Digest: ZhUw45dAeSrj8e2opx7C2ONhHrM=
+
+Name: res/drawable-ldrtl-xhdpi/ic_qs_signal_full_g.png
+SHA1-Digest: mLJLFTikYSPSA1PRLnkdrv31UMI=
+
+Name: res/drawable-ldrtl-xhdpi/stat_sys_data_fully_connected_g.png
+SHA1-Digest: DHfOgX2X61rvBn6++NAjx5ZRvlE=
+
+Name: res/drawable-xhdpi/ic_qs_signal_r.png
+SHA1-Digest: YL6/J/y8LBU9070dK4plmatW6OI=
+
+Name: res/drawable-ldrtl-xhdpi/ic_qs_signal_2.png
+SHA1-Digest: sVDzBqVcZIQwUmt7DWOegEOnAsg=
+
+Name: res/drawable-hdpi/ic_qs_signal_full_1x.png
+SHA1-Digest: IGsSLpQOVnZ67NPkcjnykG58kgI=
+
+Name: res/drawable-ldrtl-xhdpi/stat_sys_data_fully_connected_3g.png
+SHA1-Digest: h16NAIKTgHmtRXCRv86k1QbAdQk=
+
+Name: resources.arsc
+SHA1-Digest: QNuhXcz5vPl36JWhJ537ti0kqZA=
+
+Name: res/drawable-hdpi/ic_qs_signal_e.png
+SHA1-Digest: 8yTY+v9KhhklgV2Y1wkcfcIi2Ow=
+
+Name: res/drawable-hdpi/notification_panel_bg.9.png
+SHA1-Digest: mRsT9gKMEpvHdQN4sAG3Aw24EHk=
+
+Name: res/drawable-ldrtl-hdpi/ic_qs_signal_out.png
+SHA1-Digest: zE4bkYJUV8+PAtxn/j27/Mejst0=
+
+Name: res/drawable-hdpi/ic_qs_wifi_in.png
+SHA1-Digest: HgY3mTKLt0eaD/sRI/bqeSzlK3M=
+
+Name: res/drawable-hdpi/ic_qs_signal_full_4g.png
+SHA1-Digest: 5CbZcrx8qmBMw1NtgJOYjO/TtFU=
+
+Name: res/drawable-hdpi/ic_qs_ime.png
+SHA1-Digest: mynRnm+0d40CqrBiQSuNY/nN/UY=
+
+Name: res/layout/carrier_label.xml
+SHA1-Digest: VUXNyM4Fxi3VNWZ5nVde2ID4kMc=
+
+Name: res/drawable-xhdpi/stat_sys_data_fully_connected_e.png
+SHA1-Digest: 2xl8r1++Iq7xIeCZweUqxdo8BFQ=
+
+Name: res/layout/quick_settings_tile_wifi.xml
+SHA1-Digest: oKS8Zg9RqazMnpMCByctmCiZBD4=
+
+Name: res/anim/wallpaper_recents_launch_from_launcher_exit.xml
+SHA1-Digest: NduFVTTm7s3UyZJteXE/zathSXc=
+
+Name: res/drawable-hdpi/ic_qs_signal_full_h.png
+SHA1-Digest: DKkqzDoWjq81CX9R31uudGFnyWk=
+
+Name: res/drawable-ldrtl-xhdpi/ic_sysbar_recent.png
+SHA1-Digest: sN1Q2/NulbxRgn86H8TfFm+OjYQ=
+
+Name: res/drawable/recents_thumbnail_fg.xml
+SHA1-Digest: 8nI7Hh22uk97GN2VMzT3nO9zPZc=
+
+Name: res/drawable-ldrtl-hdpi/ic_qs_signal_2.png
+SHA1-Digest: 3TeM31nw224r9OcLAbh1Dpw/6Rg=
+
+Name: res/drawable-xhdpi/ic_sysbar_back.png
+SHA1-Digest: xdO1Tm63QHhzcFRA19XG6Nvb/N4=
+
+Name: res/drawable-ldrtl-xhdpi/ic_qs_airplane_on.png
+SHA1-Digest: M1QuMbEUFxm5aIyGKIQcTdr/nMY=
+
+Name: res/drawable-xhdpi/ic_qs_airplane_off.png
+SHA1-Digest: L7miUizJWnuP3BBrcOshEh+oh/U=
+
+Name: res/drawable-ldrtl-hdpi/ic_qs_signal_3.png
+SHA1-Digest: 1xAqagyECQb/r10FK785la2gb6w=
+
+Name: res/drawable-sw600dp-hdpi/ic_sysbar_lights_out_dot_small.png
+SHA1-Digest: SS0ti7yRwcC/Gof2y00AIXW5dow=
+
+Name: res/drawable-xhdpi/ic_qs_wifi_full_1.png
+SHA1-Digest: tUZ+cbkcbJyqfBMkFnx5l8keqak=
+
+Name: res/drawable-ldrtl-hdpi/ic_qs_signal_0.png
+SHA1-Digest: w4gwnhAPszVDl6M+4hSYE8jttQ8=
+
+Name: res/drawable-xhdpi/ic_qs_cast_connected.png
+SHA1-Digest: pcpn2ZYaYGUd4FPEHHZdozHcHWA=
+
+Name: res/layout/status_bar_toggle_slider.xml
+SHA1-Digest: ZBRI96AHYP+u3eGRMYaLtxGGyjA=
+
+Name: res/drawable-xhdpi/status_bar_close_off.9.png
+SHA1-Digest: /wfB8gybhuP8uYS51FncCclTpC4=
+
+Name: res/drawable-xhdpi/ic_qs_signal_full_0.png
+SHA1-Digest: eDh3q8h9/8SOpNVk+S+rXseEAfk=
+
+Name: res/drawable-ldrtl-hdpi/ic_qs_signal_full_4g.png
+SHA1-Digest: XjPh0zlHdfz/00r2TYL6/qA7cyw=
+
+Name: res/drawable-hdpi/stat_sys_signal_null.png
+SHA1-Digest: /1tnRS5FHI5uOFuru4i5AFaHVdM=
+
+Name: res/drawable-hdpi/ic_qs_wifi_full_1.png
+SHA1-Digest: XNvgplRWQm27QO2kJZ/ds6Hw7JM=
+
+Name: res/drawable-ldrtl-hdpi/stat_sys_signal_2_fully.png
+SHA1-Digest: HIhUif8y500Jd112LJB+Kyw1+wY=
+
+Name: res/drawable-sw600dp-xhdpi/ic_sysbar_recent_land.png
+SHA1-Digest: lKj8lKTmLlRVqwZJRe0XOFpwRnk=
+
+Name: res/drawable-nodpi/dessert_flan.png
+SHA1-Digest: SHGlL56DSvRKw4Ea9hTuDFJRIFg=
+
+Name: res/drawable-ldrtl-xhdpi/stat_sys_signal_0_fully.png
+SHA1-Digest: ug6RBY7X6nZhA188+y0CtggM6EE=
+
+Name: res/drawable-hdpi/ic_qs_wifi_full_3.png
+SHA1-Digest: GHBHUhkNzaixyakuPj49+cjGRJA=
+
+Name: res/drawable-xhdpi/ic_qs_signal_full_e.png
+SHA1-Digest: 2+ZzlTqQcwQ9pr5iuL8Kc0ZnzJU=
+
+Name: res/drawable-ldrtl-xhdpi/ic_qs_signal_full_r.png
+SHA1-Digest: hemQXyJzZUSb4DCDNu6bKBuO8dE=
+
+Name: res/drawable-hdpi/stat_sys_network_on.png
+SHA1-Digest: xqMzObyNDeoLyI6ZMq+bVH0HJks=
+
+Name: res/drawable-hdpi/recents_thumbnail_bg_press.9.png
+SHA1-Digest: Sw5sRk/rZ+p8jea0xVfGv78lC+A=
+
+Name: res/drawable-hdpi/ic_sysbar_menu.png
+SHA1-Digest: 9RdavoETOJtzrkiix0s0hE0L3kY=
+
+Name: res/drawable-xhdpi/ic_qs_signal_full_1.png
+SHA1-Digest: GVNY+wzlU4sbBNkeC2hv0ZecW8s=
+
+Name: res/drawable-xhdpi/stat_sys_data_bluetooth_connected.png
+SHA1-Digest: 2+lTCtgBSfVhmkxC8irH/DdYwZk=
+
+Name: res/drawable-xhdpi/ic_qs_wifi_0.png
+SHA1-Digest: 65eOBhv3jo3OEzeQoExlNWvq4ts=
+
+Name: res/drawable-ldrtl-hdpi/ic_notify_clear_normal.png
+SHA1-Digest: 1QVj30jhP/fur3N+HJoalMVwhko=
+
+Name: res/drawable-hdpi/nav_background.9.png
+SHA1-Digest: 90SkzOHGIZ8uijAXUuBfxfdJQfc=
+
+Name: res/layout/quick_settings_brightness_dialog.xml
+SHA1-Digest: 74HBOz/b8rvuiEYlB6KDWj5ohv0=
+
+Name: res/drawable-hdpi/ic_notification_overlay.9.png
+SHA1-Digest: hZr84H4rHqMRFQugsNjj3XjglQU=
+
+Name: res/drawable-nodpi/dessert_ics.png
+SHA1-Digest: RLTN+QBhzpzV5GLU6slFSnhmzMI=
+
+Name: res/drawable-hdpi/top_divider_glow.png
+SHA1-Digest: PEMOW2dQKyRpgBKNrAC2qREqwwQ=
+
+Name: res/drawable/status_bar_recents_background.xml
+SHA1-Digest: 6pdP7iSwKaUQ08+/v65O2RLrjB4=
+
+Name: res/drawable-hdpi/stat_sys_data_fully_connected_1x.png
+SHA1-Digest: Pb88FKrg3xE4QziCfWyc4eARML8=
+
+Name: res/drawable-nodpi/dessert_froyo.png
+SHA1-Digest: 5k6WLgHBtC9ToESDBqmbgQzlnLg=
+
+Name: res/drawable/navbar_search_outerring.xml
+SHA1-Digest: KcdFk41F5oo/G9qLd/hRhn4zqI4=
+
+Name: res/drawable-xhdpi/stat_notify_image_error.png
+SHA1-Digest: cebshv9FQ80cZkIX//wHsVEgmRc=
+
+Name: res/drawable-hdpi/stat_sys_ringer_silent.png
+SHA1-Digest: HdSRWMvQLAfsYz5n2UkZ1PKeys0=
+
+Name: res/drawable-ldrtl-sw600dp-hdpi/ic_sysbar_back.png
+SHA1-Digest: esBqXjK8S1OG995xLC3xtxQ7fgg=
+
+Name: res/drawable-ldrtl-xhdpi/ic_qs_signal_3.png
+SHA1-Digest: DLHhafiOMMlvOAI/LNvFd/wO9Ew=
+
+Name: res/drawable-xhdpi/ic_qs_alarm_on.png
+SHA1-Digest: ECmcm1njKC+3/wkPLYPQ0ruM4UI=
+
+Name: res/drawable-hdpi/stat_sys_sync.png
+SHA1-Digest: rFy5/PnsgK80LwuIjNrjCqW9uzE=
+
+Name: res/drawable-hdpi/ic_qs_bluetooth_off.png
+SHA1-Digest: GvXcnALMh5+HXWPruEUKr9dRHwI=
+
+Name: res/drawable-hdpi/ic_qs_signal_3.png
+SHA1-Digest: m0R+84CGJ/WvXIwO4BoschVNinU=
+
+Name: res/drawable-ldrtl-hdpi/stat_sys_data_fully_connected_1x.png
+SHA1-Digest: lJBktD4TSFRTiVKJjD2MYVcbHGo=
+
+Name: res/drawable-xhdpi/stat_sys_data_bluetooth.png
+SHA1-Digest: /b3dYdMZpZGAOllaTLepBTNY80Q=
+
+Name: res/drawable-xhdpi/recents_thumbnail_bg_press.9.png
+SHA1-Digest: bQs+Y1IKSAcg5FN6gauwKqYw8BQ=
+
+Name: res/drawable-hdpi/ic_qs_wifi_2.png
+SHA1-Digest: xITTjhyELUIChqmqL6g5GRz0Wd0=
+
+Name: res/drawable-ldrtl-xhdpi/ic_qs_signal_no_network.png
+SHA1-Digest: faXR2IRgXkg/XNfB+KTfYMKrFf0=
+
+Name: res/layout-sw600dp/usb_myfun.xml
+SHA1-Digest: W+aCGVGPTomb/envlTurfC6mTmk=
+
+Name: res/drawable-ldrtl-hdpi/ic_notify_open_normal.png
+SHA1-Digest: lM3ymndZRtGGXOO88bdBFqPyxk4=
+
+Name: res/drawable-nodpi/dessert_cupcake.png
+SHA1-Digest: 0fkmZJrbpdRfwco4VzWdBJH6S8s=
+
+Name: res/drawable-ldrtl-xhdpi/ic_qs_signal_1x.png
+SHA1-Digest: 0q61ngqvFlFcM4/DqD7ndR0uc/Y=
+
+Name: res/drawable-ldrtl-xhdpi/ic_qs_signal_inout.png
+SHA1-Digest: gps99w7kt/ZvVF3VAB5Q/QiWghI=
+
+Name: res/layout/status_bar_notification_row.xml
+SHA1-Digest: ppJjToWnXV8pOVdZt7BUmAPpug4=
+
+Name: res/drawable-hdpi/ic_qs_signal_r.png
+SHA1-Digest: Di9y24TWXeLEn+z2H0FK4C71Z8w=
+
+Name: res/drawable-nodpi/dessert_petitfour.png
+SHA1-Digest: ubhWddnxWmyC7iW6bgIh+y+P2kY=
+
+Name: res/drawable-hdpi/ic_qs_signal_full_3g.png
+SHA1-Digest: Ra6Bhu12eVjbuf2JJFTnwZHPcSQ=
+
+Name: res/drawable-ldrtl-hdpi/ic_sysbar_recent_land.png
+SHA1-Digest: WXS1NpfH7hpTF9YdfFsyP1K0guo=
+
+Name: res/drawable-xhdpi/ic_qs_brightness_auto_on.png
+SHA1-Digest: PMmAbge62KOyKuHgn2Pj0Nr2OkM=
+
+Name: res/drawable-hdpi/ic_sysbar_lights_out_dot_large.png
+SHA1-Digest: 6XT6NrVf+VKfephLJoymvn81BHs=
+
+Name: res/drawable-xhdpi/ic_qs_wifi_2.png
+SHA1-Digest: 8aqfPzGlr9FmT/XlHmzqmgvylmg=
+
+Name: res/drawable-xhdpi/ic_qs_signal_full_2.png
+SHA1-Digest: Sbx2aLGmofpp0aRVTFSvIyAH1iE=
+
+Name: res/drawable-hdpi/stat_sys_data_fully_connected_h.png
+SHA1-Digest: emwmne7ok31op4sME/pj0Af1hTI=
+
+Name: res/drawable-hdpi/ic_qs_signal_1.png
+SHA1-Digest: 8/qvaYPjQdCXPbzoKftWmY9aHhg=
+
+Name: res/drawable-hdpi/ic_qs_signal_lte.png
+SHA1-Digest: nKJ+E3eKE9sBcgtIJcgWAFKjS8c=
+
+Name: res/drawable-hdpi/ic_qs_certificate_info.png
+SHA1-Digest: v/eSZqeQOMSAIGiyMOeqePQOnS8=
+
+Name: res/drawable-hdpi/screenshot_panel.9.png
+SHA1-Digest: e4POPyWA77Ou6gchUwOgAeWfs8M=
+
+Name: res/drawable-hdpi/status_background.9.png
+SHA1-Digest: wvXGUMsrmVU92L1qH/HTFPS7n0E=
+
+Name: res/drawable-xhdpi/top_divider_glow.png
+SHA1-Digest: MmQhrqktlP7BW+v1I8FBh3nxPTo=
+
+Name: res/drawable-xhdpi/ic_qs_rotation_locked.png
+SHA1-Digest: X0MA2ZZd/hgQqnWRzmw5xu1baoA=
+
+Name: res/drawable-xhdpi/ic_qs_wifi_3.png
+SHA1-Digest: 8rTuVGosxOz218Kuc/PessQS+Ho=
+
+Name: res/drawable-ldrtl-sw600dp-xhdpi/ic_sysbar_back_land.png
+SHA1-Digest: 8wiYMZ3/UZwd+YY92lmpVEBzpvk=
+
+Name: res/drawable-ldrtl-xhdpi/stat_sys_data_fully_connected_lte.png
+SHA1-Digest: 3oPjNOzecEzHRpVv4i5j22iim9M=
+
+Name: res/layout/status_bar_no_recent_apps.xml
+SHA1-Digest: 3D6V0LhAJengwRe9YHAsMXo4OBM=
+
+Name: res/drawable-hdpi/ic_qs_signal_full_2.png
+SHA1-Digest: nhiZJVLAQgHGEmqXnbSvyGDjEb4=
+
+Name: res/drawable-ldrtl-hdpi/stat_sys_data_fully_connected_h.png
+SHA1-Digest: OeW8ojOQCqJq8wJAE3dAX3pb55Q=
+
+Name: res/drawable-sw600dp-xhdpi/ic_sysbar_lights_out_dot_small.png
+SHA1-Digest: vgQL0HwWh7FRKHdGkS50/08lY5c=
+
+Name: res/drawable-xhdpi/recents_thumbnail_bg.9.png
+SHA1-Digest: EFHbyoAEhkM8MqRTGByZm3W6fZ4=
+
+Name: res/drawable-ldrtl-xhdpi/ic_qs_signal_3g.png
+SHA1-Digest: FN6koC3fNfPrPqumR1cyqd2lAiE=
+
+Name: res/menu/notification_popup_menu.xml
+SHA1-Digest: 42BCmZcQkxqZxpfgdUaclD13GJU=
+
+Name: res/drawable/heads_up_notification_row_bg.xml
+SHA1-Digest: MHqcL0K1FhXiDtKFR3gjtP1g0nM=
+
+Name: res/drawable-hdpi/stat_sys_data_fully_connected_lte.png
+SHA1-Digest: aay02iiLJW/jgzNTzxDPHRuljqU=
+
+Name: res/drawable-ldrtl-hdpi/ic_qs_signal_full_g.png
+SHA1-Digest: coZLriyxFPeZrqEyQIt7yFMy2b4=
+
+Name: res/drawable-hdpi/status_bar_close_on.9.png
+SHA1-Digest: vkYgTy7gB4WDX6PntfsG4MzNu6A=
+
+Name: res/drawable-ldrtl-xhdpi/stat_sys_signal_flightmode.png
+SHA1-Digest: EIihrvVDfGlP83TVjPs46JUb8dg=
+
+Name: res/layout/system_bar_notification_area.xml
+SHA1-Digest: VXCiAWsdoT9PK7mpoQ9mWWYaym8=
+
+Name: res/layout/global_screenshot.xml
+SHA1-Digest: tPZqC7A+KKYsgY2heTkddF9Xs04=
+
+Name: res/drawable-xhdpi/ic_qs_wifi_full_4.png
+SHA1-Digest: 0s5qj7LwNFilGnVQziM3JStkDMs=
+
+Name: res/drawable-xhdpi/ic_qs_signal_full_h.png
+SHA1-Digest: JnmNiHSd6UD4df3oI7SEuDUBwb0=
+
+Name: res/drawable-xhdpi/ic_notify_settings_normal.png
+SHA1-Digest: cctkL/TRolIqxQ/PdbN7762/Xnk=
+
+Name: res/drawable-xhdpi/ic_qs_signal_in.png
+SHA1-Digest: CYbxg9n00UiGfrpFu6FAfSTZXwU=
+
+Name: res/drawable-xhdpi/ic_qs_ime.png
+SHA1-Digest: /A09d8gtfQHlQfj1stOR0tigDMs=
+
+Name: res/drawable-ldrtl-xhdpi/ic_qs_signal_4.png
+SHA1-Digest: 1jpABXPNVCYxbOwdYcOtSbmm6wI=
+
+Name: res/drawable-xhdpi/stat_sys_ringer_silent.png
+SHA1-Digest: tpaxU6uYwl3MLPgis3rkT8xRyjI=
+

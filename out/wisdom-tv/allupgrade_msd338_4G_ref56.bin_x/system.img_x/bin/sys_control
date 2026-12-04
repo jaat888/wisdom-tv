@@ -1,0 +1,404 @@
+#!/system/bin/sh
+
+#初始化串口的读写权限
+if [ $1 == "InitATUart" ];then
+    #开放system读写权限
+    mount -o rw,remount /system
+    #开放串口读写权限
+    chmod 0777 /dev/ttyS0
+    echo "chmod 777 ttyS0"
+    #关闭内核打印信息
+    echo 0 > /proc/sys/kernel/printk
+    echo "0 > /proc/sys/kernel/printk"
+    #关闭Android输入终端机
+    stop console
+    echo "stop console"
+#关闭串口配置
+elif [ $1 ==  "DeInitATUart" ];then
+    su
+    echo 7 > /proc/sys/kernel/printk
+    start console
+#赋予数据区以可读写权限，通用命令
+elif [ $1 ==  "EnWriteDB" ];then
+    #设定tmp/factory读写权限为777，因为要读写MAC和HDCP Key
+    chmod 0777 /tmp/factory
+    echo "chmod 0777 /tmp/factory"
+#重置MAC和重新分配有线网的IP地址
+elif [ $1 ==  "ReloadMAC" ];then
+    echo "ReloadMAC:$2"
+    if [ $2 != null ];then
+        busybox ifconfig eth0 down
+        busybox ifconfig eth0 hw ether $2
+        busybox ifconfig eth0 up
+    fi
+#系统重启，比用系统的API来得更加快捷
+elif [ $1 ==  "reboot" ];then
+    reboot
+elif [ $1 == "upgradeFW" ];then
+    setprop ro.build.version.time 0
+    sync
+    reboot
+#Clean some user Data
+elif [ $1 == "shopreset" ];then
+    cp -rf /tvdatabase/DatabaseBackup/customer.db /tvdatabase/Database/customer.db
+    cp -rf /tvdatabase/DatabaseBackup/user_setting.db /tvdatabase/Database/user_setting.db
+    rm -rf /data/data/com.pplive.*
+    rm -rf /data/data/com.pptv.*
+    rm -rf /data/data/com.suning.*
+    mount /system -o rw,remount
+    rm /system/app/cvte-appmanager*
+    mount /system -o ro,remount
+    rm /system/app/com.cvte.tv.appmanager*
+    rm -rf /data/data/com.cvte.tv.appmanager
+    setprop persist.sys.tcl.shopreset 1
+#导入CVTE工厂通用频道表
+elif [ $1 == "impcvtefacCH" ];then
+    echo "Import Cvte Factory Common Channel Table"
+
+    if [ x`getprop ro.boot.AT_BOOTCH` == x'1' ];then
+        echo "use mount service import channel"
+        atusbmount_338
+    else
+        echo "use system channel database"
+        cp -rvf /tvcustomer/Customer/CVTE_COMMOM_CHANNEL_TABLE/atv_cmdb.bin            /tvdatabase/Database/
+        cp -rvf /tvcustomer/Customer/CVTE_COMMOM_CHANNEL_TABLE/atv_cmdb_cable.bin      /tvdatabase/Database/
+        cp -rvf /tvcustomer/Customer/CVTE_COMMOM_CHANNEL_TABLE/dtv_cmdb_0.bin          /tvdatabase/Database/
+        cp -rvf /tvcustomer/Customer/CVTE_COMMOM_CHANNEL_TABLE/dtv_cmdb_1.bin          /tvdatabase/Database/
+        cp -rvf /tvcustomer/Customer/CVTE_COMMOM_CHANNEL_TABLE/dtv_cmdb_2.bin          /tvdatabase/Database/
+        cp -rvf /tvcustomer/Customer/CVTE_COMMOM_CHANNEL_TABLE/dtv_cmdb_ml_air.bin     /tvdatabase/Database/
+        cp -rvf /tvcustomer/Customer/CVTE_COMMOM_CHANNEL_TABLE/dtv_cmdb_ml_cable.bin   /tvdatabase/Database/
+    fi
+
+    chmod 666 /tvdatabase/Database/atv_cmdb.bin
+    chmod 666 /tvdatabase/Database/atv_cmdb_cable.bin
+    chmod 666 /tvdatabase/Database/dtv_cmdb_0.bin
+    chmod 666 /tvdatabase/Database/dtv_cmdb_1.bin
+    chmod 666 /tvdatabase/Database/dtv_cmdb_2.bin
+    chmod 666 /tvdatabase/Database/dtv_cmdb_ml_air.bin
+    chmod 666 /tvdatabase/Database/dtv_cmdb_ml_cable.bin
+    echo "importch" >/tmp/importch
+    echo "Import Channel Table Finish"
+    sync
+#导入用户频道数据库从U盘，这里带有2级参数
+elif [ $1 == "impchdb4usb" ];then
+    mount -o remount /system
+    echo "remount -o remount /system"
+    echo "USB device Path:$2"
+    if [ $2 != null ];then
+        cp $2/CVTECusCHTab_MSD338/atv_cmdb.bin            /tvdatabase/Database/
+        cp $2/CVTECusCHTab_MSD338/atv_cmdb_cable.bin      /tvdatabase/Database/
+        cp $2/CVTECusCHTab_MSD338/dtv_cmdb_0.bin          /tvdatabase/Database/
+        cp $2/CVTECusCHTab_MSD338/dtv_cmdb_1.bin          /tvdatabase/Database/
+        cp $2/CVTECusCHTab_MSD338/dtv_cmdb_2.bin          /tvdatabase/Database/
+        cp $2/CVTECusCHTab_MSD338/dtv_cmdb_ml_air.bin     /tvdatabase/Database/
+        cp $2/CVTECusCHTab_MSD338/dtv_cmdb_ml_cable.bin   /tvdatabase/Database/
+        echo "cp $2/CVTECusCHTab_MSD338/* /tvdatabase/Database/"
+        sync
+        echo "Import Database OK"
+    fi
+#导出系统中频道数据到U盘，这里带有2级数据
+elif [ $1 == "expchdb2usb" ];then
+    echo "USB device Path:$2"
+    if [ $2 != null ];then
+        rm -rf $2/CVTECusCHTab_MSD338
+        mkdir $2/CVTECusCHTab_MSD338
+        cp /tvdatabase/Database/atv_cmdb.bin            $2/CVTECusCHTab_MSD338/
+        cp /tvdatabase/Database/atv_cmdb_cable.bin      $2/CVTECusCHTab_MSD338/
+        cp /tvdatabase/Database/dtv_cmdb_0.bin          $2/CVTECusCHTab_MSD338/
+        cp /tvdatabase/Database/dtv_cmdb_1.bin          $2/CVTECusCHTab_MSD338/
+        cp /tvdatabase/Database/dtv_cmdb_2.bin          $2/CVTECusCHTab_MSD338/
+        cp /tvdatabase/Database/dtv_cmdb_ml_air.bin     $2/CVTECusCHTab_MSD338/
+        cp /tvdatabase/Database/dtv_cmdb_ml_cable.bin   $2/CVTECusCHTab_MSD338/
+        echo "Export Database OK"
+        sync
+    fi
+#从系统事先写好的频道数据库导入到系统中，重启生效
+elif [ $1 == "impcuschdb" ];then
+    mount -o remount,rw /system
+    echo "remount -o remount /system"
+    cp -rvf /tvcustomer/Customer/CUSTOMER_CHANNEL_TABLE/atv_cmdb.bin            /tvdatabase/Database/
+    cp -rvf /tvcustomer/Customer/CUSTOMER_CHANNEL_TABLE/atv_cmdb_cable.bin      /tvdatabase/Database/
+    cp -rvf /tvcustomer/Customer/CUSTOMER_CHANNEL_TABLE/dtv_cmdb_0.bin          /tvdatabase/Database/
+    cp -rvf /tvcustomer/Customer/CUSTOMER_CHANNEL_TABLE/dtv_cmdb_1.bin          /tvdatabase/Database/
+    cp -rvf /tvcustomer/Customer/CUSTOMER_CHANNEL_TABLE/dtv_cmdb_2.bin          /tvdatabase/Database/
+    cp -rvf /tvcustomer/Customer/CUSTOMER_CHANNEL_TABLE/dtv_cmdb_ml_air.bin     /tvdatabase/Database/
+    cp -rvf /tvcustomer/Customer/CUSTOMER_CHANNEL_TABLE/dtv_cmdb_ml_cable.bin   /tvdatabase/Database/
+    sync
+    echo "Import Customer Database Finish"
+#导入客户的设定参数和文件
+elif [ $1 == "impCusDef" ];then
+#    mount -o remount /system
+#    echo "remount -o remount /system"
+#长虹要打开长虹的工厂模式，
+    if [ x`getprop ro.cvte.changhong` == x'1' ];then
+        echo "ro.cvte.changhong = 1, do customer define action"
+        #echo "CHFG_isM" > /data/CHFG_isM.flag
+    fi
+    if [ x`getprop ro.en.f1reset.chaoye` == x'1' ];then
+        setprop persist.sys.current.apk null 
+        setprop persist.sys.prev.apk null
+    fi
+    if [ x`getprop ro.cvte.mtc` == x'1' ];then
+        echo MTCFG_TMODE.flag > /data/MTCFG_TMODE.flag
+        sys_control CvteFTIClose
+        chmod 666 /data/MTCFG_TMODE.flag
+        chown system:system /data/MTCFG_TMODE.flag
+        setprop persist.sys.mtc.firstboot 0
+    fi
+    if [ x`getprop ro.CVT_EN_IR_LOCK` == x'1' ];then
+        setprop persist.sys.ir_lock 1
+    fi
+    sync
+    echo "impCusDef"
+#MTC工厂模式初始化，启动AT的时候就设置参数了,防止在复位阶段没有设置参数。
+elif [ $1 == "InitMTC" ];then
+    if [ x`getprop ro.cvte.mtc` == x'1' ];then
+        echo MTCFG_TMODE.flag > /data/MTCFG_TMODE.flag
+        chmod 666 /data/MTCFG_TMODE.flag
+        chown system:system /data/MTCFG_TMODE.flag
+        sys_control CvteFTIClose
+        setprop persist.sys.mtc.firstboot 0
+        sync
+    fi
+#杀死adb，主要是给外部adb用，2982目前只能一次连一个adb
+elif [ $1 == "adbkill" ];then
+    adb kill-server
+    echo "adb kill-server"
+#同步
+elif [ $1 == "sync" ];then
+    sync
+#remount system分区
+elif [ $1 == "remount" ];then
+    mount -o remount,rw /system
+    echo "remount -o remount /system"
+#remount tvconfig
+elif [ $1 == "remounttvcfg" ];then
+    rm /tmp/retvcfg
+    mount -o remount /tvconfig
+    echo "retvcfg" > /tmp/retvcfg
+#清除HDCP数据，其实是创建一份HDCP.delete文件
+elif [ $1 == "cleanHDCP" ];then
+    echo "hdcp.delete" > /tmp/factory/hdcp.delete
+    factory save
+#清除HDCP2.0数据，其实是创建一份HDCP2.delete文件
+elif [ $1 == "cleanHDCP20G" ];then
+    echo "hdcp2.delete" > /tmp/factory/hdcp2.delete
+    factory save
+#清除MAC数据，其实是创建一份MAC.delete文件
+elif [ $1 == "cleanMAC" ];then
+    echo "mac.delete" > /tmp/factory/mac.delete
+    factory save
+#清楚频道表的数据库，重启生效
+elif [ $1 == "cleanChannel" ];then
+    echo "cleanChannel"
+    cp -rf /tvdatabase/DatabaseBackup/atv_cmdb.bin            /tvdatabase/Database/
+    cp -rf /tvdatabase/DatabaseBackup/atv_cmdb_cable.bin      /tvdatabase/Database/
+    cp -rf /tvdatabase/DatabaseBackup/dtv_cmdb_0.bin          /tvdatabase/Database/
+    cp -rf /tvdatabase/DatabaseBackup/dtv_cmdb_1.bin          /tvdatabase/Database/
+    cp -rf /tvdatabase/DatabaseBackup/dtv_cmdb_2.bin          /tvdatabase/Database/
+    cp -rf /tvdatabase/DatabaseBackup/dtv_cmdb_ml_air.bin     /tvdatabase/Database/
+    cp -rf /tvdatabase/DatabaseBackup/dtv_cmdb_ml_cable.bin   /tvdatabase/Database/
+#添加升级标记位
+elif [ $1 == "updateflag" ];then
+    echo "update.flag" > /tmp/factory/update.flag
+    factory save
+#清除ADC,WB，Backlight数据
+elif [ $1 == "cleanadcwb" ];then
+    rm /tmp/factory/ADCData.bin
+    rm /tmp/factory/WBData.bin
+    rm /tmp/factory/BackLight.bin
+    factory save
+#做bin
+elif [ $1 == "makebin" ];then
+    echo "burn.flag" > /tmp/factory/burn.flag
+    echo "all.delete" > /tmp/factory/all.delete
+    factory save
+#删除文件
+elif [ $1 == "DeleteFile" ];then
+    echo "DeleteFile Path:$2"
+    if [ $2 != null ];then
+        rm -rf $2
+        echo "Delete $2 OK"
+        sync
+    fi
+#侦测clouduui
+elif [ $1 == "clouduuid" ];then
+    rm -rf /tmp/uuid.txt
+    getprop | grep clouduuid > /tmp/uuid.txt
+    chmod 777 /tmp/uuid.txt
+#清除所有data分区下数据，并且搬运数据库
+elif [ $1 == "DataClean" ];then
+    echo "DataClean"
+#    setprop persist.sys.tpv.reset 1
+    if [ x`getprop ro.CVT_EN_FAC_PANDA` == x'1' ];then
+        cp -rf /tvdatabase/DatabaseBackup/customer.db /tvdatabase/Database/customer.db
+        cp -rf /tvdatabase/DatabaseBackup/user_setting.db /tvdatabase/Database/user_setting.db
+        cp -rf /tvdatabase/DatabaseBackup/factory.db /tvdatabase/Database/factory.db
+        rm -rf /tvdatabase/Database/atv_cmdb*
+        rm -rf /tvdatabase/Database/dtv_cmdb*
+    else
+        cp -rf /tvdatabase/DatabaseBackup/atv_cmdb.bin            /tvdatabase/Database/
+        cp -rf /tvdatabase/DatabaseBackup/atv_cmdb_cable.bin      /tvdatabase/Database/
+        cp -rf /tvdatabase/DatabaseBackup/dtv_cmdb_0.bin          /tvdatabase/Database/
+        cp -rf /tvdatabase/DatabaseBackup/dtv_cmdb_1.bin          /tvdatabase/Database/
+        cp -rf /tvdatabase/DatabaseBackup/dtv_cmdb_2.bin          /tvdatabase/Database/
+        cp -rf /tvdatabase/DatabaseBackup/dtv_cmdb_ml_air.bin     /tvdatabase/Database/
+        cp -rf /tvdatabase/DatabaseBackup/dtv_cmdb_ml_cable.bin   /tvdatabase/Database/
+    fi
+    rm -rf /tvdatabase/Database/MSD338_CHANNEL_TABLE.json
+    rm -rf /cache/recovery
+    rm -rf /data/data/*
+#    setprop persist.sys.tpv.reset 0
+    sync
+
+#HOTEL MODE START
+elif [ $1 == "exportHotelData" ];then
+    sync
+    if [ $2 != null ];then
+        rm -rf $2/HotelConfig
+        mkdir $2/HotelConfig
+        cp /tvdatabase/Database/hotel_config.db $2/HotelConfig
+        cp /tvdatabase/Database/user_setting.db $2/HotelConfig
+        mkdir $2/HotelConfig/ChannelTAB
+        cp /tvdatabase/Database/atv_cmdb* $2/HotelConfig/ChannelTAB
+        cp /tvdatabase/Database/dtv_cmdb* $2/HotelConfig/ChannelTAB
+        cp /tvdatabase/Database/MSD338_CHANNEL_TABLE.json $2/HotelConfig/ChannelTAB
+    fi
+    sync
+
+elif [ $1 == "importHotelData" ];then
+    if [ $2 != null ];then
+        cp $2/HotelConfig/hotel_config.db /tvdatabase/Database/
+        chmod 666 /tvdatabase/Database/hotel_config.db
+        cp $2/HotelConfig/user_setting.db /tvdatabase/Database/
+        cp $2/HotelConfig/user_setting.db /tvdatabase/DatabaseBackup/
+        cp $2/HotelConfig/ChannelTAB/atv_cmdb* /tvdatabase/Database/
+        cp $2/HotelConfig/ChannelTAB/dtv_cmdb* /tvdatabase/Database/
+        cp $2/HotelConfig/ChannelTAB/MSD338_CHANNEL_TABLE.json /tvdatabase/Database/
+        chmod 666 /tvdatabase/Database/atv_cmdb*
+        chmod 666 /tvdatabase/Database/dtv_cmdb*
+        chmod 666 /tvdatabase/Database/MSD338_CHANNEL_TABLE.json
+    fi
+    sync
+
+elif [ $1 == "initHotelDataDBFile" ];then
+    #mkdir -p /data/data/com.cvte.tv.setting/shared_prefs
+    #chmod 777 /data/data/com.cvte.tv.setting/shared_prefs
+    #cp -rf /tvconfig/config/ui_config/hotel_setting.xml /data/data/com.cvte.tv.setting/shared_prefs/
+    #chmod 664 /data/data/com.cvte.tv.setting/shared_prefs/hotel_setting.xml
+    cp /tvdatabase/DatabaseBackup/hotel_config.db /tvdatabase/Database/hotel_config.db
+    chmod 666 /tvdatabase/Database/hotel_config.db
+    sync
+
+elif [ $1 == "ResetHotelData" ];then 
+    #rm /data/data/com.cvte.tv.setting/shared_prefs/hotel_setting.xml
+    cp /tvdatabase/DatabaseBackup/hotel_config.db /tvdatabase/Database/hotel_config.db
+    chmod 666 /tvdatabase/Database/hotel_config.db
+    sync
+#HOTEL MODE END
+
+#快速Recovery模式
+elif [ $1 == "FastRecovery" ];then
+    mkdir -p /cache/recovery
+    echo "--wipe_data\n--shutdown\n" > /cache/recovery/command
+    sync
+    reboot r
+#wifiscan
+elif [ $1 == "wifiscan" ];then
+    rm /tmp/wifiscanlist
+    netcfg wlan0 down
+    netcfg wlan0 up
+#    iwlist wlan0 scanning > /tmp/wifiscanlist
+    iw dev wlan0 scan > /tmp/wifiscanlist
+    sync
+#wifiscan
+elif [ $1 == "wlan0up" ];then
+    netcfg wlan0 up
+elif [ $1 == "eth0reStart" ];then
+    ifconfig eth0 down
+    ifconfig eth0 up
+    sync
+elif [ $1 == "eth0up" ];then
+    netcfg eth0 dhcp
+#factoryV4
+elif [ $1 == "kernelAT" ];then
+    #echo "Import Cvte Factory Common Channel Table"
+    #cp -rvf /tvcustomer/Customer/CVTE_COMMOM_CHANNEL_TABLE/* /tvdatabase/Database/
+    #sync
+    #echo "importch" >/tmp/importch
+    #echo "Import Channel Table Finish"
+    sync
+    #netcfg eth0 dhcp
+    setprop service.bootanim.exit 1
+    sleep 0.5
+    setprop init.svc.bootanim stopped
+    setprop init.svc.bootvideo stopped
+    setprop mstar.videoadvert.finished 1
+    #开放串口读写权限
+    chmod 0777 /dev/ttyS0
+    #echo "chmod 777 ttyS0"
+    #开放system读写权限
+    mount -o rw,remount /system
+    chmod 777 /system/bin/factoryv4
+    chown root:root /system/bin/factoryv4
+    #关闭内核打印信息
+    echo 0 > /proc/sys/kernel/printk
+    echo "0 > /proc/sys/kernel/printk"
+    stop console
+    echo "stop console"
+    sleep 0.2
+    factoryv4
+    #virtualkeypad
+#init ttyUSB0
+elif [ $1 == "InitUSB0" ];then
+    chown system /dev/ttyUSB0
+    chmod 660 /dev/ttyUSB0
+elif [ $1 == "kernelATSetting" ];then
+    #cp -rvf /tvcustomer/Customer/CVTE_COMMOM_CHANNEL_TABLE/* /tvdatabase/Database/
+    #echo "importch" >/tmp/importch
+    #echo "Import Channel Table Finish"
+    #sync
+    #netcfg eth0 dhcp
+    #sleep 0.1
+    setprop service.bootanim.exit 1
+    #sleep 0.1
+    setprop service.bootanim.exit 0
+    setprop init.svc.bootanim stopped
+    setprop init.svc.bootvideo stopped
+    setprop mstar.videoadvert.finished 1
+
+    echo "facv4"
+#cvte tanyongshan@2015-8-5 工厂菜单pq高级选项中的pq bin升级
+elif [ $1 == "UpgradePQBin" ];then
+	mount -o remount,rw /tvconfig
+	cp -vf $2/msd338_pqbin/* /config/pq/
+	sleep 3
+	reboot
+#cvte chendelin@2016-7-5 disable eht0 
+elif [ $1 == "DisableEth" ];then
+	su
+	busybox ifconfig eth0 down
+	sync
+	exit
+#cvte chendelin@2016-7-5 enable eht0 
+elif [ $1 == "EnableEth" ];then
+	su
+	busybox ifconfig eth0 up
+	sync
+	exit
+#关闭cvte 开机向导，AT下F1复位调用,目前加了判断，只有兆弛客户才会用
+elif [ $1 == "CvteFTIClose" ];then
+    pm disable com.cvte.tv.inspire.fti
+	sync
+#特殊复位需要
+elif [ $1 == "DataReset" ];then
+    echo "DataReset"
+    if [ x`getprop ro.cvte.mtc` == x'1' ];then
+        echo "ro.cvte.mtc == 1,rm /data/MTCFG_TMODE.flag"
+        rm /data/MTCFG_TMODE.flag
+    fi
+    rm -rf /cache/recovery
+    rm -rf /data/data/*
+	pm enable com.cvte.tv.inspire.fti/com.cvte.tv.inspire.fti.InspireActivity
+    sync
+fi

@@ -1,0 +1,24 @@
+Manifest-Version: 1.0
+Built-By: Generated-by-ADT
+Created-By: Android Gradle 3.0.1
+
+Name: assets/plugin/jar/cbd.jar
+SHA-256-Digest: WRT2cnFi78Ft0pQEZd/MJj4noCYRkEa/Xlq8ACGSypU=
+SHA1-Digest: zmI0iNKbNxwFOYjMhfiUukvDO2E=
+
+Name: AndroidManifest.xml
+SHA-256-Digest: xfKefKVWr/d7fV67KUGAMvdefAsJEpKMBdrM6HBWyGk=
+SHA1-Digest: mO0epR1eobPTIldr1ZKbXc0t0f0=
+
+Name: assets/plugin/jar/menifest
+SHA-256-Digest: DjBHvBl/uoSo5wNRDkaIldZCydgMh0/pWWqbVSvZI6U=
+SHA1-Digest: v3vay2IacWH/zN8IJGRWBFElzSM=
+
+Name: resources.arsc
+SHA-256-Digest: /UJtj1/U3J93701rD101S0kXVnEmCuwhCKrwVJ8qL7Y=
+SHA1-Digest: wE/J8E84wsyEIYLrjXdPgBF1gIg=
+
+Name: classes.dex
+SHA-256-Digest: Ue/KnH691i/uGOzJ1Bf5Av/RuVV/1lnXs8bIfu2+zl0=
+SHA1-Digest: 8dXApqngKiYnCXJ4J8xBJmyl19M=
+

@@ -1,0 +1,5 @@
+#!/system/bin/sh
+busybox sysctl -w net.core.rmem_max=8388608
+busybox sysctl -w net.core.rmem_default=8388608
+busybox sysctl -w net.ipv4.tcp_low_latency=1
+busybox echo 4096 204800 512000 > /proc/sys/net/ipv4/tcp_rmem

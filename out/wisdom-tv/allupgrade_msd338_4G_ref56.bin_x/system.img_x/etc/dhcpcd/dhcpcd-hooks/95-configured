@@ -1,0 +1,45 @@
+# This script runs last, after all network configuration
+# has completed. It sets a property to let the framework
+# know that setting up the interface is complete.
+
+# MStar Android Patch Begin
+if [[ $interface == p2p* ]]
+    then
+    intf=p2p
+    else
+    intf=$interface
+fi
+
+# For debugging:
+setprop dhcp.${intf}.reason "${reason}"
+
+case "${reason}" in
+BOUND|INFORM|REBIND|REBOOT|RENEW|TIMEOUT)
+    setprop dhcp.${intf}.ipaddress       "${new_ip_address}"
+    setprop dhcp.${interface}.ipaddress  "${new_ip_address}"
+    setprop dhcp.${intf}.gateway         "${new_routers%% *}"
+    setprop dhcp.${interface}.gateway    "${new_routers%% *}"
+    setprop dhcp.${intf}.mask            "${new_subnet_mask}"
+    setprop dhcp.${interface}.mask       "${new_subnet_mask}"
+    setprop dhcp.${intf}.leasetime       "${new_dhcp_lease_time}"
+    setprop dhcp.${interface}.leasetime  "${new_dhcp_lease_time}"
+    setprop dhcp.${intf}.server          "${new_dhcp_server_identifier}"
+    setprop dhcp.${intf}.mtu             "${new_interface_mtu}"
+    setprop dhcp.${interface}.server     "${new_dhcp_server_identifier}"
+
+
+    setprop dhcp.${intf}.result "ok"
+    setprop dhcp.${interface}.result "ok"
+    ;;
+
+EXPIRE|FAIL|IPV4LL|STOP)
+    setprop dhcp.${intf}.result "failed"
+    setprop dhcp.${interface}.result "failed"
+    ;;
+
+RELEASE)
+    setprop dhcp.${intf}.result "released"
+    setprop dhcp.${interface}.result "released"
+    ;;
+esac
+# MStar Android Patch End

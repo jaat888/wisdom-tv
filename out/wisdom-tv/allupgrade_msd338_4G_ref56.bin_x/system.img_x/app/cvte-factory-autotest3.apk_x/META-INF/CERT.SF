@@ -1,0 +1,55 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android SignApk)
+SHA1-Digest-Manifest: 670YaSVHIFNjvTLTFbo5yEaOldY=
+
+Name: res/drawable-xxhdpi-v4/ic_launcher.png
+SHA1-Digest-Manifest: Gtns73HqaBnajlVNtn/plTNDo7s=
+
+Name: res/layout/facmenu_root_dialog.xml
+SHA1-Digest-Manifest: qTEig10tmaNJzwtsQoOdPgt3/sc=
+
+Name: res/layout/dialogroot.xml
+SHA1-Digest-Manifest: 8pPe2POWAEPtyAcvuq6K4MbbDMc=
+
+Name: res/layout/cvteatroot.xml
+SHA1-Digest-Manifest: y0VPPJzwz+9jr4jtIs4/x3gQByQ=
+
+Name: res/drawable/progressbar.xml
+SHA1-Digest-Manifest: 3ApUE+6OtSPoEXytYZ0Ryc3tMRQ=
+
+Name: resources.arsc
+SHA1-Digest-Manifest: 4BFkFlZ2VDGZbtedNbAPXaa7nL4=
+
+Name: res/drawable/button_state.xml
+SHA1-Digest-Manifest: soP9tQVoG/JuwA+xlPCBQmGSKAw=
+
+Name: classes.dex
+SHA1-Digest-Manifest: 2YkrfUe/aF7uxsh0b6HKCbkEQJg=
+
+Name: res/drawable-hdpi-v4/ic_launcher.png
+SHA1-Digest-Manifest: tYiGDUvOwHeh/pZhFgJ5InuO0zk=
+
+Name: lib/armeabi-v7a/libatserialjni.so
+SHA1-Digest-Manifest: jX6tZN0c0jzvRQjuZmAcSisrOQ0=
+
+Name: res/drawable-mdpi-v4/ic_launcher.png
+SHA1-Digest-Manifest: 3LjWSTDaK+LzxXCMhp8d8TFwiHg=
+
+Name: res/drawable/picture_mode_img_focus.png
+SHA1-Digest-Manifest: F2w0pmk17xZX98wbdQbRYlbwJwg=
+
+Name: lib/armeabi/libatserialjni.so
+SHA1-Digest-Manifest: 4yj40ifWtzLXLZ6HTonAgf+otwA=
+
+Name: AndroidManifest.xml
+SHA1-Digest-Manifest: DoS3K0Ysz6X8yr2MuzO42mcs6BM=
+
+Name: res/drawable-xhdpi-v4/ic_launcher.png
+SHA1-Digest-Manifest: A33f/6Xb1ogZl4jZlmsi6//HTbE=
+
+Name: res/layout/floating.xml
+SHA1-Digest-Manifest: uuDUu4gfEG247cqg35oXRQiicNI=
+
+Name: res/drawable/question.png
+SHA1-Digest-Manifest: Ug4LUHNhwtcmr2c8lPHgSN81zqM=
+

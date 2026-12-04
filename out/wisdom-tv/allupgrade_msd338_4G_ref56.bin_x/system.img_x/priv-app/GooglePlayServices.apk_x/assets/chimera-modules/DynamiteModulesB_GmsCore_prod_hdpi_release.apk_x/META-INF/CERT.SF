@@ -1,0 +1,328 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android SignApk)
+SHA1-Digest-Manifest: IoIaBWOJtsN119tEJxQNKdL7iCc=
+X-Android-APK-Signed: 2
+
+Name: AndroidManifest.xml
+SHA1-Digest: T3qPUJEeFAjZXOhi1t3r5EwW4Lk=
+
+Name: META-INF/services/com.google.protobuf.GeneratedExtensionRegistry
+ Loader
+SHA1-Digest: Oy4bF2/eejF8AFxOiKY0VmCa++Q=
+
+Name: assets/ChimeraManifest.pb
+SHA1-Digest: rN7c16Tkwfo8TYKaVkJ00QJfICw=
+
+Name: classes.dex
+SHA1-Digest: W5m1sJivenQGjgQ3e4oqMQaQ+9M=
+
+Name: lib/armeabi-v7a/librocket.so
+SHA1-Digest: l+ZB9lDCaH3kNx5uYcwAaMJIR0s=
+
+Name: res/color/common_google_signin_btn_text_dark.xml
+SHA1-Digest: TeEUbqiUSz2vXwEPHvN9vfbYIUg=
+
+Name: res/color/common_google_signin_btn_text_light.xml
+SHA1-Digest: eXQZ1nh/KxB2NT+QOBLFIN2yh28=
+
+Name: res/color/common_google_signin_btn_tint.xml
+SHA1-Digest: 3+4b746F7mncJcAW/4IhnAVdlFo=
+
+Name: res/drawable-anydpi-v21/maps_watermark_color.xml
+SHA1-Digest: qE740ibKuKtbCPz1guyyMimzU38=
+
+Name: res/drawable-anydpi-v21/maps_watermark_light.xml
+SHA1-Digest: nOvllUXpX/FlFMrviiUQO67CyzI=
+
+Name: res/drawable-hdpi-v4/common_full_open_on_phone.png
+SHA1-Digest: IYhERD2r3O1CfXk1KLb3SP8B6vo=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_icon_dark_normal_b
+ ackground.9.png
+SHA1-Digest: WPuzX2mN+o9Ytnx/jvQfoZYjdas=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_icon_light_normal_
+ background.9.png
+SHA1-Digest: HkiLkY/8EpSujOzbdVYouf6/yIo=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_text_dark_normal_b
+ ackground.9.png
+SHA1-Digest: /nCf0b/1C9vQRp1DAiF2kQNDDOY=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_text_light_normal_
+ background.9.png
+SHA1-Digest: zyemz4KmHQUCvYKLkiBmCaHmsM4=
+
+Name: res/drawable-hdpi-v4/googleg_disabled_color_18.png
+SHA1-Digest: OkbkW+NcUrLsg9rAKxv6hFRMxEc=
+
+Name: res/drawable-hdpi-v4/googleg_standard_color_18.png
+SHA1-Digest: R/cfRlPHR+dLhiJl4Ig3zv+duJk=
+
+Name: res/drawable-hdpi-v4/maps_btn_left_normal.png
+SHA1-Digest: hzYx9qPoK7mIH4ye3A3SZWsegzU=
+
+Name: res/drawable-hdpi-v4/maps_btn_left_pressed.png
+SHA1-Digest: a0a+fIhbsJ9lytlq48g5Sv/g1tw=
+
+Name: res/drawable-hdpi-v4/maps_btn_middle_normal.png
+SHA1-Digest: OW9Pbg0BjZCGh+j6PC4l55J1KTw=
+
+Name: res/drawable-hdpi-v4/maps_btn_middle_pressed.png
+SHA1-Digest: SA0Hsj3ohSL/M5utSlI96OzlXds=
+
+Name: res/drawable-hdpi-v4/maps_btn_myl_normal.png
+SHA1-Digest: faGCIIzJePh4uByB7r8VT2UiH5M=
+
+Name: res/drawable-hdpi-v4/maps_btn_myl_pressed.png
+SHA1-Digest: XFK5HddrfyH5Ywjv3VabcipF7Sw=
+
+Name: res/drawable-hdpi-v4/maps_btn_myl_wear_normal.png
+SHA1-Digest: /IMbD6i/ZJnI4p55vFSi96kHDwM=
+
+Name: res/drawable-hdpi-v4/maps_btn_myl_wear_pressed.png
+SHA1-Digest: GikWZ3dxfjhA41BryXo7cIFYBp0=
+
+Name: res/drawable-hdpi-v4/maps_btn_right_normal.png
+SHA1-Digest: Fv0+QrngtGm4oMvkwdO3NR+/Pao=
+
+Name: res/drawable-hdpi-v4/maps_btn_right_pressed.png
+SHA1-Digest: +jQaLpHLaBc7YF3404sfa/cvWyo=
+
+Name: res/drawable-hdpi-v4/maps_btn_standalone_normal.png
+SHA1-Digest: rXVxS0/ZOQKPk0mZWH+PCbfw2po=
+
+Name: res/drawable-hdpi-v4/maps_btn_standalone_pressed.png
+SHA1-Digest: WHjzwGoRDoIe4HaklOsW83F0Q/k=
+
+Name: res/drawable-hdpi-v4/maps_btn_zoom_down_disabled.png
+SHA1-Digest: sQW0AOgq6ZsWmL7nQcRFoy7j62E=
+
+Name: res/drawable-hdpi-v4/maps_btn_zoom_down_normal.png
+SHA1-Digest: /ot6wf2OC54uCGIibjDlcKlNKGs=
+
+Name: res/drawable-hdpi-v4/maps_btn_zoom_down_pressed.png
+SHA1-Digest: UQAV82XSJi+FyWx2grZRuDw4//c=
+
+Name: res/drawable-hdpi-v4/maps_btn_zoom_down_wear_disabled.png
+SHA1-Digest: YVb+ohvn13XQG6Cze8wkOSQwldI=
+
+Name: res/drawable-hdpi-v4/maps_btn_zoom_down_wear_normal.png
+SHA1-Digest: e3RPqFDX0yb6Xr5j5ZpiGed6YSY=
+
+Name: res/drawable-hdpi-v4/maps_btn_zoom_down_wear_pressed.png
+SHA1-Digest: o64t79koVitxwRG1a4WSL3gbiqg=
+
+Name: res/drawable-hdpi-v4/maps_btn_zoom_up_disabled.png
+SHA1-Digest: n5FkOqwUoUSFG/Fudbmnv14mOZc=
+
+Name: res/drawable-hdpi-v4/maps_btn_zoom_up_normal.png
+SHA1-Digest: TMy7+97jvrx+fhw/lE+XmJZ83y0=
+
+Name: res/drawable-hdpi-v4/maps_btn_zoom_up_pressed.png
+SHA1-Digest: Uw/bFXo0cRSHxh/R5on2z6Gr76w=
+
+Name: res/drawable-hdpi-v4/maps_btn_zoom_up_wear_disabled.png
+SHA1-Digest: IdjU4ZpzFG/+dExFybjPrhEglyc=
+
+Name: res/drawable-hdpi-v4/maps_btn_zoom_up_wear_normal.png
+SHA1-Digest: Kda6r+PwUzDhZmtyuLjw9bIa0p0=
+
+Name: res/drawable-hdpi-v4/maps_btn_zoom_up_wear_pressed.png
+SHA1-Digest: hELUfdqbUhzWqo5Majpv8qUR54A=
+
+Name: res/drawable-hdpi-v4/maps_button_compass.png
+SHA1-Digest: QnqvedotEN1PJIgwbcPCA+WkfqM=
+
+Name: res/drawable-hdpi-v4/maps_button_compass_highlighted.png
+SHA1-Digest: Vinnwa7t619rCFZQHUw1TOX1zY8=
+
+Name: res/drawable-hdpi-v4/maps_default_marker.png
+SHA1-Digest: yzgcZ2ukeXCF1K7NiafzgZ5SFPs=
+
+Name: res/drawable-hdpi-v4/maps_floorpicker_bar.9.png
+SHA1-Digest: Il+E2mJ1VqntFo0NgQCBvXzeFgk=
+
+Name: res/drawable-hdpi-v4/maps_floorpicker_mylocation.png
+SHA1-Digest: bSly6v8PVAKMDeKnkCtEUVbzqfo=
+
+Name: res/drawable-hdpi-v4/maps_floorpicker_search.png
+SHA1-Digest: 1ZEiERV4BcHJNYq1DPA9Tj9cpPc=
+
+Name: res/drawable-hdpi-v4/maps_ic_compass_needle.png
+SHA1-Digest: CghT5PZG522nMIn/IiadeaRMT2E=
+
+Name: res/drawable-hdpi-v4/maps_icon_direction.png
+SHA1-Digest: DySeLkH1fI428yeqOmAhdlLyu6k=
+
+Name: res/drawable-hdpi-v4/maps_icon_gmm.png
+SHA1-Digest: qZcZGpzoC/uP6EP5o/I8JiLx3MI=
+
+Name: res/drawable-hdpi-v4/maps_info_window.9.png
+SHA1-Digest: ogpjLer0dov0TB2DKk3XTYAWl9k=
+
+Name: res/drawable-hdpi-v4/maps_watermark_color.png
+SHA1-Digest: MWF4vf8hs6oRjD33yPVSnyyRS+Y=
+
+Name: res/drawable-hdpi-v4/maps_watermark_light.png
+SHA1-Digest: ASUuJCPKqCmlOS7PDkwLtcUIl8Q=
+
+Name: res/drawable-nodpi-v4/maps_blue_dot.png
+SHA1-Digest: CjPn9fihqb1RiAo/vF3vMTm/k5c=
+
+Name: res/drawable-nodpi-v4/maps_chevron.png
+SHA1-Digest: rBxklcul3nkC1zRgwJZgJf/VILg=
+
+Name: res/drawable/common_google_signin_btn_icon_dark.xml
+SHA1-Digest: W3lDf5jYaK2IstZlB6jnrlxRdiA=
+
+Name: res/drawable/common_google_signin_btn_icon_dark_focused.xml
+SHA1-Digest: o6jt77xBVAPKrFasxR95tGYRh98=
+
+Name: res/drawable/common_google_signin_btn_icon_dark_normal.xml
+SHA1-Digest: g6mzuzwQpXA41TjAGVC2CEZdtgY=
+
+Name: res/drawable/common_google_signin_btn_icon_disabled.xml
+SHA1-Digest: Ckssyxj22zREq80yjY8XiO9lZoY=
+
+Name: res/drawable/common_google_signin_btn_icon_light.xml
+SHA1-Digest: iQm/wiNJJuRqb3Fq+NiH3hBOjTQ=
+
+Name: res/drawable/common_google_signin_btn_icon_light_focused.xml
+SHA1-Digest: n5BPJ44uxRrdUgAUbmdV67AP2Z4=
+
+Name: res/drawable/common_google_signin_btn_icon_light_normal.xml
+SHA1-Digest: 1bKRoJ16sWF2Ziv7Wrr/qn68Qco=
+
+Name: res/drawable/common_google_signin_btn_text_dark.xml
+SHA1-Digest: jWKK4xA0Ix247cxum5cDBtLJJdc=
+
+Name: res/drawable/common_google_signin_btn_text_dark_focused.xml
+SHA1-Digest: a4ITxlpxH1VPOLS/4B0+6Fw3bLg=
+
+Name: res/drawable/common_google_signin_btn_text_dark_normal.xml
+SHA1-Digest: l6rhkUmoQnDfumHHk+n2Rj6oS3Y=
+
+Name: res/drawable/common_google_signin_btn_text_disabled.xml
+SHA1-Digest: 2Kl3qXO2wFs8AkDEilsUrZ/6ooo=
+
+Name: res/drawable/common_google_signin_btn_text_light.xml
+SHA1-Digest: cckLBI5CYoweS7qkhB0uneVpEQQ=
+
+Name: res/drawable/common_google_signin_btn_text_light_focused.xml
+SHA1-Digest: I4BDop/oFPEpmD4Rx6K7mWmlkS4=
+
+Name: res/drawable/common_google_signin_btn_text_light_normal.xml
+SHA1-Digest: ufFADi51y1JsFblRzmIxovDfWP8=
+
+Name: res/drawable/maps_btn_left.xml
+SHA1-Digest: RyseCNCVUTYJXk+Q3sRzKPcoAb4=
+
+Name: res/drawable/maps_btn_middle.xml
+SHA1-Digest: hJgzBkDmuZZCRq8jN63sAJlsIoA=
+
+Name: res/drawable/maps_btn_myl.xml
+SHA1-Digest: EvoNjNB//DchajHK4mPPCAJiIlE=
+
+Name: res/drawable/maps_btn_myl_wear.xml
+SHA1-Digest: 4D5rPjPAWSQbcICpl1/1mhG/cY4=
+
+Name: res/drawable/maps_btn_right.xml
+SHA1-Digest: +brxEDODAYO2cZdfKNJTF7Fj8nE=
+
+Name: res/drawable/maps_btn_standalone.xml
+SHA1-Digest: kxdNXuN4dYLmDPpC5c94XVW9iP4=
+
+Name: res/drawable/maps_btn_zoom_down.xml
+SHA1-Digest: 2VhhkPJKRDCFVHce9AxEo8PHt3E=
+
+Name: res/drawable/maps_btn_zoom_down_wear.xml
+SHA1-Digest: 9J46OequDRpEjSGGuRmKOgU6ep0=
+
+Name: res/drawable/maps_btn_zoom_up.xml
+SHA1-Digest: /qfcjtHOnVKX30V+tuOGjHabI4M=
+
+Name: res/drawable/maps_btn_zoom_up_wear.xml
+SHA1-Digest: QvGjZz76C6+dRJ/rS8t6nFpo7GI=
+
+Name: res/drawable/maps_button_compass_selector.xml
+SHA1-Digest: F5hOtuJ5+dTpieV98w6GxQ/IbtA=
+
+Name: res/drawable/maps_dav_background_grid.png
+SHA1-Digest: E7k1267rmKbP8V+IpTooHyWqLv8=
+
+Name: res/drawable/maps_dav_colored_polyline.png
+SHA1-Digest: TRcVy+kzts/2RhIXlFlnafynP9Y=
+
+Name: res/drawable/maps_dav_dashed_highlight_16_256.png
+SHA1-Digest: 2dgZ/+/TLGR+MDRjmj/Dc5glyM0=
+
+Name: res/drawable/maps_dav_drop_shadow_gradient.png
+SHA1-Digest: 2LrqUyNKnYFjwu6uW0FwfBBhN9w=
+
+Name: res/drawable/maps_dav_one_way_16_256.png
+SHA1-Digest: /0mANvemgXwiFm8jQY2nJNV5cP4=
+
+Name: res/drawable/maps_dav_road_10_128.png
+SHA1-Digest: 7I9UvzqrKkOsHu9Rdh0wdYa4vE8=
+
+Name: res/drawable/maps_dav_road_12_128.png
+SHA1-Digest: nNbAlWoR5u5cT9Q1dHsgiFiT2S0=
+
+Name: res/drawable/maps_dav_road_14_128.png
+SHA1-Digest: vKlYn9BRZyJEOMIU1IN3dPdCdAs=
+
+Name: res/drawable/maps_dav_road_22_128.png
+SHA1-Digest: ZGQgFfQlA4cLViDeIaFhzCH9tVg=
+
+Name: res/drawable/maps_dav_road_32_128.png
+SHA1-Digest: s2LbA6NfjqI76cSfvi6UDHYSF84=
+
+Name: res/drawable/maps_dav_road_32_64.png
+SHA1-Digest: 9djwfDPqRGj08YuzTPBE/uLKxiU=
+
+Name: res/drawable/maps_dav_road_40_128.png
+SHA1-Digest: DA23okzAKx6I9Pfg36G8622VcOE=
+
+Name: res/drawable/maps_dav_road_44_64.png
+SHA1-Digest: BOOHaxUyFWRp64Iz+kStbjqyEr8=
+
+Name: res/drawable/maps_dav_road_48_128.png
+SHA1-Digest: WxOXQ3vGJd/d7LBNVlYQXprmmGA=
+
+Name: res/drawable/maps_dav_road_48_64.png
+SHA1-Digest: drA5rGqFBkZrA+nYwtG4AlGhpUc=
+
+Name: res/drawable/maps_dav_road_56_128.png
+SHA1-Digest: j9DN0zsq5+f3y7UGF27w4xFEHpk=
+
+Name: res/drawable/maps_dav_road_8_128.png
+SHA1-Digest: vbb7uyuikMMBLvVR3n3daN6DPfY=
+
+Name: res/drawable/maps_dav_road_hybrid_6_32_high_zoom.png
+SHA1-Digest: rUxojcCAThyf59PtHwOd+XZFQM4=
+
+Name: res/drawable/maps_dav_road_hybrid_6_32_low_zoom.png
+SHA1-Digest: 2hdS3Q6qKszNN0uMa+p+MarHa+k=
+
+Name: res/drawable/maps_dav_route_line.png
+SHA1-Digest: OPvsdd5dQUrLe2vLV8mOdpWamcY=
+
+Name: res/drawable/maps_dav_route_line_bright.png
+SHA1-Digest: TrpOSB48v7gP15STvfn8apmx3Bo=
+
+Name: res/drawable/maps_dav_traffic_bg.png
+SHA1-Digest: Y/oGNPp70l6lkDNYVpknsyC3TKc=
+
+Name: res/drawable/maps_dav_traffic_fill.png
+SHA1-Digest: /ScsiwKRwTd0r5Y4BIwuvloK/LA=
+
+Name: res/drawable/maps_floorpicker_bg_selected.9.png
+SHA1-Digest: HNfKo10OY7TiShZ6t0y5jP7smak=
+
+Name: res/raw/maps_dav_k2.bin
+SHA1-Digest: xtSr9Rk5ptHrzYCUsLLRLO7aBF8=
+
+Name: resources.arsc
+SHA1-Digest: tVXqo/CdA85EMpThpDSlZN3NVDM=
+

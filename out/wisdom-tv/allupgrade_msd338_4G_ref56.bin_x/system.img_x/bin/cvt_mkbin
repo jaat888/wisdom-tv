@@ -1,0 +1,66 @@
+#!/system/bin/sh
+echo "Bigin to judge to start auto make bin"  > /dev/console
+count=1
+while [ $count -le 10 ]
+  do
+     if [ ! -f  "/mnt/usb/sda1/mk_bin.cfg" ];then
+             sleep 30
+     fi
+     count=`busybox expr $count + 1`
+     sleep 2
+ done
+ 
+if [ ! -f /mnt/usb/sda1/mk_bin.cfg ] 
+then
+    echo "There isn't  mk_bin.cfg file in usb/sda1"  > /dev/console
+    exit
+fi
+stop
+echo "[cvt_mkbin]sleep 60s" > /dev/console
+sleep 60
+#tanyongshan@2015-7-30 add to disable kernel print
+echo 0 > /proc/sys/kernel/printk
+
+outputFile=android.bin
+
+echo "Misson Complete Step2" > /dev/console
+echo "Misson Complete Step2" > /dev/console
+echo "Misson Complete Step2" > /dev/console
+echo "Misson Complete Step2" > /dev/console
+echo "Misson Complete Step2" > /dev/console
+#echo "checksum=0xffffffff" > /mnt/usb/sda1/checksum.txt
+
+if [ $# == 1 ]
+then
+    echo "1 argument"  > /dev/console
+fi
+
+if [ ! -z $1 ]
+then
+    outputFile=$1
+    echo "User have give output file name "$outputFile  > /dev/console
+fi
+
+#remove all existing old files
+rm  /mnt/usb/sda1/android.bin
+sync
+
+echo "Begin to dump data to android.bin" > /dev/console
+dd if=/dev/block/mmcblk0 of=/mnt/usb/sda1/android.bin bs=262144 count=15103
+
+echo  > /dev/console
+echo "all above images have been generated separately and also concatenated to:"  > /dev/console
+echo ${outputFile}  > /dev/console
+
+#echo "now start to get checksum" >/dev/console
+#//huangxuebin@20150509 Remark:don't use this value on now
+#checksum /mnt/usb/sda1/android.bin /mnt/usb/sda1/checksum.txt > /dev/console 
+
+sync
+echo "Misson Complete Step3" > /dev/console
+echo "Misson Complete Step3" > /dev/console
+echo "Misson Complete Step3" > /dev/console
+echo "Misson Complete Step3" > /dev/console
+echo "Misson Complete Step3" > /dev/console
+echo  > /dev/console
+

@@ -1,0 +1,49 @@
+Manifest-Version: 1.0
+Built-By: 1.3.0
+Created-By: Android Gradle 1.3.0
+
+Name: res/drawable/progressbar.xml
+SHA1-Digest: uO28BIjR3Tg6VMEiMNUj07ZYicE=
+
+Name: res/layout/activity_show_product_info.xml
+SHA1-Digest: LKLfGy0kdcyP5CFWOFSjJDOeiio=
+
+Name: resources.arsc
+SHA1-Digest: iiB3FhCUDrpcw9IETXEL3/9so/4=
+
+Name: res/drawable/button_state.xml
+SHA1-Digest: L3jOb/8gAdV+QBIzuqFwUOh1O3w=
+
+Name: classes.dex
+SHA1-Digest: gswMnP+R6CmuT7c3IZarzBSAcPc=
+
+Name: res/drawable-hdpi-v4/ic_launcher.png
+SHA1-Digest: Nq8q3HeTluE5JNCBpVvNy3BXtJI=
+
+Name: res/layout/activity_agingmode.xml
+SHA1-Digest: UI6YkrwE/dKW3d4fAeX0SQ75GdA=
+
+Name: res/layout/activity_root.xml
+SHA1-Digest: /rarCxBU2FaMHZG1GVRZF+Xl3vg=
+
+Name: res/menu/menu_show_product_info.xml
+SHA1-Digest: cxRgA6XCPTHJEjd9LCnPPz6II1s=
+
+Name: res/drawable-mdpi-v4/ic_launcher.png
+SHA1-Digest: RRxOSvpmhVfCwiprVV/wZlaqQpw=
+
+Name: assets/facmenu_config.xml
+SHA1-Digest: FbqVqduwe5t2uFtxYWwmrdVmjCc=
+
+Name: res/layout/view_root.xml
+SHA1-Digest: RQHz4bgdltoS5u8Vu/l2+WGylE4=
+
+Name: AndroidManifest.xml
+SHA1-Digest: kkRisikYUUsZrQI2TUvKzK3Eme4=
+
+Name: res/layout/mac_show.xml
+SHA1-Digest: 6xfCr29Q5WYGyyFg8z0t7pZVYkQ=
+
+Name: res/drawable-hdpi-v4/picture_mode_img_focus.png
+SHA1-Digest: O0YTj54g9jQenIe8ITAvzVSg5ZI=
+

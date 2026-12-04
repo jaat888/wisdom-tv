@@ -1,0 +1,129 @@
+Manifest-Version: 1.0
+Created-By: 1.6.0_45 (Sun Microsystems Inc.)
+
+Name: res/drawable-hdpi/ic_launcher.png
+SHA1-Digest: Vj/qhxk8ic8FE0/kT6E3vgRJ4mE=
+
+Name: res/drawable-hdpi/picture_mode_img_bar.png
+SHA1-Digest: kVyiAOvJMrTL27c4z9ukmpH34SE=
+
+Name: res/drawable-hdpi/common_img_arrow_l.png
+SHA1-Digest: jhAPicBzjtFrYuxMVSM2uBmDIb4=
+
+Name: res/anim/layout_fade_in.xml
+SHA1-Digest: /sabjYv7nz6r36HSL0RXvG3CmB4=
+
+Name: res/drawable-hdpi/common_img_arrow_r.png
+SHA1-Digest: OoCQ9T3f2fdykW8poYPaag4M9Qo=
+
+Name: resources.arsc
+SHA1-Digest: 6d2OOwLHSXALEveauvdBuXULIhY=
+
+Name: res/anim/layout_fade_out.xml
+SHA1-Digest: CZSno413rChE+wgU0PeYHZagfDI=
+
+Name: res/drawable/button_state.xml
+SHA1-Digest: kOE+jwPz3C+c/Gu0iwl+9oki2XA=
+
+Name: res/layout/subwindow_inputsource_list.xml
+SHA1-Digest: ulBBd3x9ALmnIQD6Eer9IFHbHCo=
+
+Name: res/layout/menu.xml
+SHA1-Digest: yJUdcjzYBQ6rBap3ss8Mm2PIg1Y=
+
+Name: res/layout/subwindow_inputsource_list_item.xml
+SHA1-Digest: MPlumeA1F31FW7BWYmc6T4zzO6s=
+
+Name: AndroidManifest.xml
+SHA1-Digest: 2q3UcrhtUJgL4XugPqwyuZhRNbM=
+
+Name: res/drawable-hdpi/one_px.png
+SHA1-Digest: kQVQy07gLNDARNPvcITEXfvNYnc=
+
+Name: res/layout/threedimensionssetting.xml
+SHA1-Digest: 4qp7ySyGMzzgDF3UNQXC7Rg6utc=
+
+Name: res/drawable-hdpi/menu2_bg.png
+SHA1-Digest: UPzJD2DoZ7tMzo6adu9DShkEEP4=
+
+Name: res/layout/picturesetting.xml
+SHA1-Digest: 81yjuovdhveBvhLPc/l+gQZkbcc=
+
+Name: res/layout/fullopacitas.xml
+SHA1-Digest: uP93F7CBBznxrkAQiF2zZjo9MhY=
+
+Name: res/anim/current_to_up.xml
+SHA1-Digest: E1mpsRkZz75ujxj6Qv3wSU5cCzg=
+
+Name: res/layout/pipsurface.xml
+SHA1-Digest: NnA7rmZ0TYec4iXHamHPU4ixbxE=
+
+Name: res/layout/displaysetting.xml
+SHA1-Digest: +RVhvYVgAv0xeNrAIoLc8HMx4zQ=
+
+Name: res/layout/choosepiporpop.xml
+SHA1-Digest: /fyCxzEl0LVhLHZ0kLxBWcXMZes=
+
+Name: res/drawable-hdpi/list_menu_img_bg.png
+SHA1-Digest: Gf6wh3iXbc0f/wuYheDxTgzlQOw=
+
+Name: res/anim/big_to_small.xml
+SHA1-Digest: vxkVYDH5zjO6KMDpjjezBq30F4o=
+
+Name: res/anim/fade_out2.xml
+SHA1-Digest: 7B3owLKE+2YkAwchmAsX3SKEwag=
+
+Name: res/layout/displayarea.xml
+SHA1-Digest: LQ5JKFZhHIiU4kTXnitb1jZ5FJg=
+
+Name: res/drawable-hdpi/common_img_arrow_d.png
+SHA1-Digest: FhjOppt7k6tfoNn5H6uLbUrmt7U=
+
+Name: res/layout/resolutionsetting.xml
+SHA1-Digest: yY9BeOmhTrA+e2Tgh1o7iHP9qxI=
+
+Name: res/anim/since_rotate_and_fade_in.xml
+SHA1-Digest: npwFE4ydDV/a3A5S2mq/dO7r6yU=
+
+Name: classes.dex
+SHA1-Digest: aP2+xRVsc0hH0gYcqx8RXMVOfPE=
+
+Name: res/layout/audiosetting.xml
+SHA1-Digest: +vMXSMiZ3KieSGDbsZxopPbUQVM=
+
+Name: res/layout/othersetting.xml
+SHA1-Digest: Tm2SqRP8bmRhFoyjX+G9v9D+kas=
+
+Name: res/drawable-hdpi/common_img_arrow_u.png
+SHA1-Digest: wj6oQg14kQlFvYSmvD2/VsSiExs=
+
+Name: res/drawable-hdpi/menu_focus.png
+SHA1-Digest: ZDwWS1H4wONEA79akCMiRBL1OUk=
+
+Name: res/layout/main.xml
+SHA1-Digest: jNvEiqtDHAXDzYjdrHMN7pBRWF0=
+
+Name: res/layout/menu2_gridview_item.xml
+SHA1-Digest: aUDgvZRK9K9K7RimfeyJv55Mox0=
+
+Name: res/drawable-hdpi/menu2_focus.png
+SHA1-Digest: M2iOdNdT08gNWLPTAXxNMgzrGcA=
+
+Name: res/anim/fade_out.xml
+SHA1-Digest: dcQCMFMIbBYSZKthcTN75xBgcKo=
+
+Name: res/layout/menu2.xml
+SHA1-Digest: W/pETLVd5Kv7bwTY1vofEpxlUm8=
+
+Name: res/drawable-hdpi/picture_mode_img_focus.png
+SHA1-Digest: O0YTj54g9jQenIe8ITAvzVSg5ZI=
+
+Name: res/drawable-hdpi/icon.png
+SHA1-Digest: Vj/qhxk8ic8FE0/kT6E3vgRJ4mE=
+
+Name: res/drawable-hdpi/menu_bg.png
+SHA1-Digest: A+u7+BjMUmXpaTRBevbugnri3kE=
+
+Name: res/anim/fade_in.xml
+SHA1-Digest: lqkqrlJHFqKMNOVc4V1kSRntwp0=
+

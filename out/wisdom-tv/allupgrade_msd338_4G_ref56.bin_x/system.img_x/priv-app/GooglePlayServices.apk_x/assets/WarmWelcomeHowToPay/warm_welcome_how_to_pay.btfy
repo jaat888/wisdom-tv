@@ -1,0 +1,1139 @@
+{
+  "version": 1,
+  "comment": "'20150603T11:13:45-WarmWelcome_screen01_service layer_w/ security' exported by AE Butterfly Format Exporter v0.38",
+  "type": "stage",
+  "aspectRatio": 0.60810810810811,
+  "size": {
+    "width": 1080,
+    "height": 1776
+  },
+  "animations": [
+    {
+      "type": "animationGroup",
+      "id": "vign",
+      "duration": 9.08333333333333,
+      "initialValues": {
+        "size": {
+          "width": 0.88888888888889,
+          "height": 0.40596846846847
+        },
+        "anchorPoint": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "scale": {
+          "sx": 1,
+          "sy": 1
+        },
+        "rotation": 0,
+        "opacity": 0,
+        "position": {
+          "x": 0.5,
+          "y": 0.3643018018018
+        }
+      },
+      "backgroundImage": "Images/vign.png",
+      "animations": [
+        {
+          "type": "animation",
+          "id": "Position",
+          "duration": 0.75,
+          "delay": 8.33333333333333,
+          "property": "position",
+          "keyframes": [
+            [
+              0,
+              {
+                "x": 0.5,
+                "y": 0.3643018018018
+              },
+              {
+                "name": "cubic-bezier",
+                "x1": 0.4,
+                "y1": 0,
+                "x2": 0.83333333333,
+                "y2": 1
+              }
+            ],
+            [
+              1,
+              {
+                "x": 0.5,
+                "y": 0.36373873873874
+              }
+            ]
+          ]
+        },
+        {
+          "type": "animation",
+          "id": "Scale",
+          "duration": 0.75,
+          "delay": 8.33333333333333,
+          "property": "scale",
+          "keyframes": [
+            [
+              0,
+              {
+                "sx": 1,
+                "sy": 1
+              },
+              {
+                "name": "cubic-bezier",
+                "x1": 0.4,
+                "y1": 0,
+                "x2": 0.2,
+                "y2": 1
+              }
+            ],
+            [
+              1,
+              {
+                "sx": 0.88,
+                "sy": 0.88
+              }
+            ]
+          ]
+        },
+        {
+          "type": "animation",
+          "id": "Opacity",
+          "duration": 6.81666666666667,
+          "delay": 2.1,
+          "property": "opacity",
+          "keyframes": [
+            [
+              0,
+              0
+            ],
+            [
+              0.11002444987775,
+              0.15
+            ],
+            [
+              0.91442542787286,
+              0.15
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "animationGroup",
+      "id": "null_terminal",
+      "duration": 2.85,
+      "initialValues": {
+        "size": {
+          "width": 0.09259259259259,
+          "height": 0.05630630630631
+        },
+        "anchorPoint": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "scale": {
+          "sx": 1.36,
+          "sy": 1.36
+        },
+        "rotation": 0,
+        "opacity": 1,
+        "position": {
+          "x": 0.5,
+          "y": 0.39414414414414
+        },
+        "backgroundColor": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 0
+        }
+      },
+      "animations": [
+        {
+          "type": "animation",
+          "id": "Position",
+          "duration": 2.85,
+          "delay": 0,
+          "property": "position",
+          "keyframes": [
+            [
+              0,
+              {
+                "x": 0.5,
+                "y": 0.39414414414414
+              },
+              {
+                "name": "cubic-bezier",
+                "x1": 0.16666666667,
+                "y1": 0.16666666667,
+                "x2": 0.2,
+                "y2": 1
+              }
+            ],
+            [
+              0.23391812865497,
+              {
+                "x": 0.5,
+                "y": 0.34346846846847
+              },
+              {
+                "name": "linear",
+                "x1": 1,
+                "y1": 1,
+                "x2": 1,
+                "y2": 1
+              }
+            ],
+            [
+              0.58479532163743,
+              {
+                "x": 0.5,
+                "y": 0.34346846846847
+              },
+              {
+                "name": "cubic-bezier",
+                "x1": 0.16666666667,
+                "y1": 0.16666666667,
+                "x2": 0.2,
+                "y2": 1
+              }
+            ],
+            [
+              0.8187134502924,
+              {
+                "x": 0.67359472775426,
+                "y": 0.24265808246743
+              },
+              {
+                "name": "cubic-bezier",
+                "x1": 0.0001,
+                "y1": 0,
+                "x2": 0.2,
+                "y2": 1
+              }
+            ],
+            [
+              1,
+              {
+                "x": 0.67592592592593,
+                "y": 0.24211711711712
+              }
+            ]
+          ]
+        },
+        {
+          "type": "animation",
+          "id": "Scale",
+          "duration": 1.18333333333333,
+          "delay": 1.66666666666667,
+          "property": "scale",
+          "keyframes": [
+            [
+              0,
+              {
+                "sx": 1.36,
+                "sy": 1.36
+              },
+              {
+                "name": "cubic-bezier",
+                "x1": 0.16666666667,
+                "y1": 0.11785113020011,
+                "x2": 0.2,
+                "y2": 1
+              }
+            ],
+            [
+              0.56338028169014,
+              {
+                "sx": 0.33,
+                "sy": 0.33
+              },
+              {
+                "name": "cubic-bezier",
+                "x1": 0.0001,
+                "y1": 0,
+                "x2": 0.2,
+                "y2": 1
+              }
+            ],
+            [
+              1,
+              {
+                "sx": 0.32,
+                "sy": 0.32
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "animationGroup",
+      "id": "terminal",
+      "duration": 9.08333333333333,
+      "initialValues": {
+        "size": {
+          "width": 0.46296296296296,
+          "height": 0.33108108108108
+        },
+        "anchorPoint": {
+          "x": 0.49937573337742,
+          "y": 0.49943635798683
+        },
+        "scale": {
+          "sx": 3.125,
+          "sy": 3.125
+        },
+        "rotation": 0,
+        "opacity": 0,
+        "position": {
+          "x": 0.09259259259259,
+          "y": 0.41948198198198
+        }
+      },
+      "parentId": "null_terminal",
+      "backgroundImage": "Images/terminal.png",
+      "animations": [
+        {
+          "type": "animation",
+          "id": "Position",
+          "duration": 0.75,
+          "delay": 8.33333333333333,
+          "property": "position",
+          "keyframes": [
+            [
+              0,
+              {
+                "x": 0.09259259259259,
+                "y": 0.41948198198198
+              },
+              {
+                "name": "linear",
+                "x1": 1,
+                "y1": 1,
+                "x2": 1,
+                "y2": 1
+              }
+            ],
+            [
+              1,
+              {
+                "x": 0.09259259259259,
+                "y": 0.41948198198198
+              }
+            ]
+          ]
+        },
+        {
+          "type": "animation",
+          "id": "Scale",
+          "duration": 0.75,
+          "delay": 8.33333333333333,
+          "property": "scale",
+          "keyframes": [
+            [
+              0,
+              {
+                "sx": 3.125,
+                "sy": 3.125
+              },
+              {
+                "name": "cubic-bezier",
+                "x1": 0.4,
+                "y1": 0,
+                "x2": 0.2,
+                "y2": 1
+              }
+            ],
+            [
+              1,
+              {
+                "sx": 2.5,
+                "sy": 2.5
+              }
+            ]
+          ]
+        },
+        {
+          "type": "animation",
+          "id": "Opacity",
+          "duration": 7.18333333333333,
+          "delay": 1.73333333333333,
+          "property": "opacity",
+          "keyframes": [
+            [
+              0,
+              0
+            ],
+            [
+              0.09512761020882,
+              1
+            ],
+            [
+              0.91879350348028,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "animationGroup",
+      "id": "NFC",
+      "duration": 2.03333333333333,
+      "initialValues": {
+        "size": {
+          "width": 0.59444444444444,
+          "height": 0.21396396396396
+        },
+        "anchorPoint": {
+          "x": 0.49955020768934,
+          "y": 0.49949744060291
+        },
+        "scale": {
+          "sx": 0.44,
+          "sy": 0.44
+        },
+        "rotation": 0,
+        "opacity": 0,
+        "position": {
+          "x": 0.04874727668845,
+          "y": 0.02963607771528
+        }
+      },
+      "parentId": "null_terminal",
+      "backgroundImage": "Images/nfc_symbol.png",
+      "animations": [
+        {
+          "type": "animation",
+          "id": "Opacity",
+          "duration": 2.03333333333333,
+          "delay": 0,
+          "property": "opacity",
+          "keyframes": [
+            [
+              0,
+              0
+            ],
+            [
+              0.20491803278689,
+              1
+            ],
+            [
+              0.9016393442623,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "animationGroup",
+      "id": "loop_thick",
+      "duration": 5.61666666666667,
+      "initialValues": {
+        "size": {
+          "width": 0.29722222222222,
+          "height": 0.18074324324324
+        },
+        "anchorPoint": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "scale": {
+          "sx": 1.08375,
+          "sy": 1.08375
+        },
+        "rotation": 0,
+        "opacity": 0,
+        "position": {
+          "x": 0.1794351471795,
+          "y": -0.04330384838688
+        }
+      },
+      "parentId": "null_terminal",
+      "backgroundImage": "Images/loop_thick.png",
+      "animations": [
+        {
+          "type": "animation",
+          "id": "Scale",
+          "duration": 0.66666666666667,
+          "delay": 4.95,
+          "property": "scale",
+          "keyframes": [
+            [
+              0,
+              {
+                "sx": 1.08375,
+                "sy": 1.08375
+              }
+            ],
+            [
+              0.3,
+              {
+                "sx": 2.0665625,
+                "sy": 2.0665625
+              },
+              {
+                "name": "cubic-bezier",
+                "x1": 0.16666666667,
+                "y1": 0.11785113020011,
+                "x2": 0.2,
+                "y2": 1
+              }
+            ],
+            [
+              1,
+              {
+                "sx": 2.65625,
+                "sy": 2.65625
+              }
+            ]
+          ]
+        },
+        {
+          "type": "animation",
+          "id": "Opacity",
+          "duration": 0.66666666666667,
+          "delay": 4.95,
+          "property": "opacity",
+          "keyframes": [
+            [
+              0,
+              0
+            ],
+            [
+              0.15,
+              0.9
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "animationGroup",
+      "id": "loop_thin",
+      "duration": 5.56666666666667,
+      "initialValues": {
+        "size": {
+          "width": 0.42962962962963,
+          "height": 0.2606981981982
+        },
+        "anchorPoint": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "scale": {
+          "sx": 2.155,
+          "sy": 2.155
+        },
+        "rotation": 0,
+        "opacity": 0,
+        "position": {
+          "x": 0.1794351471795,
+          "y": -0.04330384838688
+        }
+      },
+      "parentId": "null_terminal",
+      "backgroundImage": "Images/loop_thin.png",
+      "animations": [
+        {
+          "type": "animation",
+          "id": "Scale",
+          "duration": 0.66666666666667,
+          "delay": 4.9,
+          "property": "scale",
+          "keyframes": [
+            [
+              0,
+              {
+                "sx": 2.155,
+                "sy": 2.155
+              }
+            ],
+            [
+              0.3,
+              {
+                "sx": 2.9565625,
+                "sy": 2.9565625
+              },
+              {
+                "name": "cubic-bezier",
+                "x1": 0.16666666667,
+                "y1": 0.11785113020011,
+                "x2": 0.2,
+                "y2": 1
+              }
+            ],
+            [
+              1,
+              {
+                "sx": 3.4375,
+                "sy": 3.4375
+              }
+            ]
+          ]
+        },
+        {
+          "type": "animation",
+          "id": "Opacity",
+          "duration": 0.66666666666667,
+          "delay": 4.9,
+          "property": "opacity",
+          "keyframes": [
+            [
+              0,
+              0
+            ],
+            [
+              0.15,
+              0.43
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "animationGroup",
+      "id": "device",
+      "duration": 9.08333333333333,
+      "initialValues": {
+        "size": {
+          "width": 0.19259259259259,
+          "height": 0.19481981981982
+        },
+        "anchorPoint": {
+          "x": 0.49956093616529,
+          "y": 0.49987755395808
+        },
+        "scale": {
+          "sx": 4.84848484848485,
+          "sy": 4.84848484848485
+        },
+        "rotation": 0,
+        "opacity": 0,
+        "position": {
+          "x": -2.80092592592593,
+          "y": -0.25225225225225
+        }
+      },
+      "parentId": "null_terminal",
+      "backgroundImage": "Images/device.png",
+      "animations": [
+        {
+          "type": "animation",
+          "id": "Position",
+          "duration": 7.41666666666667,
+          "delay": 1.66666666666667,
+          "property": "position",
+          "keyframes": [
+            [
+              0,
+              {
+                "x": -2.80092592592593,
+                "y": -0.25225225225225
+              },
+              {
+                "name": "cubic-bezier",
+                "x1": 0.16666666667,
+                "y1": 0.16666666667,
+                "x2": 0.2,
+                "y2": 1
+              }
+            ],
+            [
+              0.07865168539326,
+              {
+                "x": -1.25,
+                "y": -0.02477477477477
+              },
+              {
+                "name": "linear",
+                "x1": 1,
+                "y1": 1,
+                "x2": 1,
+                "y2": 1
+              }
+            ],
+            [
+              0.33707865168539,
+              {
+                "x": -1.25,
+                "y": -0.02477477477477
+              },
+              {
+                "name": "cubic-bezier",
+                "x1": 0.4,
+                "y1": 0,
+                "x2": 0.2,
+                "y2": 1
+              }
+            ],
+            [
+              0.42921348314607,
+              {
+                "x": -0.37777777777778,
+                "y": 0.13119369369369
+              },
+              {
+                "name": "linear",
+                "x1": 1,
+                "y1": 1,
+                "x2": 1,
+                "y2": 1
+              }
+            ],
+            [
+              0.55280898876404,
+              {
+                "x": -0.37777777777778,
+                "y": 0.13119369369369
+              },
+              {
+                "name": "cubic-bezier",
+                "x1": 0.4,
+                "y1": 0,
+                "x2": 0.2,
+                "y2": 1
+              }
+            ],
+            [
+              0.66741573033708,
+              {
+                "x": -1.25,
+                "y": -0.02477477477477
+              },
+              {
+                "name": "linear",
+                "x1": 1,
+                "y1": 1,
+                "x2": 1,
+                "y2": 1
+              }
+            ],
+            [
+              0.89887640449438,
+              {
+                "x": -1.25,
+                "y": -0.02477477477477
+              },
+              {
+                "name": "cubic-bezier",
+                "x1": 0.4,
+                "y1": 0,
+                "x2": 0.2,
+                "y2": 1
+              }
+            ],
+            [
+              1,
+              {
+                "x": -0.50462962962963,
+                "y": 0.37612612612613
+              }
+            ]
+          ]
+        },
+        {
+          "type": "animation",
+          "id": "Scale",
+          "duration": 7.41666666666667,
+          "delay": 1.66666666666667,
+          "property": "scale",
+          "keyframes": [
+            [
+              0,
+              {
+                "sx": 4.84848484848485,
+                "sy": 4.84848484848485
+              },
+              {
+                "name": "cubic-bezier",
+                "x1": 0.16666666667,
+                "y1": 0.11785113020011,
+                "x2": 0.2,
+                "y2": 1
+              }
+            ],
+            [
+              0.07865168539326,
+              {
+                "sx": 3.125,
+                "sy": 3.125
+              },
+              {
+                "name": "linear",
+                "x1": 1,
+                "y1": 1,
+                "x2": 1,
+                "y2": 1
+              }
+            ],
+            [
+              0.89887640449438,
+              {
+                "sx": 3.125,
+                "sy": 3.125
+              },
+              {
+                "name": "cubic-bezier",
+                "x1": 0.4,
+                "y1": 0,
+                "x2": 0.2,
+                "y2": 1
+              }
+            ],
+            [
+              1,
+              {
+                "sx": 4.94499999999999,
+                "sy": 4.945
+              }
+            ]
+          ]
+        },
+        {
+          "type": "animation",
+          "id": "Rotation",
+          "duration": 2.45,
+          "delay": 4.16666666666667,
+          "property": "rotation",
+          "keyframes": [
+            [
+              0,
+              0,
+              {
+                "name": "cubic-bezier",
+                "x1": 0.4,
+                "y1": 0,
+                "x2": 0.2,
+                "y2": 1
+              }
+            ],
+            [
+              0.27891156462585,
+              24,
+              {
+                "name": "linear",
+                "x1": 1,
+                "y1": 1,
+                "x2": 1,
+                "y2": 1
+              }
+            ],
+            [
+              0.6530612244898,
+              24,
+              {
+                "name": "cubic-bezier",
+                "x1": 0.4,
+                "y1": 0,
+                "x2": 0.2,
+                "y2": 1
+              }
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "type": "animation",
+          "id": "Opacity",
+          "duration": 0.6,
+          "delay": 1.81666666666667,
+          "property": "opacity",
+          "keyframes": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "animationGroup",
+      "id": "android_home_screen",
+      "duration": 4.91666666666667,
+      "initialValues": {
+        "size": {
+          "width": 0.15,
+          "height": 0.15653153153153
+        },
+        "anchorPoint": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "scale": {
+          "sx": 1,
+          "sy": 1
+        },
+        "rotation": 0,
+        "opacity": 0,
+        "position": {
+          "x": 0.09621173585406,
+          "y": 0.09062929823733
+        }
+      },
+      "parentId": "device",
+      "backgroundImage": "Images/android_home.png",
+      "animations": [
+        {
+          "type": "animation",
+          "id": "Opacity",
+          "duration": 3.1,
+          "delay": 1.81666666666667,
+          "property": "opacity",
+          "keyframes": [
+            [
+              0,
+              0
+            ],
+            [
+              0.19354838709677,
+              1
+            ],
+            [
+              0.97311827956989,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "animationGroup",
+      "id": "card",
+      "duration": 5.08333333333333,
+      "initialValues": {
+        "size": {
+          "width": 0.12037037037037,
+          "height": 0.04842342342342
+        },
+        "anchorPoint": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "scale": {
+          "sx": 0.8,
+          "sy": 0.8
+        },
+        "rotation": 0,
+        "opacity": 0,
+        "position": {
+          "x": 0.09621173585406,
+          "y": 0.09879371265174
+        }
+      },
+      "parentId": "device",
+      "backgroundImage": "Images/ui_card.png",
+      "animations": [
+        {
+          "type": "animation",
+          "id": "Scale",
+          "duration": 0.16666666666667,
+          "delay": 4.91666666666667,
+          "property": "scale",
+          "keyframes": [
+            [
+              0,
+              {
+                "sx": 0.8,
+                "sy": 0.8
+              },
+              {
+                "name": "cubic-bezier",
+                "x1": 0.16666666667,
+                "y1": 0.11785113020011,
+                "x2": 0.2,
+                "y2": 1
+              }
+            ],
+            [
+              1,
+              {
+                "sx": 1,
+                "sy": 1
+              }
+            ]
+          ]
+        },
+        {
+          "type": "animation",
+          "id": "Opacity",
+          "duration": 0.08333333333333,
+          "delay": 4.91666666666667,
+          "property": "opacity",
+          "keyframes": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "animationGroup",
+      "id": "check",
+      "duration": 5.08333333333333,
+      "initialValues": {
+        "size": {
+          "width": 0.0537037037037,
+          "height": 0.03265765765766
+        },
+        "anchorPoint": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "scale": {
+          "sx": 0.8,
+          "sy": 0.8
+        },
+        "rotation": 0,
+        "opacity": 0,
+        "position": {
+          "x": 0.09621173585406,
+          "y": 0.04558425319228
+        }
+      },
+      "parentId": "device",
+      "backgroundImage": "Images/ui_check.png",
+      "animations": [
+        {
+          "type": "animation",
+          "id": "Scale",
+          "duration": 0.16666666666667,
+          "delay": 4.91666666666667,
+          "property": "scale",
+          "keyframes": [
+            [
+              0,
+              {
+                "sx": 0.8,
+                "sy": 0.8
+              },
+              {
+                "name": "cubic-bezier",
+                "x1": 0.16666666667,
+                "y1": 0.11785113020011,
+                "x2": 0.2,
+                "y2": 1
+              }
+            ],
+            [
+              1,
+              {
+                "sx": 1,
+                "sy": 1
+              }
+            ]
+          ]
+        },
+        {
+          "type": "animation",
+          "id": "Opacity",
+          "duration": 0.08333333333333,
+          "delay": 4.91666666666667,
+          "property": "opacity",
+          "keyframes": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "animationGroup",
+      "id": "device_locked",
+      "duration": 9.25,
+      "initialValues": {
+        "size": {
+          "width": 0.4,
+          "height": 0.40540540540541
+        },
+        "anchorPoint": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "scale": {
+          "sx": 0.48,
+          "sy": 0.48
+        },
+        "rotation": 0,
+        "opacity": 0,
+        "position": {
+          "x": 0.09574877289109,
+          "y": 0.09743110003913
+        }
+      },
+      "parentId": "device",
+      "backgroundImage": "Images/device_locked.png",
+      "animations": [
+        {
+          "type": "animation",
+          "id": "Opacity",
+          "duration": 0.41666666666667,
+          "delay": 8.83333333333333,
+          "property": "opacity",
+          "keyframes": [
+            [
+              0,
+              0,
+              {
+                "name": "cubic-bezier",
+                "x1": 0.4,
+                "y1": 0,
+                "x2": 0.2,
+                "y2": 1
+              }
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

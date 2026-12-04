@@ -1,0 +1,317 @@
+# Copyright (C) 2010 The Android Open Source Project
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#      http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
+#
+# MStar Smart TV IR Receiver.
+#
+
+key 116     POWER                   WAKE
+key 11      0
+key 2       1
+key 3       2
+key 4       3
+key 5       4
+key 6       5
+key 7       6
+key 8       7
+key 9       8
+key 10      9
+key 16      Q
+key 17      W
+key 18      E
+key 19      R
+key 20      T
+key 21      Y
+key 22      U
+key 23      I
+key 24      O
+key 25      P
+key 30      A
+key 31      S
+key 32      D
+key 33      F
+key 34      G
+key 35      H
+key 36      J
+key 37      K
+key 38      L
+key 44      Z
+key 45      X
+key 46      C
+key 47      V
+key 48      B
+key 49      N
+key 50      M
+key 51      COMMA
+key 12      MINUS
+key 13      EQUALS
+key 53      SLASH
+key 39      SEMICOLON
+key 40      APOSTROPHE
+key 522     STAR
+key 523     POUND
+key 57      SPACE
+key 15      TAB
+key 56      ALT_LEFT
+key 398     PROG_RED
+key 399     PROG_GREEN
+key 400     PROG_YELLOW
+key 401     PROG_BLUE
+key 103     DPAD_UP
+key 108     DPAD_DOWN
+key 105     DPAD_LEFT
+key 106     DPAD_RIGHT
+key 28      DPAD_CENTER
+key 402     CHANNEL_UP              WAKE_DROPPED
+key 403     CHANNEL_DOWN            WAKE_DROPPED
+key 115     VOLUME_UP               WAKE_DROPPED
+key 114     VOLUME_DOWN             WAKE_DROPPED
+key 104     PAGE_UP
+key 109     PAGE_DOWN
+key 102     HOME                    WAKE_DROPPED
+key 139     MENU                    WAKE_DROPPED
+key 158     BACK
+key 113     VOLUME_MUTE
+key 167     DVR
+key 138     GUIDE
+key 358     INFO
+key 82      WINDOW
+key 79      TV_INPUT
+key 164     MEDIA_PLAY_PAUSE
+key 128     MEDIA_STOP
+key 168     MEDIA_REWIND
+key 208     MEDIA_FAST_FORWARD
+key 412     MEDIA_PREVIOUS
+key 407     MEDIA_NEXT
+key 207     MEDIA_PLAY
+key 119     MEDIA_PAUSE
+key 439     MEDIA_REPEAT
+
+# Common extended
+key 377     TV
+key 392     SOUND_MODE
+key 212     PICTURE_MODE
+key 372     ASPECT_RATIO
+key 363     CHANNEL_RETURN
+key 142     SLEEP
+key 364     FAVORITE
+key 452     FAVORITE_PLUS
+key 453     FAVORITE_DOWN
+key 365     EPG
+key 395     LIST
+key 370     SUBTITLE
+key 466     MTS
+key 467     FREEZE
+key 469     CC
+key 470     TV_SETTING
+key 471     SCREENSHOT
+key 356     TV_POWER
+key 818     PC_AUTO
+key 375     SCREENSHOT
+
+key 539     TTX
+key 540     TTX_INDEX
+key 541     TTX_MIX
+key 542     TTX_HOLD
+key 543     TTX_REVEAL
+key 544     TTX_SUBPAGE
+key 545     TTX_SIZE
+key 548		TTX_CLOCK
+key 550     AD_SWITCH
+key 551     TTX_CANCEL
+key 552		MEDIA_TIMESHIFT
+
+key 560     CHANNEL_LIST
+key 561     OPEN_NETFLIX
+key 562     OPEN_YOUTUBE
+
+key 563     APPS
+key 564     BROWSE_AUDIO
+key 565     BROWSE_VIDEO
+key 566     BROWSE_IMAGES
+key 567     DESHI_CDE
+key 568     DESHI_HELP
+key 569     DESHI_RECENT_APPS
+
+key 570     CVTE_APP_LIST
+key 571     ROTATE
+key 572     WT_EXIT
+key 573     OPEN_FACEBOOK
+key 574     D_OPEN_YOUTUBE
+key 575     SWITCH_TUNER_TYPE
+key 576     PERIOD
+key 577     AT
+key 578     OPEN_APTOIDE
+key 579     OPEN_SOFT_PMODE
+key 581     OPEN_GMAIL
+key 582     OPEN_PLAYSTORE
+key 583		ZOOM_IN_OUT
+key 584		AUDIO_ONLY
+key 585		WALTON_FAC_PATTERN
+key 586		WALTON_FAC_AUTOSCAN
+key 587     TT_LIST	
+key 588     KILL_ALL_BG_APPS	
+key 589     CNC_WHITE_BALANCE
+key 590     UMAX_MUSIC_MODE
+key 591     CNC_FAC_VOLUME
+key 592     CNC_FAC_MAC_ABOUT
+key 593     VOLUME_100
+key 594     QIYUE_FAC_ETHERNET_LIST
+key 595     CNC_LONG_PRESS_AGING_MODE
+key 596     CNC_MLS_VOICE
+key 597     PLAY_LIST
+
+key 768     SOURCE_ATV
+key 769     SOURCE_DTV
+key 770     SOURCE_VGA
+key 771     TV_INPUT_MEDIA
+key 772     SOURCE_AV
+key 773     SOURCE_YPBPR
+key 774     SOURCE_HDMI
+key 778     SOURCE_HDMI1
+key 779     SOURCE_HDMI2
+key 781     SOURCE_AV1
+key 782     SOURCE_AV2
+key 783     SOURCE_YPBPR1
+
+key 820	    MEDIA_AUDIO_TRACK
+key 837     USB
+key 1047    FREEZE
+key 1048    GO_DOONEEBOX
+key 1049    IR_CAPSLOCK
+key 1050	OPEN_NEXGTV
+key 1051	ECO
+key 249     SETTINGS 
+
+key 150     IR_WWW
+key 250     IR_MOUSE
+key 251		IR_ANDROID_SETTING
+key 253 	IR_RECORD_LIST
+# Mstar extended
+key 59      MSTAR_BALANCE
+key 60      MSTAR_INDEX
+key 61      MSTAR_HOLD
+key 62      MSTAR_UPDATE
+key 63      MSTAR_REVEAL
+key 64      MSTAR_SUBCODE
+key 65      MSTAR_SIZE
+key 66      MSTAR_CLOCK
+key 111     DEL
+key 418     ZOOM_IN
+key 419     ZOOM_OUT
+key 252     TV_RADIO
+key 173     REFRESH
+key 832     INPUT_DIGITAL
+
+key 1059    NUM_0_9
+# for panda start
+key 1116    WIFI_SETTING
+key 1117    EXIT_AGING
+key 1118    WHITE_BALANCE
+key 1119    EXIT_FTI
+key 1120    BARCODE
+key 1121    ETH_SPEED_TEST
+key 1122    WIFI_SPEED_TEST
+key 1123    PICMODE_LOOP
+key 1124    COLTEMP_LOOP
+key 1125    IMPORT_CHANNEL_TBL
+key 1126    CUS_RESET
+key 1127    DIRECT_VOLUME
+#for fanda end
+
+# TUOBU Sound mode control
+
+key 1104    SOUND_MODE_GAME
+key 1105    SOUND_MODE_NEWS
+key 1106    SOUND_MODE_MOVIE
+key 1107    SOUND_MODE_MUSIC
+key 1108    SOUND_MODE_HIBASS
+#key 1109 has been used
+key 1111    AMP_TUOBUMIC_ONOFF
+key 1112    AMP_MICVOLUME_CHANGE
+
+# WEIBO Microphone sound control
+
+key 1072    MICVOLUMEUP
+key 1073    MICVOLUMEDOWN
+key 1074    REVERBERATION
+key 1075    SOUND_MODE_SELECT
+
+# KEWEI AMP control
+
+key 1077    AMP_VALUE_UP
+key 1078    AMP_VALUE_DOWN
+key 1079    AMP_FUNC_SELECT
+key 1052    ESHARE
+key 553     TTX_EXIT
+key 1171    IMPORT_CUS_CHANNEL_TBL
+key 1053    SCREEN_SHARE
+key 1054	PLAY_STORE
+key 1055	HOTSTAR
+key 1056	OPEN_SKYPE
+
+key 1152    ZC_FAC_WIFI_LIST_SHOW
+key 1153    ZC_FAC_DTV1
+key 1154    ZC_FAC_DTV2
+key 1155    ZC_FAC_DTV3
+key 1156    ZC_FAC_ATV1
+key 1157    ZC_FAC_ATV2
+key 1158    ZC_FAC_ATV3
+key 1159    ZC_FAC_USB
+key 1160    ZC_FAC_AV1
+key 1161    ZC_FAC_AV2
+key 1162    ZC_FAC_KEYPAD_TEST
+key 1163    ZC_FAC_PC
+key 1164    ZC_FAC_YPBPR
+key 1165    ZC_FAC_HDMI1
+key 1166    ZC_FAC_HDMI2
+key 1167    ZC_FAC_HDMI3
+key 1168    ZC_FAC_SCART1
+key 1169    ZC_FAC_STORAGE_TEST
+key 1170    ZC_FAC_OPEN_UART
+
+key 1344    IR_QUESTION
+key 1345    IR_EXCLAMATION 
+key 1346    IR_DOLLAR
+key 1347    IR_PERCENT
+key 1348    IR_AND
+key 1349    IR_LEFT_BRACKET
+key 1350    IR_RIGHT_BRACKET
+key 1351    KEY_PLUS
+key 1352    IR_DOUBLE_QUOTE
+key 1353    IR_COLON
+key 1354    IR_SYMBOL_AT
+key 580     IR_BROESER_HISTORY 
+key 1355    TEMPO_HOME_USB
+key 1356    IR_UNDERLINE
+key 1357    SPECIAL_RESET
+key 1358    CX_FAC_ATV1
+key 1359    CX_FAC_ATV2
+key 1360    CX_FAC_ATV3
+
+#ADD for caixun
+key 1172    IR_LOCK
+#Add for TH hotkey
+key 1328    GO_GRID
+key 1182    COLOR_TEMP
+key 1183    ADC_ADJUST
+key 1184    CUSTOMER_INFO
+key 1185    IMPORT_CH_AND_OPEN_AGING
+key 1379    IR_QIYUE_FAC_WIFILIST
+key 1380    HKC_HOME
+key 1381    IM_CH_AND_SET_POWER_MODE_VOL
+key 1382    OPEN_SHABAKTV
+key 1383    OPEN_1ST_APP
+key 1384    OPEN_2ND_APP
+key 1385    OPEN_FILEBROWSER

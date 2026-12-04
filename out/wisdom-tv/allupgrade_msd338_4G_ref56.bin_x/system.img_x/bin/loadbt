@@ -1,0 +1,26 @@
+#!/system/bin/busybox sh
+echo "bt_load_driver $1"
+case $1 in
+bcm)
+insmod /system/lib/modules/btusb.ko
+sleep 1
+;;
+mtk)
+insmod /system/lib/modules/firmware_class.ko
+insmod /system/lib/modules/btmtk_usb.ko
+sleep 1
+;;
+csr)
+insmod /system/lib/modules/bt_usb.ko
+insmod /system/lib/modules/upcm.ko
+sleep 1
+;;
+rtk)
+insmod /system/lib/modules/firmware_class.ko
+insmod /system/lib/modules/rtk_btusb.ko
+sleep 1
+;;
+*)
+echo "no bt driver!!!"
+;;
+esac

@@ -1,0 +1,15 @@
+Manifest-Version: 1.0
+Created-By: 1.6.0_45 (Sun Microsystems Inc.)
+
+Name: res/drawable-hdpi/app_icon.png
+SHA1-Digest: Vj/qhxk8ic8FE0/kT6E3vgRJ4mE=
+
+Name: AndroidManifest.xml
+SHA1-Digest: QXc08SVJ+VfIODQHDx26InR/2Lk=
+
+Name: resources.arsc
+SHA1-Digest: 9ogfEhOUpb3RmjUpu5mdzi3ieV8=
+
+Name: classes.dex
+SHA1-Digest: nlvPUbtIck2B++YKv31Skhnhyus=
+

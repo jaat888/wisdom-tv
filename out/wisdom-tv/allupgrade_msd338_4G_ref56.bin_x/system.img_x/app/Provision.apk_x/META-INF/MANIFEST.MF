@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+Created-By: 1.6.0_45 (Sun Microsystems Inc.)
+
+Name: AndroidManifest.xml
+SHA1-Digest: 61H5HtWa5BF+py7I1Q8SCnoDtUo=
+
+Name: classes.dex
+SHA1-Digest: MdaS2KWkWVZV2e+w9C8rECEWE+E=
+

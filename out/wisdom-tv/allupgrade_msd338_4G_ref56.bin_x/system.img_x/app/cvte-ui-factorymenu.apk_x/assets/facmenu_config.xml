@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Options>
+    <!-- val item-->
+    <Group type="val">
+        <!-- ADC -->
+        <item name="tag_val_adc_r_gain" valdef="0" valmax="16383" valmin="0"/>
+        <item name="tag_val_adc_g_gain" valdef="0" valmax="16383" valmin="0"/>
+        <item name="tag_val_adc_b_gain" valdef="0" valmax="16383" valmin="0"/>
+        <item name="tag_val_adc_r_offset" valdef="0" valmax="8191" valmin="0"/>
+        <item name="tag_val_adc_g_offset" valdef="0" valmax="8191" valmin="0"/>
+        <item name="tag_val_adc_b_offset" valdef="0" valmax="8191" valmin="0"/>
+        <item name="tag_val_adc_phase" valdef="0" valmax="255" valmin="0"/>
+        <!-- Picture mode-->
+        <item name="tag_val_pic_mode_brightness" valdef="50" valmax="100" valmin="0"/>
+        <item name="tag_val_pic_mode_contrast" valdef="50" valmax="100" valmin="0"/>
+        <item name="tag_val_pic_mode_saturation" valdef="50" valmax="100" valmin="0"/>
+        <item name="tag_val_pic_mode_hue" valdef="50" valmax="100" valmin="0"/>
+        <item name="tag_val_pic_mode_sharpness" valdef="50" valmax="100" valmin="0"/>
+        <!-- Picture curve-->
+        <item name="tag_val_pic_curv_brightness_0" valdef="90" valmax="255" valmin="0"/>
+        <item name="tag_val_pic_curv_brightness_25" valdef="110" valmax="255" valmin="0"/>
+        <item name="tag_val_pic_curv_brightness_50" valdef="128" valmax="255" valmin="0"/>
+        <item name="tag_val_pic_curv_brightness_75" valdef="140" valmax="255" valmin="0"/>
+        <item name="tag_val_pic_curv_brightness_100" valdef="165" valmax="255" valmin="0"/>
+        <item name="tag_val_pic_curv_contrast_0" valdef="90" valmax="255" valmin="0"/>
+        <item name="tag_val_pic_curv_contrast_25" valdef="110" valmax="255" valmin="0"/>
+        <item name="tag_val_pic_curv_contrast_50" valdef="128" valmax="255" valmin="0"/>
+        <item name="tag_val_pic_curv_contrast_75" valdef="140" valmax="255" valmin="0"/>
+        <item name="tag_val_pic_curv_contrast_100" valdef="165" valmax="255" valmin="0"/>
+        <item name="tag_val_pic_curv_saturation_0" valdef="90" valmax="255" valmin="0"/>
+        <item name="tag_val_pic_curv_saturation_25" valdef="110" valmax="255" valmin="0"/>
+        <item name="tag_val_pic_curv_saturation_50" valdef="128" valmax="255" valmin="0"/>
+        <item name="tag_val_pic_curv_saturation_75" valdef="140" valmax="255" valmin="0"/>
+        <item name="tag_val_pic_curv_saturation_100" valdef="165" valmax="255" valmin="0"/>
+        <item name="tag_val_pic_curv_hue_0" valdef="90" valmax="255" valmin="0"/>
+        <item name="tag_val_pic_curv_hue_25" valdef="110" valmax="255" valmin="0"/>
+        <item name="tag_val_pic_curv_hue_50" valdef="128" valmax="255" valmin="0"/>
+        <item name="tag_val_pic_curv_hue_75" valdef="140" valmax="255" valmin="0"/>
+        <item name="tag_val_pic_curv_hue_100" valdef="165" valmax="255" valmin="0"/>
+        <item name="tag_val_pic_curv_sharpness0" valdef="90" valmax="255" valmin="0"/>
+        <item name="tag_val_pic_curv_sharpness25" valdef="110" valmax="255" valmin="0"/>
+        <item name="tag_val_pic_curv_sharpness50" valdef="128" valmax="255" valmin="0"/>
+        <item name="tag_val_pic_curv_sharpness75" valdef="140" valmax="255" valmin="0"/>
+        <item name="tag_val_pic_curv_sharpness100" valdef="165" valmax="255" valmin="0"/>
+        <!-- Picture white blance-->
+        <item name="tag_val_pic_wb_r_gain" valdef="128" valmax="384" valmin="0"/>
+        <item name="tag_val_pic_wb_g_gain" valdef="128" valmax="384" valmin="0"/>
+        <item name="tag_val_pic_wb_b_gain" valdef="128" valmax="384" valmin="0"/>
+        <item name="tag_val_pic_wb_r_offset" valdef="512" valmax="1536" valmin="0"/>
+        <item name="tag_val_pic_wb_g_offset" valdef="512" valmax="1536" valmin="0"/>
+        <item name="tag_val_pic_wb_b_offset" valdef="512" valmax="1536" valmin="0"/>
+        <!-- Picture overscan -->
+        <item name="tag_val_pic_overscan_v_position" valdef="0" valmax="100" valmin="0"/>
+        <item name="tag_val_pic_overscan_v_size" valdef="0" valmax="100" valmin="0"/>
+        <item name="tag_val_pic_overscan_h_position" valdef="0" valmax="100" valmin="0"/>
+        <item name="tag_val_pic_overscan_h_size" valdef="0" valmax="100" valmin="0"/>
+        <!-- Picture LUMA -->
+        <item name="tag_val_luma_preyoffset" valdef="0" valmax="255" valmin="0"/>
+        <item name="tag_val_luma_preYgain" valdef="0" valmax="255" valmin="0"/>
+        <item name="tag_val_luma_comb_contrast" valdef="0" valmax="255" valmin="0"/>
+        <item name="tag_val_luma_comb_brightness" valdef="0" valmax="255" valmin="0"/>
+        <item name="tag_val_luma_comb_saturation" valdef="0" valmax="255" valmin="0"/>
+        <!-- Sound mode -->
+        <item name="tag_val_sound_mode_bass" valdef="50" valmax="100" valmin="0"/>
+        <item name="tag_val_sound_mode_treble" valdef="50" valmax="100" valmin="0"/>
+        <item name="tag_val_sound_mode_balance" valdef="0" valmax="50" valmin="-50"/>
+        <item name="tag_val_sound_mode_eq1" valdef="50" valmax="100" valmin="0"/>
+        <item name="tag_val_sound_mode_eq2" valdef="50" valmax="100" valmin="0"/>
+        <item name="tag_val_sound_mode_eq3" valdef="50" valmax="100" valmin="0"/>
+        <item name="tag_val_sound_mode_eq4" valdef="50" valmax="100" valmin="0"/>
+        <item name="tag_val_sound_mode_eq5" valdef="50" valmax="100" valmin="0"/>
+        <item name="tag_val_sound_mode_eq6" valdef="50" valmax="100" valmin="0"/>
+        <item name="tag_val_sound_mode_eq7" valdef="50" valmax="100" valmin="0"/>
+        <item name="tag_val_sound_mode_eq8" valdef="50" valmax="100" valmin="0"/>
+        <item name="tag_val_sound_mode_eq9" valdef="50" valmax="100" valmin="0"/>
+        <item name="tag_val_sound_mode_eq10" valdef="50" valmax="100" valmin="0"/>
+        <!-- Sound curve -->
+        <item name="tag_val_sound_curve_osd0" valdef="128" valmax="255" valmin="0"/>
+		<item name="tag_val_sound_curve_osd10" valdef="128" valmax="255" valmin="0"/>
+		<item name="tag_val_sound_curve_osd20" valdef="128" valmax="255" valmin="0"/>
+        <item name="tag_val_sound_curve_osd25" valdef="128" valmax="255" valmin="0"/>
+		<item name="tag_val_sound_curve_osd30" valdef="128" valmax="255" valmin="0"/>
+		<item name="tag_val_sound_curve_osd40" valdef="128" valmax="255" valmin="0"/>
+        <item name="tag_val_sound_curve_osd50" valdef="128" valmax="255" valmin="0"/>
+		<item name="tag_val_sound_curve_osd60" valdef="128" valmax="255" valmin="0"/>
+		<item name="tag_val_sound_curve_osd70" valdef="128" valmax="255" valmin="0"/>
+        <item name="tag_val_sound_curve_osd75" valdef="128" valmax="255" valmin="0"/>
+		<item name="tag_val_sound_curve_osd80" valdef="128" valmax="255" valmin="0"/>
+		<item name="tag_val_sound_curve_osd90" valdef="128" valmax="255" valmin="0"/>
+        <item name="tag_val_sound_curve_osd100" valdef="128" valmax="255" valmin="0"/>
+        <!-- Sound base -->
+        <item name="tag_val_sound_prescale" valdef="128" valmax="255" valmin="0"/>
+        <item name="tag_val_sound_lineoutdelay" valdef="50" valmax="100" valmin="0"/>
+        <item name="tag_val_sound_lineoutvolume" valdef="50" valmax="100" valmin="0"/>
+        <item name="tag_val_sound_audiodelay" valdef="0" valmax="100" valmin="0"/>
+        <item name="tag_val_sound_spdifdelay" valdef="0" valmax="100" valmin="0"/>
+        <!-- Sound AVL -->
+        <item name="tag_val_sound_avl_at" valdef="0" valmax="8" valmin="0"/>
+        <item name="tag_val_sound_avl_rt" valdef="0" valmax="8" valmin="0"/>
+        <item name="tag_val_sound_avl_shershild" valdef="0" valmax="100" valmin="0"/>
+        <!-- Sound PEQ -->
+        <item name="tag_val_sound_fo_coarse" valdef="0" valmax="160" valmin="0"/>
+        <item name="tag_val_sound_fo_fine" valdef="0" valmax="100" valmin="0"/>
+        <item name="tag_val_sound_fo_gain" valdef="0" valmax="240" valmin="0"/>
+        <item name="tag_val_sound_fo_q" valdef="0" valmax="160" valmin="0"/>
+        <!-- Sound DRC -->
+        <item name="tag_val_sound_drc_value" valdef="0" valmax="255" valmin="0"/>
+        <!-- Sound SRC -->
+        <item name="tag_val_sound_srs_definitio" valdef="0" valmax="10" valmin="0"/>
+        <item name="tag_val_sound_srs_dialogclarity" valdef="0" valmax="10" valmin="0"/>
+        <item name="tag_val_sound_srs_trubass" valdef="0" valmax="10" valmin="0"/>
+        <item name="tag_val_sound_srs_trusurroundhd" valdef="0" valmax="10" valmin="0"/>
+        <item name="tag_val_sound_srs_trusurroundsd" valdef="0" valmax="10" valmin="0"/>
+        <!-- Debug -->
+        <item name="tag_val_debug_dbcdebug_point0" valdef="128" valmax="255" valmin="0"/>
+        <item name="tag_val_debug_dbcdebug_point1" valdef="128" valmax="255" valmin="0"/>
+        <item name="tag_val_debug_dbcdebug_point2" valdef="128" valmax="255" valmin="0"/>
+        <item name="tag_val_debug_dbcdebug_point3" valdef="128" valmax="255" valmin="0"/>
+        <item name="tag_val_debug_dbcdebug_point4" valdef="128" valmax="255" valmin="0"/>
+        <item name="tag_val_debug_dbcdebug_point5" valdef="128" valmax="255" valmin="0"/>
+        <item name="tag_val_debug_dbcdebug_point6" valdef="128" valmax="255" valmin="0"/>
+        <item name="tag_val_debug_dbcdebug_point7" valdef="128" valmax="255" valmin="0"/>
+        <item name="tag_val_debug_dbcdebug_point8" valdef="128" valmax="255" valmin="0"/>
+        <item name="tag_val_debug_dbcdebug_point9" valdef="128" valmax="255" valmin="0"/>
+        <item name="tag_val_debug_dbcdebug_point10" valdef="128" valmax="255" valmin="0"/>
+        <item name="tag_val_debug_dbcdebug_point20" valdef="128" valmax="255" valmin="0"/>
+        <item name="tag_val_debug_dbcdebug_point25" valdef="128" valmax="255" valmin="0"/>
+        <item name="tag_val_debug_dbcdebug_point30" valdef="128" valmax="255" valmin="0"/>
+        <item name="tag_val_debug_dbcdebug_point40" valdef="128" valmax="255" valmin="0"/>
+        <item name="tag_val_debug_dbcdebug_point50" valdef="128" valmax="255" valmin="0"/>
+        <item name="tag_val_debug_dbcdebug_point60" valdef="128" valmax="255" valmin="0"/>
+        <item name="tag_val_debug_dbcdebug_point70" valdef="128" valmax="255" valmin="0"/>
+        <item name="tag_val_debug_dbcdebug_point75" valdef="128" valmax="255" valmin="0"/>
+        <item name="tag_val_debug_dbcdebug_point80" valdef="128" valmax="255" valmin="0"/>
+        <item name="tag_val_debug_dbcdebug_point90" valdef="128" valmax="255" valmin="0"/>
+        <item name="tag_val_debug_dbcdebug_point100" valdef="128" valmax="255" valmin="0"/>
+        <!-- Plane -->
+        <item name="tag_val_panelsetting_blacklightpwmfreq" valdef="50" valmax="100" valmin="0"/>
+        <item name="tag_val_panelsetting_blacklightvalue" valdef="50" valmax="100" valmin="0"/>
+        <item name="tag_val_panelsetting_dcr_backlight_max" valdef="50" valmax="100" valmin="0"/>
+        <item name="tag_val_panelsetting_dcr_backlight_range" valdef="30" valmax="100" valmin="0"/>
+        <item name="tag_val_panelsetting_dcr_backlight_step" valdef="1" valmax="100" valmin="0"/>
+        <item name="tag_val_panelsetting_dcr_steptime" valdef="10" valmax="100" valmin="0"/>
+        <item name="tag_val_EMC_Panel_Swing" valdef="250" valmax="630" valmin="40"/>
+
+        <item name="tag_val_vif_agc_ref" valdef="50" valmax="255" valmin="0"/>
+        <item name="tag_val_vif_clam_gain_neg" valdef="1534" valmax="2047" valmin="0"/>
+        <item name="tag_val_cr_thr" valdef="1279" valmax="1280" valmin="112"/>
+        <item name="tag_val_vif_delay" valdef="1" valmax="100" valmin="0"/>
+        <item name="tag_val_vif_version" valdef="1" valmax="255" valmin="0"/>
+
+        <item name="tag_val_vd_a0" valdef="1" valmax="255" valmin="0"/>
+        <item name="tag_val_vd_a1" valdef="1" valmax="255" valmin="0"/>
+        <item name="tag_val_vd_66" valdef="1" valmax="3" valmin="0"/>
+        <item name="tag_val_vd_6e_bit7_4" valdef="1" valmax="15" valmin="0"/>
+        <item name="tag_val_vd_6e_bit3_0" valdef="1" valmax="15" valmin="0"/>
+        <item name="tag_val_vd_44" valdef="1" valmax="255" valmin="0"/>
+        <item name="tag_val_vd_cb" valdef="1" valmax="255" valmin="0"/>
+        <item name="tag_val_vd_cf_atv" valdef="1" valmax="1" valmin="0"/>
+        <item name="tag_val_vd_cf_av" valdef="1" valmax="1" valmin="0"/>
+        <item name="tag_val_vd_cf_d4" valdef="1" valmax="255" valmin="0"/>
+        <item name="tag_val_vd_cf_d5" valdef="1" valmax="1" valmin="0"/>
+        <item name="tag_val_vd_cf_d8" valdef="1" valmax="15" valmin="0"/>
+        <item name="tag_val_vd_cf_d9" valdef="1" valmax="1" valmin="0"/>
+        <item name="tag_val_vd_cf_d7_h" valdef="1" valmax="255" valmin="0"/>
+        <item name="tag_val_vd_cf_d7_l" valdef="1" valmax="255" valmin="0"/>
+
+    </Group>
+    <!-- enum item-->
+    <Group type="enum">
+
+        <item-array name="tag_enum_pic_mode">
+            <item>warn</item>
+            <item>cool</item>
+            <item>normal</item>
+        </item-array>
+
+        <item-array name="tag_enum_pic_wb_colortemp">
+            <item>warn</item>
+            <item>cool</item>
+            <item>normal</item>
+        </item-array>
+
+        <item-array name="tag_enum_sound_mode">
+            <item>normal</item>
+            <item>stand</item>
+        </item-array>
+
+        <item-array name="tag_enum_sound_avl_switch">
+            <item>on</item>
+            <item>off</item>
+        </item-array>
+
+        <item-array name="tag_enum_sound_srs_definitioen">
+            <item>on</item>
+            <item>off</item>
+        </item-array>
+
+        <item-array name="tag_enum_sound_srs_dialogclarityen">
+            <item>on</item>
+            <item>off</item>
+        </item-array>
+
+        <item-array name="tag_enum_sound_srs_trubassen">
+            <item>on</item>
+            <item>off</item>
+        </item-array>
+
+        <item-array name="tag_enum_sound_srs_trusurroundhden">
+            <item>on</item>
+            <item>off</item>
+        </item-array>
+
+        <item-array name="tag_enum_sound_srs_trusurroundsden">
+            <item>on</item>
+            <item>off</item>
+        </item-array>
+
+        <item-array name="tag_enum_powermode">
+            <item>direct</item>
+            <item>second</item>
+            <item>memory</item>
+        </item-array>
+
+        <item-array name="tag_enum_logo_display">
+            <item>on</item>
+            <item>off</item>
+        </item-array>
+
+        <item-array name="tag_enum_timertest_nosignal">
+            <item>off</item>
+            <item>5</item>
+            <item>10</item>
+        </item-array>
+
+        <item-array name="tag_enum_timertest_sleeptimer">
+            <item>off</item>
+            <item>10</item>
+            <item>60</item>
+        </item-array>
+
+        <item-array name="tag_enum_timertest_autostandby">
+            <item>off</item>
+            <item>60</item>
+            <item>120</item>
+        </item-array>
+
+        <item-array name="tag_enum_debug_uart_switch">
+            <item>on</item>
+            <item>off</item>
+        </item-array>
+
+        <item-array name="tag_enum_debug_keycodedebug_switch">
+            <item>on</item>
+            <item>off</item>
+        </item-array>
+
+        <item-array name="tag_enum_debug_dbcdebug_switch">
+            <item>on</item>
+            <item>off</item>
+        </item-array>
+
+        <item-array name="tag_enum_panelsetting_lvdsmap">
+            <item>VESA</item>
+            <item>JEDIA</item>
+        </item-array>
+
+        <item-array name="tag_enum_panelsetting_lvdsportswap">
+            <item>on</item>
+            <item>off</item>
+        </item-array>
+
+        <item-array name="tag_enum_panelsetting_lvdscolordepth">
+            <item>8bit</item>
+            <item>10bit</item>
+            <item>6bit</item>
+        </item-array>
+
+        <item-array name="tag_enum_panelsetting_lvdsmirrormode">
+            <item>on</item>
+            <item>off</item>
+        </item-array>
+
+        <item-array name="tag_enum_emnsetting_miurange">
+            <item>on</item>
+            <item>off</item>
+        </item-array>
+
+        <item-array name="tag_enum_emnsetting_miustep">
+            <item>on</item>
+            <item>off</item>
+        </item-array>
+
+        <item-array name="tag_enum_emnsetting_miuurange">
+            <item>on</item>
+            <item>off</item>
+        </item-array>
+
+        <item-array name="tag_enum_emnsetting_miuustep">
+            <item>on</item>
+            <item>off</item>
+        </item-array>
+
+        <item-array name="tag_enum_emnsetting_lvdsrange">
+            <item>on</item>
+            <item>off</item>
+        </item-array>
+
+        <item-array name="tag_enum_emnsetting_lvdsstep">
+            <item>on</item>
+            <item>off</item>
+        </item-array>
+
+        <item-array name="tag_enum_emnsetting_panelswing">
+            <item>on</item>
+            <item>off</item>
+        </item-array>
+
+        <!--分区检测配置格式：要检测的分区,该分区本应的权限，例如 /data,rw,检测data分区是否为读写权限-->
+        <item-array name="tag_enum_patition_check">
+            <item>/data,rw</item>
+            <item>/cache,rw</item>
+        </item-array>
+
+    </Group>
+    <!-- -string item-->
+    <Group type="string">
+        <item name="tag_string_siganlstatus_frequency" str="10hz"></item>
+        <item name="tag_string_siganlstatus_modulation" str="normal"></item>
+        <item name="tag_string_siganlstatus_quality" str="good"></item>
+        <item name="tag_string_siganlstatus_strength" str="strong"></item>
+        <item name="tag_string_siganlstatus_ber" str="no"></item>
+        <item name="tag_string_siganlstatus_snr" str="no"></item>
+    </Group>
+</Options>

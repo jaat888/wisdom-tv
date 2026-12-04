@@ -1,0 +1,82 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android SignApk)
+SHA1-Digest-Manifest: vcNsjRX59YTwvMjdNAmf1gu6jJ4=
+
+Name: res/drawable-hdpi/preview_normal.png
+SHA1-Digest: K41UthwiElJG6xiZyei/eIoXn0A=
+
+Name: res/drawable-hdpi/preview_focused.png
+SHA1-Digest: Xegum2b47jlHBqc4vYPHo9t7sB8=
+
+Name: resources.arsc
+SHA1-Digest: OrK+/c001jM0XEBQ74f4DixI6iE=
+
+Name: res/layout/show_text_activity.xml
+SHA1-Digest: +OpKFqUSSjzE1IH3txIf7CGiUpE=
+
+Name: AndroidManifest.xml
+SHA1-Digest: YbYdpA6QxpKkAOiyVDlzNdzvXIc=
+
+Name: res/drawable-hdpi/expand.png
+SHA1-Digest: cN1BXytH3BxhZnhqxV0lGRz/+Io=
+
+Name: res/layout/section_header_row.xml
+SHA1-Digest: Sum1AnL0csi6Fx8bGbkYijV8R0o=
+
+Name: res/layout/show_list_activity.xml
+SHA1-Digest: aXIURxJvIS3BNsReMRrvRf8KNtM=
+
+Name: res/layout/expandable_row.xml
+SHA1-Digest: KF98KS/vTkHCAfrIZejkOnb5jt4=
+
+Name: res/drawable-hdpi/cancel_focused.png
+SHA1-Digest: yGQs30kLYa+Cwe5Zh0TePRZvzLk=
+
+Name: res/drawable/preview.xml
+SHA1-Digest: hhc81ofGOVyGQlSFiN7j7+kVto4=
+
+Name: res/drawable-hdpi/accept_focused.png
+SHA1-Digest: PQHDCc8ZkUaDKvXeVv1RBYU0uZQ=
+
+Name: res/drawable-hdpi/back_normal.png
+SHA1-Digest: TvhyNbvs1YBy1E3hwU58EkWZ3sY=
+
+Name: classes.dex
+SHA1-Digest: M/IrDhtFKilAYFnvgI+PUs6X4Vk=
+
+Name: res/drawable/cancel.xml
+SHA1-Digest: ++GkdOmXjRZU8cA3YXZsvELEEs8=
+
+Name: res/layout/label_value_row.xml
+SHA1-Digest: K8CkyLHMK80YyXWqNmRFQrMzdKk=
+
+Name: res/layout/userfeedback_account_spinner.xml
+SHA1-Digest: zd6BLZSt9YWwQ8rRIftEgOjv8RI=
+
+Name: res/drawable-hdpi/back_focused.png
+SHA1-Digest: s/kUxxsx5hKfAJ9V7aghyQdGaRY=
+
+Name: res/layout/button_bar.xml
+SHA1-Digest: fJXYQrKw+hvqdz0sGTuM6JUKyJo=
+
+Name: res/drawable-hdpi/cancel_normal.png
+SHA1-Digest: 5SMxBD7OvX/y8auNhBiuWuw+zi0=
+
+Name: res/drawable/back.xml
+SHA1-Digest: +76qJN64TlgbkB4vI2xBUfgIfJk=
+
+Name: res/layout/feedback_activity.xml
+SHA1-Digest: xF5lzQCTV1UISVgpJf2yR7FwWh4=
+
+Name: res/drawable/accept.xml
+SHA1-Digest: xf6TmERwy4oExKR7WxcSfgGz71Q=
+
+Name: res/layout/screenshot_row.xml
+SHA1-Digest: NkZaFmmWUQ5lKq4mUXK5S9ODZxY=
+
+Name: res/drawable-hdpi/accept_normal.png
+SHA1-Digest: Ka9bxozc37Ty/eDJ+d3xVyFr6Ak=
+
+Name: res/drawable-hdpi/icon.png
+SHA1-Digest: 5aY/YtfLOB1iqinT81gMFp0l6rM=
+

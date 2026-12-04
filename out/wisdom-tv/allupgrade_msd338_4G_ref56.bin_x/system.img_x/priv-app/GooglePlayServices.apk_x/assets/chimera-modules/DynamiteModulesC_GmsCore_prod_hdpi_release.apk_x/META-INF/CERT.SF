@@ -1,0 +1,1306 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android SignApk)
+SHA1-Digest-Manifest: sBFkI5IFMV6yBcU/b+F9yB2y/ls=
+X-Android-APK-Signed: 2
+
+Name: AndroidManifest.xml
+SHA1-Digest: Kjv7Vh0SUjoD4d/8sBX73Q0jLuM=
+
+Name: META-INF/services/com.google.protobuf.GeneratedExtensionRegistry
+ Loader
+SHA1-Digest: G+02Jva1wUC953/gOHoTQphRKyc=
+
+Name: assets/ChimeraManifest.pb
+SHA1-Digest: 1owvu54uZEcqqivnuw3o1GqBI9M=
+
+Name: classes.dex
+SHA1-Digest: 1znQO6HPJo8usTcq80toukwcRiQ=
+
+Name: res/anim/abc_fade_in.xml
+SHA1-Digest: wE1QEZhFkLBWMw4TRtxPdsiMRtA=
+
+Name: res/anim/abc_fade_out.xml
+SHA1-Digest: MfCV1efdxSKtesRMF81I08Zyvvo=
+
+Name: res/anim/abc_grow_fade_in_from_bottom.xml
+SHA1-Digest: JGFU3g2AavHJo/R4edH7VER6b7w=
+
+Name: res/anim/abc_popup_enter.xml
+SHA1-Digest: 1X/7W8PMOcEXcEp/05e1pkYmbhQ=
+
+Name: res/anim/abc_popup_exit.xml
+SHA1-Digest: vheOhOEtfJuRW2XJeZq5QmFGkyA=
+
+Name: res/anim/abc_shrink_fade_out_from_bottom.xml
+SHA1-Digest: 2JbCUUm4ItmA4aFD0SBvgOOWplQ=
+
+Name: res/anim/abc_slide_in_bottom.xml
+SHA1-Digest: 6SIMoqi7/LVEqpyfDSSCRJ9qRR4=
+
+Name: res/anim/abc_slide_in_top.xml
+SHA1-Digest: ps83fDCN37hSi5vdARGgPEjdET8=
+
+Name: res/anim/abc_slide_out_bottom.xml
+SHA1-Digest: QE0YUwjYdedmgPyovw3+5mmYlYE=
+
+Name: res/anim/abc_slide_out_top.xml
+SHA1-Digest: NM9nWh/XI2zag3rBwIXEqrpl9XA=
+
+Name: res/color-v11/abc_background_cache_hint_selector_material_dark.x
+ ml
+SHA1-Digest: OxUZifSq0Zwc6ZXlvmcRRG34k+w=
+
+Name: res/color-v11/abc_background_cache_hint_selector_material_light.
+ xml
+SHA1-Digest: 5Q/q1cnSbxyDy7DpCSsPykIfjlg=
+
+Name: res/color-v23/abc_btn_colored_borderless_text_material.xml
+SHA1-Digest: mkS1GtFhnxuui23EyK53AuK2m3g=
+
+Name: res/color-v23/abc_btn_colored_text_material.xml
+SHA1-Digest: QfOopQVyGBK5764AtyzCeSxgY30=
+
+Name: res/color-v23/abc_color_highlight_material.xml
+SHA1-Digest: 8Zfo5dxJ03VmgAGUdgSFhEuuZRM=
+
+Name: res/color-v23/abc_tint_btn_checkable.xml
+SHA1-Digest: HVyBFzNA02GFE1Rlin5+Pt6pOpU=
+
+Name: res/color-v23/abc_tint_default.xml
+SHA1-Digest: vs2+kVvQJ25/mU/I/CNTkGYqj+A=
+
+Name: res/color-v23/abc_tint_edittext.xml
+SHA1-Digest: HJNKjf2sionckiMfPOBvkEvJrKU=
+
+Name: res/color-v23/abc_tint_seek_thumb.xml
+SHA1-Digest: rnNlMPl6p5zuXpCOMxALzbtsyKg=
+
+Name: res/color-v23/abc_tint_spinner.xml
+SHA1-Digest: iblpGdcnMNqKh91wxQ9wiPkiFnw=
+
+Name: res/color-v23/abc_tint_switch_thumb.xml
+SHA1-Digest: 6YqoeoLy8O9A7190VmNjbbkotdE=
+
+Name: res/color-v23/abc_tint_switch_track.xml
+SHA1-Digest: EnDvDQKGDpDaYURa6B23zJl59/E=
+
+Name: res/color/abc_background_cache_hint_selector_material_dark.xml
+SHA1-Digest: tZ1bUQenhvqdCja+hz+MzCtkv7I=
+
+Name: res/color/abc_background_cache_hint_selector_material_light.xml
+SHA1-Digest: kx1A6tMN5pvqiJWpBSlyvIrQDY4=
+
+Name: res/color/abc_btn_colored_borderless_text_material.xml
+SHA1-Digest: ds4w1Xaz9Z6P4X28gMqOCNwhIWM=
+
+Name: res/color/abc_btn_colored_text_material.xml
+SHA1-Digest: 0wfV2ExeXNLQX4iz8HsSPsX/gzY=
+
+Name: res/color/abc_hint_foreground_material_dark.xml
+SHA1-Digest: xUV+DD+27RwHlg0UIIjspnHaaVM=
+
+Name: res/color/abc_hint_foreground_material_light.xml
+SHA1-Digest: NorpYfal5eGEWohtNxQM3FFc3mM=
+
+Name: res/color/abc_primary_text_disable_only_material_dark.xml
+SHA1-Digest: AK6GU2dkPhMkGuDgYnWHTvh2sJU=
+
+Name: res/color/abc_primary_text_disable_only_material_light.xml
+SHA1-Digest: btArdMD+Wb46E/zjkAVcWiojo5A=
+
+Name: res/color/abc_primary_text_material_dark.xml
+SHA1-Digest: tByATS5h435yD4d7eCReonhF4tY=
+
+Name: res/color/abc_primary_text_material_light.xml
+SHA1-Digest: psggUJ8WJuL0JUEvi2+uycczGB0=
+
+Name: res/color/abc_search_url_text.xml
+SHA1-Digest: joHoGnMWNddFSxaFIZYE5QdriKU=
+
+Name: res/color/abc_secondary_text_material_dark.xml
+SHA1-Digest: WqUnNR/dOBQEGFj/XwDVSOyU5/k=
+
+Name: res/color/abc_secondary_text_material_light.xml
+SHA1-Digest: Di7TvJPsG+8ODZR03IgP1Sh4Ctc=
+
+Name: res/color/abc_tint_btn_checkable.xml
+SHA1-Digest: vlCeuf3ERsbbMdUWEIUCg6UoubU=
+
+Name: res/color/abc_tint_default.xml
+SHA1-Digest: tXZhrfCJDzgWnygvLlHuT6ebCZM=
+
+Name: res/color/abc_tint_edittext.xml
+SHA1-Digest: nzdoebVzQAceVayVgHrEUWCHKpc=
+
+Name: res/color/abc_tint_seek_thumb.xml
+SHA1-Digest: s8e6aDZqwuEBYuFgDVJLbSGykRQ=
+
+Name: res/color/abc_tint_spinner.xml
+SHA1-Digest: h+tiuaossvaV4kmtxedQ6laJUks=
+
+Name: res/color/abc_tint_switch_thumb.xml
+SHA1-Digest: 9Sw2DgK1Pdev19jzdAne64GVCUY=
+
+Name: res/color/abc_tint_switch_track.xml
+SHA1-Digest: fzqh1nkL3nlXBjgjrbpB46AWY0w=
+
+Name: res/color/switch_thumb_material_dark.xml
+SHA1-Digest: SDk4zpjvpsO+4lXi2c3dX93Ctcg=
+
+Name: res/color/switch_thumb_material_light.xml
+SHA1-Digest: AbTVm3CoGdnAEnW7VaDc2Fx2Rkk=
+
+Name: res/drawable-hdpi-v4/abc_ab_share_pack_mtrl_alpha.9.png
+SHA1-Digest: N0JreKvhlyMPBSf34DQond465n0=
+
+Name: res/drawable-hdpi-v4/abc_btn_check_to_on_mtrl_000.png
+SHA1-Digest: iTn+f2UeqDS/N9Mz61cAgLYvyNY=
+
+Name: res/drawable-hdpi-v4/abc_btn_check_to_on_mtrl_015.png
+SHA1-Digest: qAIMFkG/0R3M4aqwyY6VSqbRGn4=
+
+Name: res/drawable-hdpi-v4/abc_btn_radio_to_on_mtrl_000.png
+SHA1-Digest: rL3TZUhohITTkRelAbXfdtwvnBs=
+
+Name: res/drawable-hdpi-v4/abc_btn_radio_to_on_mtrl_015.png
+SHA1-Digest: Ru/5gdvlfkildvpGUFrUQC8Khas=
+
+Name: res/drawable-hdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png
+SHA1-Digest: o6T1nENnpl79GnrVrE8AKfzN0kU=
+
+Name: res/drawable-hdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png
+SHA1-Digest: Bj6BC2+QG7pc8RQwt/bo9WgmUR0=
+
+Name: res/drawable-hdpi-v4/abc_cab_background_top_mtrl_alpha.9.png
+SHA1-Digest: bKDAz/GvMsK2qKIXXjfzdAwCtG4=
+
+Name: res/drawable-hdpi-v4/abc_ic_commit_search_api_mtrl_alpha.png
+SHA1-Digest: MNSRjxyJ4OxbiblqAhlauGlX+vQ=
+
+Name: res/drawable-hdpi-v4/abc_ic_menu_copy_mtrl_am_alpha.png
+SHA1-Digest: 1eUw+sL9F3lrH3Egz6PJLi/DcLE=
+
+Name: res/drawable-hdpi-v4/abc_ic_menu_cut_mtrl_alpha.png
+SHA1-Digest: /KJBt8RiwmgoHRN2Oa34BrXDiCo=
+
+Name: res/drawable-hdpi-v4/abc_ic_menu_paste_mtrl_am_alpha.png
+SHA1-Digest: d0kEEI+/V8o5ZktC8lIZ+SzV6rs=
+
+Name: res/drawable-hdpi-v4/abc_ic_menu_selectall_mtrl_alpha.png
+SHA1-Digest: VUhYLfnfzh+GJvWwWExu5xxM7KY=
+
+Name: res/drawable-hdpi-v4/abc_ic_menu_share_mtrl_alpha.png
+SHA1-Digest: h5j/dClhlo/B7IhQ8Pwg9pfpSto=
+
+Name: res/drawable-hdpi-v4/abc_ic_star_black_16dp.png
+SHA1-Digest: NUqKSMJ9eJMFc51/6ie4ammrL2I=
+
+Name: res/drawable-hdpi-v4/abc_ic_star_black_36dp.png
+SHA1-Digest: gVV+AMoEjPue9VjPLdZ980hqsmw=
+
+Name: res/drawable-hdpi-v4/abc_ic_star_black_48dp.png
+SHA1-Digest: bBg5bxSU1/Bx/aTGrvjbf5tTX7M=
+
+Name: res/drawable-hdpi-v4/abc_ic_star_half_black_16dp.png
+SHA1-Digest: D4ISR4BdKBjvDWFIgNjbY2Tp1Ws=
+
+Name: res/drawable-hdpi-v4/abc_ic_star_half_black_36dp.png
+SHA1-Digest: PpMAf8K2+bdEsp/yOlAb91LzeV0=
+
+Name: res/drawable-hdpi-v4/abc_ic_star_half_black_48dp.png
+SHA1-Digest: KeiMv6LE+4qvowc9ixQc7KlabM4=
+
+Name: res/drawable-hdpi-v4/abc_list_divider_mtrl_alpha.9.png
+SHA1-Digest: BY8cHWBjISmMI2i+RFH96y5MQfc=
+
+Name: res/drawable-hdpi-v4/abc_list_focused_holo.9.png
+SHA1-Digest: z5rmTEqRHuMsX24l4sP3B88dR3Q=
+
+Name: res/drawable-hdpi-v4/abc_list_longpressed_holo.9.png
+SHA1-Digest: xcQ0bHWRc+R9tuxQ3wgY1a2eY0k=
+
+Name: res/drawable-hdpi-v4/abc_list_pressed_holo_dark.9.png
+SHA1-Digest: 0zBo9Tp1wTO3RHYh5z1M+TUN+H8=
+
+Name: res/drawable-hdpi-v4/abc_list_pressed_holo_light.9.png
+SHA1-Digest: +pi/Z1BDTC/eHcG86xxdoFAyukA=
+
+Name: res/drawable-hdpi-v4/abc_list_selector_disabled_holo_dark.9.png
+SHA1-Digest: vVifsTusCsEMS/QLwleavhByCls=
+
+Name: res/drawable-hdpi-v4/abc_list_selector_disabled_holo_light.9.png
+SHA1-Digest: 1gu0+JdGxgtkd7hnwaQbfLEaaZc=
+
+Name: res/drawable-hdpi-v4/abc_menu_hardkey_panel_mtrl_mult.9.png
+SHA1-Digest: Eh+ZTEk9nWC3r6F65kTTCqFuv/0=
+
+Name: res/drawable-hdpi-v4/abc_popup_background_mtrl_mult.9.png
+SHA1-Digest: Z6SIIC97mku9jiqDCLc6pgfmpn4=
+
+Name: res/drawable-hdpi-v4/abc_scrubber_control_off_mtrl_alpha.png
+SHA1-Digest: gXDfrfLa9p2NTC7hO4EhoUy/lQA=
+
+Name: res/drawable-hdpi-v4/abc_scrubber_control_to_pressed_mtrl_000.pn
+ g
+SHA1-Digest: II9rmmQmCG3cdttz/II1Py7b0I4=
+
+Name: res/drawable-hdpi-v4/abc_scrubber_control_to_pressed_mtrl_005.pn
+ g
+SHA1-Digest: ORWVleBgtEwVqk8eMfNi90XuMdM=
+
+Name: res/drawable-hdpi-v4/abc_scrubber_primary_mtrl_alpha.9.png
+SHA1-Digest: QT06M8jIu5PbB6orRZr5qtxv3oI=
+
+Name: res/drawable-hdpi-v4/abc_scrubber_track_mtrl_alpha.9.png
+SHA1-Digest: bbu4U1Z2FReSVaAwtf9Uj+pAXxA=
+
+Name: res/drawable-hdpi-v4/abc_spinner_mtrl_am_alpha.9.png
+SHA1-Digest: 9HmgRLugE7XLFQSCcDKTHa0FfIU=
+
+Name: res/drawable-hdpi-v4/abc_switch_track_mtrl_alpha.9.png
+SHA1-Digest: aq/s3PoS9wD33oPeDdmP98R6Bkk=
+
+Name: res/drawable-hdpi-v4/abc_tab_indicator_mtrl_alpha.9.png
+SHA1-Digest: XUUeghiBJli27nxrwf5sxQ8N90c=
+
+Name: res/drawable-hdpi-v4/abc_text_select_handle_left_mtrl_dark.png
+SHA1-Digest: rGE2d1k3CHBN3WEhJb2tWHl+aew=
+
+Name: res/drawable-hdpi-v4/abc_text_select_handle_left_mtrl_light.png
+SHA1-Digest: JweLCjivdDkQIw/RDW237ctDdhA=
+
+Name: res/drawable-hdpi-v4/abc_text_select_handle_middle_mtrl_dark.png
+SHA1-Digest: b5ZGVnDdeOEe0t7XFt/r6KuqXw0=
+
+Name: res/drawable-hdpi-v4/abc_text_select_handle_middle_mtrl_light.pn
+ g
+SHA1-Digest: RizemOsuUWB9jsxglXbnmOYOWck=
+
+Name: res/drawable-hdpi-v4/abc_text_select_handle_right_mtrl_dark.png
+SHA1-Digest: lb0pNJBOYi5B7ZGaGSn712rG5So=
+
+Name: res/drawable-hdpi-v4/abc_text_select_handle_right_mtrl_light.png
+SHA1-Digest: N+SCdlOph38y6Vixr257U4/YuFI=
+
+Name: res/drawable-hdpi-v4/abc_textfield_activated_mtrl_alpha.9.png
+SHA1-Digest: PIZprngie1clc1fat6kH+iHy6P4=
+
+Name: res/drawable-hdpi-v4/abc_textfield_default_mtrl_alpha.9.png
+SHA1-Digest: Rmk8UREagQdf47LncSS6fq9RbAo=
+
+Name: res/drawable-hdpi-v4/abc_textfield_search_activated_mtrl_alpha.9
+ .png
+SHA1-Digest: 3TVJoKotGhu2qu7nxOP+9dmuUfQ=
+
+Name: res/drawable-hdpi-v4/abc_textfield_search_default_mtrl_alpha.9.p
+ ng
+SHA1-Digest: VtmcSWaUIf6+DhHt/mnXkgUFXH4=
+
+Name: res/drawable-hdpi-v4/ic_audiotrack_dark.png
+SHA1-Digest: nmJb1VrGN/TIZCRSbdxNFxEwbwI=
+
+Name: res/drawable-hdpi-v4/ic_audiotrack_light.png
+SHA1-Digest: XuOHEOtmbFyrsJSgHsPlvTD8MZg=
+
+Name: res/drawable-hdpi-v4/ic_dialog_close_dark.png
+SHA1-Digest: 6WyeL1vMfI+hVn7/Uuw4vGoH5Bs=
+
+Name: res/drawable-hdpi-v4/ic_dialog_close_light.png
+SHA1-Digest: gGRLVW3i6RI2qAmtWX+8mGON2q8=
+
+Name: res/drawable-hdpi-v4/ic_media_pause_dark.png
+SHA1-Digest: GCguM2kHYbiidV4bvYJsfoYpEgM=
+
+Name: res/drawable-hdpi-v4/ic_media_pause_light.png
+SHA1-Digest: jUWzoNdBAdME3qrLz+ycMsgav/o=
+
+Name: res/drawable-hdpi-v4/ic_media_play_dark.png
+SHA1-Digest: tI5id5I8AsdUK43blMUNqU2W0Oo=
+
+Name: res/drawable-hdpi-v4/ic_media_play_light.png
+SHA1-Digest: +EJTygGw46kzdBoHhVi3Bunzy40=
+
+Name: res/drawable-hdpi-v4/ic_media_stop_dark.png
+SHA1-Digest: xyU0/xao1f6IcZ8BboChJAUaqDE=
+
+Name: res/drawable-hdpi-v4/ic_media_stop_light.png
+SHA1-Digest: HBNYIrfWp0C7K6rocV25zzNKZPY=
+
+Name: res/drawable-hdpi-v4/ic_mr_button_disabled_dark.png
+SHA1-Digest: PzA46BEY3fwVvzWN38kGWmF8Lzk=
+
+Name: res/drawable-hdpi-v4/ic_mr_button_disabled_light.png
+SHA1-Digest: J2pkBy3ho6F1NDNHTHq0gNpr8Pk=
+
+Name: res/drawable-hdpi-v4/ic_mr_button_disconnected_dark.png
+SHA1-Digest: 02Cyk6gHmTai4hKylGw4RSh7ddY=
+
+Name: res/drawable-hdpi-v4/ic_mr_button_disconnected_light.png
+SHA1-Digest: zNVY04Ppnhr5FYPd3Sfx4rAZSug=
+
+Name: res/drawable-hdpi-v4/ic_mr_button_grey.png
+SHA1-Digest: q4wzH7Gx5wUsrUezwqePCoj4/lI=
+
+Name: res/drawable-hdpi-v4/ic_vol_type_speaker_dark.png
+SHA1-Digest: wKd3xDtPtaTlz4ORbmxK3DgcP8c=
+
+Name: res/drawable-hdpi-v4/ic_vol_type_speaker_group_dark.png
+SHA1-Digest: 53Z2gAOexHdYEC6WfOjVe0lRynA=
+
+Name: res/drawable-hdpi-v4/ic_vol_type_speaker_group_light.png
+SHA1-Digest: doiiplBHsBY4NDRzr+SbfO0c5ao=
+
+Name: res/drawable-hdpi-v4/ic_vol_type_speaker_light.png
+SHA1-Digest: kBV1TF++BPjjUmpPStkHzpg0dP0=
+
+Name: res/drawable-hdpi-v4/ic_vol_type_tv_dark.png
+SHA1-Digest: 9va9eGBsjDvB3/Upw0B5yFQqvpw=
+
+Name: res/drawable-hdpi-v4/ic_vol_type_tv_light.png
+SHA1-Digest: PPnItZH4qc/ps/i0M3si/q7YqdQ=
+
+Name: res/drawable-hdpi-v4/notification_bg_low_normal.9.png
+SHA1-Digest: GqlxeUYi9nderviC+XwD6tRD5Kg=
+
+Name: res/drawable-hdpi-v4/notification_bg_low_pressed.9.png
+SHA1-Digest: hlGgjwCibYSJn0dDvquLScOoXss=
+
+Name: res/drawable-hdpi-v4/notification_bg_normal.9.png
+SHA1-Digest: c5f+iD+5NWV0zWxwzUyh+V+QpkY=
+
+Name: res/drawable-hdpi-v4/notification_bg_normal_pressed.9.png
+SHA1-Digest: tLTtgWwmC52vFV8WmsQe/d9txW4=
+
+Name: res/drawable-hdpi-v4/notify_panel_notification_icon_bg.png
+SHA1-Digest: +WaWq164+JEgAS3SD7a6bgQZgMc=
+
+Name: res/drawable-hdpi-v4/wallet_android_pay_acceptance_mark.png
+SHA1-Digest: nDWmaxuPNYEFAlmDbvxjg8VqmY0=
+
+Name: res/drawable-hdpi-v4/wallet_android_pay_button_dark_background_f
+ ocused.9.png
+SHA1-Digest: lX+0A+TZn/5rH2DcOLskXBVTM18=
+
+Name: res/drawable-hdpi-v4/wallet_android_pay_button_dark_background_n
+ ormal.9.png
+SHA1-Digest: Gqa4/od6UIUF5+yUfxPw03H9XOU=
+
+Name: res/drawable-hdpi-v4/wallet_android_pay_button_dark_background_p
+ ressed.9.png
+SHA1-Digest: AtSFLL1dpd0sbRfLJfw7XiA6Rx4=
+
+Name: res/drawable-hdpi-v4/wallet_android_pay_button_light_background_
+ focused.9.png
+SHA1-Digest: ra5p9l9vKRGpi7BI9WiwC4W9qEc=
+
+Name: res/drawable-hdpi-v4/wallet_android_pay_button_light_background_
+ normal.9.png
+SHA1-Digest: KAyriWHwLh3PurEmUtP0/HO34Dk=
+
+Name: res/drawable-hdpi-v4/wallet_android_pay_button_light_background_
+ pressed.9.png
+SHA1-Digest: AGCTBu3wfcNphjREMrbVZS2dDxI=
+
+Name: res/drawable-hdpi-v4/wallet_android_pay_button_light_with_border
+ _background_focused.9.png
+SHA1-Digest: 979gPk1WpRnUk5VRFxBU6PwH3Xo=
+
+Name: res/drawable-hdpi-v4/wallet_android_pay_button_light_with_border
+ _background_normal.9.png
+SHA1-Digest: qvdHfzartGS+UTDJbgTF/u4IoXc=
+
+Name: res/drawable-hdpi-v4/wallet_android_pay_button_light_with_border
+ _background_pressed.9.png
+SHA1-Digest: hpwi4NKe8DvfTQicRkBvvECPvN4=
+
+Name: res/drawable-hdpi-v4/wallet_android_pay_dark_logo.png
+SHA1-Digest: geelvBZ+OXsPP65Koocz01Mugg4=
+
+Name: res/drawable-hdpi-v4/wallet_android_pay_light_logo.png
+SHA1-Digest: vhBwpRPx5l6kT3Ueiv7ZfAfUL+M=
+
+Name: res/drawable-hdpi-v4/wallet_button_logo_background_classic.9.png
+SHA1-Digest: pUP/7hhAHJMi6VuSY+IN8uqsXoM=
+
+Name: res/drawable-hdpi-v4/wallet_button_logo_background_grayscale.9.p
+ ng
+SHA1-Digest: 5sa8apjxw7ewp/O1CAeg9BU9OIw=
+
+Name: res/drawable-hdpi-v4/wallet_button_logo_background_monochrome.9.
+ png
+SHA1-Digest: 5m9ykfV5//boU+rvTHZt5Gm3iuo=
+
+Name: res/drawable-hdpi-v4/wallet_button_text_background_classic.9.png
+SHA1-Digest: UEFyEG3kOL5Ptl+7it2uSUW8P2A=
+
+Name: res/drawable-hdpi-v4/wallet_button_text_background_grayscale.9.p
+ ng
+SHA1-Digest: 4XRTnTjFeYHTXhFaXdXpv7IyofU=
+
+Name: res/drawable-hdpi-v4/wallet_google_logo_dark.png
+SHA1-Digest: WKvLCGxPpnpmBXSQ9yJkE3DDX8U=
+
+Name: res/drawable-hdpi-v4/wallet_google_logo_light.png
+SHA1-Digest: 6TkP8cCWuTx1+A4WwfifK5ceKZk=
+
+Name: res/drawable-hdpi-v4/wallet_logo_icon.png
+SHA1-Digest: LjUcI/Mv0kDw1M/8AlRU3OIQeUk=
+
+Name: res/drawable-hdpi-v4/wallet_logo_monochrome_icon.png
+SHA1-Digest: Ue2LK176vt/RQ4hValKt2Gw7M5w=
+
+Name: res/drawable-hdpi-v4/wallet_logo_text_dark.png
+SHA1-Digest: Qv3mKC4VoVb0xY7ysKiGNs7eirQ=
+
+Name: res/drawable-ldrtl-hdpi-v17/abc_ic_menu_copy_mtrl_am_alpha.png
+SHA1-Digest: r46W+UnoFhYO8vScUCJ0Ihq61K4=
+
+Name: res/drawable-ldrtl-hdpi-v17/abc_ic_menu_cut_mtrl_alpha.png
+SHA1-Digest: BzNlM5HGuLLtD+r0Jh1jWA0ZBTE=
+
+Name: res/drawable-ldrtl-hdpi-v17/abc_spinner_mtrl_am_alpha.9.png
+SHA1-Digest: HFivDekYna/HGttXT/KmXBD3Fmk=
+
+Name: res/drawable-v21/abc_action_bar_item_background_material.xml
+SHA1-Digest: KV90fjq9oUm4oE6kD9IDK7IG1zg=
+
+Name: res/drawable-v21/abc_btn_colored_material.xml
+SHA1-Digest: lTuOaE3Lgd8OR/JGowcydRfiJCU=
+
+Name: res/drawable-v21/abc_edit_text_material.xml
+SHA1-Digest: Zz0OCL3f8Z28qNDP/X1na1qz5FQ=
+
+Name: res/drawable-v21/abc_ratingbar_indicator_material.xml
+SHA1-Digest: TaCO4rsv95JHS3RML2c940eQ9U8=
+
+Name: res/drawable-v21/abc_ratingbar_material.xml
+SHA1-Digest: lmjnTB/yh4tmiAkHkeKcav4nFGA=
+
+Name: res/drawable-v21/abc_ratingbar_small_material.xml
+SHA1-Digest: wPrz0/gmu9ygjwoOdEMFAq9SO+E=
+
+Name: res/drawable-v21/notification_action_background.xml
+SHA1-Digest: hgroM2vSnS2Ut3gdvCJ/EuRpFfs=
+
+Name: res/drawable-v23/abc_control_background_material.xml
+SHA1-Digest: v2LAhdO0GdkEjGYypK6uY+iScmo=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_00_dark.png
+SHA1-Digest: NlNEEcWtpopUKC5tZ7FYixcGpPo=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_00_light.png
+SHA1-Digest: oJrNdmfBJ3fItG6hDzldPgM60zA=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_01_dark.png
+SHA1-Digest: yzpdIw0gUlQPtZ+jc/gJpk8A0es=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_01_light.png
+SHA1-Digest: pojdXvsMAIw5JWmNuNYo/voAI0I=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_02_dark.png
+SHA1-Digest: shB6pgjjrqu/9ksl1NoUdUuG7wA=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_02_light.png
+SHA1-Digest: NFZFfcAhz6vvvZGiFpJeMvTk/Fc=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_03_dark.png
+SHA1-Digest: jgs/exo3mwDn8QtuJT585EQXrlk=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_03_light.png
+SHA1-Digest: CYNg/6/2n3fZeSQwtriJ5ujpQmk=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_04_dark.png
+SHA1-Digest: qur2b9jVUQtmOtWeHutJLOosL5E=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_04_light.png
+SHA1-Digest: 8ZnF45X9GYtu4AZ/dgPnS8avJzg=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_05_dark.png
+SHA1-Digest: 8W5U30Wiy5Qt2VJlqWxfhq6IR4U=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_05_light.png
+SHA1-Digest: lU5r9drzrxazWX2DWJeHxgXRh9Y=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_06_dark.png
+SHA1-Digest: WrVafoCie4NBli9yPiCUZQ+u8C0=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_06_light.png
+SHA1-Digest: 5Aw2STSpNYT3yNvdN5JHoqEDOZQ=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_07_dark.png
+SHA1-Digest: EJv0JaLnctonLjh0JDXyC1zOODo=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_07_light.png
+SHA1-Digest: 1Lfit4zMUJ61k6Fi4NFFDFFO43E=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_08_dark.png
+SHA1-Digest: hwcCHVMOTQXBelJ2UopToB3Wk2w=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_08_light.png
+SHA1-Digest: ArcxcWPbpdFChtZ61zHI2iNxNxo=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_09_dark.png
+SHA1-Digest: KEgw58GIf9PVBgAFuctPlYgQlbI=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_09_light.png
+SHA1-Digest: gf3dwmfK+155ksie28P0I/NEsgk=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_10_dark.png
+SHA1-Digest: +dMx9FXK+MUdQPVxj4mtXSZn57c=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_10_light.png
+SHA1-Digest: g+lDLvTraOnf8q13zJM+iyOeWaY=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_11_dark.png
+SHA1-Digest: +Sl3A5cBZHmIJSGu3dI+KzDC/y8=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_11_light.png
+SHA1-Digest: 8kjyZz/bJZlIDDNN9MPVMTMzLlM=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_12_dark.png
+SHA1-Digest: FbFI79daBjdvPkd6PY7TOAWhuLE=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_12_light.png
+SHA1-Digest: fwfT04/cu1uTZ31tX8i9wFA774U=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_13_dark.png
+SHA1-Digest: iwcQpXakN+eDdrWwvdySlO7I3hA=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_13_light.png
+SHA1-Digest: R+UEOOZIivxP+WHEUeA/CMCBr7Y=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_14_dark.png
+SHA1-Digest: YPlKjrqODj+UQEPgJgtAZnEc6fQ=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_14_light.png
+SHA1-Digest: 2widEcJyn1YzN7Xg5eSmjilkp4I=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_15_dark.png
+SHA1-Digest: wwLrm0bft++0Jz+4B5CTQ3XwP/M=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_15_light.png
+SHA1-Digest: kR0JBkAaGH46KMtevJobB0aiRpQ=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_16_dark.png
+SHA1-Digest: g5lTs8uFh0yWDPPmjlpbT5a8Kbc=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_16_light.png
+SHA1-Digest: RC+ueV5Av92/MjaljmqAngBYnx4=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_17_dark.png
+SHA1-Digest: mmEBrKHKaJpeASMLzAs72F7Qg5k=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_17_light.png
+SHA1-Digest: rggmyO4QReQhGTbb3/7ftD1bqW8=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_18_dark.png
+SHA1-Digest: p0uuz2cH1sAGA5p+NnXhSVjGVlo=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_18_light.png
+SHA1-Digest: wrQ5eE9UaCdcLxwkdW31a10flhM=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_19_dark.png
+SHA1-Digest: FIuZPNs9FIcW0kz+Lq0YPmBXRq8=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_19_light.png
+SHA1-Digest: q6lvsI7VJw6mR5EE/jigv63bpmg=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_20_dark.png
+SHA1-Digest: /w23GbnDf2z/mjpi0dn2Ddkc23Y=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_20_light.png
+SHA1-Digest: ikFMUiyrKm0ckJeXS+c/YeCQUUQ=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_21_dark.png
+SHA1-Digest: cC+Oj9xWMDT53wN1RNn0BFFt1H8=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_21_light.png
+SHA1-Digest: GHFdABEFdHAD00ncFB5mn0o3PmQ=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_22_dark.png
+SHA1-Digest: /6g9ySwYInsI/LoOPVcTpUsyMWQ=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connected_22_light.png
+SHA1-Digest: 4sAZTIAMOD/JwrJat4xNUc3Ew9k=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_00_dark.png
+SHA1-Digest: Cj/hMHubtpOX1EOpHw3JQ/x4Bsw=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_00_light.png
+SHA1-Digest: JN47bjuO+goKnDUtmKXxmXXREBE=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_01_dark.png
+SHA1-Digest: 8zpKSjhrZqUN4j8a6WdX2tn64Ns=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_01_light.png
+SHA1-Digest: x4NfuMwtHGJS+OkM/Iq2bMi3tf4=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_02_dark.png
+SHA1-Digest: px31wVmlJOb6uC0rbYOLtjsVw5c=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_02_light.png
+SHA1-Digest: Qk641xmVIQRbuwuINC1LS+TTg5Y=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_03_dark.png
+SHA1-Digest: QhXSCrbkdY9OGOl22ma4LFLX8rQ=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_03_light.png
+SHA1-Digest: YZAuEWFusqmY/9myLeH3dS6ovv8=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_04_dark.png
+SHA1-Digest: +Sjd/NBUthoUaq0T65u8+V7YVIY=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_04_light.png
+SHA1-Digest: 2YTcTdDQWTevPBWEKAfy3jUzSCc=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_05_dark.png
+SHA1-Digest: ucO66CBko747gxx5hNX32NqoiSo=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_05_light.png
+SHA1-Digest: ocvIDs6sVadldBxT1entPB0fGF8=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_06_dark.png
+SHA1-Digest: /thUtzDk5+KqEvuAW+2hLHSv4zA=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_06_light.png
+SHA1-Digest: jha01Dbf2eUzPWYzcK0uTZfoyWg=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_07_dark.png
+SHA1-Digest: HIAnVuJeaQYt0dAvld7beIEgtaM=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_07_light.png
+SHA1-Digest: fB0eVSgW5TkEQpwD6k/YpsLGlxI=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_08_dark.png
+SHA1-Digest: 34QT/V1nPxSedYVL3Js0uG8No/k=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_08_light.png
+SHA1-Digest: sMvNvuJaT8L+NZ4+cy+EEfxEK7M=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_09_dark.png
+SHA1-Digest: mjldrz42c3EpXpJDug1VMoK1aPo=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_09_light.png
+SHA1-Digest: AZJRYPVwTv+DNvrBiUOxL2/4jSQ=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_10_dark.png
+SHA1-Digest: 9MwTR+ylgLEpovgwtRHBS8k/p3A=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_10_light.png
+SHA1-Digest: MDIU3InvQ79SsMjaYZ6t11v/uLk=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_11_dark.png
+SHA1-Digest: 2u7uEQwf7t/RJHikp47rPzxKdXc=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_11_light.png
+SHA1-Digest: C7DFWS4J+yd5X0bnE4+lIbigJ8E=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_12_dark.png
+SHA1-Digest: RyuAHrhIaRCtFu0RDtgiWXL9jX4=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_12_light.png
+SHA1-Digest: /v0qQGAIrs9Cxb26lZ9STwjOlo8=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_13_dark.png
+SHA1-Digest: 6le/GMvXRau2iG+iniRqbUpIKGY=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_13_light.png
+SHA1-Digest: mjOFBONsveAh17L5Q/dsHCH+8jg=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_14_dark.png
+SHA1-Digest: c8WSpVdDT56oGzv0jpvR5go01ys=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_14_light.png
+SHA1-Digest: 815CcjsxGWfGLBGl8G/7cxPRUyo=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_15_dark.png
+SHA1-Digest: kj5+tSk6nKVux0231p/RmRJUeX0=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_15_light.png
+SHA1-Digest: 83xZRfRc/HsGURO8rxZtfJP69G8=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_16_dark.png
+SHA1-Digest: kl2AjcRt50U3LnlX7HhO3ZJDwLw=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_16_light.png
+SHA1-Digest: /cxb5pyzRViBxdMUTFBgEfMq16Q=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_17_dark.png
+SHA1-Digest: a53OfS9wndfBRsk8DlL3PQLHOcg=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_17_light.png
+SHA1-Digest: A14iSiV/I14JlIsUjDmagAazo24=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_18_dark.png
+SHA1-Digest: 1jDcsi/HELZdNGcQh9f2KRT/AHw=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_18_light.png
+SHA1-Digest: MCcyU3DMYhahq7TrvAnEws373Lw=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_19_dark.png
+SHA1-Digest: M0on2oSODpbHSM9/1cUfCENAuaQ=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_19_light.png
+SHA1-Digest: YSOv1fpo/uRKm3yuNaMmHezvxU8=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_20_dark.png
+SHA1-Digest: BsT6Cn4wHVwbQ5XbWyXv8EVvIU4=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_20_light.png
+SHA1-Digest: NyJsvua8hmG72Qt+9vH5J/LSB8w=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_21_dark.png
+SHA1-Digest: TXj31FrXd44oPLKlaaM/FxiLmQk=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_21_light.png
+SHA1-Digest: NDr8xM1GddHlJHK8zeMUMwWFUXM=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_22_dark.png
+SHA1-Digest: XvhypijCRNPAhxSlBySgHnnYmIo=
+
+Name: res/drawable-xxhdpi-v4/ic_mr_button_connecting_22_light.png
+SHA1-Digest: w/38QKF7VI6PtgPohumsy9qpEU0=
+
+Name: res/drawable-xxxhdpi-v4/ic_group_collapse_00.png
+SHA1-Digest: XCSC3fDKM9+el3IfBbvC9Kfcd5M=
+
+Name: res/drawable-xxxhdpi-v4/ic_group_collapse_01.png
+SHA1-Digest: lkpC7q37u5kSEi9zhDxjADna7No=
+
+Name: res/drawable-xxxhdpi-v4/ic_group_collapse_02.png
+SHA1-Digest: GvFkVgKPSuAxRTKo6MKwjqhVEJc=
+
+Name: res/drawable-xxxhdpi-v4/ic_group_collapse_03.png
+SHA1-Digest: YuL1iLPTJiakeuLcm/Ct/6hfGzI=
+
+Name: res/drawable-xxxhdpi-v4/ic_group_collapse_04.png
+SHA1-Digest: iMdvljKHiVv1AHkqam2uKt7a26I=
+
+Name: res/drawable-xxxhdpi-v4/ic_group_collapse_05.png
+SHA1-Digest: oHs0cAmTn+WU+X2+emAbiJOqsdI=
+
+Name: res/drawable-xxxhdpi-v4/ic_group_collapse_06.png
+SHA1-Digest: mVjtwZIxs/+3BBVavKyBJjVfviQ=
+
+Name: res/drawable-xxxhdpi-v4/ic_group_collapse_07.png
+SHA1-Digest: pPCAk/+Al1tDqMg2tNh/Bk0EQa8=
+
+Name: res/drawable-xxxhdpi-v4/ic_group_collapse_08.png
+SHA1-Digest: b0QQ7SqywIvqq5zO11aTMEF0tYQ=
+
+Name: res/drawable-xxxhdpi-v4/ic_group_collapse_09.png
+SHA1-Digest: WCtWLzCGs5UaLy1oXBpcqtP7x38=
+
+Name: res/drawable-xxxhdpi-v4/ic_group_collapse_10.png
+SHA1-Digest: BqkG4QV0qM/h4Heyh1KBT2HkblI=
+
+Name: res/drawable-xxxhdpi-v4/ic_group_collapse_11.png
+SHA1-Digest: qKLnoLSHMG0RysTx/58maFFkgsw=
+
+Name: res/drawable-xxxhdpi-v4/ic_group_collapse_12.png
+SHA1-Digest: QGqqh/XRDt1Q5DvLidvr4Fo5HZ8=
+
+Name: res/drawable-xxxhdpi-v4/ic_group_collapse_13.png
+SHA1-Digest: LGIyaX5LV/M7ITm3c4i7YMY7r0Q=
+
+Name: res/drawable-xxxhdpi-v4/ic_group_collapse_14.png
+SHA1-Digest: 9eiAZeC/TugdWi3F6rlaOINxz1E=
+
+Name: res/drawable-xxxhdpi-v4/ic_group_collapse_15.png
+SHA1-Digest: iv3emb4vaqLTYOujjL9209aYRCA=
+
+Name: res/drawable-xxxhdpi-v4/ic_group_expand_00.png
+SHA1-Digest: N5Q23mdR16OgG70QJ0NFakZYsqs=
+
+Name: res/drawable-xxxhdpi-v4/ic_group_expand_01.png
+SHA1-Digest: TTB+qpoLVXa6AbMmYXqXwBHZXnQ=
+
+Name: res/drawable-xxxhdpi-v4/ic_group_expand_02.png
+SHA1-Digest: RRJLtVa35kW7FRGRa/eCNsuu4A8=
+
+Name: res/drawable-xxxhdpi-v4/ic_group_expand_03.png
+SHA1-Digest: 1O3Beh590IKCcqA8xKIBxG8aSGg=
+
+Name: res/drawable-xxxhdpi-v4/ic_group_expand_04.png
+SHA1-Digest: +Ty/fo5ZFOqCUXPoZBckIS8UFQ8=
+
+Name: res/drawable-xxxhdpi-v4/ic_group_expand_05.png
+SHA1-Digest: Q4W55LEWGW+vaYxSYUS4x1JxS18=
+
+Name: res/drawable-xxxhdpi-v4/ic_group_expand_06.png
+SHA1-Digest: kQrEjbcxeJtbWtQx9rRJ98WFxJE=
+
+Name: res/drawable-xxxhdpi-v4/ic_group_expand_07.png
+SHA1-Digest: fEFNLfusxVKvGI3WP6ik26xXBOA=
+
+Name: res/drawable-xxxhdpi-v4/ic_group_expand_08.png
+SHA1-Digest: UAyy8uOVm6MlY64ukje/AkLslOQ=
+
+Name: res/drawable-xxxhdpi-v4/ic_group_expand_09.png
+SHA1-Digest: Oo2gAuiY2u49Uke0kuele6eDhBA=
+
+Name: res/drawable-xxxhdpi-v4/ic_group_expand_10.png
+SHA1-Digest: h0N6XyEU7rim+tOfrO31K11oU/M=
+
+Name: res/drawable-xxxhdpi-v4/ic_group_expand_11.png
+SHA1-Digest: GoRjRyfbw/CSXCc/m+zbsb9iU8s=
+
+Name: res/drawable-xxxhdpi-v4/ic_group_expand_12.png
+SHA1-Digest: o1FyOXASccK1k1+ndiq2MJ654/0=
+
+Name: res/drawable-xxxhdpi-v4/ic_group_expand_13.png
+SHA1-Digest: 8ezsgEW/GWsTf4HMNnvGyBtpGMM=
+
+Name: res/drawable-xxxhdpi-v4/ic_group_expand_14.png
+SHA1-Digest: 4Uq7PApt2zQ/uLIG1RhTbrBg1sQ=
+
+Name: res/drawable-xxxhdpi-v4/ic_group_expand_15.png
+SHA1-Digest: 0mWVvuD/vJWSVhwZs37GBQjk8RA=
+
+Name: res/drawable/abc_btn_borderless_material.xml
+SHA1-Digest: 9+UIx5LzMU67HsEZH0vBreWiJPE=
+
+Name: res/drawable/abc_btn_check_material.xml
+SHA1-Digest: YFDDnTUd6St4932sE/Xk6H0HMoc=
+
+Name: res/drawable/abc_btn_colored_material.xml
+SHA1-Digest: 5in2GRrYzWn1M5K8rINJqJPTOtg=
+
+Name: res/drawable/abc_btn_default_mtrl_shape.xml
+SHA1-Digest: TL83J+TGkwd9zno1VrUcclIwtro=
+
+Name: res/drawable/abc_btn_radio_material.xml
+SHA1-Digest: npSvWgijFi0d2VFF3dOZmjf+WBQ=
+
+Name: res/drawable/abc_cab_background_internal_bg.xml
+SHA1-Digest: OpZTAPON/eHCLK5xEp9Ei2cska4=
+
+Name: res/drawable/abc_cab_background_top_material.xml
+SHA1-Digest: Z+2EBs+zMxbPCCEkmiGm2pj627E=
+
+Name: res/drawable/abc_dialog_material_background.xml
+SHA1-Digest: mLGxn48GAFs7+4j22JOs3ea71o0=
+
+Name: res/drawable/abc_edit_text_material.xml
+SHA1-Digest: ikUis0DXLebrS9aLIJaItwDieSo=
+
+Name: res/drawable/abc_ic_ab_back_material.xml
+SHA1-Digest: /GxqcIYLUY+U5uvYvL+fEyOYfxs=
+
+Name: res/drawable/abc_ic_arrow_drop_right_black_24dp.xml
+SHA1-Digest: kcebHVunNa27egEpXHV9nvyRsQk=
+
+Name: res/drawable/abc_ic_clear_material.xml
+SHA1-Digest: tuz1DpTgNZslFpERu3gmyu1jni4=
+
+Name: res/drawable/abc_ic_go_search_api_material.xml
+SHA1-Digest: J6AKuypTKeW5BePm9nik9VgwPHI=
+
+Name: res/drawable/abc_ic_menu_overflow_material.xml
+SHA1-Digest: U1p4Gr/4px7MjOOBaySvFX3g/Rg=
+
+Name: res/drawable/abc_ic_search_api_material.xml
+SHA1-Digest: U4c+kWeVZ8KtizPFOjArQfR6d1E=
+
+Name: res/drawable/abc_ic_voice_search_api_material.xml
+SHA1-Digest: xNNXXjETLR5w6M3PPc0SUe9PekU=
+
+Name: res/drawable/abc_item_background_holo_dark.xml
+SHA1-Digest: M0YVK8Qdk4ReRL9EAtEpVn58SLc=
+
+Name: res/drawable/abc_item_background_holo_light.xml
+SHA1-Digest: ku9bJ9xYD07lS3GZhes5DH5hi7U=
+
+Name: res/drawable/abc_list_selector_background_transition_holo_dark.x
+ ml
+SHA1-Digest: fAkCuPln1zmCTatmP9A40U4lWak=
+
+Name: res/drawable/abc_list_selector_background_transition_holo_light.
+ xml
+SHA1-Digest: GmT6IMAyeHMrj3HfwELKNXx7GjY=
+
+Name: res/drawable/abc_list_selector_holo_dark.xml
+SHA1-Digest: sfvAyXGl6drAr6es0R11c9d9BWE=
+
+Name: res/drawable/abc_list_selector_holo_light.xml
+SHA1-Digest: 97+5PTkiP0Ok/P9371JlRcH0xnQ=
+
+Name: res/drawable/abc_ratingbar_indicator_material.xml
+SHA1-Digest: 6gbbPFsN/J2Dxd3gmFcvpI6abI4=
+
+Name: res/drawable/abc_ratingbar_material.xml
+SHA1-Digest: dQYfnGBvF3NoNPyyD+NZnOWv73w=
+
+Name: res/drawable/abc_ratingbar_small_material.xml
+SHA1-Digest: /P2KXIWbMuyOgftOHbBQa8ym+uI=
+
+Name: res/drawable/abc_seekbar_thumb_material.xml
+SHA1-Digest: 3gcgKKHkoQO20Qass3DY4tt02lc=
+
+Name: res/drawable/abc_seekbar_tick_mark_material.xml
+SHA1-Digest: EnCemLyqP2EKN9asomYrU8B1A6I=
+
+Name: res/drawable/abc_seekbar_track_material.xml
+SHA1-Digest: DOBvDIvN1gw9U5RRVtBGkfeW8rY=
+
+Name: res/drawable/abc_spinner_textfield_background_material.xml
+SHA1-Digest: ODpWSUCcwyvxDYWJIatCN3SsUzg=
+
+Name: res/drawable/abc_switch_thumb_material.xml
+SHA1-Digest: GMLceoxorxIv4SfySzjNiKy4yRk=
+
+Name: res/drawable/abc_tab_indicator_material.xml
+SHA1-Digest: HLMNWYzS8Xr2+cGXFiCZarvGfLw=
+
+Name: res/drawable/abc_text_cursor_material.xml
+SHA1-Digest: j7vrPa0Diwit3eZnv21AEhEOiLU=
+
+Name: res/drawable/abc_textfield_search_material.xml
+SHA1-Digest: bM0IEUILe0kaxvEswIAwKoEyJP0=
+
+Name: res/drawable/abc_vector_test.xml
+SHA1-Digest: Nt9ckQDkCsYP2/LnUbJXmZv47z4=
+
+Name: res/drawable/mr_button_connected_dark.xml
+SHA1-Digest: gSIV7Pro9FmrHkARqYToz5fs1jY=
+
+Name: res/drawable/mr_button_connected_light.xml
+SHA1-Digest: 8IifXKEhyZriwon9An72G9L1wOA=
+
+Name: res/drawable/mr_button_connecting_dark.xml
+SHA1-Digest: 2QJ7JCrS2xAnKfEmyvOxNtl0GoY=
+
+Name: res/drawable/mr_button_connecting_light.xml
+SHA1-Digest: +YtbNvs16jx7suNZwdJNOi5NIKI=
+
+Name: res/drawable/mr_button_dark.xml
+SHA1-Digest: idKzid3A3RO3V0nj4iYh4OwWLj0=
+
+Name: res/drawable/mr_button_light.xml
+SHA1-Digest: OvXzPPcFnhcKE6FmszivKUNVIv4=
+
+Name: res/drawable/mr_dialog_close_dark.xml
+SHA1-Digest: VXxToi4a8+ZzXjKiLZoIVqeDFUQ=
+
+Name: res/drawable/mr_dialog_close_light.xml
+SHA1-Digest: XyHOJ+JHppAjIDIgwqIXkOpqOz0=
+
+Name: res/drawable/mr_dialog_material_background_dark.xml
+SHA1-Digest: 9lsq91ZGNcWYwAHk4YsZ1Y/p+Zs=
+
+Name: res/drawable/mr_dialog_material_background_light.xml
+SHA1-Digest: 6KLVJFbuPwjSI/5f2cHM1LudQU0=
+
+Name: res/drawable/mr_group_collapse.xml
+SHA1-Digest: XABUnSq8GiG21ACbk0TW5o1Nyd8=
+
+Name: res/drawable/mr_group_expand.xml
+SHA1-Digest: qUVSDWlRQ4vl8o/XeHT6LvC9AjI=
+
+Name: res/drawable/mr_media_pause_dark.xml
+SHA1-Digest: AcE2GJez3b5btFGbZUZ2s5rPnmA=
+
+Name: res/drawable/mr_media_pause_light.xml
+SHA1-Digest: 4vLkcrUv0HMI0MTaU46k5PXXN64=
+
+Name: res/drawable/mr_media_play_dark.xml
+SHA1-Digest: 9X9UgdHGBRMyQ5aueqtfuX8n4zg=
+
+Name: res/drawable/mr_media_play_light.xml
+SHA1-Digest: HXSCqQJDV2Cd1x93G+Nh+bNgwLQ=
+
+Name: res/drawable/mr_media_stop_dark.xml
+SHA1-Digest: q4zozbbfDnyqvslVbgBJwLE8LgQ=
+
+Name: res/drawable/mr_media_stop_light.xml
+SHA1-Digest: y9s8V7TbfBGEM/SXu+NdP526uRc=
+
+Name: res/drawable/mr_vol_type_audiotrack_dark.xml
+SHA1-Digest: v8LNdZc9FrQcMpjPT20ZbpEykIc=
+
+Name: res/drawable/mr_vol_type_audiotrack_light.xml
+SHA1-Digest: VLCq2vnjuHVvV1mXaxqC/mTMn8s=
+
+Name: res/drawable/notification_bg.xml
+SHA1-Digest: ksMd10SXfaPcm/2D+2X4ko+jjWM=
+
+Name: res/drawable/notification_bg_low.xml
+SHA1-Digest: 3CTtPM0NPfvf9iv4W3l4X5IlCvc=
+
+Name: res/drawable/notification_icon_background.xml
+SHA1-Digest: B8FiwsG7XVOxuWgN47W7GgHv45c=
+
+Name: res/drawable/notification_tile_bg.xml
+SHA1-Digest: dhcgHI9VkcMesLSk0LU0aMjBZDw=
+
+Name: res/drawable/wallet_android_pay_button_dark_background.xml
+SHA1-Digest: Se/huT6+vT7HKTjGbCXoqEDxKOg=
+
+Name: res/drawable/wallet_android_pay_button_light_background.xml
+SHA1-Digest: ESdd96kGD+bi1mfWLHWIAc3zCBo=
+
+Name: res/drawable/wallet_android_pay_button_light_with_border_backgro
+ und.xml
+SHA1-Digest: A1CB8KBbgGc7S+2NrSyspV137Ic=
+
+Name: res/drawable/wallet_android_pay_button_overlay.xml
+SHA1-Digest: eL7fsz5HNftB+t4KgN990QWKErU=
+
+Name: res/drawable/wallet_button_overlay.xml
+SHA1-Digest: VNhnNHGEIKDVYx1krAfiat3ss/A=
+
+Name: res/interpolator-v21/mr_fast_out_slow_in.xml
+SHA1-Digest: 9ujny2BqWlu57Dch6tGTcGHi88A=
+
+Name: res/interpolator-v21/mr_linear_out_slow_in.xml
+SHA1-Digest: KWdsh+PTyApzJFvUB4j/dgw86TQ=
+
+Name: res/interpolator/mr_fast_out_slow_in.xml
+SHA1-Digest: 3bf49iApCbJATpR04H6Oc//VV14=
+
+Name: res/interpolator/mr_linear_out_slow_in.xml
+SHA1-Digest: YzaQznyZvGDvxjIp6xZ+Uh6swP8=
+
+Name: res/layout-v11/notification_media_action.xml
+SHA1-Digest: cPEhNrsN+bUH9PYH8/zu3Ewc2wM=
+
+Name: res/layout-v11/notification_media_cancel_action.xml
+SHA1-Digest: x+urJMjQT+dYZnjlcL7i+JYX8j8=
+
+Name: res/layout-v11/notification_template_big_media.xml
+SHA1-Digest: IJO0ht2ddBwVOk3d8qAxVvJ00Pw=
+
+Name: res/layout-v11/notification_template_big_media_custom.xml
+SHA1-Digest: qapKyUXGyN/b2w+aIaMFGBf6qoo=
+
+Name: res/layout-v11/notification_template_big_media_narrow.xml
+SHA1-Digest: F4beYfop6AYDvg8SqXyakAqfLa4=
+
+Name: res/layout-v11/notification_template_big_media_narrow_custom.xml
+SHA1-Digest: /TTo0RZnuxP1XX5CvzWQ5OYV3dQ=
+
+Name: res/layout-v16/notification_template_custom_big.xml
+SHA1-Digest: ItwDxRajGto7/Ua4V9BGV32W+Dk=
+
+Name: res/layout-v17/abc_action_mode_close_item_material.xml
+SHA1-Digest: EBYmSIOrw8mxPuPWs+vdm+rJX4c=
+
+Name: res/layout-v17/abc_alert_dialog_button_bar_material.xml
+SHA1-Digest: 6fTW2BmmoKoQejf3Nz55uEidFkk=
+
+Name: res/layout-v17/abc_alert_dialog_title_material.xml
+SHA1-Digest: Y3nxKokOFQctAdCsJMUsNuoLYQo=
+
+Name: res/layout-v17/abc_dialog_title_material.xml
+SHA1-Digest: K2EfxNcD1t4dobb+nB1m0zLvGQk=
+
+Name: res/layout-v17/abc_popup_menu_header_item_layout.xml
+SHA1-Digest: mApu64swVpRzdqf3Nv5c+Vy0Jfg=
+
+Name: res/layout-v17/abc_popup_menu_item_layout.xml
+SHA1-Digest: xiUN+40C32XWV2forCUhI+sl7vM=
+
+Name: res/layout-v17/abc_search_view.xml
+SHA1-Digest: 1o104VjDYbxb0ntO07uirfKFHLc=
+
+Name: res/layout-v17/abc_select_dialog_material.xml
+SHA1-Digest: SRYqL43Fz1mWyRjQj8ay7ILotU0=
+
+Name: res/layout-v17/notification_action.xml
+SHA1-Digest: UZA9Knjnews/bCnUsrFc89CmVEw=
+
+Name: res/layout-v17/notification_action_tombstone.xml
+SHA1-Digest: 0Rd9llw8cKS9ZnozL+eIKoPHO9w=
+
+Name: res/layout-v17/notification_template_big_media.xml
+SHA1-Digest: mJ4bCKLjQmSwGrCMNxTunkjjoTk=
+
+Name: res/layout-v17/notification_template_big_media_custom.xml
+SHA1-Digest: Ma+3KnQ6LYep4xqoE541OJSbPZE=
+
+Name: res/layout-v17/notification_template_big_media_narrow.xml
+SHA1-Digest: pE5aUJh3QRcX2AmxLvH4ZT4e8eE=
+
+Name: res/layout-v17/notification_template_big_media_narrow_custom.xml
+SHA1-Digest: KI2fwmDaMs/TA8h0przQuA6xnl4=
+
+Name: res/layout-v17/notification_template_custom_big.xml
+SHA1-Digest: GvN5UFhEAqLMVtATTxJf6AsMGhA=
+
+Name: res/layout-v17/notification_template_lines_media.xml
+SHA1-Digest: viOeFiw/h81csTGblkK9Z76OEJY=
+
+Name: res/layout-v17/notification_template_media.xml
+SHA1-Digest: of9+ZpR9QuQ9VgCwX/xNyzDHGPM=
+
+Name: res/layout-v17/notification_template_media_custom.xml
+SHA1-Digest: TZclIziUQMqR1aX8wGbcC3eez5U=
+
+Name: res/layout-v17/select_dialog_multichoice_material.xml
+SHA1-Digest: haicDz5F+a6+oycnpsk+q3T8EFc=
+
+Name: res/layout-v17/select_dialog_singlechoice_material.xml
+SHA1-Digest: XYzb33f+SdmQuCf69I9Ymdb94Z8=
+
+Name: res/layout-v21/abc_screen_toolbar.xml
+SHA1-Digest: LTtpu0TWr7ceQo2rgkRJegjxmvo=
+
+Name: res/layout-v21/notification_action.xml
+SHA1-Digest: uAyPuV6coh5KIZM+Dp9W2cEQ57w=
+
+Name: res/layout-v21/notification_action_tombstone.xml
+SHA1-Digest: 8F2uyUqB0zGUBU5j5xUEekntELQ=
+
+Name: res/layout-v21/notification_template_custom_big.xml
+SHA1-Digest: 27l9G5OPoJstYT72u8Gv0mCvrE8=
+
+Name: res/layout-v21/notification_template_icon_group.xml
+SHA1-Digest: aHhm7kIPaH3dbFdMJ6SHVzBmxQA=
+
+Name: res/layout-v22/abc_alert_dialog_button_bar_material.xml
+SHA1-Digest: R7NOLIagN9I8igX36QKVIuNF9AU=
+
+Name: res/layout/abc_action_bar_title_item.xml
+SHA1-Digest: emDLtfVayg4+SXowfxQYyfOIzz4=
+
+Name: res/layout/abc_action_bar_up_container.xml
+SHA1-Digest: La35iHKh3zeiSUnqGVHe8X49fgM=
+
+Name: res/layout/abc_action_bar_view_list_nav_layout.xml
+SHA1-Digest: 7Qf4toucE+Xs8ohrT6B6PQtRML4=
+
+Name: res/layout/abc_action_menu_item_layout.xml
+SHA1-Digest: WoGCS1kQgzYXnzSsVwUZOG8i3h4=
+
+Name: res/layout/abc_action_menu_layout.xml
+SHA1-Digest: ajnescQOCUGgM79XnJU24pFR3ug=
+
+Name: res/layout/abc_action_mode_bar.xml
+SHA1-Digest: ME2hKoiQkyEEXCEH0Mq5j4yRy6o=
+
+Name: res/layout/abc_action_mode_close_item_material.xml
+SHA1-Digest: 3g1jMkJdxEZ3XOh4d0MZ5cc8xZ8=
+
+Name: res/layout/abc_activity_chooser_view.xml
+SHA1-Digest: InVHDxUXMRuByDQ/NkEx9xiEP5g=
+
+Name: res/layout/abc_activity_chooser_view_list_item.xml
+SHA1-Digest: 2xDShqIeygrhgn9DA2K5Mv4d5wc=
+
+Name: res/layout/abc_alert_dialog_button_bar_material.xml
+SHA1-Digest: DoJBng5A61yGt9i09jm2kAycnac=
+
+Name: res/layout/abc_alert_dialog_material.xml
+SHA1-Digest: HYqMjhzqjdAyvikh6EzcXqY887c=
+
+Name: res/layout/abc_alert_dialog_title_material.xml
+SHA1-Digest: GNpzGITA8dV18uODCrwlzeTlp0E=
+
+Name: res/layout/abc_dialog_title_material.xml
+SHA1-Digest: FRryT/npqa1nxQYrFHHF5iqoGLY=
+
+Name: res/layout/abc_expanded_menu_layout.xml
+SHA1-Digest: mnHdeIAqyMFUYOf2dbBr5uYcqpI=
+
+Name: res/layout/abc_list_menu_item_checkbox.xml
+SHA1-Digest: JzOEu1gpqV2q1gSipfP7VY5Scs8=
+
+Name: res/layout/abc_list_menu_item_icon.xml
+SHA1-Digest: ExzcbNMzP5YrjqRn1do3XR7qmhI=
+
+Name: res/layout/abc_list_menu_item_layout.xml
+SHA1-Digest: V4lKZiuUzoNj30fojefzghpS1aQ=
+
+Name: res/layout/abc_list_menu_item_radio.xml
+SHA1-Digest: WRBmOq6nq7+pEPqlnkeOxb4Vqu8=
+
+Name: res/layout/abc_popup_menu_header_item_layout.xml
+SHA1-Digest: IhxQKKe6E/w1Yd3RBGaW+DVI0Fk=
+
+Name: res/layout/abc_popup_menu_item_layout.xml
+SHA1-Digest: yC19lIdgR1L+neKXUto3TukyuhE=
+
+Name: res/layout/abc_screen_content_include.xml
+SHA1-Digest: Mu5IgXYTe6ToacnmI9SYv5I3Trk=
+
+Name: res/layout/abc_screen_simple.xml
+SHA1-Digest: qb+xcIHveW/UeETXt2DV+2n20F8=
+
+Name: res/layout/abc_screen_simple_overlay_action_mode.xml
+SHA1-Digest: bsvzrWz2yoJCjiKtidR2F+vGP9k=
+
+Name: res/layout/abc_screen_toolbar.xml
+SHA1-Digest: PnOj+KSdIxp9+24gXEvORiLugIg=
+
+Name: res/layout/abc_search_dropdown_item_icons_2line.xml
+SHA1-Digest: 7+eIDbJPMNT7q4P4vmzSWKuk/o8=
+
+Name: res/layout/abc_search_view.xml
+SHA1-Digest: sECQ+aVWW1HNAHQDd6N3eqACFRg=
+
+Name: res/layout/abc_select_dialog_material.xml
+SHA1-Digest: HUhEoJLMMP6cDEO5AeXOlcx4mXU=
+
+Name: res/layout/mr_chooser_dialog.xml
+SHA1-Digest: 3rUd6WbLeqsMwDGSWoPFZF3EAZY=
+
+Name: res/layout/mr_chooser_list_item.xml
+SHA1-Digest: zTgYudHEZ6qa52tFG25rEGjWDpY=
+
+Name: res/layout/mr_controller_material_dialog_b.xml
+SHA1-Digest: q99PwncSBtMPxitznC6KKmx4DRQ=
+
+Name: res/layout/mr_controller_volume_item.xml
+SHA1-Digest: TyYdZ0GogbV962fZ2t63QiNy0I0=
+
+Name: res/layout/mr_playback_control.xml
+SHA1-Digest: ZdOzcFnZvV9algcuM/jObVKsvZw=
+
+Name: res/layout/mr_volume_control.xml
+SHA1-Digest: GageI4CumB5fUg99orH1BVBORFc=
+
+Name: res/layout/notification_action.xml
+SHA1-Digest: CDyUJk/uQf/Kvajnfy/L3JL91aE=
+
+Name: res/layout/notification_action_tombstone.xml
+SHA1-Digest: e9LhtXttrrlk/YuMgzHcqM0Z0wk=
+
+Name: res/layout/notification_template_custom_big.xml
+SHA1-Digest: rVl7robz1mOdYkc88dHmmBWicDU=
+
+Name: res/layout/notification_template_icon_group.xml
+SHA1-Digest: JfnZ93niVaCqH9eenYy/WYdKk6g=
+
+Name: res/layout/notification_template_lines_media.xml
+SHA1-Digest: 5Li/5xAYcUxThNt7fv0WX8QskH8=
+
+Name: res/layout/notification_template_media.xml
+SHA1-Digest: XkpgnFPXIaSfL9O7/rWkpZPxTKw=
+
+Name: res/layout/notification_template_media_custom.xml
+SHA1-Digest: 4YzPp7l5g963RNuVJfk7Rp6NUzk=
+
+Name: res/layout/notification_template_part_chronometer.xml
+SHA1-Digest: 5uvk5WgWOmMjIxlL4FPQUrfDX8k=
+
+Name: res/layout/notification_template_part_time.xml
+SHA1-Digest: b9Nnq1LmQoKXxz3LXnxaYBkNXmc=
+
+Name: res/layout/select_dialog_item_material.xml
+SHA1-Digest: jYe67VWk5utWMqsLjvKbJWAdBQY=
+
+Name: res/layout/select_dialog_multichoice_material.xml
+SHA1-Digest: wxga4+sy/SzV9ZTLVyDvrVtEAac=
+
+Name: res/layout/select_dialog_singlechoice_material.xml
+SHA1-Digest: nAEXg3fHQGeV/FnDr+KAneiOomg=
+
+Name: res/layout/support_simple_spinner_dropdown_item.xml
+SHA1-Digest: 8XnU8oZFGx/WXh1/mekJXXJxvUU=
+
+Name: res/layout/wallet_fragment_masked_wallet_details.xml
+SHA1-Digest: cs0rq5qGWaFL5fKvF63ViMWLhCw=
+
+Name: resources.arsc
+SHA1-Digest: dtItF39ETs4KAeJ5zyoCNhsw8No=
+

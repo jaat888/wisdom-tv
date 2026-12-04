@@ -1,0 +1,709 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android SignApk)
+SHA1-Digest-Manifest: P+ZOpEy7SAtf5adfnc5QESH8y/M=
+
+Name: res/drawable-1920x1080/dialog_button_focus.9.png
+SHA1-Digest-Manifest: 0L/kaj50h50o8pX6KO09waWX3Lc=
+
+Name: res/drawable-1920x1080/dlg_bg.9.png
+SHA1-Digest-Manifest: Kq3JYC9pXSjhlzN3wtJquvFpj48=
+
+Name: res/drawable-1280x720/i2_bg_v2_f.9.png
+SHA1-Digest-Manifest: kuZ9QHRpIluDkylY3z0Wj+bJRbQ=
+
+Name: res/drawable-1280x720/dialog_button_focus.9.png
+SHA1-Digest-Manifest: CMZzxNAldoJ3vo9JskO+gWkYB1M=
+
+Name: res/drawable-nodpi/ypbpr_08.png
+SHA1-Digest-Manifest: Ypsz8sUiUzbn2nF0KiTArx4Poq8=
+
+Name: res/anim/activity_open_enter.xml
+SHA1-Digest-Manifest: gKbMRIs2Qt8WWdUIr0/tZ/WB5pE=
+
+Name: res/drawable-1920x1080/source_rf.png
+SHA1-Digest-Manifest: Vp/5ynI5bEjP+9hPWuuvHD9muas=
+
+Name: res/drawable-nodpi/rf_asia_09.png
+SHA1-Digest-Manifest: uhHXpwc8hYuM6kYuGR7U9HI+gnQ=
+
+Name: res/drawable-1280x720/app_management.png
+SHA1-Digest-Manifest: FxGxxJX4PI1XF5eFnSaWYU7wAEc=
+
+Name: res/drawable-1920x1080/source.png
+SHA1-Digest-Manifest: tAoF3Q7yJMEYR50G5VfSIVkDLjw=
+
+Name: res/drawable-nodpi/hdmi_05.png
+SHA1-Digest-Manifest: ZDt52U2t/xN4gm8tAl+/Ssru7ek=
+
+Name: javax/annotation/PropertyKey.java
+SHA1-Digest-Manifest: KVfJmoPR146WA4jjs3mCKixA0mw=
+
+Name: res/layout/fragment_inspire_main.xml
+SHA1-Digest-Manifest: zL7wYWTxN94X0E3cuyThOs0zSao=
+
+Name: res/drawable-nodpi/hdmi_09.png
+SHA1-Digest-Manifest: DFaiXSLAdB/q9j0rtG38oAvy4ZE=
+
+Name: res/drawable-1280x720/eshare.png
+SHA1-Digest-Manifest: PEkeAOh/I9wZj5+ds1lQKxSuOAI=
+
+Name: res/drawable-xhdpi/ic_inspire_logo.png
+SHA1-Digest-Manifest: jp1xJRzTSOV4fgmU+O5syDQJ3Vg=
+
+Name: javax/annotation/Tainted.java
+SHA1-Digest-Manifest: 1cGt2XvvVmg2NnpL/OAW0qYcz6M=
+
+Name: res/drawable-1280x720/wifi_4.png
+SHA1-Digest-Manifest: 7uDSZycfooP/BAESvr32nk/Eu9s=
+
+Name: res/drawable-nodpi/scart_09.png
+SHA1-Digest-Manifest: jL/hALOAoqVbi5hxrI5xZkLbY4k=
+
+Name: res/drawable/dialog_btn_selector.xml
+SHA1-Digest-Manifest: Wl2pKRPNlUrTslIkjzYKqolXkdM=
+
+Name: res/drawable-1920x1080/app_list.png
+SHA1-Digest-Manifest: j1rBVngThXy6VZy1U+utA7Eb1SY=
+
+Name: res/drawable-1920x1080/i2_bg_v2.9.png
+SHA1-Digest-Manifest: kYVgSiqEQx/RMVbrAz1MOxiyGk0=
+
+Name: org/apache/http/client/version.properties
+SHA1-Digest-Manifest: CveB23mtwDynFogfraboADH9Sic=
+
+Name: res/drawable-nodpi/av_07.png
+SHA1-Digest-Manifest: hnfHzGLEoP/J9vsVbJGyuh25o2I=
+
+Name: res/drawable-1280x720/icon_setting.png
+SHA1-Digest-Manifest: KcVjLHXUH5+ZAHiNRfCjG9xeldQ=
+
+Name: res/drawable-1280x720/source_rf.png
+SHA1-Digest-Manifest: aNo+EpbpdH3oc6I4sfQkEeFBBss=
+
+Name: javax/annotation/OverridingMethodsMustInvokeSuper.java
+SHA1-Digest-Manifest: uOL462l5Lp4Dss68j3b/R6ntPSo=
+
+Name: res/drawable-nodpi/hdmi_07.png
+SHA1-Digest-Manifest: U+eix8hhZBaX45gyH3SHOONYVQQ=
+
+Name: javax/annotation/concurrent/GuardedBy.java
+SHA1-Digest-Manifest: 3bfFKCCT7Uh56BE2ui0FTg8RRTk=
+
+Name: res/drawable-1280x720/media.png
+SHA1-Digest-Manifest: 8rI4jhapa4LIltma7v6GGAgOphg=
+
+Name: res/drawable-1280x720/appicon_bg.9.png
+SHA1-Digest-Manifest: eyOSR9PW18ob9gvmnzuwG30vFIk=
+
+Name: javax/annotation/Syntax.java
+SHA1-Digest-Manifest: +zuqtuJX0jTaETNgHX6EwblOOQI=
+
+Name: res/drawable-1920x1080/ic_inspire_logo.png
+SHA1-Digest-Manifest: ipy7g8Ofr5Q9wCqc9H8XAyg+KZo=
+
+Name: res/drawable-nodpi/hdmi_04.png
+SHA1-Digest-Manifest: CTo4TN0uHVXr09OYTV8xe8LMe0M=
+
+Name: javax/annotation/CheckReturnValue.java
+SHA1-Digest-Manifest: fI0W9W0K/6sfxQK3EIMmfwik/iQ=
+
+Name: javax/annotation/meta/When.java
+SHA1-Digest-Manifest: H3HLarmr4AjnsjCk6DTtm2nPOcc=
+
+Name: res/drawable-1280x720/wifi_1.png
+SHA1-Digest-Manifest: pAkn2CVDm5o016H2YqMoLnvoh0c=
+
+Name: res/drawable-1920x1080/wifi_1.png
+SHA1-Digest-Manifest: fY1gru9FM29evUt4lVHzdfs4Lvc=
+
+Name: res/drawable-1280x720/i2_bg_v2.9.png
+SHA1-Digest-Manifest: +8tZBfNtfItlz+8QECqLJdBo/+o=
+
+Name: javax/annotation/meta/TypeQualifier.java
+SHA1-Digest-Manifest: WrCJ3y2WA2MvCspK5P9MdP1HA3I=
+
+Name: res/layout/layout_installed_app_vertical_scrollview.xml
+SHA1-Digest-Manifest: 2GCVMi/Q/kiA7htwEVb4rxbwn2U=
+
+Name: res/drawable/anim_ypbpr_connect.xml
+SHA1-Digest-Manifest: zr4QVAiRia65Q2pRz7cNrWwSdG4=
+
+Name: res/drawable-1920x1080/dialog_button_disable.9.png
+SHA1-Digest-Manifest: ieGjlupvWEgg8eSTo/p8YwMg9fI=
+
+Name: res/drawable-1280x720/apps.png
+SHA1-Digest-Manifest: cEojjP807SEb1eCZYO4TFbPN+X4=
+
+Name: res/drawable-1280x720/bg.png
+SHA1-Digest-Manifest: au5Q+EB7iQ6eYz+w1IS0BQnKiYA=
+
+Name: res/drawable-1280x720/source_ypbpr.png
+SHA1-Digest-Manifest: kmfFdxby6iYDDWgtMDPcH22dSoM=
+
+Name: res/drawable-1280x720/dialog_button_normal.9.png
+SHA1-Digest-Manifest: CSiFHzVFQGXGKxEuNud3zHRjvQw=
+
+Name: res/drawable-nodpi/vga_01.png
+SHA1-Digest-Manifest: 3vq9yPSkTaLoAfLnPXBOoknldh0=
+
+Name: javax/annotation/WillClose.java
+SHA1-Digest-Manifest: jzI6k+wkQYNTi1mBuJ2wZ+qekjM=
+
+Name: res/drawable-nodpi/av_05.png
+SHA1-Digest-Manifest: j9VJdigLf66s6zyyLUJc8b+09YI=
+
+Name: res/drawable-nodpi/vga_04.png
+SHA1-Digest-Manifest: MYsOsvBbh+CiTghmeFrMK7XDDBo=
+
+Name: res/drawable-1280x720/wired_d.png
+SHA1-Digest-Manifest: 1/KXUlx5Aqp/kl9LLVkseOcVspU=
+
+Name: res/drawable-nodpi/spinner_loading.png
+SHA1-Digest-Manifest: k8teiV00s9Iuvhu0YnUPzLw22CY=
+
+Name: res/drawable-nodpi/vga_03.png
+SHA1-Digest-Manifest: wn2qqzfirnA7swXbXDHftE68MBU=
+
+Name: assets/GeoLite2-City.mmdb
+SHA1-Digest-Manifest: 9iNoTCQlw0Gw0UJiVNgIlYXCGfA=
+
+Name: res/layout/layout_loading_progressbar.xml
+SHA1-Digest-Manifest: gGXkMXDbSIt0DeTFLAkv2JppVDg=
+
+Name: res/drawable-1920x1080/source_av.png
+SHA1-Digest-Manifest: wh6VlQMS2Fd7dd9Ci4ZS4Jv6Lx4=
+
+Name: res/drawable-1920x1080/source_vga.png
+SHA1-Digest-Manifest: V7Mstw8hZCQw/4pdCWVZpXNAbg4=
+
+Name: res/drawable/i2_selector_bg_button.xml
+SHA1-Digest-Manifest: LMzEpxeq6n5i06HSt3fDnCm956E=
+
+Name: res/layout/layout_appcard_view.xml
+SHA1-Digest-Manifest: N0QDc7cRjwHHK+WAwOd5H5GTDX0=
+
+Name: res/drawable-nodpi/av_10.png
+SHA1-Digest-Manifest: 29A2MXu+aASGCDlQdI9ib0W+Lwc=
+
+Name: javax/annotation/WillCloseWhenClosed.java
+SHA1-Digest-Manifest: BLzAu62h2rLeC7ue0U13RIk48cA=
+
+Name: res/drawable-nodpi/bg_sub.jpg
+SHA1-Digest-Manifest: DGsfzwoP05IWA1A67aO9AZ9Qksg=
+
+Name: res/drawable-nodpi/rf_america_04.png
+SHA1-Digest-Manifest: 4ZjEAoF7lzvo6l4lZpTfRh2BlZQ=
+
+Name: res/drawable-1280x720/source_av.png
+SHA1-Digest-Manifest: TlRjGawh7KDIfUBabtIT093EG2Q=
+
+Name: res/drawable-1280x720/appicon_add.png
+SHA1-Digest-Manifest: yiR3dQRq3MJyiCOTyU64i/R+u5c=
+
+Name: res/drawable-nodpi/hdmi_02.png
+SHA1-Digest-Manifest: CgsXF7vC4i/5mzNUNeALPH/9DR0=
+
+Name: res/layout/fragment_inspire_main_container.xml
+SHA1-Digest-Manifest: 1kAneXVyylCefKHIy4r/QnnDa0g=
+
+Name: res/drawable-nodpi/vga_09.png
+SHA1-Digest-Manifest: 4SWMrV8xg4nOee3obZOX6+AWJaU=
+
+Name: res/layout/layout_custom_toast.xml
+SHA1-Digest-Manifest: RRfzK9Tb/6RibaNc2cYXe4UCErc=
+
+Name: res/drawable-nodpi/bg_jinpin.jpg
+SHA1-Digest-Manifest: xu9pW6viMV4Sd4KeOAQiq5+/neo=
+
+Name: res/layout/layout_action_bar_widget.xml
+SHA1-Digest-Manifest: UpdpVlo9RGXTolbbl8Qq+3VSYto=
+
+Name: res/layout/layout_empty_view.xml
+SHA1-Digest-Manifest: fv+kG58+ASmktb07LkEx74SidyI=
+
+Name: res/drawable-nodpi/scart_03.png
+SHA1-Digest-Manifest: QdfPQCDjlXbR2lI7i4asSOuujpc=
+
+Name: res/drawable-nodpi/hdmi_08.png
+SHA1-Digest-Manifest: qcQaSDeT2sjt/PhTd/JusrS52Z4=
+
+Name: javax/annotation/RegEx.java
+SHA1-Digest-Manifest: dA3hW1qXoiI3Szan2+0RlFeXbnw=
+
+Name: javax/annotation/meta/TypeQualifierValidator.java
+SHA1-Digest-Manifest: ho7h79YSO2WXmYRi1R1dFkeV3FQ=
+
+Name: assets/cvte_lau_config.xml
+SHA1-Digest-Manifest: pSfO7AQhGGpWqzyN1lE/0NPJJuc=
+
+Name: res/drawable-1280x720/app_store.png
+SHA1-Digest-Manifest: dMGNK8RCWRJPHfUZ/VorO2qc+Es=
+
+Name: res/drawable-nodpi/scart_04.png
+SHA1-Digest-Manifest: HYCxpNXhIKfgBptG6vhKdLoS1I0=
+
+Name: res/drawable-nodpi/rf_asia_02.png
+SHA1-Digest-Manifest: peb6BxhoSwJ7kUp10YCClX0BfwU=
+
+Name: res/drawable-nodpi/ypbpr_10.png
+SHA1-Digest-Manifest: 1FlHuCfOvvWoPcgJ6si71dWmPkw=
+
+Name: res/drawable-nodpi/rf_america_06.png
+SHA1-Digest-Manifest: oHOVsXixJU0LYJHPObJOeJqIhuM=
+
+Name: res/drawable-nodpi/vga_02.png
+SHA1-Digest-Manifest: VRy77LtjUWcOO5q3yrsqDgOjfa8=
+
+Name: javax/annotation/concurrent/ThreadSafe.java
+SHA1-Digest-Manifest: 4esBnJjlRVcWY7AjKN+w6P1GLIE=
+
+Name: res/drawable-nodpi/ypbpr_04.png
+SHA1-Digest-Manifest: hhObBBq85nlStutHUUZvpv93+RE=
+
+Name: res/drawable-1920x1080/dialog_button_normal.9.png
+SHA1-Digest-Manifest: gOEgZ13KL3t8owv54I5zpMDfXKc=
+
+Name: res/drawable-hdpi/ic_inspire_logo.png
+SHA1-Digest-Manifest: oMJEp23spnwntAVQID1Yp84y3Vg=
+
+Name: res/drawable/anim_hdmi_connect.xml
+SHA1-Digest-Manifest: QszPtlwE78wYw03ae38fUKzfD4U=
+
+Name: res/layout/layout_source_widget.xml
+SHA1-Digest-Manifest: DF9v+rA+0gIPhNxJ8R0bV71VUc0=
+
+Name: res/drawable-1920x1080/bg.jpg
+SHA1-Digest-Manifest: +TdtefWetmm7aDqHzo8Qm6IpzS8=
+
+Name: res/drawable-nodpi/rf_america_03.png
+SHA1-Digest-Manifest: bTJl9rwV499G2vUvlnbPyQfp+6Q=
+
+Name: res/drawable-1920x1080/wifi_4.png
+SHA1-Digest-Manifest: eHYsVRLMqdQZzkxhiY56rWrsFag=
+
+Name: res/drawable-nodpi/av_08.png
+SHA1-Digest-Manifest: pmmuct7jwzlWSAgFBHt41vs21hc=
+
+Name: res/drawable-nodpi/scart_07.png
+SHA1-Digest-Manifest: RgB72j77ALUp0v1Csu51gY+WiNE=
+
+Name: res/layout/fragment_local_apps.xml
+SHA1-Digest-Manifest: KaaYFgoQLVu57Tku/xtiEnw2uHA=
+
+Name: res/drawable/ic_circle_progress.xml
+SHA1-Digest-Manifest: Ra64estwENEsfZejT70My8GTdGU=
+
+Name: res/drawable/gradient_line.xml
+SHA1-Digest-Manifest: 1xTJYVpBFPejch5x4VtSo4VaR9c=
+
+Name: res/drawable-nodpi/rf_asia_07.png
+SHA1-Digest-Manifest: Xfw5CXsf38BVEj8LYlmhbvyx8c0=
+
+Name: res/drawable/anim_rf_connect_america.xml
+SHA1-Digest-Manifest: WbFiZYhsNBDZGvb1omo7fyjuKCM=
+
+Name: res/drawable-nodpi/av_03.png
+SHA1-Digest-Manifest: I3mY2gbhGy76eDxzvcwAlVvqGWI=
+
+Name: assets/lau_config.json
+SHA1-Digest-Manifest: 88L+rTdvP0ytlRpQgw7zT65B1Vw=
+
+Name: res/drawable-1920x1080/i2_bg_v2_f.9.png
+SHA1-Digest-Manifest: IhhN/DXEto3wX332g5SE+foQMrc=
+
+Name: res/drawable-nodpi/vga_08.png
+SHA1-Digest-Manifest: PLELgVf5Nd4FaZKL1hBxQ3cAyUQ=
+
+Name: res/drawable-1920x1080/wired.png
+SHA1-Digest-Manifest: CakLqPxYwamrh4V4kg/2Re1u+f4=
+
+Name: javax/annotation/concurrent/NotThreadSafe.java
+SHA1-Digest-Manifest: F74zM4y8itw1vjGMVoDK3zpra2w=
+
+Name: res/drawable-1920x1080/wifi_2.png
+SHA1-Digest-Manifest: 7XHM5GLiOrXM+AY7a3+pT6IwC3M=
+
+Name: res/drawable-1920x1080/wired_d.png
+SHA1-Digest-Manifest: YODyUL+srKhLF0FQveZdGzmQLVE=
+
+Name: javax/annotation/ParametersAreNullableByDefault.java
+SHA1-Digest-Manifest: 3ljKYPZTMkk1415OaOWEsypF0JY=
+
+Name: javax/annotation/Nonnegative.java
+SHA1-Digest-Manifest: jiQaS9lAZATuWIXQlIf+9ETcUMk=
+
+Name: javax/annotation/meta/Exclusive.java
+SHA1-Digest-Manifest: /K77Hu7FW5C3N9xQolF//ZW44Xg=
+
+Name: res/layout/layout_weather_widget.xml
+SHA1-Digest-Manifest: VgkyBL7dOGXEeJ8g9n8tMDQUgU8=
+
+Name: res/drawable-1280x720/wifi_3.png
+SHA1-Digest-Manifest: CK9J6OvDRhPHsqOPyGjm8jfyxeU=
+
+Name: javax/annotation/Nonnull.java
+SHA1-Digest-Manifest: kS5g26PqifCL/8TQ9aY1mU+uJm0=
+
+Name: res/drawable-nodpi/av_01.png
+SHA1-Digest-Manifest: n0XJZ4+8IxeEbNL+JV/vrqZVPsA=
+
+Name: res/anim/push_bottom_in.xml
+SHA1-Digest-Manifest: U0s8JsFhy25TK9PLly2obHaAQx8=
+
+Name: res/drawable-nodpi/rf_america_08.png
+SHA1-Digest-Manifest: TcPhWzNGRiUKU0gg8OrqOqSWqfg=
+
+Name: res/drawable-nodpi/ypbpr_09.png
+SHA1-Digest-Manifest: /EYw+51GalAZOeyyFAZRge8EiJA=
+
+Name: res/drawable-1280x720/dialog_button_disable.9.png
+SHA1-Digest-Manifest: 2SiH7qgNnm6mtiIN4QHTVKtqolw=
+
+Name: res/drawable-1920x1080/eshare.png
+SHA1-Digest-Manifest: iFegUjVSuV2GXUvIH6Pc5lsGA8Q=
+
+Name: res/drawable-nodpi/rf_asia_04.png
+SHA1-Digest-Manifest: TQTDxUFOYY8gG2FaY62si1lI6EE=
+
+Name: res/drawable-1920x1080/app_store.png
+SHA1-Digest-Manifest: fxPdIPLeypLMcUIbX9E4jIHh1kk=
+
+Name: res/drawable-nodpi/scart_01.png
+SHA1-Digest-Manifest: wlajFrJ39yPdubLCE4xjJUMC8cU=
+
+Name: res/drawable-1920x1080/app_management.png
+SHA1-Digest-Manifest: z3hp4oscYQNTTJoDHebrMwfDRQE=
+
+Name: res/layout/layout_metrolist_widget.xml
+SHA1-Digest-Manifest: DEc8s5/YxPKbRDD35ZcTksNIUtY=
+
+Name: res/drawable-nodpi/toast_bg.9.png
+SHA1-Digest-Manifest: jQ34+kuW/JPftIsLA53KmB8S6WM=
+
+Name: res/drawable-1280x720/vod.png
+SHA1-Digest-Manifest: pz1b5eoeOmAZWSr2FlsO46P9pWA=
+
+Name: res/drawable-nodpi/rf_america_05.png
+SHA1-Digest-Manifest: 8lhE8L668Z4SNWB8qqSv+ZHbsV4=
+
+Name: javax/annotation/meta/TypeQualifierDefault.java
+SHA1-Digest-Manifest: I8qqGl8ijIlSK3FTLhhpy5qjShU=
+
+Name: res/drawable-nodpi/ypbpr_02.png
+SHA1-Digest-Manifest: +CSKSRO2NjghyvapUqT7bG//F0Q=
+
+Name: res/drawable-nodpi/ypbpr_01.png
+SHA1-Digest-Manifest: jzDKtjpsQiwCeGiUWfW13p88C64=
+
+Name: res/drawable-nodpi/hdmi_10.png
+SHA1-Digest-Manifest: I/Zh7x4rdrDWLcOorjCPBKeSBE4=
+
+Name: res/drawable-nodpi/rf_america_10.png
+SHA1-Digest-Manifest: ++ZhVb7gtsV/vetLjMWfUzw1sQs=
+
+Name: res/drawable-nodpi/rf_asia_06.png
+SHA1-Digest-Manifest: hd+gj1fcPe48nsDcXPtlyjCQyVU=
+
+Name: res/drawable-nodpi/app_corner_delete.png
+SHA1-Digest-Manifest: 1/lBAUWCYJYtPxJf6DNBKB00Y8E=
+
+Name: res/layout/custome_dialog.xml
+SHA1-Digest-Manifest: eMwPyAFRy7yQHXruUhpBKRU53sY=
+
+Name: res/layout/layout_appicon_item.xml
+SHA1-Digest-Manifest: xopyyQfmYRSybYJpnOzqoxHGjko=
+
+Name: res/drawable-1920x1080/wifi_0.png
+SHA1-Digest-Manifest: w2c2iDjysDmy5C0nN6pfK/Fk9YM=
+
+Name: res/drawable-nodpi/vga_07.png
+SHA1-Digest-Manifest: r2oBECk7Y2XlzjSzTr7gDhUrU/8=
+
+Name: res/drawable-1280x720/app_list.png
+SHA1-Digest-Manifest: x/59LeQt8GdL0RozCmvr0nomgUg=
+
+Name: res/drawable-nodpi/rf_asia_01.png
+SHA1-Digest-Manifest: enP27g3xXprSLFwpOm+vLbJAJX4=
+
+Name: res/drawable-nodpi/rf_asia_10.png
+SHA1-Digest-Manifest: eN8POByqPZnyS/Ct352HvNNzyLs=
+
+Name: res/drawable-hdpi/ic_launcher.png
+SHA1-Digest-Manifest: 0oRDYl4wUOm0bMq8eVLJG09zkTg=
+
+Name: res/layout/layout_appicons_view.xml
+SHA1-Digest-Manifest: n0UlLQTan1ADz2S2PPkO1GoZ0VU=
+
+Name: res/drawable-1920x1080/source_tv.png
+SHA1-Digest-Manifest: YIu73/QCcE6Te5oR/LZ/NHcZshA=
+
+Name: res/layout/activity_inspire_main.xml
+SHA1-Digest-Manifest: UbaKYFgwBRPj9xXMCq8qQZPBoYE=
+
+Name: res/drawable-1280x720/source.png
+SHA1-Digest-Manifest: dkEtLHuJFdqHD6Sw9+XVPYyAVpQ=
+
+Name: resources.arsc
+SHA1-Digest-Manifest: KWYT+qGqO3namtaExChVR6+gDrU=
+
+Name: res/drawable-nodpi/rf_america_02.png
+SHA1-Digest-Manifest: umskK/vqMrzwdXhqOvcmLxm1UDg=
+
+Name: res/anim/activity_close_exit.xml
+SHA1-Digest-Manifest: TKbFJbfpD/jW3V9PhVU2bgQBP0A=
+
+Name: AndroidManifest.xml
+SHA1-Digest-Manifest: 6k9hZV9kLqn/90Pjd9tWjUEZXdU=
+
+Name: javax/annotation/ParametersAreNonnullByDefault.java
+SHA1-Digest-Manifest: kQyquR2Vmo1oFXNBgSSkS6czt98=
+
+Name: javax/annotation/Signed.java
+SHA1-Digest-Manifest: kWnMR5ljvl1mdF0781+w1xrupsg=
+
+Name: res/drawable-nodpi/ypbpr_06.png
+SHA1-Digest-Manifest: UedaQ+7fXGDoPHnyMKnbU2WKkSc=
+
+Name: res/layout/layout_3d_gallery_flow.xml
+SHA1-Digest-Manifest: CmzGVZwPxqqRdsdcooaGMX0y3Qk=
+
+Name: res/drawable-1920x1080/icon_setting.png
+SHA1-Digest-Manifest: AI5Jy22cgZqoGEYPXEp3BwnhIx0=
+
+Name: res/drawable-1280x720/empty.png
+SHA1-Digest-Manifest: QSta1UHpzfKjHNbaJreEt9L9KsI=
+
+Name: res/drawable-nodpi/face_weep.png
+SHA1-Digest-Manifest: JfiUQscj7NTsQx7rt7lzHhu6X7U=
+
+Name: res/drawable-1280x720/source_vga.png
+SHA1-Digest-Manifest: 29uMb7kR4M3ITvE0D/qszwzn29U=
+
+Name: res/anim/push_top_out.xml
+SHA1-Digest-Manifest: c3xUqZK+O51XbU8ZXTr+DTdBZzU=
+
+Name: res/drawable-nodpi/scart_10.png
+SHA1-Digest-Manifest: NmSiSgejluhe6fAbZDNZ8jdhvag=
+
+Name: res/drawable-nodpi/rf_america_01.png
+SHA1-Digest-Manifest: pTzMcb7KHViBhk8xfa/L6PcIb8o=
+
+Name: res/drawable-1280x720/ic_inspire_logo.png
+SHA1-Digest-Manifest: a3KV2043SS9tTYx5C2vEOpQDINk=
+
+Name: res/drawable-1280x720/browser.png
+SHA1-Digest-Manifest: 1d5Mvn4bdI9K+nNXRgG57r4gpgc=
+
+Name: res/drawable/level_net_status.xml
+SHA1-Digest-Manifest: NZwQaXqSvLjuyBb5Sq84SlQQtNQ=
+
+Name: classes.dex
+SHA1-Digest-Manifest: /dADQ/H6D4wshCkDghBoh9IKQKU=
+
+Name: res/drawable-nodpi/ypbpr_03.png
+SHA1-Digest-Manifest: Z5SaiVA2sPNOgtJs+aB7AimxMHc=
+
+Name: res/drawable-nodpi/scart_02.png
+SHA1-Digest-Manifest: 0IMc71EfE/3qjovgHqrTDoBmg1E=
+
+Name: res/drawable-1920x1080/appicon_bg.9.png
+SHA1-Digest-Manifest: WWzQfFO3MrElL5kiLTC+moG4mJY=
+
+Name: res/drawable-1280x720/source_scart.png
+SHA1-Digest-Manifest: mGvW9ZrSs4yZF2FFCyWpZjEsCZQ=
+
+Name: res/drawable-1920x1080/apps.png
+SHA1-Digest-Manifest: 3A9BCO5lqwJ3nXSR0eG22MmepMQ=
+
+Name: res/drawable-nodpi/ypbpr_05.png
+SHA1-Digest-Manifest: 69g3aOa940w6jtd6/hrXdzWQK+Q=
+
+Name: res/drawable-nodpi/face_smiley.png
+SHA1-Digest-Manifest: Bzfuv6A3/WlyVM6ZaZBDHzdmPwk=
+
+Name: res/drawable-nodpi/rf_asia_08.png
+SHA1-Digest-Manifest: FkdB0djsEg/KNVdz8klazxHdluc=
+
+Name: javax/annotation/CheckForSigned.java
+SHA1-Digest-Manifest: HF8fKqDDqHgVd3eimDapr9NnbYw=
+
+Name: res/drawable/i2_selector_bg_bright.xml
+SHA1-Digest-Manifest: pQ3WzkwnzrU8OcsnomeUyEGNSwY=
+
+Name: res/drawable-xhdpi/ic_launcher.png
+SHA1-Digest-Manifest: HJWVdRCXqdgpLGGDT6Uzb5hkqQE=
+
+Name: res/drawable/anim_vga_connect.xml
+SHA1-Digest-Manifest: ecYpxX3FZns10A4tvi++OIZ8JjM=
+
+Name: res/anim/activity_open_exit.xml
+SHA1-Digest-Manifest: aef8YbFcx8FyZ6YfPsocZM4y124=
+
+Name: javax/annotation/Nullable.java
+SHA1-Digest-Manifest: llvx+WS4DO5tZDk68COXO8yRICs=
+
+Name: res/drawable-nodpi/av_06.png
+SHA1-Digest-Manifest: nfy5dY6lP8oLsxx4B6uUEGHFUY8=
+
+Name: res/drawable-nodpi/vga_10.png
+SHA1-Digest-Manifest: yqJVd8RWY3zk4CLb1t2B/G/B1a4=
+
+Name: javax/annotation/meta/TypeQualifierNickname.java
+SHA1-Digest-Manifest: 51rxvAyh7WgfPv0JBZZ//YzEqvI=
+
+Name: javax/annotation/Untainted.java
+SHA1-Digest-Manifest: 1ojFWTyOyPEUG8dqRvgjKl08cMM=
+
+Name: res/drawable-nodpi/rf_america_09.png
+SHA1-Digest-Manifest: 1RXqNgjlXULSwlznO7yMDwqY9ss=
+
+Name: javax/annotation/CheckForNull.java
+SHA1-Digest-Manifest: kjLV/3BKDZTMkleyS6TiXxtyR6Y=
+
+Name: res/drawable/anim_rf_connect_asia.xml
+SHA1-Digest-Manifest: UahmwS+NMvqmsmxkhMtlULv6Vyc=
+
+Name: res/layout/layout_source_item.xml
+SHA1-Digest-Manifest: m1U4YxCBRLtL6g9rHHkQEdBwGao=
+
+Name: res/drawable-1920x1080/source_hdmi.png
+SHA1-Digest-Manifest: 9QUIYKxTyBdHMgTMJ5l7ttaFSKM=
+
+Name: res/drawable/anim_av_connect.xml
+SHA1-Digest-Manifest: webPRbuK+Do3wkSxUhaQk+MvV3c=
+
+Name: res/drawable-1920x1080/source_ypbpr.png
+SHA1-Digest-Manifest: adFt2SUcTXxZ3Gj8sR10uBa7OX0=
+
+Name: res/drawable-nodpi/av_09.png
+SHA1-Digest-Manifest: XIU9oF/cCMCBaOBHldOSk+rqwBc=
+
+Name: javax/annotation/Detainted.java
+SHA1-Digest-Manifest: Tf99Wku3G4dSAI7iB3zHg4RT5xs=
+
+Name: res/drawable-1280x720/wifi_2.png
+SHA1-Digest-Manifest: BSmecRypJvRlajRnbX2ieFHGq80=
+
+Name: res/drawable-nodpi/scart_06.png
+SHA1-Digest-Manifest: pwpMBKkw/zORHncL2SUbbs6CSq8=
+
+Name: res/drawable-1920x1080/appicon_add.png
+SHA1-Digest-Manifest: sVd6bR8gG0eQhm+lYbTxotRurDw=
+
+Name: res/drawable-1920x1080/games.png
+SHA1-Digest-Manifest: KTi/gztjpnJphsPIIE3lxRLbjRc=
+
+Name: res/drawable-1280x720/wifi_0.png
+SHA1-Digest-Manifest: lxYQICHN0obzBAkbu0NwQ8fOn9w=
+
+Name: res/drawable-1920x1080/browser.png
+SHA1-Digest-Manifest: xRhXdHyzP3XBkeh/M4FbpjCW36I=
+
+Name: res/drawable-nodpi/rf_america_07.png
+SHA1-Digest-Manifest: lGoehiaMX4cGWCwzWXdAKA/VTT8=
+
+Name: javax/annotation/MatchesPattern.java
+SHA1-Digest-Manifest: d66q3MrNU8BG71x5SXlBOvQABys=
+
+Name: res/drawable-1280x720/dlg_bg.9.png
+SHA1-Digest-Manifest: RV8+MHobrOKwQP4We8GntnYxfLM=
+
+Name: res/drawable-1920x1080/vod.png
+SHA1-Digest-Manifest: C4CZNvtUq7PW9LsTtZFgQbC8RRg=
+
+Name: javax/annotation/meta/Exhaustive.java
+SHA1-Digest-Manifest: K3rVTVgLYQsAKa4V3XhDjPNpJYY=
+
+Name: res/drawable-1920x1080/focus_border.9.png
+SHA1-Digest-Manifest: XgFKMAg0Qu6p1AZxQ7TzlPg7+IU=
+
+Name: res/anim/activity_close_enter.xml
+SHA1-Digest-Manifest: xf0JU5k+Foi4mt7aSYRG/VE2GjU=
+
+Name: res/drawable-nodpi/vga_06.png
+SHA1-Digest-Manifest: 7x/S40rtrFNe2vFl7hDoS4Ca/e0=
+
+Name: res/drawable-1280x720/source_hdmi.png
+SHA1-Digest-Manifest: 0ovUOhxPAvXo1EcL+JDxSnriGqI=
+
+Name: res/drawable-1920x1080/media.png
+SHA1-Digest-Manifest: qBQEMWsIvRwOMehsKeorj7CPtS8=
+
+Name: res/drawable-nodpi/hdmi_01.png
+SHA1-Digest-Manifest: AY1hKrKa71DT9EEKgGs10ygMq8k=
+
+Name: res/drawable-nodpi/vga_05.png
+SHA1-Digest-Manifest: yGW/oJWOW2uBNY6L2ikBIonMuWM=
+
+Name: res/drawable-nodpi/scart_05.png
+SHA1-Digest-Manifest: QjQVZOMJFs6B08TGVb3Av/nQBiA=
+
+Name: res/drawable-nodpi/av_04.png
+SHA1-Digest-Manifest: Ebg0h1+Dz/vXW+1IJNlQc9KiPVE=
+
+Name: res/drawable-1280x720/wired.png
+SHA1-Digest-Manifest: MDY1zPHBtPWwBMtuqdrad0PLurk=
+
+Name: res/drawable-1280x720/source_tv.png
+SHA1-Digest-Manifest: Jv4ii97QEmg6Rys+yzhRKlsHv/k=
+
+Name: res/anim/push_bottom_out.xml
+SHA1-Digest-Manifest: N3rQRpvBZzHcjrxi6PF1VwEObQ8=
+
+Name: res/drawable-nodpi/hdmi_03.png
+SHA1-Digest-Manifest: y6a8A/brrigiUoaynPghZBInCqA=
+
+Name: res/drawable/anim_scart_connect.xml
+SHA1-Digest-Manifest: dCFGOxXuysruivuvXedfcXojjjg=
+
+Name: res/drawable-nodpi/bg.jpg
+SHA1-Digest-Manifest: h4M2V4zUNDXq4VV1/pS1cIURYwo=
+
+Name: res/drawable-1920x1080/source_scart.png
+SHA1-Digest-Manifest: DiDgDoUm9BemV//0rogvngCa400=
+
+Name: javax/annotation/WillNotClose.java
+SHA1-Digest-Manifest: jfQOPzefaXW/ytalTE8ydqO/dbw=
+
+Name: res/drawable-1920x1080/wifi_3.png
+SHA1-Digest-Manifest: xpsh6tYZLm3PeNgdea8wmX2ulBI=
+
+Name: res/drawable-1920x1080/empty.png
+SHA1-Digest-Manifest: qvwrI2SX6JIuEGPCWQbglrr83j8=
+
+Name: res/drawable-nodpi/av_02.png
+SHA1-Digest-Manifest: yIg8/n/lBBbLcDb4k59v+fHgSJM=
+
+Name: res/drawable-nodpi/hdmi_06.png
+SHA1-Digest-Manifest: OyFtB5bJ/7oWwUDzL47MAkSxFOQ=
+
+Name: res/drawable-nodpi/rf_asia_03.png
+SHA1-Digest-Manifest: g2PaSvy0SsgyQEpy1UFkLQomlc0=
+
+Name: res/layout/fragment_add_apps.xml
+SHA1-Digest-Manifest: xjR9rnE7N2kfwWYW8smfW34cjW4=
+
+Name: res/drawable-nodpi/rf_asia_05.png
+SHA1-Digest-Manifest: zWlQ00IuIrqfBVCSLIjkRM1GRck=
+
+Name: res/drawable-nodpi/ypbpr_07.png
+SHA1-Digest-Manifest: 45GcQwSAFow0G6oqioveVF6dpX8=
+
+Name: res/drawable-nodpi/scart_08.png
+SHA1-Digest-Manifest: Dd9GDtY8d2QaFS0pVnRDcaIYGhw=
+
+Name: javax/annotation/concurrent/Immutable.java
+SHA1-Digest-Manifest: LG9e+DAsDM6T8auZ8CpKwfOabX0=
+
+Name: res/drawable/line_splitter.xml
+SHA1-Digest-Manifest: NvUnx/mITrS63/1e7OMZJjR1i6w=
+
+Name: res/drawable-1280x720/focus_border.9.png
+SHA1-Digest-Manifest: 6nQpz1XpR39yqXADoxq5gIKxphg=
+
+Name: res/anim/push_top_in.xml
+SHA1-Digest-Manifest: 8ZORK+MRaPT54uYFpRSieM8JWAo=
+
+Name: res/drawable-1280x720/games.png
+SHA1-Digest-Manifest: xYLhPjIN84GSjrrYF5k6mYq4zuE=
+

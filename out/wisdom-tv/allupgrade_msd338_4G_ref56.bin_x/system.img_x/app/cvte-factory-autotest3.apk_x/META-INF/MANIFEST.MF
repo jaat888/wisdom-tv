@@ -1,0 +1,55 @@
+Manifest-Version: 1.0
+Built-By: 1.0.0
+Created-By: Android Gradle 1.0.0
+
+Name: res/drawable-xxhdpi-v4/ic_launcher.png
+SHA1-Digest: wiul9rNNPozlmnyM+gsOjT9SGTk=
+
+Name: res/layout/facmenu_root_dialog.xml
+SHA1-Digest: 8Kps2ycCGVrWPlO7IzavQlTOOE4=
+
+Name: res/layout/dialogroot.xml
+SHA1-Digest: 3byV8qOVGIoj/YEXsm5HeIgtpfg=
+
+Name: res/layout/cvteatroot.xml
+SHA1-Digest: ZRW71tPby5Z+d8uSp4zLuVM4SJk=
+
+Name: res/drawable/progressbar.xml
+SHA1-Digest: R0YLthxzDCt1uDh9SoEybrR7Dy8=
+
+Name: resources.arsc
+SHA1-Digest: Lgr/gCRhlD5nGT44l/utZHfvR+E=
+
+Name: res/drawable/button_state.xml
+SHA1-Digest: Qp/1V442OlSrJwkK+W4UqhcUDeE=
+
+Name: classes.dex
+SHA1-Digest: tj/3UsNFCAsvMmn80ARWwk0bh2M=
+
+Name: res/drawable-hdpi-v4/ic_launcher.png
+SHA1-Digest: RQ09RDJf3yWYEKYOavo2ED4Yaz0=
+
+Name: lib/armeabi-v7a/libatserialjni.so
+SHA1-Digest: GprkkGzYJYshtgFI9CQc1lVAKsw=
+
+Name: res/drawable-mdpi-v4/ic_launcher.png
+SHA1-Digest: I3MP0NXnINH3Gb4a/IxI+nMF2mw=
+
+Name: res/drawable/picture_mode_img_focus.png
+SHA1-Digest: hniKN9HuIrco0pFQsqePTCH+bV8=
+
+Name: lib/armeabi/libatserialjni.so
+SHA1-Digest: Dk3NEsMQzKkja81KcPW+axyONo0=
+
+Name: AndroidManifest.xml
+SHA1-Digest: 3LmGBA4hQ5hCuqJwXrYPriZLIIo=
+
+Name: res/drawable-xhdpi-v4/ic_launcher.png
+SHA1-Digest: UCzYT6RE8m1+z99KNVBkhnl38jY=
+
+Name: res/layout/floating.xml
+SHA1-Digest: cjLDgcHPR3+VstOorVjzAzZXm/4=
+
+Name: res/drawable/question.png
+SHA1-Digest: TY1V6LJwK9rSlvRD61Qb8yHpESU=
+

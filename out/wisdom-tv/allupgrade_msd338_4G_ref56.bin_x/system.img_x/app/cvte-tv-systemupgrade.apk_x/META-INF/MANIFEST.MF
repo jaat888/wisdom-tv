@@ -1,0 +1,67 @@
+Manifest-Version: 1.0
+Built-By: 1.5.0
+Created-By: Android Gradle 1.5.0
+
+Name: res/drawable-xxhdpi-v4/ic_launcher.png
+SHA1-Digest: cRDQMIf7oeP9fl4wq/PTbgBi3KU=
+
+Name: res/drawable/selector_bg_info.xml
+SHA1-Digest: nJoVamP/+U6pnAtyGLSAOtl451k=
+
+Name: res/drawable/scrollbar_vertical_track.xml
+SHA1-Digest: V1H41gQfFTqVMaYCuwmycTt2cF4=
+
+Name: res/menu/menu_system_upgrade.xml
+SHA1-Digest: d6U4Xbt9dmj75d5gnGH+i96Jdx0=
+
+Name: resources.arsc
+SHA1-Digest: xUeMjw4RZpFa1QjKZIZRmJ9Q/y0=
+
+Name: res/layout/activity_system_upgrade.xml
+SHA1-Digest: s1Z5q9Zg9w7KT27SNwR6Ej60rfQ=
+
+Name: classes.dex
+SHA1-Digest: BWh/sUM1xCvnSSEmAp4pZt5sCT0=
+
+Name: res/drawable-hdpi-v4/ic_launcher.png
+SHA1-Digest: cRDQMIf7oeP9fl4wq/PTbgBi3KU=
+
+Name: res/drawable-nodpi-v4/infoborder.9.png
+SHA1-Digest: XNg4BUnFEFf8Eg4H7+OR2Ggmei4=
+
+Name: res/drawable-mdpi-v4/ic_launcher.png
+SHA1-Digest: cRDQMIf7oeP9fl4wq/PTbgBi3KU=
+
+Name: res/drawable/selector_bg_button.xml
+SHA1-Digest: lSN3nQD7qNBqlNiC+VV9b2v5mPE=
+
+Name: AndroidManifest.xml
+SHA1-Digest: okZa9vu6QVAMHudZvW1nXskW9Kg=
+
+Name: res/drawable-nodpi-v4/androidlogo.png
+SHA1-Digest: ABhswBu2msBhrjvTjFF62/WbXJc=
+
+Name: res/drawable-nodpi-v4/whiteedge.9.png
+SHA1-Digest: BRYaRBR+ojj7ekq0+Ql+6PlYkCQ=
+
+Name: res/drawable/bg_gradient.xml
+SHA1-Digest: J9G683bRAXLXaViD8hSH12f/3FU=
+
+Name: res/drawable-nodpi-v4/focus_border.9.png
+SHA1-Digest: /EB6sf3xLRsFXLaHwe1isEhcirg=
+
+Name: res/drawable-xhdpi-v4/ic_launcher.png
+SHA1-Digest: cRDQMIf7oeP9fl4wq/PTbgBi3KU=
+
+Name: res/drawable/line_splitter.xml
+SHA1-Digest: iiI1bibD5aKoY+yD8NTD3qZVgyU=
+
+Name: res/layout/upgrade_floating_dialog.xml
+SHA1-Digest: mHDCTarsOAo3h0avmWsnVuCuS6Y=
+
+Name: res/drawable-nodpi-v4/dlg_bg.9.png
+SHA1-Digest: EyYYE2sMa/dhXVa8SllgZk9hCYw=
+
+Name: res/drawable/scrollbar_vertical_thumb.xml
+SHA1-Digest: ozQKUDtiICTqcz39g+x4Wfu0jIM=
+

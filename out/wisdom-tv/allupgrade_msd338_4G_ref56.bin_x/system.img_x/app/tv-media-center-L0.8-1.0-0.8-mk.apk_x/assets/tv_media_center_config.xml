@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Root>
+    <!--是否开启调试打印-->
+    <Debug>true</Debug>
+    <!--文件浏览器功能-->
+    <FileBrowser enable="true" />
+    <!--视频播放器-->
+    <VideoPlayer enable2Dto3D="false" enable3DMode="false" />
+    <!--多媒体文件类型过滤配置项-->
+    <MediaTypeFilter>
+        <!--音频类型过滤表-->
+        <Filter
+            filter=".mp3,.wma,.amr,.aac,.wav,.wave,.ogg,.mka,.ac3,.m4a,.ra,.flac,.ape,.mpa,.aif,.aiff,.at3p,.au,.snd,.dts,.rmi,.mp1,.mp2,.pcm,.lpcm,.l16,.ram"
+            type="audio" />
+        <!--视频类型过滤表-->
+        <Filter
+            filter=".avi,.wmv,.mp4,.rmvb,.kkv,.3gp,.ts,.mpeg,.mpg,.mkv,.m3u8,.mov,.m2ts,.flv,.swf,.m2t,.mts,.vob,.dat,.m4v,.asf,.f4v,.3g2,.m1v,.m2v,.tp,.trp,.m2p,.rm,.avc,.dv,.divx,.mjpg,.mjpeg,.mpe,.mp2p,.mp2t,.mpg2,.mpeg2,.m4p,.mp4ps,.ogm,.hdmov,.qt,.iso,.webm,.vod"
+            type="video" />
+        <!--图片类型过滤表:默认不支持tiff,tif,qtif,如需支持，请方案自行开发并添加到此白名单中-->
+        <Filter filter=".bmp,.gif,.png,.jpg,.jpeg,.jpe,.pcd,.qti,.qtf,.ico,.pnm,.ppm,.webp" type="image" />
+        <!--字幕文件类型过滤表-->
+        <Filter filter=".ass,.lrc,.srt,.smi,.sub,.pgs,.dvb,.dvd,.ssa,.txt" type="subtitle" />
+    </MediaTypeFilter>
+</Root>

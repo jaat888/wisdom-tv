@@ -1,0 +1,24 @@
+#!/system/bin/busybox sh
+echo "bt_unload_driver $1"
+case $1 in
+bcm)
+rmmod btusb.ko
+sleep 1
+;;
+mtk)
+rmmod btmtk_usb.ko
+sleep 1
+;;
+csr)
+rmmod upcm.ko
+rmmod bt_usb.ko
+sleep 1
+;;
+rtk)
+rmmod rtk_btusb.ko
+sleep 1
+;;
+*)
+echo "no bt driver!!!"
+;;
+esac

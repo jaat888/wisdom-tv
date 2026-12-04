@@ -1,0 +1,115 @@
+Manifest-Version: 1.0
+Built-By: 1.0.0
+Created-By: Android Gradle 1.0.0
+
+Name: res/drawable-xxhdpi-v4/ic_launcher.png
+SHA1-Digest: wiul9rNNPozlmnyM+gsOjT9SGTk=
+
+Name: res/layout/mengyou_update_dialog.xml
+SHA1-Digest: lUMTYUFhw+Dg17eQ0ky5K4M0dPw=
+
+Name: res/drawable-xxhdpi-v4/mengyou_bg_btn_style2_pressed.9.png
+SHA1-Digest: hS4tBahZOXMklZ10atE3WRdqt+s=
+
+Name: resources.arsc
+SHA1-Digest: pgo8QYanJsYr6Gw6Tbxajl0ivHY=
+
+Name: res/drawable-hdpi-v4/ic_launcher.png
+SHA1-Digest: RQ09RDJf3yWYEKYOavo2ED4Yaz0=
+
+Name: res/drawable-mdpi-v4/ic_launcher.png
+SHA1-Digest: I3MP0NXnINH3Gb4a/IxI+nMF2mw=
+
+Name: res/drawable/mengyou_btn_style2_selector.xml
+SHA1-Digest: 3SH/0kCY27RU6OW+ecPduzzsiQM=
+
+Name: res/layout/warnning_floating_dialog.xml
+SHA1-Digest: 8KGkAEJF57w9AeZhodvlkP7CATs=
+
+Name: AndroidManifest.xml
+SHA1-Digest: Ux2r4wXJXEJgy3Xn94F7GMVZ5M4=
+
+Name: res/drawable-xxhdpi-v4/mengyou_bg_btn_style1_normal.9.png
+SHA1-Digest: dxj7zn/Ppt9CKjXLIex8NcmXpC8=
+
+Name: res/drawable-nodpi-v4/focus_border.9.png
+SHA1-Digest: sDyt4qeICPi1SS8BWhQcQeStXj4=
+
+Name: res/drawable/toast_bg.9.png
+SHA1-Digest: Pg77t2+ZZUImv6pEd96//qsxk+M=
+
+Name: res/drawable-nodpi-v4/dlg_bg.9.png
+SHA1-Digest: EyYYE2sMa/dhXVa8SllgZk9hCYw=
+
+Name: res/drawable/mengyou_txt_style1_selector.xml
+SHA1-Digest: JM0wy/ItfgAvCXin5lMluauGkjU=
+
+Name: assets/country_language.xml
+SHA1-Digest: DktHhacFSMLBke+02DXZ8iGEHfU=
+
+Name: res/drawable-nodpi-v4/normal_border.9.png
+SHA1-Digest: b0CcXMkFFkXC7J/PZ1yRNZ3eSuc=
+
+Name: res/layout/layout_countdown.xml
+SHA1-Digest: GTtsAHgVVwAYq+3P06UqZ6zpFGE=
+
+Name: res/drawable/dialog_btn_selector.xml
+SHA1-Digest: trGj8NekRqy/fP8T4aLqCzMbAQk=
+
+Name: res/layout/layout_password.xml
+SHA1-Digest: FKnIJoV4NMw42NGLedWTVu4em4g=
+
+Name: res/drawable-xxhdpi-v4/mengyou_bg_btn_style1_pressed.9.png
+SHA1-Digest: a8mmj+sKI2w+Xts/NGXBemxDy84=
+
+Name: res/drawable/mengyou_btn_style1_selector.xml
+SHA1-Digest: HFRMv4eTZ3VL0qU+iIpLPac0ILE=
+
+Name: res/drawable/usb_drive.png
+SHA1-Digest: WMEMbGWcf6JjW4IE/XZdI/+Sy8Q=
+
+Name: res/drawable-xhdpi-v4/dialog_button_normal.9.png
+SHA1-Digest: o4VanjdCZiyRARm8vkpuI2hGi7U=
+
+Name: res/drawable-xxhdpi-v4/mengyou_scrollbar_thumb_vertical.9.png
+SHA1-Digest: LQ6Yp7jaXMvyyBbCYuFtsgih2QE=
+
+Name: res/layout/usb_driver_item.xml
+SHA1-Digest: ++Rk0gBZo+ce+cOZlHOJXOG9log=
+
+Name: assets/source_config.xml
+SHA1-Digest: KQSe/zHlXdAYHIiwN36KZpEVh0A=
+
+Name: classes.dex
+SHA1-Digest: IPy8XeVWQ0e+4FeNBKf3hmc7AfE=
+
+Name: res/drawable-xxhdpi-v4/mengyou_bg_btn_style2_normal.9.png
+SHA1-Digest: RXiXmGqnGrVS6FGLGBFO+LcjYMA=
+
+Name: res/layout/mengyou_download_notification.xml
+SHA1-Digest: J5s9FnNAAhu3viqq3k0ArjQuIRE=
+
+Name: res/drawable-xhdpi-v4/ic_launcher.png
+SHA1-Digest: UCzYT6RE8m1+z99KNVBkhnl38jY=
+
+Name: res/drawable-xhdpi-v4/dlg_bg.9.png
+SHA1-Digest: EyYYE2sMa/dhXVa8SllgZk9hCYw=
+
+Name: res/drawable/line_splitter.xml
+SHA1-Digest: iiI1bibD5aKoY+yD8NTD3qZVgyU=
+
+Name: res/layout/upgrade_floating_dialog.xml
+SHA1-Digest: 2u+wQ6gesvAldRNzUe74mulUB90=
+
+Name: lib/armeabi/libmengyou_bspatch.so
+SHA1-Digest: 0bfAT7E+6cjVm9Haz/FbQmTYIB8=
+
+Name: res/drawable-xhdpi-v4/dialog_button_focus.9.png
+SHA1-Digest: gjR+1Ho1bjz8iJ6yNJoEsk5p5rw=
+
+Name: res/layout/usb_driver_selecter.xml
+SHA1-Digest: duIQbRE2oaaZ+lU/qujrXcdzNEo=
+
+Name: res/layout/floating_dialog.xml
+SHA1-Digest: ubJb8HgXSMmI/w1+VvcrlnY68/w=
+

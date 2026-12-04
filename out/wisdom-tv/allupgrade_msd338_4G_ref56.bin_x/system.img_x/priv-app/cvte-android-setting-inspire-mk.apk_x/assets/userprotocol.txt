@@ -1,0 +1,47 @@
+	    This End User License Agreement (hereinafter referred to as the “Agreement”) forms a legally binding agreement between you (either as a natural person, legal person or any other entity) and Guangzhou Shiyuan Electronics Co., Ltd. in relation to TVOS Product (including but not limited to TvSetting, Launcher, OTA service and other programs and services, hereinafter referred to as the “Product”).  Please read this Agreement carefully before using the Product.  Any software, electronic document or any other material relating to this Agreement are licensed to you in accordance with the terms and conditions of this Agreement.  This Agreement also applies to any subsequent releases and updates of the Product.  You clearly understand and acknowledge that you have absolute freedom to choose whether to accept any of the terms or conditions of this Agreement, and your access or use in any other ways of the Product means that you agree to be bound by the terms and conditions of this Agreement.  If you do not agree, please DO NOT use the Product and ensure the integrity of the Product and its components.
+1.	License for End User 
+        Subject to the terms and conditions of this Agreement, you may:
+        Use the Product in your television equipment;
+2.	You represent and undertake that:
+        (1)	You have confirmed and acknowledge that:-
+            Certain services for the Products can only be used when connected to the internet, including but not limited to: APP stores, online ordering etc. You need to pay your own internet expense.
+            In the event of any violation to laws or regulations, any breach of this Agreement, any content that infringes upon, harms or threatens the rights or safety of any person, or any false impersonation activity, we have the right to take certain measures without any notice at our own discretion.  Such measures include, but are not limited to, to delete illegal, infringing or improper content from the service, to cease him or her to use our Product in whole or in part, and to keep relevant information and report to applicable government authorities in accordance with laws and regulations.
+        (2)	Your represent and undertake that:
+            You will not:
+            (a)	Copy, publish, republish, display, post, alter, translate, combine, utilize, decompose or reverse engineer any part of the Product in any form or manner; or
+            (b)	Use the Product for the purpose of creating identical or competing services.
+            You will be held liable accordingly if you commit any of the following activities in the course of using the Product:
+            (a)	Act against the basic principles provided in the PRC Constitution;
+            (b)	Endanger national security, divulge state secrets, subvert state power, or undermine sovereignty and territorial integrity;
+            (c)	Harm national honor and interests, incite ethnic hatred or discrimination, or undermine national unity;
+            (d)	Undermine national religion policy, or promote cults or superstition;
+            (e)	Spread rumors that disturbs social order or undermines the social stability;
+            (f)	Spread obscenity, gambling, violence, abetting or terrorism or instigate crimes;
+            (g)	Insult or slander others, or infringe upon the legitimate rights and interests of others; or
+            (h)	Any other activities prohibited by law, regulations or administrative regulations.
+
+3.	Privacy Policy
+	    When you are using our Product or services, we may count and analyze your information in relation to the use of the Products, for the purpose of analyzing the use status of our Product, calculating market share, improving our service and Product, providing you with best customized user experience, or providing customized content.  We will take necessary measures to protect your personal information.
+4.	Disclaimer
+        (1)	When required by business development, Guangzhou Shiyuan Electronics Co., Ltd. may unilaterally increase, decrease or otherwise change, suspend, restrict or terminate any or all content of the Product without any prior notice.
+        (2)	The Product has been fully tested.  But we do not guarantee that it is fully compatible will all software and hardware systems.  Nor do we guarantee that the Product is totally error-free.  In case of any incompatibility or software error, please contact Guangzhou Shiyuan Electronics Co., Ltd. for technical support.
+        (3)	We do not guarantee that:
+            (a)	The Product fits for your specific use requirements; or
+            (b)	The Product will be free from interruption or will work in a timely, safe, reliable or error-free manner.
+            (4)	We shall not be held liable for any tangible or intangible losses suffered due to any of the following reasons:
+            (a)	Any service suspension or interruption caused by hacker attack, computer virus intruding, censorship of unlawful or harassing information, government control, or any other internet, technical, telecommunication, information security management measures causing your requirements unsatisfied;
+            (b)	Leakage of personal information due to your improper use or any other reasons attributable to yourself;
+            (c)	Any risk that may arise during your use of the Product which is caused by any information sent by others on anonymous or impersonated basis which contains threatening, defaming, irritating or unlawful content; or
+            (d)	Any loss caused by a third party (for example the telecommunication service failure, technical failure, internet, computer malfunction, system instability) or any force majeure event.
+
+5.	Miscellaneous 
+        (1)	This Agreement is subject to the interpretation of Guangzhou Shiyuan Electronics Co., Ltd.
+        (2)	This Agreement shall take effect on the date when it is accepted by you.  If you do not agree with any term or condition of this Agreement, you have the right to cease the use of the Product.  Your continuing use of the Product shall be deemed as your acceptance of being bound by the terms and conditions of the Agreement.
+        (3)	The formation, performance, interpretation and dispute resolution of this Agreement shall be governed by Chinese law.  In the event of any dispute arising from the content or performance of this Agreement, both Parties shall exert best effort to solve the dispute through friendly negotiations.  If such negotiation fails, both parties agree to submit the dispute to Guangzhou Arbitration Commission and have the dispute arbitrated in accordance with its arbitration rules then in force.  The place of arbitration will be Guangzhou, the PRC.  The arbitral award shall be final and binding on both Parties.
+        (4)	If any clause of the Agreement is invalid or unenforceable in whole or in part, the remaining clauses of the Agreement shall continue to be valid and binding.
+        (5)	This Agreement constitutes the final, complete and exclusive agreement between both parties in relation to the Product, and replaces and supersedes all previous discussions and agreements in relation thereto.  You may not assign any of the rights or obligations hereunder without our written consent.  Any attempted assignment in breach of such clause shall be invalid.
+        (6)	Contact Us
+            Address: 192 Kezhu Road, Science Park, Guangzhou
+            Zip Code: 510663
+            Tel.: +86-20-82086168
+            Fax: +86-20-82075579

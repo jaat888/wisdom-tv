@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+see: b/21407182
+http://tools.android.com/tech-docs/new-build-system/resource-shrinking
+
+For information about whitelisted resources, see b/23420454
+
+*** Generated file from resource_whitelist.bzl ***
+-->
+<resources xmlns:tools="http://schemas.android.com/tools"
+           tools:keep="@mipmap/ic_launcher_play_games,
+                       @xml/games_main_sync_adapter,
+                       @xml/games_notification_sync_adapter"
+           tools:shrinkMode="strict" />

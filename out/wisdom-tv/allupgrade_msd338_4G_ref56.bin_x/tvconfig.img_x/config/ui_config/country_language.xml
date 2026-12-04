@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- use cvte enmu EnumCountry & EnumLanguage -->
+<!-- language_list: the first&second in the list will be default firstlanguage & secondlanguage -->
+
+<config>
+
+<country_list>
+    COUNTRY_AU,<!--澳大利亚-->
+    COUNTRY_AT,<!--奥地利-->
+    COUNTRY_BE,<!--比利时-->
+    <!--COUNTRY_BG,保加利亚-->
+    COUNTRY_CZ,<!--捷克-->
+    COUNTRY_DK,<!--丹麦-->
+    COUNTRY_FI,<!--芬兰-->
+    COUNTRY_FR,<!--法国-->
+    COUNTRY_DE,<!--德国-->
+    COUNTRY_GR,<!--希腊-->
+    COUNTRY_HU,<!--匈牙利-->
+    COUNTRY_IT,<!--意大利-->
+    COUNTRY_LU,<!--卢森堡-->
+    COUNTRY_NL,<!--荷兰-->
+    COUNTRY_NO,<!--挪威-->
+    COUNTRY_PL,<!--波兰-->
+    COUNTRY_PT,<!--葡萄牙-->
+    COUNTRY_RO,<!--罗马尼亚-->
+    COUNTRY_RU,<!--俄罗斯-->
+    COUNTRY_SI,<!--斯洛文尼亚-->
+    COUNTRY_ES,<!--西班牙-->
+    COUNTRY_SE,<!--瑞典-->
+    COUNTRY_CH,<!--瑞士-->
+    <!--COUNTRY_GB,英国-->
+    COUNTRY_NZ,<!--新西兰-->
+    COUNTRY_AE,<!--阿拉伯-->
+    COUNTRY_EE,<!--爱沙尼亚-->
+    COUNTRY_LV,<!--拉脱维亚-->
+    COUNTRY_SK,<!--斯洛伐克-->
+    COUNTRY_TR,<!--土耳其-->
+    COUNTRY_IE,<!--爱尔兰-->
+    <!--COUNTRY_JP,日本-->
+    COUNTRY_PH,<!--菲律宾-->
+    COUNTRY_TH,<!--泰国-->
+    <!--COUNTRY_MV,<马尔代夫-->
+    COUNTRY_UY,<!--乌拉圭-->
+    <!--COUNTRY_PE,秘鲁-->
+    <!--COUNTRY_AR,阿根廷-->
+    COUNTRY_CL,<!--智利-->
+    <!--COUNTRY_VE,委内瑞拉-->
+    <!--COUNTRY_EC,厄瓜多尔-->
+    <!--COUNTRY_CR,哥斯达黎加-->
+    COUNTRY_PY,<!--巴拉圭-->
+    COUNTRY_BO,<!--玻利维亚-->
+    COUNTRY_BZ,<!--伯利兹-->
+    COUNTRY_NI,<!--尼加拉瓜-->
+    COUNTRY_GT,<!--危地马拉-->
+    <!--COUNTRY_CN,中国-->
+    <!--COUNTRY_TW,台湾-->
+    <!--COUNTRY_BR,巴西-->
+    <!--COUNTRY_CA,加拿大-->
+    <!--COUNTRY_MX,墨西哥-->
+    <!--COUNTRY_US,美国-->
+    <!--COUNTRY_KR,韩国-->
+    COUNTRY_FJ,<!--斐济-->
+    COUNTRY_UZ,<!--乌兹别克-->
+    COUNTRY_TJ,<!--塔吉克斯坦-->
+    COUNTRY_ET,<!--埃塞俄比亚-->
+    COUNTRY_AZ,<!--阿塞拜疆-->
+    COUNTRY_ZA,<!--南非-->
+    COUNTRY_DZ,<!--阿尔及利亚-->
+    COUNTRY_EG,<!--埃及-->
+    COUNTRY_SA,<!--沙特阿拉伯-->
+    COUNTRY_IR,<!--伊朗-->
+    COUNTRY_IQ,<!--伊拉克-->
+    COUNTRY_NA,<!--纳米比亚-->
+    COUNTRY_JO,<!--约旦-->
+    COUNTRY_KW,<!--科威特-->
+    COUNTRY_ID,<!--印尼-->
+    COUNTRY_IL,<!--以色列-->
+    COUNTRY_QA,<!--卡塔尔-->
+    COUNTRY_NG,<!--尼日利亚-->
+    COUNTRY_ZW,<!--津巴布韦-->
+    COUNTRY_LT,<!--立陶宛-->
+    COUNTRY_MA,<!--摩洛哥-->
+    COUNTRY_TN,<!--突尼斯-->
+    COUNTRY_IN,<!--印度-->
+    COUNTRY_VN,<!--越南-->
+    <!--COUNTRY_HK,香港-->
+    COUNTRY_CO,<!--哥伦比亚-->
+    COUNTRY_MY,<!--马来西亚-->
+    COUNTRY_SG<!--新加坡-->
+</country_list>
+
+<language_list>
+
+    <country id="COUNTRY_RU">
+        <audio_language_list>LANGUAGE_RU,LANGUAGE_EN,LANGUAGE_IT,LANGUAGE_AR</audio_language_list>
+        <subtitle_language_list>LANGUAGE_RU,LANGUAGE_EN,LANGUAGE_IT,LANGUAGE_AR</subtitle_language_list>
+    </country>
+
+
+    <country id="COUNTRY_AU">
+        <audio_language_list>LANGUAGE_EN,LANGUAGE_CA,LANGUAGE_ZH</audio_language_list>
+        <subtitle_language_list>LANGUAGE_EN,LANGUAGE_CA,LANGUAGE_ZH</subtitle_language_list>
+    </country>
+
+
+    <country id="COUNTRY_TH">
+        <audio_language_list>LANGUAGE_TH,LANGUAGE_EN,LANGUAGE_FR,LANGUAGE_ZH</audio_language_list>
+        <subtitle_language_list>LANGUAGE_TH,LANGUAGE_EN,LANGUAGE_FR,LANGUAGE_ZH</subtitle_language_list>
+    </country>
+
+
+    <country id="COUNTRY_ID">
+        <audio_language_list>LANGUAGE_ID,LANGUAGE_EN,LANGUAGE_RU,LANGUAGE_FR,LANGUAGE_PT,LANGUAGE_FA</audio_language_list>
+        <subtitle_language_list>LANGUAGE_ID,LANGUAGE_EN,LANGUAGE_RU,LANGUAGE_FR,LANGUAGE_PT,LANGUAGE_FA</subtitle_language_list>
+    </country>
+
+
+    <country id="COUNTRY_DZ">
+        <audio_language_list>LANGUAGE_AR,LANGUAGE_EN,LANGUAGE_FA,LANGUAGE_ID,LANGUAGE_RU,LANGUAGE_PT,LANGUAGE_FR</audio_language_list>
+        <subtitle_language_list>LANGUAGE_AR,LANGUAGE_EN,LANGUAGE_FA,LANGUAGE_ID,LANGUAGE_RU,LANGUAGE_PT,LANGUAGE_FR</subtitle_language_list>
+    </country>
+
+
+    <country id="COUNTRY_AE">
+        <audio_language_list>LANGUAGE_AR,LANGUAGE_EN,LANGUAGE_RU,LANGUAGE_IT</audio_language_list>
+        <subtitle_language_list>LANGUAGE_AR,LANGUAGE_EN,LANGUAGE_RU,LANGUAGE_IT</subtitle_language_list>
+    </country>
+
+
+    <country id="COUNTRY_SA">
+        <audio_language_list>LANGUAGE_AR,LANGUAGE_EN,LANGUAGE_RU,LANGUAGE_IT</audio_language_list>
+        <subtitle_language_list>LANGUAGE_AR,LANGUAGE_EN,LANGUAGE_RU,LANGUAGE_IT</subtitle_language_list>
+    </country>
+
+
+    <default_language_list>
+        LANGUAGE_EN,LANGUAGE_AR,LANGUAGE_FR,
+        LANGUAGE_DE,LANGUAGE_IT,LANGUAGE_ES,
+        LANGUAGE_PT,LANGUAGE_RU,LANGUAGE_HE,
+        LANGUAGE_TH
+    </default_language_list>
+
+</language_list>
+
+</config>
+

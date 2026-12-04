@@ -1,0 +1,183 @@
+Manifest-Version: 1.0
+Created-By: 1.6.0_45 (Sun Microsystems Inc.)
+
+Name: res/raw/tui_progress_curve_file_q_l
+SHA1-Digest: MFV83XhF5PkoLIbgj3kxc8lqzvk=
+
+Name: res/layout/tui_alert_dialog_setnetwork.xml
+SHA1-Digest: 97WXW9YpH9XmgBfSWcVfCMBNi3Q=
+
+Name: res/drawable-hdpi/tui_progressbar_bg.9.png
+SHA1-Digest: E+uLYOLfqm7aODv1uDmfAx0vVNs=
+
+Name: res/drawable/tui_icon_normal_trans.xml
+SHA1-Digest: rLCxyaFCS4NcpCvm2FM4SrZFXY4=
+
+Name: res/anim/tui_dialog_exit_anim.xml
+SHA1-Digest: tfBcj8wMJCQUPU1xKlrd2+AHt5Q=
+
+Name: res/drawable-hdpi/tui_alert_listview_bg.9.png
+SHA1-Digest: 1X40p+DPzT/QdZDt43WItz71584=
+
+Name: res/layout/tui_alert_dialog_progress.xml
+SHA1-Digest: RxT64ZH9MjWB7695oEyoTXStfDs=
+
+Name: res/drawable/tui_progressbar.xml
+SHA1-Digest: 8Ijm7Wm0ASOhimlUhWHTx5IxZrI=
+
+Name: res/drawable-hdpi/tui_btn_bg_normal.9.png
+SHA1-Digest: HeXnnrPx6YbgowlfDHVsmXmgCHg=
+
+Name: res/layout/tui_alert_notification_list_item.xml
+SHA1-Digest: GX6qb6HEHygpTcdd7NBn6AU+ntc=
+
+Name: res/drawable-hdpi/tui_ic_progressbarindicator_big.png
+SHA1-Digest: SEq7ftpLqe4r/ihMgYxt8CRRCl0=
+
+Name: res/drawable-hdpi/tui_ic_bg_big.png
+SHA1-Digest: ojuLW6GYnnDM5UfQiWyL02jKZN0=
+
+Name: res/layout/tui_resolve_list_item.xml
+SHA1-Digest: u9YducSwrGdL2L7Dmf9qnwaDT0s=
+
+Name: res/drawable/tui_progress_large_white.xml
+SHA1-Digest: zRlBkzA+Vr6Mc0QydyHOiyVet+U=
+
+Name: res/layout/tui_alert_dialog.xml
+SHA1-Digest: yA7SfLrruEVf5Ql+syEBXFurOk4=
+
+Name: res/drawable/tui_progress_horizontal.xml
+SHA1-Digest: hHkXm6F5ml1fKVLsCC636q2Xyso=
+
+Name: res/drawable-hdpi/tui_progressbar_loaded.9.png
+SHA1-Digest: Na0n/7/y0FsOcuYOFIp4ELRZ3Pc=
+
+Name: res/raw/tui_progress_curve_file_m_l
+SHA1-Digest: K+H7kCAcvqo8KpP+siCzMm0wzOA=
+
+Name: res/layout/tui_alert_dialog_warning.xml
+SHA1-Digest: Azw5VVAkSG22EMlh1zYmcwH4HJE=
+
+Name: res/drawable-hdpi/tui_alert_listview_bg_red.9.png
+SHA1-Digest: 3XKuC10oJF6MgOdVYMwwFjZYcvA=
+
+Name: res/drawable-hdpi/tui_edittext_normal.9.png
+SHA1-Digest: Fd7QjlAtW0tBAsMNO1ty3sHYdiw=
+
+Name: res/drawable/tui_progress_small_white.xml
+SHA1-Digest: qJYNwWHjEdS6PS57PGbCfYNk6ZU=
+
+Name: res/drawable/tui_ratingbar_full.xml
+SHA1-Digest: 7Rzwr6wbG20qVlSYB8lKlNmFukA=
+
+Name: res/drawable-hdpi/tui_toast_icon.png
+SHA1-Digest: XL4uUdaRVtFgadtF28VWbYZcNJE=
+
+Name: res/layout/tui_alert_dialog_backhint.xml
+SHA1-Digest: CLtTl+ZZGP1mv5SVKswYfoj8CZo=
+
+Name: res/drawable-hdpi/tui_window_master_bg.jpg
+SHA1-Digest: UPYEmHym99rKabRsSbodRgQ/CrQ=
+
+Name: res/drawable/tui_ratingbar_small.xml
+SHA1-Digest: wll/IGyulU0Nif4zbPV4bFmhR+w=
+
+Name: res/drawable/tui_item_background.xml
+SHA1-Digest: O4DPGgEdot0a2YQ3Z4mSwg3kBRc=
+
+Name: res/drawable-hdpi/tui_ic_ratingstar_small_normal.png
+SHA1-Digest: L6Z2icDer0TgfB1dat3IBALD0/8=
+
+Name: res/drawable/tui_alert_dialog_selector.xml
+SHA1-Digest: ADKPUR97qjeQfTz8C+uN2ADCCUQ=
+
+Name: res/drawable-hdpi/tui_ic_app_focus_big.9.png
+SHA1-Digest: zxEjhsaJ+FFnm9J+hM9NnBNGD+Q=
+
+Name: res/drawable/tui_text_normal_trans.xml
+SHA1-Digest: e/LrvchkSeoN8aTLv8QEMHuh/qE=
+
+Name: res/drawable-hdpi/tui_alert_backhint_icon.png
+SHA1-Digest: ZOHc+dQfbxX7AwRCUXxcCGALtDU=
+
+Name: res/drawable-hdpi/tui_alert_listview_bg_blue.9.png
+SHA1-Digest: XizEk0Of+iQArGOWJKXQ781TGuA=
+
+Name: res/drawable-hdpi/tu_ic_sysbar_quicksettings.png
+SHA1-Digest: 4hRbqsFH9cKgNCXSFJlwVCn0tOM=
+
+Name: res/drawable/tui_list_selector_background.xml
+SHA1-Digest: 2mGQqm3c3RL9BbbZnPJJdU1+ZEk=
+
+Name: resources.arsc
+SHA1-Digest: m1KbCe6SB9dboHH5aTaerVp68T4=
+
+Name: res/drawable/tui_btn_normal_trans.xml
+SHA1-Digest: VkeP4/ub9EeZ/W9iqJcfdjt9OMw=
+
+Name: res/drawable-hdpi/tui_alert_list_selector.png
+SHA1-Digest: NpvLPCPve41SgHcFdTQa2jgEDoo=
+
+Name: res/drawable-hdpi/tui_btn_trans_bg_focus.9.png
+SHA1-Digest: dcayh3/jvU77tpAZ8Ra82EHog78=
+
+Name: AndroidManifest.xml
+SHA1-Digest: OFPr9fqsYEaZ77FibyKkMr96B1s=
+
+Name: res/drawable-hdpi/tui_edittext_focus.9.png
+SHA1-Digest: veRcMHxUm75EUNReTqDcbvJyzOI=
+
+Name: res/drawable-hdpi/tui_bg_focus.9.png
+SHA1-Digest: CONu0v8KfpPgx7PvdWNo3dcsPj8=
+
+Name: res/drawable/tui_progress_medium_white.xml
+SHA1-Digest: HtOsdDo0CJhE2FVrQMVgxPcf9Yw=
+
+Name: res/drawable-hdpi/tui_ic_progressbarindicator_small.png
+SHA1-Digest: XjKbORz94ogAfsUpKfWcPVCeoMU=
+
+Name: res/drawable-hdpi/tui_ic_ratingstar_small_focus.png
+SHA1-Digest: BNJzJlxsXBx7n2/K3JtQuZRzWCk=
+
+Name: res/drawable-hdpi/tui_btn_trans_bg_normal.9.png
+SHA1-Digest: E+1a+IQdS6bunXUQzDBj5nLgFBQ=
+
+Name: res/layout/tui_select_dialog.xml
+SHA1-Digest: wUwOhA6jozO+1smXXnIT6cjkGcc=
+
+Name: res/drawable-hdpi/tui_ic_ratingstar_big_focus.png
+SHA1-Digest: rEK5dxFY88PvOgZyXFeaX1j06LI=
+
+Name: res/anim/tui_dialog_enter_anim.xml
+SHA1-Digest: 2X27rmBW09n7Bkr0RzcjhUxo5sM=
+
+Name: res/raw/tui_progress_curve_file_fq_l
+SHA1-Digest: b9hoguBOsdEYu7goH1mb1t6pKGk=
+
+Name: res/drawable/tui_btn_normal.xml
+SHA1-Digest: 1hiDPb+C3FyDoiU6J9R1S0XA5RY=
+
+Name: res/drawable-hdpi/tui_ic_ratingstar_big_normal.png
+SHA1-Digest: e9W168rVgQmJgDMK+eAS/XA6HVo=
+
+Name: res/drawable-hdpi/tui_ic_progressbarindicator_middle.png
+SHA1-Digest: Q5GYP4gIS2EcVptjbJAwig9HsiE=
+
+Name: res/layout/tui_progress_dialog.xml
+SHA1-Digest: c+1OJcYiQvN2xkOe4Ot9MPhYICw=
+
+Name: res/drawable-hdpi/tui_btn_bg_focus.9.png
+SHA1-Digest: NqGDeeyfcolzadx/gpP1ZknYDag=
+
+Name: res/raw/tui_progress_curve_file_h_l
+SHA1-Digest: chOQGMVh+FTWW6pP1KKTIU+HSjE=
+
+Name: res/drawable-hdpi/tui_ic_mediacontroller_indicator_focus.png
+SHA1-Digest: SW22mHJT2maRx2gtLgGd9QhdAl8=
+
+Name: res/drawable/tui_edit_text.xml
+SHA1-Digest: ireLd5L0Wgo7FxJTMMxHmgvxJy0=
+
+Name: res/drawable-hdpi/tui_progressbar_normal.9.png
+SHA1-Digest: XIvT2rRYgBTaisaqmR1hTW8SI0U=
+

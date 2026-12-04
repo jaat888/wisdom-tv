@@ -1,0 +1,286 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android SignApk)
+SHA1-Digest-Manifest: Qo68SzoauoKCZgH/zuqcxEkgp4k=
+
+Name: res/layout/activity_input_source.xml
+SHA1-Digest-Manifest: J713NK7BEE3HVn7bvnUbKdAWt2U=
+
+Name: res/drawable-hdpi/keypad_bg.png
+SHA1-Digest-Manifest: Jmu2G4OK+kimvdQvnMnDBH5Pmqc=
+
+Name: res/layout/layout_activity_3dsetting.xml
+SHA1-Digest-Manifest: 8twPJBikF0zbX1Wj4hXoSwaQXmQ=
+
+Name: res/drawable-hdpi/button_source.png
+SHA1-Digest-Manifest: UE6B35+7//FzygqJGX8hie+2w8Q=
+
+Name: res/layout/tcl5key.xml
+SHA1-Digest-Manifest: MX6kn0WOSHGlbQ87OMqzllK+yjM=
+
+Name: res/layout/layout_activity_storage_test.xml
+SHA1-Digest-Manifest: 4qbaSKfJEdQrP4SV5uB9/tcEg1k=
+
+Name: res/drawable-hdpi/button_caixun_source.png
+SHA1-Digest-Manifest: vUMytUvPtRCYTxR5f7UQ9QZRvwc=
+
+Name: res/layout/activity_input_source_mhl.xml
+SHA1-Digest-Manifest: /J/i1jWoiaSvCHUybea0HDYtby4=
+
+Name: res/drawable-hdpi/triangle_left.png
+SHA1-Digest-Manifest: FSropYxdeZgLHGCQd24gWnQG1bs=
+
+Name: res/drawable/shape_rectangle_list_menu_bg.xml
+SHA1-Digest-Manifest: Rnxz51Wv1Nav8VByQSw+59mzRfE=
+
+Name: assets/setting_options_config.xml
+SHA1-Digest-Manifest: 3cnahKjawRE/R+cG9zQ+0WYtWCA=
+
+Name: res/drawable-hdpi/button_menu.png
+SHA1-Digest-Manifest: n0PtnDpsSUe/XKoW2dWaFGoMcCQ=
+
+Name: res/drawable-hdpi/list_menu_bg.9.png
+SHA1-Digest-Manifest: UuH8ZoJ+aTawVv0GsE9jtqReSwc=
+
+Name: res/layout/menu_item_text.xml
+SHA1-Digest-Manifest: rmJqSbJQcZMCzFtImnfKcYo++b0=
+
+Name: res/drawable/item_image_selector_default.xml
+SHA1-Digest-Manifest: yL48KGybLt3rBrbu/x9c8zEWR+k=
+
+Name: res/drawable-hdpi/source_scart.png
+SHA1-Digest-Manifest: 6RNEXtEraNJpIuzlkbJiI9rj4bI=
+
+Name: res/drawable-hdpi/keypad_right.png
+SHA1-Digest-Manifest: hdsijY9g7X+FXv8/QT2TcNl0g1w=
+
+Name: res/animator/item_grid_zoom_out.xml
+SHA1-Digest-Manifest: hVtXbZWBEam5CsjCo0hh6Xg5s50=
+
+Name: res/layout/shortcut_menu.xml
+SHA1-Digest-Manifest: CXPGH1XmnVoS8NrCjvjeKuUA4iQ=
+
+Name: res/drawable/line_splitter_vertical.xml
+SHA1-Digest-Manifest: 0+n+3YF4xYb9smmDpR9GUTtDJV0=
+
+Name: res/layout/layout_activity_remain_time.xml
+SHA1-Digest-Manifest: Hc8MGlrYwgIgQ0deRFASDTLWAN8=
+
+Name: assets/hotkey.properties
+SHA1-Digest-Manifest: YFkgdJXNHMhvHuYI5wZ/UjZ6/Fw=
+
+Name: res/drawable-hdpi/button_home.png
+SHA1-Digest-Manifest: IdlJTo2RhPeD0hCsAULn2nb2z30=
+
+Name: res/layout/remain_time.xml
+SHA1-Digest-Manifest: qAd8GU5wGBiPjoX5mQfaM7QV1OY=
+
+Name: res/drawable/dialog_btn_selector.xml
+SHA1-Digest-Manifest: KuyOKfTtvssB1iQfCZAfGpx3bOc=
+
+Name: res/drawable/shape_rectangle_transparent.xml
+SHA1-Digest-Manifest: Wg47tmxKdQ9HZezN5jRv4Xb9lVY=
+
+Name: res/layout/caixun_onekey.xml
+SHA1-Digest-Manifest: sLRQtrVchd5ersa+SowBqM2Co2I=
+
+Name: res/drawable-hdpi/button_caixun_menu.png
+SHA1-Digest-Manifest: 0fI38xY/7z+gnamn/nCey8cRVlo=
+
+Name: res/drawable-hdpi/ic_shortcut_vol_unmute.png
+SHA1-Digest-Manifest: Wb0HBnQfWINQ5s6HwbRQSCfS1Ww=
+
+Name: res/layout/mute.xml
+SHA1-Digest-Manifest: XrIZnOy2HI/ZhG+pymsZIHDgzlE=
+
+Name: res/drawable-hdpi/source_sv.png
+SHA1-Digest-Manifest: oWyf6gzHRplKAsBYhsKjPIM+/oA=
+
+Name: res/drawable-hdpi/check_icon.png
+SHA1-Digest-Manifest: 8cV/bZS3onO8j7gomhD0yo6dAjY=
+
+Name: res/drawable-hdpi/ic_shortcut_vol_mute.png
+SHA1-Digest-Manifest: 9SCQ7f8A7IQpFajXtt3rI7ozLZ4=
+
+Name: res/drawable-hdpi/icon_source_small.png
+SHA1-Digest-Manifest: bG0N56ukL66IkNy0S8rYEtf91oM=
+
+Name: res/drawable-hdpi/item_focus_bg.9.png
+SHA1-Digest-Manifest: vL2nU58QqKO+N9z7hCjodqPE6v0=
+
+Name: res/drawable-hdpi/dialog_button_normal.9.png
+SHA1-Digest-Manifest: GTtXhUe02MGQ/3WLq+zmaArdfOc=
+
+Name: res/drawable-hdpi/button_caixun_power.png
+SHA1-Digest-Manifest: Er/QUMqRrthabotiS8P5AKKSb3A=
+
+Name: res/drawable-hdpi/ic_shortcut_aspect.png
+SHA1-Digest-Manifest: /Z5CfR2PWw7XZlg0H18s9l0pNJs=
+
+Name: res/drawable-hdpi/source_dtv.png
+SHA1-Digest-Manifest: yhBn4fV5vI50UOSPn/2Jft3YB7g=
+
+Name: res/drawable/dialog_bg.xml
+SHA1-Digest-Manifest: Yszjm+WlUvJyBwdIuGUoTpnDBkY=
+
+Name: res/layout/custome_dialog.xml
+SHA1-Digest-Manifest: XFTsxzWcgooJi8S4Ie4T3nI9A0A=
+
+Name: res/drawable-hdpi/keypad_selected.png
+SHA1-Digest-Manifest: yBLY2Fe5RC6dvdmNeAqV96PJwuY=
+
+Name: res/drawable/menu_item_bg_focus.xml
+SHA1-Digest-Manifest: vsWipD3IzPJYGyhWqKeWqIYC4pw=
+
+Name: res/drawable-hdpi/button_caixun_press_down.png
+SHA1-Digest-Manifest: ic+eH0LlrDHYcxgsS9Iwe5utSGc=
+
+Name: res/layout/dialog_custom_view_editext.xml
+SHA1-Digest-Manifest: O0ZqaHlGsjvHIFp35XKR0EVwZHU=
+
+Name: res/drawable-hdpi/keypad_enter.png
+SHA1-Digest-Manifest: qef/nO04nMTdiW7Bj3e5mEx3hlw=
+
+Name: res/layout/freeze.xml
+SHA1-Digest-Manifest: pQRxr6+0lwZQMBCZ5nbooV8GtBE=
+
+Name: res/drawable-hdpi/nav_mute.png
+SHA1-Digest-Manifest: phhVgftHOJi6iZNMElSFJkBvxdM=
+
+Name: res/drawable-hdpi/source_tv.png
+SHA1-Digest-Manifest: AvwxyJfuBwLxX4gtQ9Bpq4kWiNQ=
+
+Name: res/drawable-hdpi/ic_launcher.png
+SHA1-Digest-Manifest: GkZgX4U5sbnxerUs9qa1CGiqw+4=
+
+Name: res/layout/volume_adjust.xml
+SHA1-Digest-Manifest: JkEzA7V+tuJfrEV/+1uqopKyOLo=
+
+Name: res/drawable-hdpi/keypad_down.png
+SHA1-Digest-Manifest: vnLbKiEWm3g9AEoDNpW418+cep8=
+
+Name: res/layout/menu_item_input_source.xml
+SHA1-Digest-Manifest: I++FJ2h/44vL96PQ6qwz9gOSn+M=
+
+Name: res/drawable-hdpi/ic_shortcut_sound_mode.png
+SHA1-Digest-Manifest: ow6RuRP949DuDVzI5USEVLcLYiA=
+
+Name: res/drawable-hdpi/button_back.png
+SHA1-Digest-Manifest: 5vcF1RmaNOwJHv5uyJcCxm269eg=
+
+Name: resources.arsc
+SHA1-Digest-Manifest: 5bbm6bb6SXmBm0NBdy+CwUySqeU=
+
+Name: res/drawable-hdpi/keypad_up.png
+SHA1-Digest-Manifest: 3zPB7dYTawW0dfPpYju+ZS8T3eM=
+
+Name: res/drawable-hdpi/ic_shortcut_volume_bg.png
+SHA1-Digest-Manifest: KgKO7Mmguh6WA5intQjwtzyre+s=
+
+Name: res/animator/item_grid_zoom_in.xml
+SHA1-Digest-Manifest: Rztr4XFIj9QLnyB1evFFlfsLSIQ=
+
+Name: res/layout/activity_agingmode.xml
+SHA1-Digest-Manifest: H141QE3OlArPTfzHT6EPmvjzjeI=
+
+Name: res/layout/stop_pvr.xml
+SHA1-Digest-Manifest: Gs3ZoMucv+FxIvcBoqoybmtxhBk=
+
+Name: res/drawable-hdpi/ic_shortcut_sleep.png
+SHA1-Digest-Manifest: YSQk8+PA6/1NetBim3lwt2srHv4=
+
+Name: res/drawable-hdpi/triangle_right.png
+SHA1-Digest-Manifest: IBCHGUwEW5zZXWn+oSYAbP4kfHQ=
+
+Name: AndroidManifest.xml
+SHA1-Digest-Manifest: AYTs5XlvceEty5SyovJZ3JsaP+Y=
+
+Name: res/drawable-hdpi/button_power.png
+SHA1-Digest-Manifest: CizkvbRFTkBSAIy0xNzBIAUnpf0=
+
+Name: res/drawable-hdpi/source_av.png
+SHA1-Digest-Manifest: UkWL7ojWZJR2c7bbN6au/6J7hN4=
+
+Name: res/drawable-hdpi/button_caixun_vol_up.png
+SHA1-Digest-Manifest: LEGeTDOEG/0Dznqll2UuwM38rew=
+
+Name: res/drawable-hdpi/dialog_button_disable.9.png
+SHA1-Digest-Manifest: Pn5Dcwkf5MM5KmN3gNO6+3t28nM=
+
+Name: res/layout/layout_fragment_list_menu.xml
+SHA1-Digest-Manifest: lN4MsJo+e8jSWFuNitnkHGmYq0c=
+
+Name: res/drawable-hdpi/button_caixun_ch_down.png
+SHA1-Digest-Manifest: s9Wetm5e5H+OdALgigG7Hz0DYyE=
+
+Name: res/drawable-hdpi/button_caixun_ch_up.png
+SHA1-Digest-Manifest: FP7ePbtI//qoAr7FNM+vslprOLI=
+
+Name: res/layout/caixun_onekey_with_note.xml
+SHA1-Digest-Manifest: 8x5C5D2zIFL5ZMVwruwkdAPPlxk=
+
+Name: res/drawable-hdpi/ic_shortcut_picture_mode.png
+SHA1-Digest-Manifest: t4e57vgdj3Fk3TMuuFUaouhE/OY=
+
+Name: res/drawable-hdpi/button_caixun_vol_down.png
+SHA1-Digest-Manifest: 07qJfDR4ezs8bxyA9VWvTLPRdwM=
+
+Name: res/animator/item_list_menu_zoom_in.xml
+SHA1-Digest-Manifest: WorBGvCzur4Ra28luy5IwRv5N+Y=
+
+Name: res/drawable-hdpi/caixun_keypad_selected.png
+SHA1-Digest-Manifest: lIKYLhQgfM7tEcFHuw/AZoSCsyM=
+
+Name: res/drawable-hdpi/source_atv.png
+SHA1-Digest-Manifest: 5bWEwLIeRJfmGE4zzZnGa7KtDV4=
+
+Name: res/drawable-hdpi/source_ypbpr.png
+SHA1-Digest-Manifest: RRHM+OX8u+PvN9/4Jw2NGIFgrDg=
+
+Name: res/animator/item_list_menu_zoom_out.xml
+SHA1-Digest-Manifest: 1qN/Z3Ji32/lPaRyNsr5C2T60sM=
+
+Name: classes.dex
+SHA1-Digest-Manifest: TUcojGxPwc/MhLnOet54G2GCNQ4=
+
+Name: res/layout/ch_5_keypad.xml
+SHA1-Digest-Manifest: wc8QvvToYhH5NVF3JoEHbvH6E6w=
+
+Name: res/drawable-hdpi/dlg_bg.9.png
+SHA1-Digest-Manifest: LOknschp3h7/OeJxKh3jmb+ekOw=
+
+Name: res/layout/layout_activity_keypad_test.xml
+SHA1-Digest-Manifest: UyK9sgVlHe7Fs+aBjUBobMWvSSE=
+
+Name: res/layout/shortcut_item_view.xml
+SHA1-Digest-Manifest: A6gzsa+AzWLOcpufZ3FeyEAYY7M=
+
+Name: res/drawable-hdpi/source_vga.png
+SHA1-Digest-Manifest: fQjTZnnxiBrIDSvTWweKr2a0duE=
+
+Name: res/drawable-hdpi/keypad_left.png
+SHA1-Digest-Manifest: Q40BOvv2mcHJv+B8HJRQZUc/dZk=
+
+Name: res/drawable-hdpi/source_hdmi.png
+SHA1-Digest-Manifest: apJnwkLCSZ6EviXUqFT95TvjdgY=
+
+Name: res/drawable-hdpi/dialog_button_focus.9.png
+SHA1-Digest-Manifest: D5/omqXr2TO6Qkcc9BwOjpxdwEE=
+
+Name: res/drawable/line_splitter.xml
+SHA1-Digest-Manifest: NvUnx/mITrS63/1e7OMZJjR1i6w=
+
+Name: res/drawable-hdpi/bg_item_focus.9.png
+SHA1-Digest-Manifest: VUI6oiL1zvIkjTdYX5Wj5kXwGag=
+
+Name: res/drawable-hdpi/keypad_not_select.png
+SHA1-Digest-Manifest: N18m92Mvl4TaR7BHetTi/BZZeqw=
+
+Name: res/drawable-hdpi/source_eshare.png
+SHA1-Digest-Manifest: 8xvHugJ2o/ECtJUMyuGvTMGtzP8=
+
+Name: res/drawable-hdpi/ic_shortcut_volume_bar.png
+SHA1-Digest-Manifest: PBhinUVS5rT0MTwh7o4Rtvjjd1c=
+
+Name: res/drawable/static_icon.png
+SHA1-Digest-Manifest: dnJT1d9HwHCcvhvO7RQwMl6e2r0=
+

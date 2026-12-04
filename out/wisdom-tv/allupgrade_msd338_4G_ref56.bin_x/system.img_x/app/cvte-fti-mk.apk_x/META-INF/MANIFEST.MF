@@ -1,0 +1,879 @@
+Manifest-Version: 1.0
+Created-By: 1.6.0_45 (Sun Microsystems Inc.)
+
+Name: assets/html/img_tempo/channeledit.gif
+SHA1-Digest: Rl466cqrcG0avPbt9vHtwqqbdYo=
+
+Name: assets/html/img_tempo_hehong/slide4.jpg
+SHA1-Digest: g4J6SRNoEySqKuZBspapgEKIY8A=
+
+Name: res/color/vpi__dark_theme.xml
+SHA1-Digest: 9ExwXKgwjWBY7+iW1KlcIZ+zpLQ=
+
+Name: assets/html/img_akai/entrance.gif
+SHA1-Digest: PUINRAa2fwdmtByR3+HBm5VN9UI=
+
+Name: res/layout/layout_fti_terms_conditions.xml
+SHA1-Digest: XlK1J3Mp1X2wT62mQ5bBNOuA5So=
+
+Name: res/drawable-1280x720/i2_bg_v2_f.9.png
+SHA1-Digest: eSwMBpRTOD45QlMThHJCF3HsEJ4=
+
+Name: res/drawable-1920x1080/dlg_bg.9.png
+SHA1-Digest: 9QIJIWoaK38S1+EDnGJ/Mosza/A=
+
+Name: assets/html/img_haier/multimode.gif
+SHA1-Digest: WTdz2gIJpxZcaRrR2ru5r0sgnCw=
+
+Name: res/drawable-1280x720/skipwhite.png
+SHA1-Digest: BKkb7dcPXPQ2gnIoYcMrdvU5kfg=
+
+Name: assets/html/img_tempo_hehong/slide1.jpg
+SHA1-Digest: rZCD5cuCmOEcitLo6qa55wtxPdc=
+
+Name: res/anim/activity_open_enter.xml
+SHA1-Digest: 44xXwLiDHqokR0lOUIUPTzTPXok=
+
+Name: res/drawable-1920x1080/icon_apps_big.png
+SHA1-Digest: cjFh1fHOS65MotYux1Hs7FPSLNU=
+
+Name: assets/html/img_tempo/entrance.gif
+SHA1-Digest: PUINRAa2fwdmtByR3+HBm5VN9UI=
+
+Name: res/drawable/item_image_selector_default.xml
+SHA1-Digest: p9Zxb2fpZ4tZD+Ci61ZXd3/C42Y=
+
+Name: assets/html/img/menuitems.jpg
+SHA1-Digest: l4LVKI54g+4IOKdUVAAHhiQac+U=
+
+Name: assets/html/img_tempo/multimode.gif
+SHA1-Digest: /sADYI8vleKXIKAO9huxR+jnWF4=
+
+Name: assets/html/img_thorn/slide1.jpg
+SHA1-Digest: rZCD5cuCmOEcitLo6qa55wtxPdc=
+
+Name: assets/html/index_mxy_ru.html
+SHA1-Digest: 0uRIElRU3BqrbRw0n2ynEqMe4k0=
+
+Name: res/drawable-hdpi/vpi__tab_selected_holo.9.png
+SHA1-Digest: EGcWvzBVZLpn4Mxtlr8jgNaaysg=
+
+Name: res/drawable-1280x720/tvhelperedge.9.png
+SHA1-Digest: 2l4rOtJocBj3zV/PINEetfN1Pz0=
+
+Name: res/drawable-1280x720/wifi_4.png
+SHA1-Digest: bI0LLDHg8iyDiZkWVOWk/4UA30E=
+
+Name: res/layout/layout_fti_tuning_tvdesc.xml
+SHA1-Digest: mlJuizhaPw4GfR/NX0i5saqT0Ss=
+
+Name: assets/html/img/menulist_8P.gif
+SHA1-Digest: thA0TdpZcqs0V+h2LucQO70Eod0=
+
+Name: assets/html/img/menuitems.gif
+SHA1-Digest: rzv7+7G+k5drnl1+l/o9SNwnl9s=
+
+Name: res/layout/layout_fti_netauto.xml
+SHA1-Digest: L55W4Cv29oEQV1NcdfA6JYryuJ4=
+
+Name: res/drawable-1920x1080/i2_bg_v2.9.png
+SHA1-Digest: EpoYD/Oc0E51FS3iUhMib72LF0U=
+
+Name: assets/html/img_mxy_ru/multimode.gif
+SHA1-Digest: /sADYI8vleKXIKAO9huxR+jnWF4=
+
+Name: assets/html/index_altius.html
+SHA1-Digest: 7Pks5wv8tv8x1vznUM2jggGzT5U=
+
+Name: res/drawable-nodpi/item_focus_bg.9.png
+SHA1-Digest: NACU2xuoiQHxUtiFdo6cNeDnu4U=
+
+Name: assets/html/img/multimode.gif
+SHA1-Digest: gYhXcRaGy0gPH6ScXvbNxThmv+Q=
+
+Name: assets/html/img/next_arrow.png
+SHA1-Digest: kbHPjqmsfoIrHstqDNqg9IbGhYA=
+
+Name: assets/html/img_akai/slide5.jpg
+SHA1-Digest: F/ajJzcVkuHPh9rqej8UgheP+P4=
+
+Name: assets/html/js/jquery.i18n.properties-1.0.9.js
+SHA1-Digest: dr7rbeyHO1FpmwdrPn8oL6WdYe8=
+
+Name: res/drawable-xhdpi/vpi__tab_unselected_holo.9.png
+SHA1-Digest: /gfvVpjO7f9rI352ttw9SGtdR7Y=
+
+Name: assets/html/img_tempo/slide1.jpg
+SHA1-Digest: rZCD5cuCmOEcitLo6qa55wtxPdc=
+
+Name: assets/html/img_haier/channeledit.gif
+SHA1-Digest: GxQ1qsF8BnIyGwTXhuGBItcEeRs=
+
+Name: assets/html/img_altius/slide7.jpg
+SHA1-Digest: vHqx8IXIYzieGXrzsezFerW9Wok=
+
+Name: assets/html/img_tempo_hehong/slide5.jpg
+SHA1-Digest: ImNEHammN4kfjHPTYuIXdWtcZS4=
+
+Name: res/drawable-1920x1080/skipwhite.png
+SHA1-Digest: BKkb7dcPXPQ2gnIoYcMrdvU5kfg=
+
+Name: res/drawable-1920x1080/tvhelperedge.9.png
+SHA1-Digest: 2l4rOtJocBj3zV/PINEetfN1Pz0=
+
+Name: res/drawable-1920x1080/ic_inspire_logo.png
+SHA1-Digest: jBHwzmLdFPJeuwHmggnpSNw40CQ=
+
+Name: res/drawable-hdpi/vpi__tab_unselected_pressed_holo.9.png
+SHA1-Digest: TJPqye6pp5Iw3LyfyGWFUjWAkKc=
+
+Name: assets/html/img_thorn/slide5.jpg
+SHA1-Digest: ZuZCY3hkS/BDUUr3VGLs+iUkIgk=
+
+Name: res/drawable-1920x1080/wifi_1.png
+SHA1-Digest: 9Fx+VXJ12ZD65eG7TeQMyikKMNY=
+
+Name: res/drawable-1280x720/wifi_1.png
+SHA1-Digest: 9Fx+VXJ12ZD65eG7TeQMyikKMNY=
+
+Name: res/drawable-1280x720/handbookbg_mls.png
+SHA1-Digest: 4ms10YrbLxBmZaIv8HfQPR5w23U=
+
+Name: res/drawable-1280x720/i2_bg_v2.9.png
+SHA1-Digest: EpoYD/Oc0E51FS3iUhMib72LF0U=
+
+Name: assets/html/index_hitachi.html
+SHA1-Digest: CgKg3pWAoayME+8DU5r3PKah8AI=
+
+Name: res/drawable-1280x720/skipblue.png
+SHA1-Digest: WTaE/Q6gQupAlPiUAS+4wy4jPEA=
+
+Name: assets/html/img_tempo/menulist.gif
+SHA1-Digest: eOa5oCYFj/6ha+tva2wwPzarJ1s=
+
+Name: assets/html/img/tvinfo.gif
+SHA1-Digest: zz06Gfqd/QZOZsVFT0dLTROHciw=
+
+Name: res/drawable-1920x1080/connect.png
+SHA1-Digest: 2JLqaX+YSAnwbCzW2JYN6QNY1Oc=
+
+Name: assets/html/img_hitachi/slide3.jpg
+SHA1-Digest: tnwubTRpUX5AU7j8RgRhhoMw+n8=
+
+Name: res/drawable-1920x1080/handbookbg.png
+SHA1-Digest: 4ZldKILXSVjzj1qKpF2OuotzUmw=
+
+Name: res/drawable-1920x1080/tvhelper1.png
+SHA1-Digest: aesDFsBnoXywHYak1UzvUiQyJM0=
+
+Name: res/drawable-1280x720/tvhelper1.png
+SHA1-Digest: aesDFsBnoXywHYak1UzvUiQyJM0=
+
+Name: res/layout/layout_fti_center.xml
+SHA1-Digest: Kb7zka+lmr7QNo/idBpiEW6sbu8=
+
+Name: res/drawable-1280x720/wired_d.png
+SHA1-Digest: R7RkiVbsx4w5NjpZMFtsvBqdt+E=
+
+Name: assets/html/img_tempo/slide2.jpg
+SHA1-Digest: e7vpK8xH6hayVTDPC9RKx17cXnk=
+
+Name: res/drawable-1920x1080/tvhelper3.png
+SHA1-Digest: TvMrt5rn7uEall1FRbu7F0Iw9sY=
+
+Name: assets/html/img_tempo_hehong/slide7.jpg
+SHA1-Digest: N1lgXNPL8VckVlwfJ8jZ5yDFBJw=
+
+Name: res/drawable-1280x720/lockbright.png
+SHA1-Digest: ciqOODcavhk4S2/NikvKiyFjEOo=
+
+Name: res/layout/layout_loading_progressbar.xml
+SHA1-Digest: Q0BxFwJryddkyjgt0X0u5mPUtjA=
+
+Name: res/drawable-1920x1080/networkauto.png
+SHA1-Digest: Jq/f4nnyXqdV0/e75HIYye14n7c=
+
+Name: res/drawable/i2_selector_bg_button.xml
+SHA1-Digest: UevKkPvknNIph6QVqvE5aGvYMoY=
+
+Name: assets/html/img_akai/slide2.jpg
+SHA1-Digest: FqBC7KIqIisOQD4cMkiqzYzdqlc=
+
+Name: res/drawable-1280x720/fashion_corner.png
+SHA1-Digest: CtgzsVjaTpmckZLHNAzmsF8eeEw=
+
+Name: res/layout/layout_fti_scansetting_638.xml
+SHA1-Digest: zDlcJyH2iCHg0GjXJS+zBBWxOuw=
+
+Name: assets/html/img_akai/slide7.jpg
+SHA1-Digest: JJuVhCmSqEpnbIXNIkJUOjQaEK4=
+
+Name: res/drawable-1920x1080/life_corner.png
+SHA1-Digest: ThwshAjGWbDmZ0sx8Rv8u3jeucI=
+
+Name: res/layout/dialog_layout_waiting.xml
+SHA1-Digest: AdnEamPEzpBJGaY0D0dyPHw7of4=
+
+Name: res/drawable-nodpi/dialog_btn_selector.xml
+SHA1-Digest: lbyKwzllwVQKYnDPL6xEx7DPMQY=
+
+Name: assets/html/img_akai/slide3.jpg
+SHA1-Digest: jRP9bl9qAvb+2L5pvssOgtnrggQ=
+
+Name: assets/html/img_akai/slide6.jpg
+SHA1-Digest: YlwguqEp977Dpobfjc/u35SZyGE=
+
+Name: assets/html/img_hitachi/slide2.jpg
+SHA1-Digest: FqBC7KIqIisOQD4cMkiqzYzdqlc=
+
+Name: assets/html/img_thorn/slide6.jpg
+SHA1-Digest: f+Ru29pjUIl27D4HkLvAIMBWE3o=
+
+Name: assets/html/img_hitachi/slide6.jpg
+SHA1-Digest: iXI3UEWV1UHey5vapBrQRDar8xE=
+
+Name: assets/tempo.html
+SHA1-Digest: HfcXILg+1JVNvnn7PbLHLIoy8qo=
+
+Name: res/drawable-1920x1080/entertainment_corner.png
+SHA1-Digest: 5pSefKraGNrnq5b47tT2Lhdaxhw=
+
+Name: res/anim/slide_down_in.xml
+SHA1-Digest: wnJ2Lp7pg9TFyPxUdibIQykpYsQ=
+
+Name: res/drawable-1920x1080/netsuccess.png
+SHA1-Digest: BwUDpwhdnGH9FqjTZooUZJ/uILs=
+
+Name: assets/html/img_tempo_hehong/entrance.gif
+SHA1-Digest: PUINRAa2fwdmtByR3+HBm5VN9UI=
+
+Name: res/drawable-1280x720/netsuccess.png
+SHA1-Digest: BwUDpwhdnGH9FqjTZooUZJ/uILs=
+
+Name: res/layout/layout_fti_welcome.xml
+SHA1-Digest: CHvHia23jAWPMaU+PIR9/oNkgDo=
+
+Name: assets/html/img/frontcover.jpg
+SHA1-Digest: 1EcX6WtdNA7qsNTLinxj3wBUQEA=
+
+Name: res/drawable-1280x720/variety_corner.png
+SHA1-Digest: KTSy2rQbMdnCN05NS/j2RTbiTPM=
+
+Name: res/anim/slide_up_in.xml
+SHA1-Digest: Kv+Jcom8JZlxDxL1yNjLhaZFtTU=
+
+Name: res/drawable-xhdpi/vpi__tab_selected_pressed_holo.9.png
+SHA1-Digest: OLaMsKJKZf1gU3w0fFirc0TUvPI=
+
+Name: res/drawable-hdpi/vpi__tab_unselected_focused_holo.9.png
+SHA1-Digest: nWJc9kk4n+f01tPdBo4qlYKFDpw=
+
+Name: assets/html/img_thorn/menulist.gif
+SHA1-Digest: eOa5oCYFj/6ha+tva2wwPzarJ1s=
+
+Name: assets/html/img_thorn/slide3.jpg
+SHA1-Digest: Rcw+GQUWa2THhYP3kSPxZQ2IHVE=
+
+Name: assets/html/img_tempo/slide7.jpg
+SHA1-Digest: dN5kyY4GhKY5bAcbsF2o6ENK728=
+
+Name: assets/html/index.html
+SHA1-Digest: keqO/wYcRRFaUDIShHf8Ccz9tGg=
+
+Name: res/drawable-1920x1080/sports_corner.png
+SHA1-Digest: IN/FmWKIJj3Nc/O5SCp+8taqjUE=
+
+Name: res/drawable-1280x720/icon_left.png
+SHA1-Digest: qGxAERp9F4eqB9XJfAFERSH5GXc=
+
+Name: res/drawable-1920x1080/welcome.png
+SHA1-Digest: vTzyhFcDfbB37HqLhwjucjvLzO8=
+
+Name: res/drawable-1280x720/icon_appstore.png
+SHA1-Digest: 80W3aQVlaN50WVgSuL1/nulvTh8=
+
+Name: assets/html/img/channelsearch.png
+SHA1-Digest: kaaaR4uYS9BbSYNoE14TOpYKQgA=
+
+Name: assets/html/img/isselect.png
+SHA1-Digest: EHISJ8z1p56QrWWjwk0fdLk89Dc=
+
+Name: assets/html/img_hitachi/slide7.jpg
+SHA1-Digest: xSEdqA6H/6bLeuQV3bD58BhWx6w=
+
+Name: assets/html/img_akai/channeledit.gif
+SHA1-Digest: Rl466cqrcG0avPbt9vHtwqqbdYo=
+
+Name: res/drawable-1920x1080/wifi_4.png
+SHA1-Digest: bI0LLDHg8iyDiZkWVOWk/4UA30E=
+
+Name: assets/html/img_hitachi/slide5.jpg
+SHA1-Digest: lIKm2ulSIB+39KvyTIb8if6nQ80=
+
+Name: res/drawable-nodpi/dialog_bg.xml
+SHA1-Digest: 8/5N2brSd2N2n3JkQZk2gxXX4/U=
+
+Name: res/drawable-1280x720/unlock.png
+SHA1-Digest: C6eDPxxX9GwgGB1ojiDEww2lIJo=
+
+Name: res/layout/layout_tab_light_indicator_view.xml
+SHA1-Digest: hcKYb+1o14d/cWSVGuUqadmhpc8=
+
+Name: res/layout/layout_list_item_img_texts_switch.xml
+SHA1-Digest: 2VqOiwogbTgEAxna7vbs+smNxgU=
+
+Name: res/drawable-1280x720/handbookbg.png
+SHA1-Digest: 4ZldKILXSVjzj1qKpF2OuotzUmw=
+
+Name: res/drawable-1920x1080/lockbright.png
+SHA1-Digest: n61yjhQGfEecXw5NJcsm9hSkt3w=
+
+Name: res/drawable-1280x720/watchtv.png
+SHA1-Digest: qgzb9/SCho2LC7anps0AF2BLGGg=
+
+Name: assets/html/js/loadlang.js
+SHA1-Digest: AK46wHL+WT1kxKooPUxABMlatmI=
+
+Name: assets/html/img_thorn/multimode.gif
+SHA1-Digest: /sADYI8vleKXIKAO9huxR+jnWF4=
+
+Name: res/layout/layout_list_item_img_texts_spinner.xml
+SHA1-Digest: 84DxavgYiXZgj5RGTDwc7zGb1fQ=
+
+Name: res/drawable/bg_gradient.xml
+SHA1-Digest: C4XWdpKv+gzm6YHEqnzZPTavn+I=
+
+Name: res/drawable-hdpi/vpi__tab_selected_pressed_holo.9.png
+SHA1-Digest: 22fLKEhsfFYJxZ+lu7ceCOzFHHo=
+
+Name: res/drawable/ic_circle_progress.xml
+SHA1-Digest: /xrIm5Ly0PnAnldqYduWKJvN1P0=
+
+Name: assets/html/img_altius/entrance.gif
+SHA1-Digest: PUINRAa2fwdmtByR3+HBm5VN9UI=
+
+Name: assets/html/img/multimode.jpg
+SHA1-Digest: MNv87pWvDWpBXeE0Bjsh6elmdSw=
+
+Name: assets/html/img_haier/entrance.gif
+SHA1-Digest: IjHKzfr1OeTAXgstYO4LunXayVk=
+
+Name: assets/html/img_mxy_ru/channeledit.gif
+SHA1-Digest: Rl466cqrcG0avPbt9vHtwqqbdYo=
+
+Name: assets/html/img_hitachi/multimode.gif
+SHA1-Digest: /sADYI8vleKXIKAO9huxR+jnWF4=
+
+Name: assets/html/js/jquery-1.8.2.min.js
+SHA1-Digest: 0J06me0l0PH75oVt6eFP/TNVclY=
+
+Name: res/drawable-1280x720/life_corner.png
+SHA1-Digest: ThwshAjGWbDmZ0sx8Rv8u3jeucI=
+
+Name: assets/html/img_hitachi/slide1.jpg
+SHA1-Digest: lv2xq9SLbYJXeXeKzjg9DfCByxc=
+
+Name: assets/html/img_thorn/slide2.jpg
+SHA1-Digest: tA0wWt9UlMyxw5V4efrdMhIPjkA=
+
+Name: res/drawable-1280x720/spinner_loading.png
+SHA1-Digest: dpajLdvsB+R113sqmJNWg3kGS9Y=
+
+Name: res/drawable-1920x1080/i2_bg_v2_f.9.png
+SHA1-Digest: eSwMBpRTOD45QlMThHJCF3HsEJ4=
+
+Name: res/drawable-xhdpi/vpi__tab_selected_holo.9.png
+SHA1-Digest: 8I6CrxyEqEIidVSRbOTA56OrDPM=
+
+Name: assets/html/css/simplepictureslider.css
+SHA1-Digest: g7qeKWU/QzDnvqKhY5jTeuryPhQ=
+
+Name: res/drawable-1920x1080/wired.png
+SHA1-Digest: 8LWpLzfxUjeQIkrcLci7hgAyMs4=
+
+Name: res/drawable-1920x1080/wifi_2.png
+SHA1-Digest: mleMxLElvGerxv+YG1VZ9n2gafE=
+
+Name: assets/html/img_mxy_ru/slide.jpg
+SHA1-Digest: U4tT/MDYR7gTKEqWgZbV/GUUZcc=
+
+Name: res/drawable-1920x1080/wired_d.png
+SHA1-Digest: U0/oroeciGp9Puty5sUMMKbHGX0=
+
+Name: res/layout/layout_fti_readyuse.xml
+SHA1-Digest: YUNP1sqZIhRcNxRrURxti809i6k=
+
+Name: res/drawable-1280x720/sports_corner.png
+SHA1-Digest: IN/FmWKIJj3Nc/O5SCp+8taqjUE=
+
+Name: res/drawable-1280x720/wifi_3.png
+SHA1-Digest: 7PPS/UswOoN5mV8VHYGeB+C6+2s=
+
+Name: res/drawable-hdpi/vpi__tab_unselected_holo.9.png
+SHA1-Digest: 3oL+KsNtl9Id7Lyuy0VUakRW0j0=
+
+Name: assets/html/img/tvinfo.jpg
+SHA1-Digest: +pKYx+60kRGeyByGKWnxfHCT8qI=
+
+Name: assets/html/i18n/strings.properties
+SHA1-Digest: 1qALocvaq/r9pfidz8OB/GJYNb4=
+
+Name: assets/html/img/entrance.jpg
+SHA1-Digest: fnVim09Mxnp0jr71UhDNXo/SkAY=
+
+Name: res/drawable-1280x720/welcome.png
+SHA1-Digest: vTzyhFcDfbB37HqLhwjucjvLzO8=
+
+Name: assets/html/img/channeledit.jpg
+SHA1-Digest: ++bgiByVKtcd/BVVbON2wA+4ppo=
+
+Name: res/drawable-nodpi/dialog_button_focus.9.png
+SHA1-Digest: SB0XFcfOVSBNBCCyHyIVAc0usVg=
+
+Name: res/layout/layout_fti_tvhelper.xml
+SHA1-Digest: IeZj1dqowiCdSAPv9cMYDcLWAOg=
+
+Name: res/layout/layout_list_item_texts_img.xml
+SHA1-Digest: QZtPDbKK+YitIZkMISY4vX0+Ouc=
+
+Name: res/drawable-1920x1080/icon_apps_big_f.png
+SHA1-Digest: 8FvSBaRm0qarZLVUfRd3XdYwoP8=
+
+Name: res/drawable-1920x1080/skipblue.png
+SHA1-Digest: WTaE/Q6gQupAlPiUAS+4wy4jPEA=
+
+Name: res/drawable/i2_selector_bg_number.xml
+SHA1-Digest: DqlPiRANe3Ksv910B2Tjp7uwQKI=
+
+Name: res/layout/dialog_password_new.xml
+SHA1-Digest: Co5Kaa+k2GsyPra9vdA/wNMtVdI=
+
+Name: assets/html/img_thorn/channeledit.gif
+SHA1-Digest: Rl466cqrcG0avPbt9vHtwqqbdYo=
+
+Name: res/drawable-1280x720/icon_apps_big_f.png
+SHA1-Digest: bhmCMoOrrhX6kcze8KbynQPzWCY=
+
+Name: assets/html/img_altius/slide1.jpg
+SHA1-Digest: BFO7pJZUhUgvGzUyNqf5fV1Dnt0=
+
+Name: res/drawable-nodpi/dialog_button_normal.9.png
+SHA1-Digest: paLW2yczup7fF/stUhpv9BrQwM0=
+
+Name: res/drawable-1920x1080/empty_icon.png
+SHA1-Digest: x+/KXlKY/dhQ9RFaJYDZXA0y8ms=
+
+Name: res/layout/layout_metrolist_widget.xml
+SHA1-Digest: 5Bh1/MwpaxrJTkXYo0HDNW+EVHk=
+
+Name: res/layout/layout_fti_netsuccess.xml
+SHA1-Digest: CcSOxTjtk5DM9ZAG8W3p3kPvfsg=
+
+Name: res/drawable-1920x1080/watchtv.png
+SHA1-Digest: qgzb9/SCho2LC7anps0AF2BLGGg=
+
+Name: res/drawable/selector_line_indicator.xml
+SHA1-Digest: Bp+vyMZrTTy1rlG2QYlfZgkkpSY=
+
+Name: res/layout/layout_fti_wifiempty.xml
+SHA1-Digest: C9FARhObJC0hP1nJ/wN3hhkEgL0=
+
+Name: res/drawable-1280x720/bright_edge.9.png
+SHA1-Digest: dkq/FV9ICHs6rTeFYV1zhNvR3FU=
+
+Name: res/drawable-1280x720/load_failure.png
+SHA1-Digest: e56bA6LqrV27SaP+9l47pAbxtDw=
+
+Name: assets/html/img_tempo_hehong/slide6.jpg
+SHA1-Digest: f+Ru29pjUIl27D4HkLvAIMBWE3o=
+
+Name: assets/html/img_akai/slide1.jpg
+SHA1-Digest: emkHT18JC66PQWsbmMZ6ipS5ILE=
+
+Name: res/drawable-nodpi/dialog_button_disable.9.png
+SHA1-Digest: 7Hv0TuuJmZzaRen9nWFJFoHNfDA=
+
+Name: assets/html/img_tempo/slide4.jpg
+SHA1-Digest: g4J6SRNoEySqKuZBspapgEKIY8A=
+
+Name: res/drawable-nodpi/whiteedge.9.png
+SHA1-Digest: 0X3UEZ5LtThCWbxFg84akPzX0Q4=
+
+Name: assets/html/img_tempo_hehong/multimode.gif
+SHA1-Digest: /sADYI8vleKXIKAO9huxR+jnWF4=
+
+Name: res/layout/custome_dialog.xml
+SHA1-Digest: TTbX2FBitudWXDquusDZSyCqJwg=
+
+Name: res/drawable-1920x1080/tvhelper2.png
+SHA1-Digest: d7Ge7tvDYTgA3FLdpqDNHBANIGI=
+
+Name: assets/html/img/menulist.gif
+SHA1-Digest: 4+PVcFF6gkfDXZuaSiezsPBP7/k=
+
+Name: res/drawable-1280x720/entertainment_corner.png
+SHA1-Digest: 5pSefKraGNrnq5b47tT2Lhdaxhw=
+
+Name: res/drawable-1920x1080/wifi_0.png
+SHA1-Digest: Qjxy/e4SfdYoXWO0c7i36cLAn84=
+
+Name: assets/html/img_tempo/slide6.jpg
+SHA1-Digest: f+Ru29pjUIl27D4HkLvAIMBWE3o=
+
+Name: assets/html/img/menuitems_Hh.gif
+SHA1-Digest: rzv7+7G+k5drnl1+l/o9SNwnl9s=
+
+Name: res/color/vpi__light_theme.xml
+SHA1-Digest: TsP/t//UhIGMEa+XXtAyRWynrPM=
+
+Name: assets/html/img_tcl/menulist.gif
+SHA1-Digest: Zb2Rx/YQkX7RSKDxKQZelp/7fsk=
+
+Name: assets/html/index_akai.html
+SHA1-Digest: 5r4E/x2/i5Af42Pc93gcklMy8gA=
+
+Name: res/drawable-nodpi/focus_border.9.png
+SHA1-Digest: eoHYvXNIcRTHPxUkjG+mIBGcTTU=
+
+Name: res/drawable-1280x720/netchoosepic.png
+SHA1-Digest: dfnckjWrqANTj8R5AlqD1bdyrQA=
+
+Name: assets/html/img_tempo_hehong/slide3.jpg
+SHA1-Digest: UU16qBSKD7RxvNbORfHDSiuQx7s=
+
+Name: resources.arsc
+SHA1-Digest: u7j7vKmih8O6XiLOY8bTJKEWcsw=
+
+Name: assets/html/img_haier/menulist.gif
+SHA1-Digest: 1Ib4SX+22r/wo/YkWE1bqt/wlkQ=
+
+Name: res/drawable-1920x1080/unlock.png
+SHA1-Digest: T+5ZLahUitIhlK31DOJLwdGgKQc=
+
+Name: res/drawable-1920x1080/fashion_corner.png
+SHA1-Digest: CtgzsVjaTpmckZLHNAzmsF8eeEw=
+
+Name: assets/html/img/unselect.png
+SHA1-Digest: Jz8d3wrKYC101knlAr68yhPFG0U=
+
+Name: AndroidManifest.xml
+SHA1-Digest: jQNqU1xJNgs1JpcqBu6t0JAOTMY=
+
+Name: assets/html/img_tempo/slide3.jpg
+SHA1-Digest: Rcw+GQUWa2THhYP3kSPxZQ2IHVE=
+
+Name: assets/html/img_altius/multimode.gif
+SHA1-Digest: /sADYI8vleKXIKAO9huxR+jnWF4=
+
+Name: res/drawable-1920x1080/netchoosepic.png
+SHA1-Digest: dfnckjWrqANTj8R5AlqD1bdyrQA=
+
+Name: res/drawable-1280x720/empty.png
+SHA1-Digest: abGLwcZI1vOB32sM/86K8WEFnI8=
+
+Name: res/drawable-hdpi/vpi__tab_selected_focused_holo.9.png
+SHA1-Digest: YyCZ0NHjYUP2jEOwswAoE6MoWsc=
+
+Name: assets/html/index_tcl.html
+SHA1-Digest: xgNPiNGLi9hZAZ2deTEPo7L55UI=
+
+Name: res/anim/slide_right_in.xml
+SHA1-Digest: z/XrQlv0ydmBHCDwbdNPL47Hqpc=
+
+Name: res/anim/slide_up_out.xml
+SHA1-Digest: o18jtgMeh/FPjFGodpOrwqMmbIg=
+
+Name: res/drawable-1280x720/icon_right.png
+SHA1-Digest: BKkb7dcPXPQ2gnIoYcMrdvU5kfg=
+
+Name: assets/html/img/channelsearch.jpg
+SHA1-Digest: c9bmhCDhM8jZqsNFuETrUhDJ3W4=
+
+Name: res/drawable-1280x720/ic_inspire_logo.png
+SHA1-Digest: jBHwzmLdFPJeuwHmggnpSNw40CQ=
+
+Name: res/drawable/level_net_status.xml
+SHA1-Digest: SWeG57MQ47Ii0FwdoElUtNGi/HU=
+
+Name: res/drawable/vertical_divide_line.xml
+SHA1-Digest: ninC+mNNaWdXFYDTd1672d4o1eI=
+
+Name: classes.dex
+SHA1-Digest: QjxVCT5aQyqv4eC/BGx+xu0Jrxg=
+
+Name: res/drawable/solid_line_white.xml
+SHA1-Digest: DeMwxbztqlas1oaxpkhWxwKVrIU=
+
+Name: assets/html/img_hitachi/channeledit.gif
+SHA1-Digest: Rl466cqrcG0avPbt9vHtwqqbdYo=
+
+Name: res/drawable-1280x720/tunesetting.png
+SHA1-Digest: 34bX394AWSWWM3jza8cCq0Qw3kQ=
+
+Name: assets/html/img_thorn/slide4.jpg
+SHA1-Digest: g4J6SRNoEySqKuZBspapgEKIY8A=
+
+Name: assets/html/img_akai/multimode.gif
+SHA1-Digest: /sADYI8vleKXIKAO9huxR+jnWF4=
+
+Name: res/layout/dialog_password.xml
+SHA1-Digest: d6WNFU5S+5GmDgbw0nCpo+1M8Ak=
+
+Name: assets/html/img/volume.gif
+SHA1-Digest: oELDz6GHBVbttYANDmAEUWdc1pg=
+
+Name: res/drawable-1280x720/tvhelper3.png
+SHA1-Digest: TvMrt5rn7uEall1FRbu7F0Iw9sY=
+
+Name: assets/html/img_akai/slide4.jpg
+SHA1-Digest: 5fUAtl+F6uDzYbth4evc1fVR6Aw=
+
+Name: res/anim/slide_left_in.xml
+SHA1-Digest: lyYBrBZOC6q2SjwThL1SHbM07Cs=
+
+Name: res/drawable/i2_selector_bg_bright.xml
+SHA1-Digest: kkiUeC8Ndhixa5tvdyFXuVLqBxw=
+
+Name: assets/html/img/pre_arrow.png
+SHA1-Digest: skcsmqsK2PmUWeQ1qYZwMgRStTU=
+
+Name: res/drawable-1920x1080/scanning.png
+SHA1-Digest: 9D1ykcvNfnxbNhRf/A/jWxLC+Nc=
+
+Name: res/drawable-1920x1080/variety_corner.png
+SHA1-Digest: KTSy2rQbMdnCN05NS/j2RTbiTPM=
+
+Name: res/layout/layout_fti_langsetting.xml
+SHA1-Digest: 47kDLGn9hNLIrwHDiOBT1PAlCN4=
+
+Name: assets/html/img_hitachi/menulist.gif
+SHA1-Digest: eOa5oCYFj/6ha+tva2wwPzarJ1s=
+
+Name: assets/html/img/volume.jpg
+SHA1-Digest: yFEXt1/8LuoaR+m8k3ki1XjWLn0=
+
+Name: assets/html/img_thorn/entrance.gif
+SHA1-Digest: PUINRAa2fwdmtByR3+HBm5VN9UI=
+
+Name: res/drawable-1280x720/empty_icon.png
+SHA1-Digest: x+/KXlKY/dhQ9RFaJYDZXA0y8ms=
+
+Name: assets/html/img_hitachi/entrance.gif
+SHA1-Digest: PUINRAa2fwdmtByR3+HBm5VN9UI=
+
+Name: assets/html/img_thorn/slide7.jpg
+SHA1-Digest: 0RkVDC/gi1W0SVaifKavT+LL8aY=
+
+Name: res/drawable-1920x1080/tunesetting.png
+SHA1-Digest: 34bX394AWSWWM3jza8cCq0Qw3kQ=
+
+Name: assets/html/img_tempo/slide5.jpg
+SHA1-Digest: ZuZCY3hkS/BDUUr3VGLs+iUkIgk=
+
+Name: assets/html/img_mxy_ru/menulist.gif
+SHA1-Digest: eOa5oCYFj/6ha+tva2wwPzarJ1s=
+
+Name: assets/html/img_altius/channeledit.gif
+SHA1-Digest: Rl466cqrcG0avPbt9vHtwqqbdYo=
+
+Name: res/layout/layout_list_item_text_switch.xml
+SHA1-Digest: xeI07YC6Iw7NWO5HDdn9KFgYf9A=
+
+Name: assets/html/img_altius/menulist.gif
+SHA1-Digest: eOa5oCYFj/6ha+tva2wwPzarJ1s=
+
+Name: res/drawable-1920x1080/icon_appstore.png
+SHA1-Digest: y8PQUUXkzYF0JKA+YZM8gVqEY/E=
+
+Name: assets/html/img_tempo_hehong/channeledit.gif
+SHA1-Digest: Rl466cqrcG0avPbt9vHtwqqbdYo=
+
+Name: assets/html/index_haier.html
+SHA1-Digest: hURw5waOpESDZ0I/S9TL4aQLb5E=
+
+Name: res/layout/layout_fti_netwifi.xml
+SHA1-Digest: 5m/xj446BuJjyKQ8toB5M4RlZQE=
+
+Name: res/drawable/shape_rectangle_transparent.xml
+SHA1-Digest: IY7fa7dFyzOqZWNXcn0M27VUM0s=
+
+Name: res/anim/slide_left_out.xml
+SHA1-Digest: m1WTEqi8f+O2ZeSE5lZRVygcSWU=
+
+Name: res/drawable-1280x720/ic_launcher.png
+SHA1-Digest: iVT8Ejhly/+XEFQfAnzv6KkvEpU=
+
+Name: res/drawable-1280x720/wifi_2.png
+SHA1-Digest: mleMxLElvGerxv+YG1VZ9n2gafE=
+
+Name: res/layout/layout_list_item_text.xml
+SHA1-Digest: BeNxT22TQ6rO0w8mogCveSnK+s4=
+
+Name: res/layout/layout_fti_tuning_tvdesc_mls.xml
+SHA1-Digest: AQA5v5+DbhbWXDsMWWaLc8LCfz4=
+
+Name: res/drawable-nodpi/blueedge.9.png
+SHA1-Digest: IhwDufNvJHf3qgaEsiLGyFZvZeM=
+
+Name: assets/html/img_mxy_ru/entrance.gif
+SHA1-Digest: PUINRAa2fwdmtByR3+HBm5VN9UI=
+
+Name: res/layout/layout_list_item_img_texts_text.xml
+SHA1-Digest: 9FY3WZ+cSh7gNekpD3vI3cO/VIM=
+
+Name: assets/html/js/jquery.json-2.3.min.js
+SHA1-Digest: KkYVuTxl3VD5IRfFcBIQNaAyf+4=
+
+Name: res/drawable-1920x1080/ic_launcher.png
+SHA1-Digest: iVT8Ejhly/+XEFQfAnzv6KkvEpU=
+
+Name: res/drawable-1280x720/wifi_0.png
+SHA1-Digest: Qjxy/e4SfdYoXWO0c7i36cLAn84=
+
+Name: assets/html/img/channeledit.gif
+SHA1-Digest: H2VWJAw6w06HlNHT+Zc9BePOBTg=
+
+Name: res/drawable-1280x720/dlg_bg.9.png
+SHA1-Digest: 9QIJIWoaK38S1+EDnGJ/Mosza/A=
+
+Name: res/anim/view_in.xml
+SHA1-Digest: LODLYAaTq8nP9wKtrtqneRHMpIU=
+
+Name: res/drawable-1280x720/connect.png
+SHA1-Digest: TjxQibout+p1lhTwjsHnVMgFz4M=
+
+Name: res/layout/layout_list_item_text_text.xml
+SHA1-Digest: Ns97TH/aKhMXXFKEXTCFUwDArnY=
+
+Name: res/drawable-xhdpi/vpi__tab_unselected_focused_holo.9.png
+SHA1-Digest: NmRDFePyPs5iQYP0m4GdvViXRv8=
+
+Name: assets/html/index_thorn.html
+SHA1-Digest: xt7nN1YC52ZSs3ADk7kuAL5dyWQ=
+
+Name: res/drawable-1280x720/tvhelper2.png
+SHA1-Digest: d7Ge7tvDYTgA3FLdpqDNHBANIGI=
+
+Name: assets/html/img/menulist.jpg
+SHA1-Digest: 6/UbIqI0xqLaDFSYwgjm6AsmvXQ=
+
+Name: res/drawable-xhdpi/vpi__tab_unselected_pressed_holo.9.png
+SHA1-Digest: YqrTPkw0EJvd8lkN0Y76St2GtT0=
+
+Name: assets/html/img_hitachi/slide4.jpg
+SHA1-Digest: MhIYBrGN6tTT7dhmCMH3WkG8uGU=
+
+Name: assets/html/img_altius/slide3.jpg
+SHA1-Digest: YpRhUCVTER8M3AX1WNJPbvgX56E=
+
+Name: res/layout/layout_fti_netchoose.xml
+SHA1-Digest: Lpc/EYJJJTFGTNVqWYgEaWlfxS4=
+
+Name: assets/html/index_tempo_hehong.html
+SHA1-Digest: wrW62G2FUxsER+CaP7+J/txunBg=
+
+Name: res/layout/layout_fti_readyuse_hifi.xml
+SHA1-Digest: yseO79z9yC1xjsVv0Vi6yZhdbhU=
+
+Name: res/anim/slide_down_out.xml
+SHA1-Digest: INIUXTer9unSHvgIrzGmklELP8I=
+
+Name: assets/html/index_tempo.html
+SHA1-Digest: e6uC+imkbUz0+Ag2e3D+e60TsHs=
+
+Name: res/layout/layout_list_item_img_text_text_img.xml
+SHA1-Digest: /i3h7gpHh88B7icdRO/EW/3ekWk=
+
+Name: res/layout/layout_fti_toast.xml
+SHA1-Digest: 2bfnWGw+RbgOrJALH06yqqflPxk=
+
+Name: res/drawable/solid_line_blue.xml
+SHA1-Digest: RHBxJfiObFYZ6TRdR8XUwxh28wA=
+
+Name: res/drawable-xhdpi/vpi__tab_selected_focused_holo.9.png
+SHA1-Digest: AmjEYxvpuVtaYTL71e9rnvkbedE=
+
+Name: res/drawable-1280x720/wired.png
+SHA1-Digest: B5SsA2VQW8Ebh1KoNjiQ8ITqMXg=
+
+Name: res/drawable-1920x1080/children_corner.png
+SHA1-Digest: sHoQK16v1/iX6xXL9rxUU76yiBo=
+
+Name: assets/html/img_tempo_hehong/menulist.gif
+SHA1-Digest: eOa5oCYFj/6ha+tva2wwPzarJ1s=
+
+Name: res/layout/layout_fti_autotuning.xml
+SHA1-Digest: iMI6NuSUcHeWep34TuIRLgYWmN4=
+
+Name: res/anim/slide_right_out.xml
+SHA1-Digest: Xf7LHGv6dRbVowCUce2rU7Tob4I=
+
+Name: res/anim/pic_rotate_forever.xml
+SHA1-Digest: 4RZ37W8JrugNPORjlZbVHT1sGi8=
+
+Name: assets/html/img_akai/menulist.gif
+SHA1-Digest: eOa5oCYFj/6ha+tva2wwPzarJ1s=
+
+Name: assets/html/img_altius/slide5.jpg
+SHA1-Digest: mRSdLdw1AtBHDWRIszvBpLCoWH0=
+
+Name: res/drawable-1280x720/scanning.png
+SHA1-Digest: 9D1ykcvNfnxbNhRf/A/jWxLC+Nc=
+
+Name: assets/html/img_altius/slide2.jpg
+SHA1-Digest: CKHd3Pbuir2njTntkuHTzsI55NU=
+
+Name: res/drawable-1920x1080/wifi_3.png
+SHA1-Digest: 7PPS/UswOoN5mV8VHYGeB+C6+2s=
+
+Name: assets/html/img_tempo_hehong/slide2.jpg
+SHA1-Digest: e7vpK8xH6hayVTDPC9RKx17cXnk=
+
+Name: res/drawable-1280x720/children_corner.png
+SHA1-Digest: sHoQK16v1/iX6xXL9rxUU76yiBo=
+
+Name: res/drawable-1920x1080/empty.png
+SHA1-Digest: abGLwcZI1vOB32sM/86K8WEFnI8=
+
+Name: res/drawable-1920x1080/handbookbg_mls.png
+SHA1-Digest: 4ms10YrbLxBmZaIv8HfQPR5w23U=
+
+Name: assets/html/img_altius/slide4.jpg
+SHA1-Digest: twL6IsN/RgfV7drE8pHOYu4xph0=
+
+Name: res/layout/layout_fti_scansetting.xml
+SHA1-Digest: nvOxLEJAeWBi30x4OURy92kH7ck=
+
+Name: assets/html/img/entrance.gif
+SHA1-Digest: lhthz8uJ4FIP6cRkIfYSnxciwi0=
+
+Name: res/drawable/vpi__tab_indicator.xml
+SHA1-Digest: jsQoaBoRc781gWDOqU4Fi3uVoH0=
+
+Name: assets/html/img_haier/channelsearch.png
+SHA1-Digest: SkbtD+XZ1GbVPS9FpLQxPzpkIAg=
+
+Name: assets/html/js/simplepictureslider.js
+SHA1-Digest: 4zBaGkbJcvwgFOrt1DyiayUbeo0=
+
+Name: res/drawable/line_splitter.xml
+SHA1-Digest: iiI1bibD5aKoY+yD8NTD3qZVgyU=
+
+Name: res/layout/layout_menu_card.xml
+SHA1-Digest: /EYGMaji5xO4eLgqAZLC6vAZyHY=
+
+Name: assets/fti_config.json
+SHA1-Digest: ngzsx83leSik+1NPaVzZNK1L0WY=
+
+Name: res/drawable-1920x1080/spinner_loading.png
+SHA1-Digest: dpajLdvsB+R113sqmJNWg3kGS9Y=
+
+Name: assets/html/img_altius/slide6.jpg
+SHA1-Digest: 5pa+dkgF9QKbrdaFXMSUp8fSjBU=
+
+Name: res/drawable-1280x720/networkauto.png
+SHA1-Digest: Jq/f4nnyXqdV0/e75HIYye14n7c=
+
+Name: res/drawable-1920x1080/load_failure.png
+SHA1-Digest: mBJ4VHaqdjCJix1fV8tdWEIKqzU=
+

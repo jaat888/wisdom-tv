@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Options>
+    <Item id="SpinnerSystemSleepTimer">
+        <Option id="OPTION_OFF">0</Option>
+        <Option id="OPTION_15MIN">15</Option>
+        <Option id="OPTION_30MIN">30</Option>
+        <Option id="OPTION_45MIN">45</Option>
+        <Option id="OPTION_60MIN">60</Option>
+        <Option id="OPTION_90MIN">90</Option>
+        <Option id="OPTION_120MIN">120</Option>
+        <Option id="OPTION_240MIN">240</Option>
+    </Item>
+    <Item id="SpinnerSystemAutoStandbyTimer">
+        <Option id="OPTION_OFF">0</Option>
+        <Option id="OPTION_180MIN">180</Option>
+        <Option id="OPTION_240MIN">240</Option>
+        <Option id="OPTION_300MIN">300</Option>
+    </Item>
+    <Item id="SpinnerSystemOSDTimer">
+        <Option id="OPTION_OFF">0</Option>
+        <Option id="OPTION_5S">5</Option>
+        <Option id="OPTION_15S">15</Option>
+        <Option id="OPTION_30S">30</Option>
+    </Item>
+    <Item id="SpinnerSystemTimeZone">
+        <Option id="OPTION_1">0</Option>
+        <Option id="OPTION_2">+09:00</Option>
+        <Option id="OPTION_3">-09:00</Option>
+    </Item>
+    <Item id="SpinnerSystemParentGuidance">
+        <Option id="OPTION_OFF">0</Option>
+        <Option id="OPTION_PG_LV_4">4</Option>
+        <Option id="OPTION_PG_LV_5">5</Option>
+        <Option id="OPTION_PG_LV_6">6</Option>
+        <Option id="OPTION_PG_LV_7">7</Option>
+        <Option id="OPTION_PG_LV_8">8</Option>
+        <Option id="OPTION_PG_LV_9">9</Option>
+        <Option id="OPTION_PG_LV_10">10</Option>
+        <Option id="OPTION_PG_LV_11">11</Option>
+        <Option id="OPTION_PG_LV_12">12</Option>
+        <Option id="OPTION_PG_LV_13">13</Option>
+        <Option id="OPTION_PG_LV_14">14</Option>
+        <Option id="OPTION_PG_LV_15">15</Option>
+        <Option id="OPTION_PG_LV_16">16</Option>
+        <Option id="OPTION_PG_LV_17">17</Option>
+        <Option id="OPTION_PG_LV_18">18</Option>
+    </Item>
+    <Item id="SpinnerSystemParentGuidance_COUNTRY_SG">
+        <Option id="OPTION_OFF">0</Option>
+        <Option id="OPTION_PG_SG_LV_4">4</Option>
+        <Option id="OPTION_PG_SG_LV_7">7</Option>
+        <Option id="OPTION_PG_SG_LV_13">13</Option>
+        <Option id="OPTION_PG_SG_LV_16">16</Option>
+        <Option id="OPTION_PG_SG_LV_18">18</Option>
+        <Option id="OPTION_PG_SG_LV_21">21</Option>
+    </Item>
+    <Item id="SpinnerSystemParentGuidance_COUNTRY_AU">
+        <Option id="OPTION_AU_OFF">0</Option>
+        <Option id="OPTION_PG_AU_LV_9">9</Option>
+        <Option id="OPTION_PG_AU_LV_11">11</Option>
+        <Option id="OPTION_PG_AU_LV_13">13</Option>
+        <Option id="OPTION_PG_AU_LV_15">15</Option>
+        <Option id="OPTION_PG_AU_LV_17">17</Option>
+        <Option id="OPTION_PG_AU_LV_18">18</Option>
+        <Option id="OPTION_PG_AU_LV_1">1</Option>
+    </Item>
+    <Item id="SpinnerSystemParentGuidance_COUNTRY_NZ">
+        <Option id="OPTION_OFF">0</Option>
+        <Option id="OPTION_PG_NZ_LV_4">4</Option>
+        <Option id="OPTION_PG_NZ_LV_9">9</Option>
+        <Option id="OPTION_PG_NZ_LV_11">11</Option>
+        <Option id="OPTION_PG_NZ_LV_15">15</Option>
+    </Item>
+    <Item id="SpinnerSystemParentGuidance_HIFI_COUNTRY_TH">
+        <Option id="OPTION_OFF">0</Option>
+        <Option id="OPTION_PG_TH_LV_4">5</Option>
+        <Option id="OPTION_PG_TH_LV_6">7</Option>
+        <Option id="OPTION_PG_TH_LV_10">11</Option>
+        <Option id="OPTION_PG_TH_LV_13">14</Option>
+        <Option id="OPTION_PG_TH_LV_18">19</Option>
+        <Option id="OPTION_PG_TH_LV_19">20</Option>
+    </Item>
+</Options>
