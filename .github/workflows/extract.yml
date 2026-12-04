@@ -22,7 +22,7 @@ jobs:
       - name: Install tools
         run: |
           sudo apt-get update
-          sudo apt-get install -y p7zip-full squashfs-tools android-sdk-libsparse-utils
+          sudo apt-get install -y p7zip-full squashfs-tools android-sdk-libsparse-utils lzop
           mkdir -p tools
           git clone --depth 1 https://github.com/dipcore/mstar-bin-tool tools/mstar-bin-tool
 
