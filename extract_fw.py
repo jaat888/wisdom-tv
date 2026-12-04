@@ -36,7 +36,9 @@ def download(url, dest_dir):
     return dest
 
 
-def kind(path):
+def kind(path, depth=1):
+    if os.path.basename(path).startswith("~header"):
+        return None                              # MStar tool leftovers, not real data
     try:
         with open(path, "rb") as f:
             head = f.read(16384)
@@ -50,10 +52,11 @@ def kind(path):
     if head[:2] == b"\x1f\x8b" or head[:3] == b"BZh" or head[:6] == b"\xfd7zXZ\x00": return "tar_or_7z"
     if head[257:262] == b"ustar": return "tar_or_7z"
     if len(head) >= 4 and struct.unpack("<I", head[:4])[0] == 0xED26FF3A: return "sparse"
+    if head[:4] == b"\x89LZO": return "lzop"       # lzop-compressed image (system1.lzo etc.)
     if head[:4] == b"hsqs": return "squashfs"
     if head[:4] == b"\x45\x3d\xcd\x28": return "7z"  # cramfs
     if ext == b"\x53\xef": return "7z"               # ext2/3/4
-    if b"filepartload" in head or b"mstar" in head.lower()[:4096]: return "mstar"
+    if depth == 0 and (b"filepartload" in head or b"mstar" in head.lower()[:4096]): return "mstar"  # only the downloaded top-level file
     return None
 
 
@@ -67,6 +70,19 @@ def extract(path, target, k):
         if ok:
             process(raw, os.path.dirname(target), 1, keep_src=True, forced_name=os.path.basename(path))
             if os.path.exists(raw): os.remove(raw)
+            return True
+    elif k == "lzop":
+        raw = os.path.join(WORK, os.path.basename(path) + ".raw")
+        ok, log = run(["lzop", "-d", "-f", "-o", raw, path])
+        if ok:
+            if kind(raw) is None:
+                # unknown content inside: keep the decompressed file itself
+                nm = os.path.basename(path)
+                nm = nm[:-4] if nm.lower().endswith(".lzo") else nm + ".dec"
+                shutil.move(raw, os.path.join(target, nm))
+            else:
+                process(raw, os.path.dirname(target), 1, keep_src=True, forced_name=os.path.basename(path))
+                if os.path.exists(raw): os.remove(raw)
             return True
     elif k == "squashfs":
         ok, log = run(["unsquashfs", "-f", "-d", target, path])
@@ -90,7 +106,7 @@ def extract(path, target, k):
 def process(path, outdir, depth, keep_src=False, forced_name=None):
     if depth > MAX_DEPTH:
         return
-    k = kind(path)
+    k = kind(path, depth)
     if not k:
         return
     base = forced_name or os.path.basename(path)
